@@ -1,0 +1,53 @@
+================================================================================
+RCMT FINITE RELATIONAL TWIST - COMPLETE VERIFICATION & CODEX AUDIT HARNESS
+================================================================================
+
+[SECTION 3.1] Carrier Domain X_15 subset K_600:
+  Excluded Axial Core D_axis : (119, 107, 118)
+  Interior Belt V_int (10)   : U=(108, 109, 111, 112, 110), L=(113, 115, 117, 116, 114)
+  Interface Ports V_port (5) : P=(97, 101, 102, 98, 94)
+  External Receivers V_ext(5): R=(91, 95, 99, 96, 92)
+  Counts on X_15             : |V|=15, |E|=35 (20 int + 15 port), |T|=25, |Tet|=5
+  4-Edge Meridian Cut C_cut  : [(94, 114), (108, 110), (108, 114), (113, 114)]
+
+[SECTION 3.2] Twisted vs. Trivial Local Flatness & Global Loop Invariant:
+  Trivial State S_triv : all 25 triangles flat = True (curved=0), W(gamma_U) = +1.0, W(gamma_L) = +1.0
+  Twisted State S_twist: all 25 triangles flat = True (curved=0), W(gamma_U) = -1.0, W(gamma_L) = -1.0
+  Verified: 100 random local 2I frame changes preserve Phi(Delta)=+I_4 on all 25 triangles and W(gamma_U)=-1.0!
+
+[SECTION 3.3 & 3.4] Transport Edits, Persistence Audit, and Relaxed-Rule Unwinding:
+  Seam-Shift Transport Edit M_seam applied at (108, 113, 94) (modes held fixed):
+    Original -I_4 cut edges : [(94, 114), (108, 110), (108, 114), (113, 114)]
+    Shifted  -I_4 cut edges : [(97, 113), (108, 109), (109, 113), (113, 115)]
+    All 25 triangles flat   : True, W(gamma_U) = -1.0
+  Single-Edge Non-Gauge Edit M_edge on un-triangulated interface chord (91, 97): admissible=True, all 25 core triangles flat=True
+  Single-Edge Edit on triangle-locked cut edge (110, 108) under Strict Triangle Flatness: admissible=False (REJECTED)
+  Relaxed-Rule Shortest Unwinding Sequence (Strict Triangle Flatness disabled):
+    Unwind Step 1 (flipped edge (110, 108) -> +I_4): curved_triangles=1/25, W(gamma_U)=+1.0, W(gamma_L)=-1.0
+    Unwind Step 2 (flipped edge (108, 114) -> +I_4): curved_triangles=2/25, W(gamma_U)=+1.0, W(gamma_L)=-1.0
+    Unwind Step 3 (flipped edge (114, 113) -> +I_4): curved_triangles=2/25, W(gamma_U)=+1.0, W(gamma_L)=+1.0
+    Unwind Step 4 (flipped edge (114, 94) -> +I_4): curved_triangles=0/25, W(gamma_U)=+1.0, W(gamma_L)=+1.0
+    CONFIRMED: Relaxing triangle flatness unwinds the twist in exactly 4 single-edge edits via transient triangle curvature!
+
+[SECTION 3.5] Unit Icosian Spin-1/2 Double-Cover Rotation Action (2*pi vs 4*pi):
+  After 5 steps (2*pi spatial rotation): ||pi_rot(q)^5 - I_3|| = 8.82e-13, (1/4)Tr(L(q)^5) = -1.0 (L(q)^5 == -I_4!)
+  After 10 steps (4*pi spatial rotation): ||pi_rot(q)^10 - I_3|| = 1.76e-12, (1/4)Tr(L(q)^10) = +1.0 (L(q)^10 == +I_4!)
+
+[SECTION 4] Boundary Interfaces & Matched Comparison (Twisted vs. Trivial):
+  Interface 3 (120-Cell Dual Admissibility): Twisted State PASS=True (min_tet_norm=2.000), Single-Edge Defect FAIL=False (curved_tris=1)
+  Interface 4 (Projectability): Trivial projectable=True (seam_defect=0.00), Twisted projectable=False (seam_defect=4.00)
+
+  Matched Comparison Results (15 Sweeps of LCO Mode Realignment + Seam-Shift Transport Edits):
+  Metric                             | Trivial (Initial -> Final)   | Twisted (Initial -> Final)  
+  ------------------------------------------------------------------------------------------------
+  Loop Class W(gamma_U)              | +1.0 -> +1.0                   | -1.0 -> -1.0
+  All 25 Triangles Flat              | True -> True                 | True -> True
+  Internal LCO Score Mean            | 0.0733 -> 0.0001             | 0.4117 -> 0.0997
+  Internal Mismatch M_int            | 0.0714 -> 0.0000             | 0.2686 -> 0.1270
+  Interface Total Mismatch M_iface   | 0.0724 -> 0.0024             | 0.1597 -> 0.0813
+  Interface Clamp Mismatch           | 0.0110 -> 0.0083             | 0.0110 -> 0.1538
+  Beyond-Interface Record Mean       | 0.0110 -> 0.0083             | 0.0110 -> 0.1538
+
+================================================================================
+ALL AUDIT CHECKS PASSED - PACKAGE READY FOR CODEX ADVERSARIAL REVIEW
+================================================================================

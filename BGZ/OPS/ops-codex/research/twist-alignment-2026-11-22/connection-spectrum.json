@@ -1,0 +1,12 @@
+{
+  "False": {
+    "minimum": 3.4416913763379853e-15,
+    "next": 2.2917960675006164,
+    "unchanged_under_vertex_frame_updates": true
+  },
+  "True": {
+    "minimum": 0.027155362679227406,
+    "next": 2.275859455113536,
+    "unchanged_under_vertex_frame_updates": true
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "symmetry_classification": {
+    "parent_automorphism_group_order": 14400,
+    "proper_rotation_subgroup_order": 7200,
+    "x40_orbit_count_under_Aut": 1,
+    "x40_orbit_count_under_Aut_plus": 1,
+    "representative_x40_id": 0,
+    "setwise_stabilizer_order": 20,
+    "proper_rotation_stabilizer_order": 10,
+    "pointwise_stabilizer_order": 1,
+    "intrinsic_automorphism_group_order": 20,
+    "every_intrinsic_automorphism_extends_uniquely": true,
+    "equivariance_obstruction_vs_primal_edges": {
+      "x40_ensemble_size": 720,
+      "primal_edge_count": 720,
+      "stab_x40_fixed_parent_vertices": [
+        11,
+        108
+      ],
+      "stab_edge_fixed_parent_vertices": [],
+      "stabilizers_conjugate_in_Aut_K600": false,
+      "equivariant_bijection_exists": false
+    },
+    "verified_equivariant_correspondences": [
+      "Pointed axial cycles (v, D) with v in D (720 elements)",
+      "Unordered link-antipodal neighbor pairs (v, {d_-, d_+}) in vertex links (720 elements)",
+      "Opposite pentagonal face pairs (c*, {f_-*, f_+*}) of dual dodecahedral 3-cells (720 elements)"
+    ]
+  },
+  "task_a8_controls": {
+    "identity_control_passed": true,
+    "local_frame_sign_control_trials": 125,
+    "local_frame_sign_algebraic_identity_passed": true,
+    "symmetry_equivariance_trials": 250,
+    "superposition_random_pair_trials": 50,
+    "superposition_structural_witnesses": {
+      "primal_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "shared_primal_triangle": [
+        0,
+        1,
+        2
+      ],
+      "individual_curvature_weights": [
+        5,
+        5
+      ],
+      "combined_curvature_weight": 8,
+      "cancelled_dual_edge": [
+        0,
+        1
+      ],
+      "dual_vertex_degree_histogram": {
+        "0": 592,
+        "2": 8
+      }
+    },
+    "degree4_dual_junction_witness": {
+      "primal_tetrahedron_id": 0,
+      "primal_tetrahedron": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "opposite_primal_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "combined_curvature_weight": 10,
+      "dual_vertex_degree_histogram": {
+        "0": 591,
+        "2": 8,
+        "4": 1
+      },
+      "degree4_dual_vertex": 0,
+      "non_unique_eulerian_decompositions": "At degree-4 dual vertex t*0, the 4 incident marked dual edges pair in 3 distinct ways (1 decomposition into two 5-cycles + 2 decompositions into single 10-edge figure-eight trails)."
+    }
+  }
+}

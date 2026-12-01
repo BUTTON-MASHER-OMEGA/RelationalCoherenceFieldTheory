@@ -1,0 +1,32 @@
+[
+  {
+    "name": "compass",
+    "B": 3.0,
+    "R": 1.9999999999999998,
+    "delta_L": -1.0000000000000002,
+    "bounded_R_1_5_policy": {
+      "policy_name": "bounded_collateral_resistance_R_le_1.5",
+      "accepted": false,
+      "reason": "rejected_collateral_resistance_exceeds_bound",
+      "deciding_scalar_before": 5.0,
+      "deciding_scalar_after": 4.0,
+      "deciding_scalar_delta": -1.0000000000000002,
+      "baseline_comparison_scalar": 1.9999999999999998
+    }
+  },
+  {
+    "name": "rotated",
+    "B": 2.414213562373095,
+    "R": 1.414213562373095,
+    "delta_L": -1.0,
+    "bounded_R_1_5_policy": {
+      "policy_name": "bounded_collateral_resistance_R_le_1.5",
+      "accepted": true,
+      "reason": "accepted_pareto_resolved_descent",
+      "deciding_scalar_before": 5.000000000000001,
+      "deciding_scalar_after": 4.0,
+      "deciding_scalar_delta": -1.0,
+      "baseline_comparison_scalar": 1.414213562373095
+    }
+  }
+]

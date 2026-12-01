@@ -1,0 +1,425 @@
+{
+  "frozen_witness_catalog": {
+    "W1_unanimous_coherent_restoration": {
+      "label": "W1_unanimous_restore",
+      "event_family": "SINGLE_MODE",
+      "initiating_vertices": [
+        "v"
+      ],
+      "affected_neighborhood_vertices": [
+        "v",
+        "u0",
+        "u1",
+        "u2",
+        "u3",
+        "u4",
+        "u5"
+      ],
+      "affected_constraint_count": 6,
+      "metrics": {
+        "1_phase_b1_initiating_score_delta": -0.9617346938775511,
+        "2_resolved_total_mismatch_delta_L": -6.0,
+        "3_resolved_mean_mismatch_delta": -1.0,
+        "4a_pure_relational_dispersion_initiating_delta": 0.0,
+        "4b_pure_relational_dispersion_affected_delta": 0.0,
+        "4c_b1_combined_dispersion_initiating_delta": -0.06887755102040817,
+        "4d_b1_combined_dispersion_affected_delta": -1.5688775510204083,
+        "5_initiating_pure_relational_score_delta": -1.0,
+        "6a_complete_affected_b1_score_delta": -5.461734693877551,
+        "6b_complete_affected_pure_rel_score_delta": -7.0,
+        "7_explicit_memory_delta_L_mem": -0.25,
+        "8_resolved_resistance_diagnostics": {
+          "B_improvement": 6.0,
+          "R_resistance": 0.0,
+          "delta_L": -6.0,
+          "shared_vertex_sum_delta_on_V_aff": -12.0
+        }
+      },
+      "policy_decisions": {
+        "phase_b1_initiating_region": {
+          "policy_name": "phase_b1_initiating_region",
+          "accepted": true,
+          "reason": "accepted_strict_initiating_descent",
+          "deciding_scalar_before": 0.9617346938775511,
+          "deciding_scalar_after": 0.0,
+          "deciding_scalar_delta": -0.9617346938775511,
+          "baseline_comparison_scalar": null
+        },
+        "complete_affected_region": {
+          "policy_name": "complete_affected_region",
+          "accepted": true,
+          "reason": "accepted_strict_affected_region_descent",
+          "deciding_scalar_before": 5.461734693877551,
+          "deciding_scalar_after": 0.0,
+          "deciding_scalar_delta": -5.461734693877551,
+          "baseline_comparison_scalar": null
+        },
+        "resolved_total_mismatch_with_mem": {
+          "policy_name": "resolved_total_mismatch_with_mem",
+          "accepted": true,
+          "reason": "accepted_resolved_total_mismatch_descent",
+          "deciding_scalar_before": 6.0,
+          "deciding_scalar_after": -0.25,
+          "deciding_scalar_delta": -6.25,
+          "baseline_comparison_scalar": null
+        },
+        "pure_mean_plus_dispersion_affected": {
+          "policy_name": "pure_mean_plus_dispersion_affected",
+          "accepted": true,
+          "reason": "accepted_pure_mean_disp_descent",
+          "deciding_scalar_before": 7.0,
+          "deciding_scalar_after": 0.0,
+          "deciding_scalar_delta": -7.0,
+          "baseline_comparison_scalar": null
+        },
+        "bounded_collateral_resistance_R_le_1e-11": {
+          "policy_name": "bounded_collateral_resistance_R_le_1e-11",
+          "accepted": true,
+          "reason": "accepted_pareto_resolved_descent",
+          "deciding_scalar_before": 6.0,
+          "deciding_scalar_after": 0.0,
+          "deciding_scalar_delta": -6.0,
+          "baseline_comparison_scalar": 0.0
+        }
+      },
+      "policies_unanimous": true
+    },
+    "W2_mode_dispersion_collapse_worsens_total_mismatch": {
+      "label": "W2_mode_disp_vs_total",
+      "event_family": "SINGLE_MODE",
+      "initiating_vertices": [
+        "v"
+      ],
+      "affected_neighborhood_vertices": [
+        "v",
+        "p0",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6",
+        "n0",
+        "n1",
+        "n2",
+        "n3",
+        "n4"
+      ],
+      "affected_constraint_count": 12,
+      "metrics": {
+        "1_phase_b1_initiating_score_delta": -0.7218934911242606,
+        "2_resolved_total_mismatch_delta_L": 2.0,
+        "3_resolved_mean_mismatch_delta": 0.16666666666666666,
+        "4a_pure_relational_dispersion_initiating_delta": -0.9722222222222222,
+        "4b_pure_relational_dispersion_affected_delta": -0.1150793650793648,
+        "4c_b1_combined_dispersion_initiating_delta": -0.8757396449704143,
+        "4d_b1_combined_dispersion_affected_delta": -3.8601146449704142,
+        "5_initiating_pure_relational_score_delta": -0.8055555555555556,
+        "6a_complete_affected_b1_score_delta": -5.331268491124261,
+        "6b_complete_affected_pure_rel_score_delta": -3.9484126984126977,
+        "7_explicit_memory_delta_L_mem": 0.0,
+        "8_resolved_resistance_diagnostics": {
+          "B_improvement": 5.0,
+          "R_resistance": 7.0,
+          "delta_L": 2.0,
+          "shared_vertex_sum_delta_on_V_aff": 4.0
+        }
+      },
+      "policy_decisions": {
+        "phase_b1_initiating_region": {
+          "policy_name": "phase_b1_initiating_region",
+          "accepted": true,
+          "reason": "accepted_strict_initiating_descent",
+          "deciding_scalar_before": 1.715976331360947,
+          "deciding_scalar_after": 0.9940828402366865,
+          "deciding_scalar_delta": -0.7218934911242606,
+          "baseline_comparison_scalar": null
+        },
+        "complete_affected_region": {
+          "policy_name": "complete_affected_region",
+          "accepted": true,
+          "reason": "accepted_strict_affected_region_descent",
+          "deciding_scalar_before": 11.715976331360947,
+          "deciding_scalar_after": 6.384707840236686,
+          "deciding_scalar_delta": -5.331268491124261,
+          "baseline_comparison_scalar": null
+        },
+        "resolved_total_mismatch_pure_rel": {
+          "policy_name": "resolved_total_mismatch_pure_rel",
+          "accepted": false,
+          "reason": "rejected_non_decreasing_resolved_mismatch",
+          "deciding_scalar_before": 10.0,
+          "deciding_scalar_after": 12.0,
+          "deciding_scalar_delta": 2.0,
+          "baseline_comparison_scalar": null
+        },
+        "pure_mean_plus_dispersion_affected": {
+          "policy_name": "pure_mean_plus_dispersion_affected",
+          "accepted": true,
+          "reason": "accepted_pure_mean_disp_descent",
+          "deciding_scalar_before": 11.805555555555555,
+          "deciding_scalar_after": 7.857142857142858,
+          "deciding_scalar_delta": -3.9484126984126977,
+          "baseline_comparison_scalar": null
+        },
+        "bounded_collateral_resistance_R_le_1e-11": {
+          "policy_name": "bounded_collateral_resistance_R_le_1e-11",
+          "accepted": false,
+          "reason": "rejected_collateral_resistance_exceeds_bound",
+          "deciding_scalar_before": 10.0,
+          "deciding_scalar_after": 12.0,
+          "deciding_scalar_delta": 2.0,
+          "baseline_comparison_scalar": 7.0
+        }
+      },
+      "policies_unanimous": false
+    },
+    "W3_transport_flip_worsens_mismatch_accepted_by_B1": {
+      "label": "W3_transport_worsens_edge_accepted_by_B1",
+      "event_family": "SINGLE_TRANSPORT",
+      "initiating_vertices": [
+        "u",
+        "v"
+      ],
+      "affected_neighborhood_vertices": [
+        "u",
+        "v"
+      ],
+      "affected_constraint_count": 1,
+      "metrics": {
+        "1_phase_b1_initiating_score_delta": -0.008757396449703414,
+        "2_resolved_total_mismatch_delta_L": 0.20000000000000007,
+        "3_resolved_mean_mismatch_delta": 0.20000000000000007,
+        "4a_pure_relational_dispersion_initiating_delta": -0.051944444444444474,
+        "4b_pure_relational_dispersion_affected_delta": -0.051944444444444474,
+        "4c_b1_combined_dispersion_initiating_delta": -0.03952662721893485,
+        "4d_b1_combined_dispersion_affected_delta": -0.03952662721893485,
+        "5_initiating_pure_relational_score_delta": -0.018611111111110468,
+        "6a_complete_affected_b1_score_delta": -0.008757396449703414,
+        "6b_complete_affected_pure_rel_score_delta": -0.018611111111110468,
+        "7_explicit_memory_delta_L_mem": 0.0,
+        "8_resolved_resistance_diagnostics": {
+          "B_improvement": 0.0,
+          "R_resistance": 0.20000000000000007,
+          "delta_L": 0.20000000000000007,
+          "shared_vertex_sum_delta_on_V_aff": 0.4000000000000057
+        }
+      },
+      "policy_decisions": {
+        "phase_b1_initiating_region": {
+          "policy_name": "phase_b1_initiating_region",
+          "accepted": true,
+          "reason": "accepted_strict_initiating_descent",
+          "deciding_scalar_before": 3.841834319526627,
+          "deciding_scalar_after": 3.8330769230769235,
+          "deciding_scalar_delta": -0.008757396449703414,
+          "baseline_comparison_scalar": null
+        },
+        "complete_affected_region": {
+          "policy_name": "complete_affected_region",
+          "accepted": true,
+          "reason": "accepted_strict_affected_region_descent",
+          "deciding_scalar_before": 3.841834319526627,
+          "deciding_scalar_after": 3.8330769230769235,
+          "deciding_scalar_delta": -0.008757396449703414,
+          "baseline_comparison_scalar": null
+        },
+        "resolved_total_mismatch_pure_rel": {
+          "policy_name": "resolved_total_mismatch_pure_rel",
+          "accepted": false,
+          "reason": "rejected_non_decreasing_resolved_mismatch",
+          "deciding_scalar_before": 0.9,
+          "deciding_scalar_after": 1.1,
+          "deciding_scalar_delta": 0.20000000000000007,
+          "baseline_comparison_scalar": null
+        },
+        "pure_mean_plus_dispersion_affected": {
+          "policy_name": "pure_mean_plus_dispersion_affected",
+          "accepted": true,
+          "reason": "accepted_pure_mean_disp_descent",
+          "deciding_scalar_before": 3.679548611111111,
+          "deciding_scalar_after": 3.6609375000000006,
+          "deciding_scalar_delta": -0.018611111111110468,
+          "baseline_comparison_scalar": null
+        },
+        "bounded_collateral_resistance_R_le_1e-11": {
+          "policy_name": "bounded_collateral_resistance_R_le_1e-11",
+          "accepted": false,
+          "reason": "rejected_collateral_resistance_exceeds_bound",
+          "deciding_scalar_before": 0.9,
+          "deciding_scalar_after": 1.1,
+          "deciding_scalar_delta": 0.20000000000000007,
+          "baseline_comparison_scalar": 0.20000000000000007
+        }
+      },
+      "policies_unanimous": false
+    },
+    "W4_degree_asymmetry_initiating_accepts_affected_rejects": {
+      "label": "W4_degree_asymmetry_init_accepts_affected_rejects",
+      "event_family": "SINGLE_MODE",
+      "initiating_vertices": [
+        "v"
+      ],
+      "affected_neighborhood_vertices": [
+        "v",
+        "hc0",
+        "hc1",
+        "hc2",
+        "hc3",
+        "hc4",
+        "hc5",
+        "leaf0",
+        "leaf1",
+        "leaf2",
+        "leaf3"
+      ],
+      "affected_constraint_count": 10,
+      "metrics": {
+        "1_phase_b1_initiating_score_delta": -0.19834710743801642,
+        "2_resolved_total_mismatch_delta_L": -2.0,
+        "3_resolved_mean_mismatch_delta": -0.2,
+        "4a_pure_relational_dispersion_initiating_delta": 0.0,
+        "4b_pure_relational_dispersion_affected_delta": -0.54,
+        "4c_b1_combined_dispersion_initiating_delta": -0.016528925619834683,
+        "4d_b1_combined_dispersion_affected_delta": 0.4876033057851241,
+        "5_initiating_pure_relational_score_delta": -0.19999999999999996,
+        "6a_complete_affected_b1_score_delta": 1.7603305785123968,
+        "6b_complete_affected_pure_rel_score_delta": 2.6599999999999997,
+        "7_explicit_memory_delta_L_mem": 0.0,
+        "8_resolved_resistance_diagnostics": {
+          "B_improvement": 6.0,
+          "R_resistance": 4.0,
+          "delta_L": -2.0,
+          "shared_vertex_sum_delta_on_V_aff": -4.0
+        }
+      },
+      "policy_decisions": {
+        "phase_b1_initiating_region": {
+          "policy_name": "phase_b1_initiating_region",
+          "accepted": true,
+          "reason": "accepted_strict_initiating_descent",
+          "deciding_scalar_before": 0.793388429752066,
+          "deciding_scalar_after": 0.5950413223140496,
+          "deciding_scalar_delta": -0.19834710743801642,
+          "baseline_comparison_scalar": null
+        },
+        "complete_affected_region": {
+          "policy_name": "complete_affected_region",
+          "accepted": false,
+          "reason": "rejected_insufficient_affected_region_descent",
+          "deciding_scalar_before": 1.8347107438016526,
+          "deciding_scalar_after": 3.5950413223140494,
+          "deciding_scalar_delta": 1.7603305785123968,
+          "baseline_comparison_scalar": null
+        },
+        "resolved_total_mismatch_pure_rel": {
+          "policy_name": "resolved_total_mismatch_pure_rel",
+          "accepted": true,
+          "reason": "accepted_resolved_total_mismatch_descent",
+          "deciding_scalar_before": 6.0,
+          "deciding_scalar_after": 4.0,
+          "deciding_scalar_delta": -2.0,
+          "baseline_comparison_scalar": null
+        },
+        "pure_mean_plus_dispersion_affected": {
+          "policy_name": "pure_mean_plus_dispersion_affected",
+          "accepted": false,
+          "reason": "rejected_insufficient_pure_mean_disp_descent",
+          "deciding_scalar_before": 1.98,
+          "deciding_scalar_after": 4.64,
+          "deciding_scalar_delta": 2.6599999999999997,
+          "baseline_comparison_scalar": null
+        },
+        "bounded_collateral_resistance_R_le_1e-11": {
+          "policy_name": "bounded_collateral_resistance_R_le_1e-11",
+          "accepted": false,
+          "reason": "rejected_collateral_resistance_exceeds_bound",
+          "deciding_scalar_before": 6.0,
+          "deciding_scalar_after": 4.0,
+          "deciding_scalar_delta": -2.0,
+          "baseline_comparison_scalar": 4.0
+        }
+      },
+      "policies_unanimous": false
+    },
+    "W5_memory_relation_compromise_divergence": {
+      "label": "W5_memory_vs_relation_compromise",
+      "event_family": "SINGLE_MODE",
+      "initiating_vertices": [
+        "v"
+      ],
+      "affected_neighborhood_vertices": [
+        "v",
+        "u0"
+      ],
+      "affected_constraint_count": 1,
+      "metrics": {
+        "1_phase_b1_initiating_score_delta": -0.4593750000000001,
+        "2_resolved_total_mismatch_delta_L": 1.5,
+        "3_resolved_mean_mismatch_delta": 1.5,
+        "4a_pure_relational_dispersion_initiating_delta": 0.0,
+        "4b_pure_relational_dispersion_affected_delta": 0.0,
+        "4c_b1_combined_dispersion_initiating_delta": -0.534375,
+        "4d_b1_combined_dispersion_affected_delta": 0.028124999999999956,
+        "5_initiating_pure_relational_score_delta": 1.5,
+        "6a_complete_affected_b1_score_delta": 0.8531249999999999,
+        "6b_complete_affected_pure_rel_score_delta": 3.0,
+        "7_explicit_memory_delta_L_mem": -1.35,
+        "8_resolved_resistance_diagnostics": {
+          "B_improvement": 0.0,
+          "R_resistance": 1.5,
+          "delta_L": 1.5,
+          "shared_vertex_sum_delta_on_V_aff": 3.0
+        }
+      },
+      "policy_decisions": {
+        "phase_b1_initiating_region": {
+          "policy_name": "phase_b1_initiating_region",
+          "accepted": true,
+          "reason": "accepted_strict_initiating_descent",
+          "deciding_scalar_before": 1.71,
+          "deciding_scalar_after": 1.2506249999999999,
+          "deciding_scalar_delta": -0.4593750000000001,
+          "baseline_comparison_scalar": null
+        },
+        "complete_affected_region": {
+          "policy_name": "complete_affected_region",
+          "accepted": false,
+          "reason": "rejected_insufficient_affected_region_descent",
+          "deciding_scalar_before": 1.71,
+          "deciding_scalar_after": 2.563125,
+          "deciding_scalar_delta": 0.8531249999999999,
+          "baseline_comparison_scalar": null
+        },
+        "resolved_total_mismatch_with_mem": {
+          "policy_name": "resolved_total_mismatch_with_mem",
+          "accepted": false,
+          "reason": "rejected_non_decreasing_resolved_mismatch",
+          "deciding_scalar_before": 0.0,
+          "deciding_scalar_after": 0.1499999999999999,
+          "deciding_scalar_delta": 0.1499999999999999,
+          "baseline_comparison_scalar": null
+        },
+        "pure_mean_plus_dispersion_affected": {
+          "policy_name": "pure_mean_plus_dispersion_affected",
+          "accepted": false,
+          "reason": "rejected_insufficient_pure_mean_disp_descent",
+          "deciding_scalar_before": 0.0,
+          "deciding_scalar_after": 3.0,
+          "deciding_scalar_delta": 3.0,
+          "baseline_comparison_scalar": null
+        },
+        "bounded_collateral_resistance_R_le_1e-11": {
+          "policy_name": "bounded_collateral_resistance_R_le_1e-11",
+          "accepted": false,
+          "reason": "rejected_collateral_resistance_exceeds_bound",
+          "deciding_scalar_before": 0.0,
+          "deciding_scalar_after": 1.5,
+          "deciding_scalar_delta": 1.5,
+          "baseline_comparison_scalar": 1.5
+        }
+      },
+      "policies_unanimous": false
+    }
+  }
+}

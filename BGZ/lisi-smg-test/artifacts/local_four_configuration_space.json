@@ -1,0 +1,500 @@
+{
+  "schema": "phase6d.local-four-configuration-space.v1",
+  "immutability": {
+    "inputs_read_only": true,
+    "prior_artifact_sha256": {
+      "24cell_incidence.json": "f7a4ee9b7b311040e7da64d172fd234b0918cbbaf567ca5fda257d12093d887b",
+      "24cell_overlap_graph.json": "79af5d3fd5877595f35318c57eb59f5b065a73c0c0ef7236b270d1788cb4a9e2",
+      "admissible_extensions.json": "15d08be11f18696f01796a1b4b5c8ecbe6da4677cd0d1939c4f789ec082fb74d",
+      "bridge_graph.json": "65e6f84cb34d7b0599b5b8fc32dcdbe4e37d3758f3b1cc4397aa346b63398a28",
+      "configuration_invariants.json": "19126605d2e8293bf118553998ca977b7f78a1c18906ce8a2c598cac940fe96c",
+      "configuration_lattice.json": "dd03fcadd16185de0d4235b8bd104a28b2330f61872258d9e4f679f28e66d700",
+      "configuration_orbits.json": "ea03b3d75f0a1fad4617a11519e5a84071a49d67d6fa25221f8525213563e6d7",
+      "configuration_space.json": "8c754dd4eec073726b1de3b77a46d7db3bbdd0812decdf4741f68c0e5534f2d3",
+      "fiber_graph.json": "2126c5db3ff9c6d6e5fdf1af7bcd4abd550f7539af54a207422eabe39bfc7725",
+      "fiber_orbits.json": "7147931ed36e77a6b3006380610382b3fd35d97f8f90aee5ef13de0c6125f1ff",
+      "inscribed_24cells.json": "4e74a3853d13ac7dd8b6b84f07b78c06c9be1cb1e88ca964a85ca34c48104d64",
+      "interface_map.json": "feb40f4b7c1375fc1412ffa9095dfe114efbec86c2c0786e9011fa8390a4e7ca",
+      "intrinsic_partitions.json": "88e442e964163c2fadb54f5918ccecf1582bc4ca6878f8666d503d2b2d51ed45",
+      "lisi_120cell_transport.json": "ba8fce2aaa318c1d750c4314653949eee44440ace4077ccd05b8e9c2d644afcb",
+      "lisi_24cell_embedding.json": "58b5346e7fe9ccc12befa34cd2cf6a05badb2201a552c3d03be5876879c7396b",
+      "minimal_discriminators.json": "1d7a7033430da49f2bb0b9d3a592a9e5abe9eb20d7c26e2259e8083a451dd2b6",
+      "minimal_generators.json": "0cc6105b29dc22474099a8008bd8f5f16c5fdfffec39d0e83b659e50803ab5b3",
+      "phase12_dual_incidence.json": "3f9c34be873eff9807fe16c177200b939f47e951f904c490710ca5e708588402",
+      "preservation_table.json": "1a759817797c1637d069d60d014b873ad660a12d578fe3d1746cfaf41cea1808",
+      "refinement_space.json": "88f79e9aaa89f2f589a97b7806f352e81f410893e66654136edb7f08991cf026",
+      "unmatched_structures.json": "03c16a843b40d15765bd0ebc9315c488f363fbd203f3985a48f7e7ea7b2ad591"
+    }
+  },
+  "definition": {
+    "carrier_set": [
+      "P0",
+      "P1",
+      "P2",
+      "P3"
+    ],
+    "carrier_origin": {
+      "P0": "P00",
+      "P1": "P05",
+      "P2": "P06",
+      "P3": "P10"
+    },
+    "containing_generation": [
+      "F00",
+      "F01",
+      "F07",
+      "F08",
+      "F15",
+      "F19",
+      "F21",
+      "F23"
+    ],
+    "configuration": "an abstract subset of the four local pair carriers"
+  },
+  "raw_configuration_count": 16,
+  "raw_configurations": [
+    {
+      "mask": "0x0",
+      "members": [],
+      "occupancy": 0
+    },
+    {
+      "mask": "0x1",
+      "members": [
+        "P0"
+      ],
+      "occupancy": 1
+    },
+    {
+      "mask": "0x2",
+      "members": [
+        "P1"
+      ],
+      "occupancy": 1
+    },
+    {
+      "mask": "0x3",
+      "members": [
+        "P0",
+        "P1"
+      ],
+      "occupancy": 2
+    },
+    {
+      "mask": "0x4",
+      "members": [
+        "P2"
+      ],
+      "occupancy": 1
+    },
+    {
+      "mask": "0x5",
+      "members": [
+        "P0",
+        "P2"
+      ],
+      "occupancy": 2
+    },
+    {
+      "mask": "0x6",
+      "members": [
+        "P1",
+        "P2"
+      ],
+      "occupancy": 2
+    },
+    {
+      "mask": "0x7",
+      "members": [
+        "P0",
+        "P1",
+        "P2"
+      ],
+      "occupancy": 3
+    },
+    {
+      "mask": "0x8",
+      "members": [
+        "P3"
+      ],
+      "occupancy": 1
+    },
+    {
+      "mask": "0x9",
+      "members": [
+        "P0",
+        "P3"
+      ],
+      "occupancy": 2
+    },
+    {
+      "mask": "0xa",
+      "members": [
+        "P1",
+        "P3"
+      ],
+      "occupancy": 2
+    },
+    {
+      "mask": "0xb",
+      "members": [
+        "P0",
+        "P1",
+        "P3"
+      ],
+      "occupancy": 3
+    },
+    {
+      "mask": "0xc",
+      "members": [
+        "P2",
+        "P3"
+      ],
+      "occupancy": 2
+    },
+    {
+      "mask": "0xd",
+      "members": [
+        "P0",
+        "P2",
+        "P3"
+      ],
+      "occupancy": 3
+    },
+    {
+      "mask": "0xe",
+      "members": [
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "occupancy": 3
+    },
+    {
+      "mask": "0xf",
+      "members": [
+        "P0",
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "occupancy": 4
+    }
+  ],
+  "occupancy_counts": {
+    "0": 1,
+    "1": 4,
+    "2": 6,
+    "3": 4,
+    "4": 1
+  },
+  "local_symmetry": {
+    "containing_generation_stabilizer_order": 32,
+    "restriction_kernel_order": 8,
+    "restricted_image_order": 4,
+    "group_type": "V4",
+    "is_regular_on_carriers": true,
+    "elements": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        0,
+        3,
+        2
+      ],
+      [
+        2,
+        3,
+        0,
+        1
+      ],
+      [
+        3,
+        2,
+        1,
+        0
+      ]
+    ],
+    "cycle_types": [
+      {
+        "permutation": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "cycle_type": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "permutation": [
+          1,
+          0,
+          3,
+          2
+        ],
+        "cycle_type": [
+          2,
+          2
+        ]
+      },
+      {
+        "permutation": [
+          2,
+          3,
+          0,
+          1
+        ],
+        "cycle_type": [
+          2,
+          2
+        ]
+      },
+      {
+        "permutation": [
+          3,
+          2,
+          1,
+          0
+        ],
+        "cycle_type": [
+          2,
+          2
+        ]
+      }
+    ],
+    "generators": [
+      [
+        1,
+        0,
+        3,
+        2
+      ],
+      [
+        2,
+        3,
+        0,
+        1
+      ]
+    ],
+    "generator_closure_order": 4
+  },
+  "occupancy_two": {
+    "raw_configuration_count": 6,
+    "orbit_count": 3,
+    "quad_system_correspondence": [
+      {
+        "quad_system_id": "Q0",
+        "local_configuration_masks": [
+          3,
+          12
+        ],
+        "local_orbit_id": 2
+      },
+      {
+        "quad_system_id": "Q1",
+        "local_configuration_masks": [
+          5,
+          10
+        ],
+        "local_orbit_id": 3
+      },
+      {
+        "quad_system_id": "Q2",
+        "local_configuration_masks": [
+          6,
+          9
+        ],
+        "local_orbit_id": 4
+      }
+    ],
+    "inherited_pair_carrier_adjacency_edges": 0,
+    "equal_occupancy_exchange_graph": {
+      "type": "Johnson graph J(4,2), equivalently the octahedral graph",
+      "vertices": 6,
+      "edges": 12,
+      "degree": 4,
+      "local_orbits_are_three_pairs_of_opposite_vertices": true,
+      "edges_between_each_two_distinct_local_orbits": {
+        "L2-L3": 4,
+        "L2-L4": 4,
+        "L3-L4": 4
+      }
+    }
+  },
+  "lifting_interface": [
+    {
+      "local_orbit_id": "L0",
+      "survives": [
+        "local occupancy",
+        "local V4 orbit class",
+        "local stabilizer conjugacy class"
+      ],
+      "lost_without_embedding_data": [
+        "identity of the containing generation",
+        "local-to-global pair-carrier IDs",
+        "choice of representative within the local orbit"
+      ],
+      "available_only_after_global_placement": [
+        "cross-generation pair-quotient incidence",
+        "fiber and bridge incidence carried by each pair",
+        "residual-star and motif incidence",
+        "stabilizer inside the full transported action"
+      ],
+      "required_interface_payload": [
+        "generation ID",
+        "bijection from P0..P3 to that generation's four pair carriers"
+      ]
+    },
+    {
+      "local_orbit_id": "L1",
+      "survives": [
+        "local occupancy",
+        "local V4 orbit class",
+        "local stabilizer conjugacy class"
+      ],
+      "lost_without_embedding_data": [
+        "identity of the containing generation",
+        "local-to-global pair-carrier IDs",
+        "choice of representative within the local orbit"
+      ],
+      "available_only_after_global_placement": [
+        "cross-generation pair-quotient incidence",
+        "fiber and bridge incidence carried by each pair",
+        "residual-star and motif incidence",
+        "stabilizer inside the full transported action"
+      ],
+      "required_interface_payload": [
+        "generation ID",
+        "bijection from P0..P3 to that generation's four pair carriers"
+      ]
+    },
+    {
+      "local_orbit_id": "L2",
+      "survives": [
+        "local occupancy",
+        "local V4 orbit class",
+        "local stabilizer conjugacy class",
+        "compatible member of the three-system quad family"
+      ],
+      "lost_without_embedding_data": [
+        "identity of the containing generation",
+        "local-to-global pair-carrier IDs",
+        "choice of representative within the local orbit"
+      ],
+      "available_only_after_global_placement": [
+        "cross-generation pair-quotient incidence",
+        "fiber and bridge incidence carried by each pair",
+        "residual-star and motif incidence",
+        "stabilizer inside the full transported action"
+      ],
+      "required_interface_payload": [
+        "generation ID",
+        "bijection from P0..P3 to that generation's four pair carriers"
+      ]
+    },
+    {
+      "local_orbit_id": "L3",
+      "survives": [
+        "local occupancy",
+        "local V4 orbit class",
+        "local stabilizer conjugacy class",
+        "compatible member of the three-system quad family"
+      ],
+      "lost_without_embedding_data": [
+        "identity of the containing generation",
+        "local-to-global pair-carrier IDs",
+        "choice of representative within the local orbit"
+      ],
+      "available_only_after_global_placement": [
+        "cross-generation pair-quotient incidence",
+        "fiber and bridge incidence carried by each pair",
+        "residual-star and motif incidence",
+        "stabilizer inside the full transported action"
+      ],
+      "required_interface_payload": [
+        "generation ID",
+        "bijection from P0..P3 to that generation's four pair carriers"
+      ]
+    },
+    {
+      "local_orbit_id": "L4",
+      "survives": [
+        "local occupancy",
+        "local V4 orbit class",
+        "local stabilizer conjugacy class",
+        "compatible member of the three-system quad family"
+      ],
+      "lost_without_embedding_data": [
+        "identity of the containing generation",
+        "local-to-global pair-carrier IDs",
+        "choice of representative within the local orbit"
+      ],
+      "available_only_after_global_placement": [
+        "cross-generation pair-quotient incidence",
+        "fiber and bridge incidence carried by each pair",
+        "residual-star and motif incidence",
+        "stabilizer inside the full transported action"
+      ],
+      "required_interface_payload": [
+        "generation ID",
+        "bijection from P0..P3 to that generation's four pair carriers"
+      ]
+    },
+    {
+      "local_orbit_id": "L5",
+      "survives": [
+        "local occupancy",
+        "local V4 orbit class",
+        "local stabilizer conjugacy class"
+      ],
+      "lost_without_embedding_data": [
+        "identity of the containing generation",
+        "local-to-global pair-carrier IDs",
+        "choice of representative within the local orbit"
+      ],
+      "available_only_after_global_placement": [
+        "cross-generation pair-quotient incidence",
+        "fiber and bridge incidence carried by each pair",
+        "residual-star and motif incidence",
+        "stabilizer inside the full transported action"
+      ],
+      "required_interface_payload": [
+        "generation ID",
+        "bijection from P0..P3 to that generation's four pair carriers"
+      ]
+    },
+    {
+      "local_orbit_id": "L6",
+      "survives": [
+        "local occupancy",
+        "local V4 orbit class",
+        "local stabilizer conjugacy class"
+      ],
+      "lost_without_embedding_data": [
+        "identity of the containing generation",
+        "local-to-global pair-carrier IDs",
+        "choice of representative within the local orbit"
+      ],
+      "available_only_after_global_placement": [
+        "cross-generation pair-quotient incidence",
+        "fiber and bridge incidence carried by each pair",
+        "residual-star and motif incidence",
+        "stabilizer inside the full transported action"
+      ],
+      "required_interface_payload": [
+        "generation ID",
+        "bijection from P0..P3 to that generation's four pair carriers"
+      ]
+    }
+  ]
+}

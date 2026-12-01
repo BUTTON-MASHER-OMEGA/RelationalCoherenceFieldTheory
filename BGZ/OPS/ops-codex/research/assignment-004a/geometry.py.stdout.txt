@@ -1,0 +1,37 @@
+{
+  "classification": "exact computationally verified",
+  "f_vector_600": [
+    120,
+    720,
+    1200,
+    600
+  ],
+  "f_vector_dual": [
+    600,
+    1200,
+    720,
+    120
+  ],
+  "supporting_hyperplanes_verified": 600,
+  "orthogonal_frames": 75,
+  "inscribed24": 25,
+  "antipodal_pairs_per24": 12,
+  "24cell_native600_edges": 0,
+  "intersection_histogram": {
+    "6": 200,
+    "0": 100
+  },
+  "aut24_order": 1152,
+  "ambient24_stabilizer_order": 576,
+  "H4_order_from_orbit_stabilizer": 14400,
+  "24cell_stabilizer_orbit_lengths": [
+    1,
+    8,
+    16
+  ],
+  "ordered_pair_stabilizer_orders": [
+    72,
+    36
+  ],
+  "seconds": 1.974
+}

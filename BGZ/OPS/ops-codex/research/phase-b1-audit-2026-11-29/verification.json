@@ -1,0 +1,105 @@
+{
+  "derived_native_oracles": [
+    {
+      "endpoint": "B1_C_fixed-native",
+      "native_opportunities_compared": 1560,
+      "max_score_error": 1.1102230246251565e-16,
+      "ledger_opportunities": 12480,
+      "ledger_accepted": 603,
+      "replay_exact": true
+    },
+    {
+      "endpoint": "B1_C_fixed-expanded",
+      "native_opportunities_compared": 1560,
+      "max_score_error": 1.1102230246251565e-16,
+      "ledger_opportunities": 75840,
+      "ledger_accepted": 592,
+      "replay_exact": true
+    },
+    {
+      "endpoint": "B1_W_fixed-native",
+      "native_opportunities_compared": 1560,
+      "max_score_error": 1.1102230246251565e-16,
+      "ledger_opportunities": 12480,
+      "ledger_accepted": 593,
+      "replay_exact": true
+    },
+    {
+      "endpoint": "B1_W_fixed-expanded",
+      "native_opportunities_compared": 1560,
+      "max_score_error": 1.1102230246251565e-16,
+      "ledger_opportunities": 75840,
+      "ledger_accepted": 855,
+      "replay_exact": true
+    },
+    {
+      "endpoint": "B1_C_adaptive-native",
+      "native_opportunities_compared": 1560,
+      "max_score_error": 1.1102230246251565e-16,
+      "ledger_opportunities": 12480,
+      "ledger_accepted": 802,
+      "replay_exact": true
+    },
+    {
+      "endpoint": "B1_C_adaptive-expanded",
+      "native_opportunities_compared": 1560,
+      "max_score_error": 2.220446049250313e-16,
+      "ledger_opportunities": 75840,
+      "ledger_accepted": 810,
+      "replay_exact": true
+    },
+    {
+      "endpoint": "B1_W_adaptive-native",
+      "native_opportunities_compared": 1560,
+      "max_score_error": 1.1102230246251565e-16,
+      "ledger_opportunities": 12480,
+      "ledger_accepted": 783,
+      "replay_exact": true
+    },
+    {
+      "endpoint": "B1_W_adaptive-expanded",
+      "native_opportunities_compared": 1560,
+      "max_score_error": 7.903833837419327e-17,
+      "ledger_opportunities": 75840,
+      "ledger_accepted": 960,
+      "replay_exact": true
+    }
+  ],
+  "continuation_repeat_hashes_identical": true,
+  "original_package_manifest_hashes_match": {
+    "checkpoints/B1_C_adaptive_checkpoints.npz": true,
+    "checkpoints/B1_C_fixed_checkpoints.npz": true,
+    "checkpoints/B1_W_adaptive_checkpoints.npz": true,
+    "checkpoints/B1_W_fixed_checkpoints.npz": true,
+    "configs/matched_adaptive_memory.json": true,
+    "configs/matched_fixed_memory.json": true,
+    "diagnostics/B1_C_adaptive_diagnostics.jsonl.gz": true,
+    "diagnostics/B1_C_fixed_diagnostics.jsonl.gz": true,
+    "diagnostics/B1_W_adaptive_diagnostics.jsonl.gz": true,
+    "diagnostics/B1_W_fixed_diagnostics.jsonl.gz": true,
+    "diagnostics/diagnostic_bases_metadata.npz": true,
+    "diagnostics/first_transport_event_examination.json": true,
+    "diagnostics/replay_verification_results.json": true,
+    "diagnostics/runs_comparative_summary.json": true,
+    "figures/fig1_score_and_event_counts.png": true,
+    "figures/fig2_curvature_and_witness_retention.png": true,
+    "figures/fig3_dual_components_pentagons_and_diagnostics.png": true,
+    "ledgers/B1_C_adaptive_events.jsonl.gz": true,
+    "ledgers/B1_C_fixed_events.jsonl.gz": true,
+    "ledgers/B1_W_adaptive_events.jsonl.gz": true,
+    "ledgers/B1_W_fixed_events.jsonl.gz": true,
+    "OPERATIONAL_CONTRACT_AND_ASSUMPTIONS.md": true,
+    "OPS_Phase_B1_Baseline_Relational_Dynamics_Report.md": true,
+    "phase_b1_engine.py": true,
+    "replay_phase_b1.py": true,
+    "run_phase_b1.py": true,
+    "states/B1_C_adaptive_initial_final.npz": true,
+    "states/B1_C_fixed_initial_final.npz": true,
+    "states/B1_W_adaptive_initial_final.npz": true,
+    "states/B1_W_fixed_initial_final.npz": true,
+    "states/state_hashes_summary.json": true
+  },
+  "all_12_frozen_audits_complete": true,
+  "full_state_stationarity_certificates": 0,
+  "runtime_seconds": 6.145936600049026
+}

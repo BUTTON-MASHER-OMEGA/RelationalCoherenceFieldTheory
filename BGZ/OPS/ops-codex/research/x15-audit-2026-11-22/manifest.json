@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-22",
+  "source_sha256": {
+    "projects\\ops-antigravity\\research\\rcmt_finite_relational_twist_audit.py": "2cf89c134189f2d55088982ae066c985c7063565eea70ce1b47030898a8cc153",
+    "projects\\ops-antigravity\\research\\RCMT_Finite_Relational_Twist_Codex_Audit_Package.md": "8906ee995bb066867d4207e71aa1d992cc87926fd35a4ce26007eec8d28e9964",
+    "rcf\\src\\python\\rcf_core\\geometry\\polytopes\\regular_4d.py": "d343456dfd4c542d6b6a2a0693a77ee5af896caca3a4ebe3d13d23fa9f3e0780",
+    "rcf\\modules\\lco\\lco-operator.md": "17f84b63ceddbb6ca9de43cf2d79c081744ac98d66f3e33fa63171c9189f534f",
+    "rcf\\modules\\lco\\lco-memory.md": "c088554c19a687761eb76b4bb4a8e695fe7be2fcc82ee23edbd96cbd7e7a0def",
+    "rcmt\\local\\constraints\\projection.md": "bfaadb3d05c2bbae38503732e767966f05ae0e94f83fbb16d66387abd72e05f2",
+    "rcmt\\modules\\geometry_behavior\\mismatch_gradients.md": "e115ed00e5f3b6e625aca79638bbc37787e3782dcaa27b7580e406439b5e554c"
+  },
+  "commits": {
+    "rcf": "57af06b5ac7c73b66839f70ebba3293399a1c880",
+    "rcmt": "666ed97aaa1d11f82d0a9881e99bb0c9cae2d225"
+  },
+  "audit_sha256": "99ffb3b7d489fd5e909439631f004d85ac0f50cf64c751e2cf637f3f43d9a996",
+  "python": "3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, 15:03:56) [MSC v.1929 64 bit (AMD64)]",
+  "numpy": "1.26.4",
+  "sources_unchanged": true,
+  "scope": "one matched 15-sweep run per twist/clamp setting; support search <=4; no broad sweep"
+}

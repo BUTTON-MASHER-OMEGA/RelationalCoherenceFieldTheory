@@ -1,0 +1,36 @@
+{
+  "schema": "phase6.unmatched-structures.v1",
+  "transported_without_smg_counterpart": [
+    "24 dodecahedral fibers as graphs",
+    "96 bridge matching edges",
+    "96 lifted nine-cycles",
+    "24 residual K1,4 stars",
+    "24 star-associated octahedral facets",
+    "fiber-star incidence graph",
+    "five invariant fiber block systems",
+    "order-96 verified action",
+    "order-576 full fiber-preserving automorphism group",
+    "target vertex and edge orbit decompositions"
+  ],
+  "smg_without_transported_counterpart": [
+    "canonical 8+3+1 partition on a common 12-element base set",
+    "36 homogeneous Cartesian-product mode carriers",
+    "ordered plateau semantics",
+    "sector map payload not supplied in the module",
+    "boundary records B_T, B_g, B_alpha, and B_final",
+    "continuous translation/export forms"
+  ],
+  "unresolved_due_to_missing_smg_data": [
+    "sector adjacency vertices and edges",
+    "mode containment or overlap rules",
+    "automorphism group",
+    "orbit and stabilizer data",
+    "map from 120-cell objects to BaseMode_Index"
+  ],
+  "rejected_forced_identifications": [
+    "24 fibers directly identified with 12 base modes",
+    "96 bridges identified with 36 modes by count reduction",
+    "residual stars identified with modes without an incidence rule",
+    "arbitrary 8+3+1 split of the transitive 12-pair carrier set treated as intrinsic"
+  ]
+}

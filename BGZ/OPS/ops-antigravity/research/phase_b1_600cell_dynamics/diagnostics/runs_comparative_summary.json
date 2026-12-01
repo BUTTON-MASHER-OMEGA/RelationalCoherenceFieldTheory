@@ -1,0 +1,1668 @@
+{
+  "static_validation": {
+    "phase_a_compatibility_verified": true,
+    "extended_fivefold_basis_ranks": {
+      "native_belt": 508,
+      "isoclinic_C5": 529,
+      "axial_C5": 585,
+      "double_angle_C5": 601
+    },
+    "B1_C_initial_verification": {
+      "curvature_weight": 0,
+      "belt_nonzero_count": 0,
+      "gauge_trivial": true
+    },
+    "B1_W_initial_verification": {
+      "all_12_edges_exist": true,
+      "vertex_disjoint_matching_24_endpoints": true,
+      "curvature_weight": 60,
+      "belt_nonzero_count": 0,
+      "not_gauge_equivalent_to_control": true,
+      "dual_12_vertex_disjoint_pentagons": true,
+      "antipodal_counterpart_distinct_and_disjoint": true,
+      "initial_curvature_stabilizer_order": 120
+    }
+  },
+  "stage_b1_0_calibration": {
+    "stage_b1_0_passed": true,
+    "verified_mode_vertex_accept_and_reject": true,
+    "verified_transport_edge_accept_and_reject": true,
+    "verified_joint_edge_accept_and_reject": true,
+    "verified_rejected_proposals_leave_state_bit_identical": true,
+    "verified_diagnostics_cannot_mutate_operational_state": true,
+    "verified_zero_diagnostic_inputs_to_operator_or_scheduler": true
+  },
+  "frame_covariance_control": {
+    "discrete_local_frame_sign_covariance": {
+      "seed_cov": 2026112903,
+      "flipped_vertices_count": 63,
+      "initial_lco_original": 143.89669981507117,
+      "initial_lco_properly_transformed": 143.89669981507117,
+      "initial_lco_naive_transport_only_transformed": 144.083150146843,
+      "naive_transport_only_breaks_equivalence": false,
+      "accepted_events_original": 1641,
+      "accepted_events_transformed": 1641,
+      "bit_exact_modes_covariance": true,
+      "bit_exact_anchors_covariance": true,
+      "bit_exact_transports_gauge_covariance": true,
+      "exact_curvature_invariance": true,
+      "covariance_broken_by_any_component": false
+    },
+    "continuous_global_O4_frame_rotation_1sweep_check": {
+      "proposals_tested": 1560,
+      "max_local_score_rounding_diff": 8.881784197001252e-16,
+      "decision_mismatches": 0,
+      "max_rotated_mode_float_diff": 5.551115123125783e-16,
+      "note": "Discrete local frame-sign flips s in {0,1}^120 commute bit-for-bit identically (IEEE-754 sign-bit negation introduces zero rounding error); continuous O(4) matrix rotations agree up to ~1e-15 IEEE-754 rounding."
+    }
+  },
+  "replay_verification": {
+    "all_runs_bit_exact": true,
+    "runs": [
+      {
+        "run_id": "B1_C_fixed",
+        "proposals_replayed": 18720,
+        "accepted_events_replayed": 1642,
+        "checkpoints_verified": 29,
+        "final_state_sha256": "cfe3e9592f9a2bf24c81af66b59de8ff1e38330d1dd64c22ada8cd1839f00871",
+        "bit_exact_match": true
+      },
+      {
+        "run_id": "B1_W_fixed",
+        "proposals_replayed": 18720,
+        "accepted_events_replayed": 1542,
+        "checkpoints_verified": 28,
+        "final_state_sha256": "2b735dbbc3a887c1947fe69d30cf165fa83768c0628090df9393633c7509c51b",
+        "bit_exact_match": true
+      },
+      {
+        "run_id": "B1_C_adaptive",
+        "proposals_replayed": 18720,
+        "accepted_events_replayed": 1704,
+        "checkpoints_verified": 30,
+        "final_state_sha256": "4ddf5c2f1c53e8b824f87bcf88be49b3bb02b6a4f7f902f4aedeeb8b29ae7756",
+        "bit_exact_match": true
+      },
+      {
+        "run_id": "B1_W_adaptive",
+        "proposals_replayed": 18720,
+        "accepted_events_replayed": 1641,
+        "checkpoints_verified": 29,
+        "final_state_sha256": "e5370996cb011edb27c0cab429c67b355eca1bd396c9dc87c1da360c9a6d8e39",
+        "bit_exact_match": true
+      }
+    ],
+    "random_access_spot_checks": [
+      {
+        "run_id": "B1_C_fixed",
+        "tested_accepted_event_index": 821,
+        "reconstructed_state_sha256": "816a0119f443e9a710894321f7fdecc3c07c3774d4a5326773385473494ce243"
+      },
+      {
+        "run_id": "B1_W_fixed",
+        "tested_accepted_event_index": 771,
+        "reconstructed_state_sha256": "b32bd6d2e2ced7e534d808f24c97e035d1095d62ae4c94073dfaecff53fca711"
+      },
+      {
+        "run_id": "B1_C_adaptive",
+        "tested_accepted_event_index": 852,
+        "reconstructed_state_sha256": "5cd6f8294a485ef0829a118565c7cf28da9d826fd8f28abd8e886994364acd8a"
+      },
+      {
+        "run_id": "B1_W_adaptive",
+        "tested_accepted_event_index": 820,
+        "reconstructed_state_sha256": "e5a8e79266ce388ea586980317bfc85dd28d013dd9b03f5cded5b3bad202eb2d"
+      }
+    ]
+  },
+  "runs": {
+    "B1_C_fixed": {
+      "run_id": "B1_C_fixed",
+      "is_witness_run": false,
+      "memory_policy": "fixed",
+      "gamma": 0.25,
+      "eta": 0.0,
+      "initial_state_sha256": "6b7f6b90a251f84cb2bb0138d51a6f2ae43e448db33873956219366452c4b1d2",
+      "final_state_sha256": "cfe3e9592f9a2bf24c81af66b59de8ff1e38330d1dd64c22ada8cd1839f00871",
+      "total_proposals": 18720,
+      "total_accepted_events": 1642,
+      "proposed_counts_by_type": {
+        "JOINT_EDGE": 8640,
+        "MODE_VERTEX": 1440,
+        "TRANSPORT_EDGE": 8640
+      },
+      "accepted_counts_by_type": {
+        "JOINT_EDGE": 216,
+        "MODE_VERTEX": 1253,
+        "TRANSPORT_EDGE": 173
+      },
+      "rejection_reasons_by_type": {
+        "MODE_VERTEX": {
+          "rejected_insufficient_local_descent": 187
+        },
+        "TRANSPORT_EDGE": {
+          "rejected_insufficient_local_descent": 8467
+        },
+        "JOINT_EDGE": {
+          "rejected_dominated_by_mode_only_keep": 138,
+          "rejected_joint_worse_than_current": 8286
+        }
+      },
+      "pure_gauge_transport_events": 0,
+      "diagnostic_divergence_accepted_indices": {
+        "curvature_changed_belt_unchanged": [],
+        "curvature_changed_isoclinic_unchanged": [],
+        "curvature_changed_axial_unchanged": []
+      },
+      "initial_summary": {
+        "total_parent_lco_score": 143.18258699781975,
+        "negative_transport_edges": 0,
+        "curvature_weight": 0,
+        "nontrivial_belts": 0,
+        "symmetry": {
+          "ambient_curvature_stabilizer_order": 14400,
+          "retained_initial_witness_symmetries": null,
+          "antipodally_self_invariant": true,
+          "self_antipodal_overlap_triangles": 0,
+          "overlap_with_initial_antipodal_witness": null
+        }
+      },
+      "final_summary": {
+        "total_parent_lco_score": 12.051533021680964,
+        "negative_transport_edges": 247,
+        "curvature_weight": 33,
+        "retention_vs_initial": {
+          "R_ratio": null,
+          "retained_original_triangles": null,
+          "N_newly_generated": 33,
+          "D_symmetric_difference": 33
+        },
+        "dual_organization": {
+          "marked_dual_edges_count": 33,
+          "connected_components_count": 1,
+          "simple_cycle_components_count": 1,
+          "degree_histogram": {
+            "2": 33
+          },
+          "degree4_junction_count": 0,
+          "merges_from_prev": 0,
+          "splits_from_prev": 0,
+          "original_12_pentagons": null
+        },
+        "native_belt_diagnostics": {
+          "nontrivial_belt_readings": 174,
+          "responding_x40_collars": 144,
+          "disagreeing_belt_collars": 114,
+          "hamming_diff_from_initial": 174,
+          "cone_factorization_verified": true
+        },
+        "extended_fivefold_diagnostics": {
+          "isoclinic_529_nonzero_count": 197,
+          "isoclinic_529_diff_from_prev": 0,
+          "isoclinic_529_diff_from_init": 197,
+          "axial_585_nonzero_count": 140,
+          "axial_585_diff_from_prev": 0,
+          "axial_585_diff_from_init": 140,
+          "double_angle_601_nonzero_count": 194,
+          "double_angle_601_diff_from_prev": 0,
+          "double_angle_601_diff_from_init": 194,
+          "divergence_flags": {
+            "curvature_changed_while_belt_unchanged": false,
+            "curvature_changed_while_isoclinic_unchanged": false,
+            "curvature_changed_while_axial_unchanged": false
+          }
+        },
+        "symmetry": {
+          "ambient_curvature_stabilizer_order": 1,
+          "retained_initial_witness_symmetries": null,
+          "antipodally_self_invariant": false,
+          "self_antipodal_overlap_triangles": 0,
+          "overlap_with_initial_antipodal_witness": null
+        },
+        "mean_mode_anchor_dot": 0.2582539064218762,
+        "mean_mode_initial_dot": 0.2582539064218762
+      },
+      "outcomes_classified": [
+        "B_transport_rejection",
+        "H_curvature_creation_in_control"
+      ],
+      "sweep_checkpoints": [
+        {
+          "sweep_index": 1,
+          "proposal_index": 1560,
+          "accepted_event_index": 370,
+          "total_parent_lco_score": 44.15284406631191,
+          "negative_transport_edges": 200,
+          "curvature_weight": 212,
+          "retention_R": null,
+          "newly_generated_N": 212,
+          "dual_components": 7,
+          "degree4_junctions": 0,
+          "nontrivial_belts": 556,
+          "symmetry": {
+            "ambient_curvature_stabilizer_order": 1,
+            "retained_initial_witness_symmetries": null,
+            "antipodally_self_invariant": false,
+            "self_antipodal_overlap_triangles": 40,
+            "overlap_with_initial_antipodal_witness": null
+          }
+        },
+        {
+          "sweep_index": 2,
+          "proposal_index": 3120,
+          "accepted_event_index": 529,
+          "total_parent_lco_score": 25.885996107701047,
+          "negative_transport_edges": 218,
+          "curvature_weight": 100,
+          "retention_R": null,
+          "newly_generated_N": 100,
+          "dual_components": 2,
+          "degree4_junctions": 1,
+          "nontrivial_belts": 364,
+          "symmetry": {
+            "ambient_curvature_stabilizer_order": 1,
+            "retained_initial_witness_symmetries": null,
+            "antipodally_self_invariant": false,
+            "self_antipodal_overlap_triangles": 12,
+            "overlap_with_initial_antipodal_witness": null
+          }
+        },
+        {
+          "sweep_index": 3,
+          "proposal_index": 4680,
+          "accepted_event_index": 669,
+          "total_parent_lco_score": 18.70825998943212,
+          "negative_transport_edges": 231,
+          "curvature_weight": 65,
+          "retention_R": null,
+          "newly_generated_N": 65,
+          "dual_components": 1,
+          "degree4_junctions": 0,
+          "nontrivial_belts": 266,
+          "symmetry": {
+            "ambient_curvature_stabilizer_order": 1,
+            "retained_initial_witness_symmetries": null,
+            "antipodally_self_invariant": false,
+            "self_antipodal_overlap_triangles": 4,
+            "overlap_with_initial_antipodal_witness": null
+          }
+        },
+        {
+          "sweep_index": 4,
+          "proposal_index": 6240,
+          "accepted_event_index": 793,
+          "total_parent_lco_score": 15.431100234969353,
+          "negative_transport_edges": 242,
+          "curvature_weight": 46,
+          "retention_R": null,
+          "newly_generated_N": 46,
+          "dual_components": 2,
+          "degree4_junctions": 0,
+          "nontrivial_belts": 200,
+          "symmetry": {
+            "ambient_curvature_stabilizer_order": 1,
+            "retained_initial_witness_symmetries": null,
+            "antipodally_self_invariant": false,
+            "self_antipodal_overlap_triangles": 2,
+            "overlap_with_initial_antipodal_witness": null
+          }
+        },
+        {
+          "sweep_index": 5,
+          "proposal_index": 7800,
+          "accepted_event_index": 915,
+          "total_parent_lco_score": 13.431894456384256,
+          "negative_transport_edges": 245,
+          "curvature_weight": 37,
+          "retention_R": null,
+          "newly_generated_N": 37,
+          "dual_components": 1,
+          "degree4_junctions": 0,
+          "nontrivial_belts": 190,
+          "symmetry": {
+            "ambient_curvature_stabilizer_order": 1,
+            "retained_initial_witness_symmetries": null,
+            "antipodally_self_invariant": false,
+            "self_antipodal_overlap_triangles": 2,
+            "overlap_with_initial_antipodal_witness": null
+          }
+        },
+        {
+          "sweep_index": 6,
+          "proposal_index": 9360,
+          "accepted_event_index": 1029,
+          "total_parent_lco_score": 13.003621879492098,
+          "negative_transport_edges": 245,
+          "curvature_weight": 37,
+          "retention_R": null,
+          "newly_generated_N": 37,
+          "dual_components": 1,
+          "degree4_junctions": 0,
+          "nontrivial_belts": 186,
+          "symmetry": {
+            "ambient_curvature_stabilizer_order": 1,
+            "retained_initial_witness_symmetries": null,
+            "antipodally_self_invariant": false,
+            "self_antipodal_overlap_triangles": 2,
+            "overlap_with_initial_antipodal_witness": null
+          }
+        },
+        {
+          "sweep_index": 7,
+          "proposal_index": 10920,
+          "accepted_event_index": 1137,
+          "total_parent_lco_score": 12.685186311629131,
+          "negative_transport_edges": 245,
+          "curvature_weight": 35,
+          "retention_R": null,
+          "newly_generated_N": 35,
+          "dual_components": 1,
+          "degree4_junctions": 0,
+          "nontrivial_belts": 182,
+          "symmetry": {
+            "ambient_curvature_stabilizer_order": 1,
+            "retained_initial_witness_symmetries": null,
+            "antipodally_self_invariant": false,
+            "self_antipodal_overlap_triangles": 2,
+            "overlap_with_initial_antipodal_witness": null
+          }
+        },
+        {
+          "sweep_index": 8,
+          "proposal_index": 12480,
+          "accepted_event_index": 1250,
+          "total_parent_lco_score": 12.288891984890258,
+          "negative_transport_edges": 245,
+          "curvature_weight": 33,
+          "retention_R": null,
+          "newly_generated_N": 33,
+          "dual_components": 1,
+          "degree4_junctions": 0,
+          "nontrivial_belts": 178,
+          "symmetry": {
+            "ambient_curvature_stabilizer_order": 1,
+            "retained_initial_witness_symmetries": null,
+            "antipodally_self_invariant": false,
+            "self_antipodal_overlap_triangles": 2,
+            "overlap_with_initial_antipodal_witness": null
+          }
+        },
+        {
+          "sweep_index": 9,
+          "proposal_index": 14040,
+          "accepted_event_index": 1352,
+          "total_parent_lco_score": 12.213799497247717,
+          "negative_transport_edges": 245,
+          "curvature_weight": 33,
+          "retention_R": null,
+          "newly_generated_N": 33,
+          "dual_components": 1,
+          "degree4_junctions": 0,
+          "nontrivial_belts": 178,
+          "symmetry": {
+            "ambient_curvature_stabilizer_order": 1,
+            "retained_initial_witness_symmetries": null,
+            "antipodally_self_invariant": false,
+            "self_antipodal_overlap_triangles": 2,
+            "overlap_with_initial_antipodal_witness": null
+          }
+        },
+        {
+          "sweep_index": 10,
+          "proposal_index": 15600,
+          "accepted_event_index": 1450,
+          "total_parent_lco_score": 12.183346447541684,
+          "negative_transport_edges": 245,
+          "curvature_weight": 33,
+          "retention_R": null,
+          "newly_generated_N": 33,
+          "dual_components": 1,
+          "degree4_junctions": 0,
+          "nontrivial_belts": 178,
+          "symmetry": {
+            "ambient_curvature_stabilizer_order": 1,
+            "retained_initial_witness_symmetries": null,
+            "antipodally_self_invariant": false,
+            "self_antipodal_overlap_triangles": 2,
+            "overlap_with_initial_antipodal_witness": null
+          }
+        },
+        {
+          "sweep_index": 11,
+          "proposal_index": 17160,
+          "accepted_event_index": 1545,
+          "total_parent_lco_score": 12.164596121595263,
+          "negative_transport_edges": 245,
+          "curvature_weight": 33,
+          "retention_R": null,
+          "newly_generated_N": 33,
+          "dual_components": 1,
+          "degree4_junctions": 0,
+          "nontrivial_belts": 178,
+          "symmetry": {
+            "ambient_curvature_stabilizer_order": 1,
+            "retained_initial_witness_symmetries": null,
+            "antipodally_self_invariant": false,
+            "self_antipodal_overlap_triangles": 2,
+            "overlap_with_initial_antipodal_witness": null
+          }
+        },
+        {
+          "sweep_index": 12,
+          "proposal_index": 18720,
+          "accepted_event_index": 1642,
+          "total_parent_lco_score": 12.051533021680964,
+          "negative_transport_edges": 247,
+          "curvature_weight": 33,
+          "retention_R": null,
+          "newly_generated_N": 33,
+          "dual_components": 1,
+          "degree4_junctions": 0,
+          "nontrivial_belts": 174,
+          "symmetry": {
+            "ambient_curvature_stabilizer_order": 1,
+            "retained_initial_witness_symmetries": null,
+            "antipodally_self_invariant": false,
+            "self_antipodal_overlap_triangles": 0,
+            "overlap_with_initial_antipodal_witness": null
+          }
+        }
+      ]
+    },
+    "B1_W_fixed": {
+      "run_id": "B1_W_fixed",
+      "is_witness_run": true,
+      "memory_policy": "fixed",
+      "gamma": 0.25,
+      "eta": 0.0,
+      "initial_state_sha256": "c5a7dd7e81ee7deedf199228a3fd3d976bf74f74b93840565272bbe62ae9692a",
+      "final_state_sha256": "2b735dbbc3a887c1947fe69d30cf165fa83768c0628090df9393633c7509c51b",
+      "total_proposals": 18720,
+      "total_accepted_events": 1542,
+      "proposed_counts_by_type": {
+        "JOINT_EDGE": 8640,
+        "MODE_VERTEX": 1440,
+        "TRANSPORT_EDGE": 8640
+      },
+      "accepted_counts_by_type": {
+        "JOINT_EDGE": 222,
+        "MODE_VERTEX": 1172,
+        "TRANSPORT_EDGE": 148
+      },
+      "rejection_reasons_by_type": {
+        "MODE_VERTEX": {
+          "rejected_insufficient_local_descent": 268
+        },
+        "TRANSPORT_EDGE": {
+          "rejected_insufficient_local_descent": 8492
+        },
+        "JOINT_EDGE": {
+          "rejected_dominated_by_mode_only_keep": 125,
+          "rejected_joint_worse_than_current": 8293
+        }
+      },
+      "pure_gauge_transport_events": 0,
+      "diagnostic_divergence_accepted_indices": {
+        "curvature_changed_belt_unchanged": [],
+        "curvature_changed_isoclinic_unchanged": [],
+        "curvature_changed_axial_unchanged": []
+      },
+      "initial_summary": {
+        "total_parent_lco_score": 143.89669981507117,
+        "negative_transport_edges": 12,
+        "curvature_weight": 60,
+        "nontrivial_belts": 0,
+        "symmetry": {
+          "ambient_curvature_stabilizer_order": 120,
+          "retained_initial_witness_symmetries": 120,
+          "antipodally_self_invariant": false,
+          "self_antipodal_overlap_triangles": 0,
+          "overlap_with_initial_antipodal_witness": 0
+        }
+      },
+      "final_summary": {
+        "total_parent_lco_score": 13.727564068299703,
+        "negative_transport_edges": 200,
+        "curvature_weight": 40,
+        "retention_vs_initial": {
+          "R_ratio": 0.08333333333333333,
+          "retained_original_triangles": 5,
+          "N_newly_generated": 35,
+          "D_symmetric_difference": 90
+        },
+        "dual_organization": {
+          "marked_dual_edges_count": 40,
+          "connected_components_count": 1,
+          "simple_cycle_components_count": 1,
+          "degree_histogram": {
+            "2": 40
+          },
+          "degree4_junction_count": 0,
+          "merges_from_prev": 0,
+          "splits_from_prev": 0,
+          "original_12_pentagons": {
+            "exact_isolated_count": 0,
+            "exact_merged_count": 0,
+            "partial_count": 4,
+            "removed_count": 8,
+            "per_pentagon": [
+              {
+                "pentagon_id": 0,
+                "retained_edges": 1,
+                "status": "partial"
+              },
+              {
+                "pentagon_id": 1,
+                "retained_edges": 1,
+                "status": "partial"
+              },
+              {
+                "pentagon_id": 2,
+                "retained_edges": 0,
+                "status": "removed"
+              },
+              {
+                "pentagon_id": 3,
+                "retained_edges": 0,
+                "status": "removed"
+              },
+              {
+                "pentagon_id": 4,
+                "retained_edges": 0,
+                "status": "removed"
+              },
+              {
+                "pentagon_id": 5,
+                "retained_edges": 0,
+                "status": "removed"
+              },
+              {
+                "pentagon_id": 6,
+                "retained_edges": 0,
+                "status": "removed"
+              },
+              {
+                "pentagon_id": 7,
+                "retained_edges": 0,
+                "status": "removed"
+              },
+              {
+                "pentagon_id": 8,
+                "retained_edges": 1,
+                "status": "partial"
+              },
+              {
+                "pentagon_id": 9,
+                "retained_edges": 0,
+                "status": "removed"
+              },
+              {
+                "pentagon_id": 10,
+                "retained_edges": 2,
+                "status": "partial"
+              },
+              {
+                "pentagon_id": 11,
+                "retained_edges": 0,
+                "status": "removed"
+              }
+            ]
+          }
+        },
+        "native_belt_diagnostics": {
+          "nontrivial_belt_readings": 212,
+          "responding_x40_collars": 174,
+          "disagreeing_belt_collars": 136,
+          "hamming_diff_from_initial": 212,
+          "cone_factorization_verified": true
+        },
+        "extended_fivefold_diagnostics": {
+          "isoclinic_529_nonzero_count": 177,
+          "isoclinic_529_diff_from_prev": 0,
+          "isoclinic_529_diff_from_init": 201,
+          "axial_585_nonzero_count": 246,
+          "axial_585_diff_from_prev": 0,
+          "axial_585_diff_from_init": 257,
+          "double_angle_601_nonzero_count": 221,
+          "double_angle_601_diff_from_prev": 0,
+          "double_angle_601_diff_from_init": 275,
+          "divergence_flags": {
+            "curvature_changed_while_belt_unchanged": false,
+            "curvature_changed_while_isoclinic_unchanged": false,
+            "curvature_changed_while_axial_unchanged": false
+          }
+        },
+        "symmetry": {
+          "ambient_curvature_stabilizer_order": 1,
+          "retained_initial_witness_symmetries": 1,
+          "antipodally_self_invariant": false,
+          "self_antipodal_overlap_triangles": 0,
+          "overlap_with_initial_antipodal_witness": 0
+        },
+        "mean_mode_anchor_dot": 0.19160311050323509,
+        "mean_mode_initial_dot": 0.19160311050323509
+      },
+      "outcomes_classified": [
+        "B_transport_rejection",
+        "C_partial_curvature_removal",
+        "D_curvature_redistribution"
+      ],
+      "sweep_checkpoints": [
+        {
+          "sweep_index": 1,
+          "proposal_index": 1560,
+          "accepted_event_index": 362,
+          "total_parent_lco_score": 41.52412272268509,
+          "negative_transport_edges": 188,
+          "curvature_weight": 196,
+          "retention_R": 0.26666666666666666,
+          "newly_generated_N": 180,
+          "dual_components": 4,
+          "degree4_junctions": 1,
+          "nontrivial_belts": 552,
+          "symmetry": {
+            "ambient_curvature_stabilizer_order": 1,
+            "retained_initial_witness_symmetries": 1,
+            "antipodally_self_invariant": false,
+            "self_antipodal_overlap_triangles": 34,
+            "overlap_with_initial_antipodal_witness": 8
+          }
+        },
+        {
+          "sweep_index": 2,
+          "proposal_index": 3120,
+          "accepted_event_index": 529,
+          "total_parent_lco_score": 24.434582201474033,
+          "negative_transport_edges": 193,
+          "curvature_weight": 85,
+          "retention_R": 0.11666666666666667,
+          "newly_generated_N": 78,
+          "dual_components": 3,
+          "degree4_junctions": 0,
+          "nontrivial_belts": 350,
+          "symmetry": {
+            "ambient_curvature_stabilizer_order": 1,
+            "retained_initial_witness_symmetries": 1,
+            "antipodally_self_invariant": false,
+            "self_antipodal_overlap_triangles": 16,
+            "overlap_with_initial_antipodal_witness": 1
+          }
+        },
+        {
+          "sweep_index": 3,
+          "proposal_index": 4680,
+          "accepted_event_index": 651,
+          "total_parent_lco_score": 19.221134537219683,
+          "negative_transport_edges": 193,
+          "curvature_weight": 63,
+          "retention_R": 0.11666666666666667,
+          "newly_generated_N": 56,
+          "dual_components": 1,
+          "degree4_junctions": 0,
+          "nontrivial_belts": 294,
+          "symmetry": {
+            "ambient_curvature_stabilizer_order": 1,
+            "retained_initial_witness_symmetries": 1,
+            "antipodally_self_invariant": false,
+            "self_antipodal_overlap_triangles": 4,
+            "overlap_with_initial_antipodal_witness": 2
+          }
+        },
+        {
+          "sweep_index": 4,
+          "proposal_index": 6240,
+          "accepted_event_index": 765,
+          "total_parent_lco_score": 17.29302776230039,
+          "negative_transport_edges": 194,
+          "curvature_weight": 56,
+          "retention_R": 0.15,
+          "newly_generated_N": 47,
+          "dual_components": 1,
+          "degree4_junctions": 0,
+          "nontrivial_belts": 268,
+          "symmetry": {
+            "ambient_curvature_stabilizer_order": 1,
+            "retained_initial_witness_symmetries": 1,
+            "antipodally_self_invariant": false,
+            "self_antipodal_overlap_triangles": 0,
+            "overlap_with_initial_antipodal_witness": 2
+          }
+        },
+        {
+          "sweep_index": 5,
+          "proposal_index": 7800,
+          "accepted_event_index": 873,
+          "total_parent_lco_score": 16.100126820697167,
+          "negative_transport_edges": 199,
+          "curvature_weight": 53,
+          "retention_R": 0.1,
+          "newly_generated_N": 47,
+          "dual_components": 1,
+          "degree4_junctions": 0,
+          "nontrivial_belts": 242,
+          "symmetry": {
+            "ambient_curvature_stabilizer_order": 1,
+            "retained_initial_witness_symmetries": 1,
+            "antipodally_self_invariant": false,
+            "self_antipodal_overlap_triangles": 0,
+            "overlap_with_initial_antipodal_witness": 1
+          }
+        },
+        {
+          "sweep_index": 6,
+          "proposal_index": 9360,
+          "accepted_event_index": 978,
+          "total_parent_lco_score": 14.296492538255485,
+          "negative_transport_edges": 199,
+          "curvature_weight": 41,
+          "retention_R": 0.06666666666666667,
+          "newly_generated_N": 37,
+          "dual_components": 1,
+          "degree4_junctions": 0,
+          "nontrivial_belts": 218,
+          "symmetry": {
+            "ambient_curvature_stabilizer_order": 1,
+            "retained_initial_witness_symmetries": 1,
+            "antipodally_self_invariant": false,
+            "self_antipodal_overlap_triangles": 0,
+            "overlap_with_initial_antipodal_witness": 0
+          }
+        },
+        {
+          "sweep_index": 7,
+          "proposal_index": 10920,
+          "accepted_event_index": 1084,
+          "total_parent_lco_score": 13.869807282080187,
+          "negative_transport_edges": 200,
+          "curvature_weight": 40,
+          "retention_R": 0.08333333333333333,
+          "newly_generated_N": 35,
+          "dual_components": 1,
+          "degree4_junctions": 0,
+          "nontrivial_belts": 212,
+          "symmetry": {
+            "ambient_curvature_stabilizer_order": 1,
+            "retained_initial_witness_symmetries": 1,
+            "antipodally_self_invariant": false,
+            "self_antipodal_overlap_triangles": 0,
+            "overlap_with_initial_antipodal_witness": 0
+          }
+        },
+        {
+          "sweep_index": 8,
+          "proposal_index": 12480,
+          "accepted_event_index": 1186,
+          "total_parent_lco_score": 13.796139241109952,
+          "negative_transport_edges": 200,
+          "curvature_weight": 40,
+          "retention_R": 0.08333333333333333,
+          "newly_generated_N": 35,
+          "dual_components": 1,
+          "degree4_junctions": 0,
+          "nontrivial_belts": 212,
+          "symmetry": {
+            "ambient_curvature_stabilizer_order": 1,
+            "retained_initial_witness_symmetries": 1,
+            "antipodally_self_invariant": false,
+            "self_antipodal_overlap_triangles": 0,
+            "overlap_with_initial_antipodal_witness": 0
+          }
+        },
+        {
+          "sweep_index": 9,
+          "proposal_index": 14040,
+          "accepted_event_index": 1281,
+          "total_parent_lco_score": 13.76376513469556,
+          "negative_transport_edges": 200,
+          "curvature_weight": 40,
+          "retention_R": 0.08333333333333333,
+          "newly_generated_N": 35,
+          "dual_components": 1,
+          "degree4_junctions": 0,
+          "nontrivial_belts": 212,
+          "symmetry": {
+            "ambient_curvature_stabilizer_order": 1,
+            "retained_initial_witness_symmetries": 1,
+            "antipodally_self_invariant": false,
+            "self_antipodal_overlap_triangles": 0,
+            "overlap_with_initial_antipodal_witness": 0
+          }
+        },
+        {
+          "sweep_index": 10,
+          "proposal_index": 15600,
+          "accepted_event_index": 1370,
+          "total_parent_lco_score": 13.747310611606231,
+          "negative_transport_edges": 200,
+          "curvature_weight": 40,
+          "retention_R": 0.08333333333333333,
+          "newly_generated_N": 35,
+          "dual_components": 1,
+          "degree4_junctions": 0,
+          "nontrivial_belts": 212,
+          "symmetry": {
+            "ambient_curvature_stabilizer_order": 1,
+            "retained_initial_witness_symmetries": 1,
+            "antipodally_self_invariant": false,
+            "self_antipodal_overlap_triangles": 0,
+            "overlap_with_initial_antipodal_witness": 0
+          }
+        },
+        {
+          "sweep_index": 11,
+          "proposal_index": 17160,
+          "accepted_event_index": 1454,
+          "total_parent_lco_score": 13.73680783756557,
+          "negative_transport_edges": 200,
+          "curvature_weight": 40,
+          "retention_R": 0.08333333333333333,
+          "newly_generated_N": 35,
+          "dual_components": 1,
+          "degree4_junctions": 0,
+          "nontrivial_belts": 212,
+          "symmetry": {
+            "ambient_curvature_stabilizer_order": 1,
+            "retained_initial_witness_symmetries": 1,
+            "antipodally_self_invariant": false,
+            "self_antipodal_overlap_triangles": 0,
+            "overlap_with_initial_antipodal_witness": 0
+          }
+        },
+        {
+          "sweep_index": 12,
+          "proposal_index": 18720,
+          "accepted_event_index": 1542,
+          "total_parent_lco_score": 13.727564068299703,
+          "negative_transport_edges": 200,
+          "curvature_weight": 40,
+          "retention_R": 0.08333333333333333,
+          "newly_generated_N": 35,
+          "dual_components": 1,
+          "degree4_junctions": 0,
+          "nontrivial_belts": 212,
+          "symmetry": {
+            "ambient_curvature_stabilizer_order": 1,
+            "retained_initial_witness_symmetries": 1,
+            "antipodally_self_invariant": false,
+            "self_antipodal_overlap_triangles": 0,
+            "overlap_with_initial_antipodal_witness": 0
+          }
+        }
+      ]
+    },
+    "B1_C_adaptive": {
+      "run_id": "B1_C_adaptive",
+      "is_witness_run": false,
+      "memory_policy": "adaptive",
+      "gamma": 0.25,
+      "eta": 0.25,
+      "initial_state_sha256": "6b7f6b90a251f84cb2bb0138d51a6f2ae43e448db33873956219366452c4b1d2",
+      "final_state_sha256": "4ddf5c2f1c53e8b824f87bcf88be49b3bb02b6a4f7f902f4aedeeb8b29ae7756",
+      "total_proposals": 18720,
+      "total_accepted_events": 1704,
+      "proposed_counts_by_type": {
+        "JOINT_EDGE": 8640,
+        "MODE_VERTEX": 1440,
+        "TRANSPORT_EDGE": 8640
+      },
+      "accepted_counts_by_type": {
+        "JOINT_EDGE": 202,
+        "MODE_VERTEX": 1333,
+        "TRANSPORT_EDGE": 169
+      },
+      "rejection_reasons_by_type": {
+        "MODE_VERTEX": {
+          "rejected_insufficient_local_descent": 107
+        },
+        "TRANSPORT_EDGE": {
+          "rejected_insufficient_local_descent": 8471
+        },
+        "JOINT_EDGE": {
+          "rejected_dominated_by_mode_only_keep": 137,
+          "rejected_joint_worse_than_current": 8301
+        }
+      },
+      "pure_gauge_transport_events": 0,
+      "diagnostic_divergence_accepted_indices": {
+        "curvature_changed_belt_unchanged": [],
+        "curvature_changed_isoclinic_unchanged": [],
+        "curvature_changed_axial_unchanged": []
+      },
+      "initial_summary": {
+        "total_parent_lco_score": 143.18258699781975,
+        "negative_transport_edges": 0,
+        "curvature_weight": 0,
+        "nontrivial_belts": 0,
+        "symmetry": {
+          "ambient_curvature_stabilizer_order": 14400,
+          "retained_initial_witness_symmetries": null,
+          "antipodally_self_invariant": true,
+          "self_antipodal_overlap_triangles": 0,
+          "overlap_with_initial_antipodal_witness": null
+        }
+      },
+      "final_summary": {
+        "total_parent_lco_score": 11.234859389808774,
+        "negative_transport_edges": 239,
+        "curvature_weight": 37,
+        "retention_vs_initial": {
+          "R_ratio": null,
+          "retained_original_triangles": null,
+          "N_newly_generated": 37,
+          "D_symmetric_difference": 37
+        },
+        "dual_organization": {
+          "marked_dual_edges_count": 37,
+          "connected_components_count": 1,
+          "simple_cycle_components_count": 1,
+          "degree_histogram": {
+            "2": 37
+          },
+          "degree4_junction_count": 0,
+          "merges_from_prev": 0,
+          "splits_from_prev": 0,
+          "original_12_pentagons": null
+        },
+        "native_belt_diagnostics": {
+          "nontrivial_belt_readings": 194,
+          "responding_x40_collars": 157,
+          "disagreeing_belt_collars": 120,
+          "hamming_diff_from_initial": 194,
+          "cone_factorization_verified": true
+        },
+        "extended_fivefold_diagnostics": {
+          "isoclinic_529_nonzero_count": 209,
+          "isoclinic_529_diff_from_prev": 0,
+          "isoclinic_529_diff_from_init": 209,
+          "axial_585_nonzero_count": 209,
+          "axial_585_diff_from_prev": 0,
+          "axial_585_diff_from_init": 209,
+          "double_angle_601_nonzero_count": 225,
+          "double_angle_601_diff_from_prev": 0,
+          "double_angle_601_diff_from_init": 225,
+          "divergence_flags": {
+            "curvature_changed_while_belt_unchanged": false,
+            "curvature_changed_while_isoclinic_unchanged": false,
+            "curvature_changed_while_axial_unchanged": false
+          }
+        },
+        "symmetry": {
+          "ambient_curvature_stabilizer_order": 1,
+          "retained_initial_witness_symmetries": null,
+          "antipodally_self_invariant": false,
+          "self_antipodal_overlap_triangles": 2,
+          "overlap_with_initial_antipodal_witness": null
+        },
+        "mean_mode_anchor_dot": 0.9954248653823302,
+        "mean_mode_initial_dot": 0.2389455865085378
+      },
+      "outcomes_classified": [
+        "B_transport_rejection",
+        "H_curvature_creation_in_control"
+      ],
+      "sweep_checkpoints": [
+        {
+          "sweep_index": 1,
+          "proposal_index": 1560,
+          "accepted_event_index": 368,
+          "total_parent_lco_score": 43.928483085139106,
+          "negative_transport_edges": 201,
+          "curvature_weight": 217,
+          "retention_R": null,
+          "newly_generated_N": 217,
+          "dual_components": 7,
+          "degree4_junctions": 1,
+          "nontrivial_belts": 566,
+          "symmetry": {
+            "ambient_curvature_stabilizer_order": 1,
+            "retained_initial_witness_symmetries": null,
+            "antipodally_self_invariant": false,
+            "self_antipodal_overlap_triangles": 40,
+            "overlap_with_initial_antipodal_witness": null
+          }
+        },
+        {
+          "sweep_index": 2,
+          "proposal_index": 3120,
+          "accepted_event_index": 530,
+          "total_parent_lco_score": 23.666265099070337,
+          "negative_transport_edges": 220,
+          "curvature_weight": 90,
+          "retention_R": null,
+          "newly_generated_N": 90,
+          "dual_components": 2,
+          "degree4_junctions": 0,
+          "nontrivial_belts": 332,
+          "symmetry": {
+            "ambient_curvature_stabilizer_order": 1,
+            "retained_initial_witness_symmetries": null,
+            "antipodally_self_invariant": false,
+            "self_antipodal_overlap_triangles": 4,
+            "overlap_with_initial_antipodal_witness": null
+          }
+        },
+        {
+          "sweep_index": 3,
+          "proposal_index": 4680,
+          "accepted_event_index": 672,
+          "total_parent_lco_score": 16.0508187097001,
+          "negative_transport_edges": 232,
+          "curvature_weight": 56,
+          "retention_R": null,
+          "newly_generated_N": 56,
+          "dual_components": 2,
+          "degree4_junctions": 0,
+          "nontrivial_belts": 212,
+          "symmetry": {
+            "ambient_curvature_stabilizer_order": 1,
+            "retained_initial_witness_symmetries": null,
+            "antipodally_self_invariant": false,
+            "self_antipodal_overlap_triangles": 2,
+            "overlap_with_initial_antipodal_witness": null
+          }
+        },
+        {
+          "sweep_index": 4,
+          "proposal_index": 6240,
+          "accepted_event_index": 798,
+          "total_parent_lco_score": 12.607488558969163,
+          "negative_transport_edges": 237,
+          "curvature_weight": 39,
+          "retention_R": null,
+          "newly_generated_N": 39,
+          "dual_components": 1,
+          "degree4_junctions": 0,
+          "nontrivial_belts": 198,
+          "symmetry": {
+            "ambient_curvature_stabilizer_order": 1,
+            "retained_initial_witness_symmetries": null,
+            "antipodally_self_invariant": false,
+            "self_antipodal_overlap_triangles": 0,
+            "overlap_with_initial_antipodal_witness": null
+          }
+        },
+        {
+          "sweep_index": 5,
+          "proposal_index": 7800,
+          "accepted_event_index": 918,
+          "total_parent_lco_score": 11.811425255973639,
+          "negative_transport_edges": 239,
+          "curvature_weight": 37,
+          "retention_R": null,
+          "newly_generated_N": 37,
+          "dual_components": 1,
+          "degree4_junctions": 0,
+          "nontrivial_belts": 194,
+          "symmetry": {
+            "ambient_curvature_stabilizer_order": 1,
+            "retained_initial_witness_symmetries": null,
+            "antipodally_self_invariant": false,
+            "self_antipodal_overlap_triangles": 2,
+            "overlap_with_initial_antipodal_witness": null
+          }
+        },
+        {
+          "sweep_index": 6,
+          "proposal_index": 9360,
+          "accepted_event_index": 1030,
+          "total_parent_lco_score": 11.572582536963868,
+          "negative_transport_edges": 239,
+          "curvature_weight": 37,
+          "retention_R": null,
+          "newly_generated_N": 37,
+          "dual_components": 1,
+          "degree4_junctions": 0,
+          "nontrivial_belts": 194,
+          "symmetry": {
+            "ambient_curvature_stabilizer_order": 1,
+            "retained_initial_witness_symmetries": null,
+            "antipodally_self_invariant": false,
+            "self_antipodal_overlap_triangles": 2,
+            "overlap_with_initial_antipodal_witness": null
+          }
+        },
+        {
+          "sweep_index": 7,
+          "proposal_index": 10920,
+          "accepted_event_index": 1146,
+          "total_parent_lco_score": 11.434115781173688,
+          "negative_transport_edges": 239,
+          "curvature_weight": 37,
+          "retention_R": null,
+          "newly_generated_N": 37,
+          "dual_components": 1,
+          "degree4_junctions": 0,
+          "nontrivial_belts": 194,
+          "symmetry": {
+            "ambient_curvature_stabilizer_order": 1,
+            "retained_initial_witness_symmetries": null,
+            "antipodally_self_invariant": false,
+            "self_antipodal_overlap_triangles": 2,
+            "overlap_with_initial_antipodal_witness": null
+          }
+        },
+        {
+          "sweep_index": 8,
+          "proposal_index": 12480,
+          "accepted_event_index": 1261,
+          "total_parent_lco_score": 11.35440383270479,
+          "negative_transport_edges": 239,
+          "curvature_weight": 37,
+          "retention_R": null,
+          "newly_generated_N": 37,
+          "dual_components": 1,
+          "degree4_junctions": 0,
+          "nontrivial_belts": 194,
+          "symmetry": {
+            "ambient_curvature_stabilizer_order": 1,
+            "retained_initial_witness_symmetries": null,
+            "antipodally_self_invariant": false,
+            "self_antipodal_overlap_triangles": 2,
+            "overlap_with_initial_antipodal_witness": null
+          }
+        },
+        {
+          "sweep_index": 9,
+          "proposal_index": 14040,
+          "accepted_event_index": 1375,
+          "total_parent_lco_score": 11.302247235745494,
+          "negative_transport_edges": 239,
+          "curvature_weight": 37,
+          "retention_R": null,
+          "newly_generated_N": 37,
+          "dual_components": 1,
+          "degree4_junctions": 0,
+          "nontrivial_belts": 194,
+          "symmetry": {
+            "ambient_curvature_stabilizer_order": 1,
+            "retained_initial_witness_symmetries": null,
+            "antipodally_self_invariant": false,
+            "self_antipodal_overlap_triangles": 2,
+            "overlap_with_initial_antipodal_witness": null
+          }
+        },
+        {
+          "sweep_index": 10,
+          "proposal_index": 15600,
+          "accepted_event_index": 1486,
+          "total_parent_lco_score": 11.269571454798918,
+          "negative_transport_edges": 239,
+          "curvature_weight": 37,
+          "retention_R": null,
+          "newly_generated_N": 37,
+          "dual_components": 1,
+          "degree4_junctions": 0,
+          "nontrivial_belts": 194,
+          "symmetry": {
+            "ambient_curvature_stabilizer_order": 1,
+            "retained_initial_witness_symmetries": null,
+            "antipodally_self_invariant": false,
+            "self_antipodal_overlap_triangles": 2,
+            "overlap_with_initial_antipodal_witness": null
+          }
+        },
+        {
+          "sweep_index": 11,
+          "proposal_index": 17160,
+          "accepted_event_index": 1596,
+          "total_parent_lco_score": 11.249095352232487,
+          "negative_transport_edges": 239,
+          "curvature_weight": 37,
+          "retention_R": null,
+          "newly_generated_N": 37,
+          "dual_components": 1,
+          "degree4_junctions": 0,
+          "nontrivial_belts": 194,
+          "symmetry": {
+            "ambient_curvature_stabilizer_order": 1,
+            "retained_initial_witness_symmetries": null,
+            "antipodally_self_invariant": false,
+            "self_antipodal_overlap_triangles": 2,
+            "overlap_with_initial_antipodal_witness": null
+          }
+        },
+        {
+          "sweep_index": 12,
+          "proposal_index": 18720,
+          "accepted_event_index": 1704,
+          "total_parent_lco_score": 11.234859389808774,
+          "negative_transport_edges": 239,
+          "curvature_weight": 37,
+          "retention_R": null,
+          "newly_generated_N": 37,
+          "dual_components": 1,
+          "degree4_junctions": 0,
+          "nontrivial_belts": 194,
+          "symmetry": {
+            "ambient_curvature_stabilizer_order": 1,
+            "retained_initial_witness_symmetries": null,
+            "antipodally_self_invariant": false,
+            "self_antipodal_overlap_triangles": 2,
+            "overlap_with_initial_antipodal_witness": null
+          }
+        }
+      ]
+    },
+    "B1_W_adaptive": {
+      "run_id": "B1_W_adaptive",
+      "is_witness_run": true,
+      "memory_policy": "adaptive",
+      "gamma": 0.25,
+      "eta": 0.25,
+      "initial_state_sha256": "c5a7dd7e81ee7deedf199228a3fd3d976bf74f74b93840565272bbe62ae9692a",
+      "final_state_sha256": "e5370996cb011edb27c0cab429c67b355eca1bd396c9dc87c1da360c9a6d8e39",
+      "total_proposals": 18720,
+      "total_accepted_events": 1641,
+      "proposed_counts_by_type": {
+        "JOINT_EDGE": 8640,
+        "MODE_VERTEX": 1440,
+        "TRANSPORT_EDGE": 8640
+      },
+      "accepted_counts_by_type": {
+        "JOINT_EDGE": 223,
+        "MODE_VERTEX": 1267,
+        "TRANSPORT_EDGE": 151
+      },
+      "rejection_reasons_by_type": {
+        "MODE_VERTEX": {
+          "rejected_insufficient_local_descent": 173
+        },
+        "TRANSPORT_EDGE": {
+          "rejected_insufficient_local_descent": 8489
+        },
+        "JOINT_EDGE": {
+          "rejected_dominated_by_mode_only_keep": 125,
+          "rejected_joint_worse_than_current": 8292
+        }
+      },
+      "pure_gauge_transport_events": 0,
+      "diagnostic_divergence_accepted_indices": {
+        "curvature_changed_belt_unchanged": [],
+        "curvature_changed_isoclinic_unchanged": [],
+        "curvature_changed_axial_unchanged": []
+      },
+      "initial_summary": {
+        "total_parent_lco_score": 143.89669981507117,
+        "negative_transport_edges": 12,
+        "curvature_weight": 60,
+        "nontrivial_belts": 0,
+        "symmetry": {
+          "ambient_curvature_stabilizer_order": 120,
+          "retained_initial_witness_symmetries": 120,
+          "antipodally_self_invariant": false,
+          "self_antipodal_overlap_triangles": 0,
+          "overlap_with_initial_antipodal_witness": 0
+        }
+      },
+      "final_summary": {
+        "total_parent_lco_score": 4.059132773364655,
+        "negative_transport_edges": 228,
+        "curvature_weight": 16,
+        "retention_vs_initial": {
+          "R_ratio": 0.03333333333333333,
+          "retained_original_triangles": 2,
+          "N_newly_generated": 14,
+          "D_symmetric_difference": 72
+        },
+        "dual_organization": {
+          "marked_dual_edges_count": 16,
+          "connected_components_count": 1,
+          "simple_cycle_components_count": 1,
+          "degree_histogram": {
+            "2": 16
+          },
+          "degree4_junction_count": 0,
+          "merges_from_prev": 0,
+          "splits_from_prev": 0,
+          "original_12_pentagons": {
+            "exact_isolated_count": 0,
+            "exact_merged_count": 0,
+            "partial_count": 2,
+            "removed_count": 10,
+            "per_pentagon": [
+              {
+                "pentagon_id": 0,
+                "retained_edges": 0,
+                "status": "removed"
+              },
+              {
+                "pentagon_id": 1,
+                "retained_edges": 0,
+                "status": "removed"
+              },
+              {
+                "pentagon_id": 2,
+                "retained_edges": 0,
+                "status": "removed"
+              },
+              {
+                "pentagon_id": 3,
+                "retained_edges": 0,
+                "status": "removed"
+              },
+              {
+                "pentagon_id": 4,
+                "retained_edges": 0,
+                "status": "removed"
+              },
+              {
+                "pentagon_id": 5,
+                "retained_edges": 0,
+                "status": "removed"
+              },
+              {
+                "pentagon_id": 6,
+                "retained_edges": 0,
+                "status": "removed"
+              },
+              {
+                "pentagon_id": 7,
+                "retained_edges": 0,
+                "status": "removed"
+              },
+              {
+                "pentagon_id": 8,
+                "retained_edges": 1,
+                "status": "partial"
+              },
+              {
+                "pentagon_id": 9,
+                "retained_edges": 0,
+                "status": "removed"
+              },
+              {
+                "pentagon_id": 10,
+                "retained_edges": 1,
+                "status": "partial"
+              },
+              {
+                "pentagon_id": 11,
+                "retained_edges": 0,
+                "status": "removed"
+              }
+            ]
+          }
+        },
+        "native_belt_diagnostics": {
+          "nontrivial_belt_readings": 68,
+          "responding_x40_collars": 64,
+          "disagreeing_belt_collars": 60,
+          "hamming_diff_from_initial": 68,
+          "cone_factorization_verified": true
+        },
+        "extended_fivefold_diagnostics": {
+          "isoclinic_529_nonzero_count": 78,
+          "isoclinic_529_diff_from_prev": 0,
+          "isoclinic_529_diff_from_init": 178,
+          "axial_585_nonzero_count": 48,
+          "axial_585_diff_from_prev": 0,
+          "axial_585_diff_from_init": 101,
+          "double_angle_601_nonzero_count": 123,
+          "double_angle_601_diff_from_prev": 0,
+          "double_angle_601_diff_from_init": 209,
+          "divergence_flags": {
+            "curvature_changed_while_belt_unchanged": false,
+            "curvature_changed_while_isoclinic_unchanged": false,
+            "curvature_changed_while_axial_unchanged": false
+          }
+        },
+        "symmetry": {
+          "ambient_curvature_stabilizer_order": 4,
+          "retained_initial_witness_symmetries": 1,
+          "antipodally_self_invariant": false,
+          "self_antipodal_overlap_triangles": 0,
+          "overlap_with_initial_antipodal_witness": 0
+        },
+        "mean_mode_anchor_dot": 0.9877468877593282,
+        "mean_mode_initial_dot": 0.17430706810498015
+      },
+      "outcomes_classified": [
+        "B_transport_rejection",
+        "C_partial_curvature_removal",
+        "D_curvature_redistribution"
+      ],
+      "sweep_checkpoints": [
+        {
+          "sweep_index": 1,
+          "proposal_index": 1560,
+          "accepted_event_index": 360,
+          "total_parent_lco_score": 41.91965848851443,
+          "negative_transport_edges": 196,
+          "curvature_weight": 212,
+          "retention_R": 0.25,
+          "newly_generated_N": 197,
+          "dual_components": 7,
+          "degree4_junctions": 1,
+          "nontrivial_belts": 564,
+          "symmetry": {
+            "ambient_curvature_stabilizer_order": 1,
+            "retained_initial_witness_symmetries": 1,
+            "antipodally_self_invariant": false,
+            "self_antipodal_overlap_triangles": 40,
+            "overlap_with_initial_antipodal_witness": 6
+          }
+        },
+        {
+          "sweep_index": 2,
+          "proposal_index": 3120,
+          "accepted_event_index": 531,
+          "total_parent_lco_score": 20.52007336303909,
+          "negative_transport_edges": 206,
+          "curvature_weight": 74,
+          "retention_R": 0.13333333333333333,
+          "newly_generated_N": 66,
+          "dual_components": 4,
+          "degree4_junctions": 0,
+          "nontrivial_belts": 264,
+          "symmetry": {
+            "ambient_curvature_stabilizer_order": 1,
+            "retained_initial_witness_symmetries": 1,
+            "antipodally_self_invariant": false,
+            "self_antipodal_overlap_triangles": 4,
+            "overlap_with_initial_antipodal_witness": 0
+          }
+        },
+        {
+          "sweep_index": 3,
+          "proposal_index": 4680,
+          "accepted_event_index": 660,
+          "total_parent_lco_score": 12.416217954116917,
+          "negative_transport_edges": 217,
+          "curvature_weight": 39,
+          "retention_R": 0.06666666666666667,
+          "newly_generated_N": 35,
+          "dual_components": 2,
+          "degree4_junctions": 0,
+          "nontrivial_belts": 166,
+          "symmetry": {
+            "ambient_curvature_stabilizer_order": 1,
+            "retained_initial_witness_symmetries": 1,
+            "antipodally_self_invariant": false,
+            "self_antipodal_overlap_triangles": 0,
+            "overlap_with_initial_antipodal_witness": 0
+          }
+        },
+        {
+          "sweep_index": 4,
+          "proposal_index": 6240,
+          "accepted_event_index": 779,
+          "total_parent_lco_score": 9.026726240911769,
+          "negative_transport_edges": 221,
+          "curvature_weight": 29,
+          "retention_R": 0.08333333333333333,
+          "newly_generated_N": 24,
+          "dual_components": 1,
+          "degree4_junctions": 0,
+          "nontrivial_belts": 138,
+          "symmetry": {
+            "ambient_curvature_stabilizer_order": 1,
+            "retained_initial_witness_symmetries": 1,
+            "antipodally_self_invariant": false,
+            "self_antipodal_overlap_triangles": 0,
+            "overlap_with_initial_antipodal_witness": 0
+          }
+        },
+        {
+          "sweep_index": 5,
+          "proposal_index": 7800,
+          "accepted_event_index": 891,
+          "total_parent_lco_score": 7.668781943674823,
+          "negative_transport_edges": 224,
+          "curvature_weight": 26,
+          "retention_R": 0.06666666666666667,
+          "newly_generated_N": 22,
+          "dual_components": 1,
+          "degree4_junctions": 0,
+          "nontrivial_belts": 112,
+          "symmetry": {
+            "ambient_curvature_stabilizer_order": 1,
+            "retained_initial_witness_symmetries": 1,
+            "antipodally_self_invariant": false,
+            "self_antipodal_overlap_triangles": 0,
+            "overlap_with_initial_antipodal_witness": 0
+          }
+        },
+        {
+          "sweep_index": 6,
+          "proposal_index": 9360,
+          "accepted_event_index": 1008,
+          "total_parent_lco_score": 6.128423699436048,
+          "negative_transport_edges": 227,
+          "curvature_weight": 23,
+          "retention_R": 0.06666666666666667,
+          "newly_generated_N": 19,
+          "dual_components": 1,
+          "degree4_junctions": 0,
+          "nontrivial_belts": 86,
+          "symmetry": {
+            "ambient_curvature_stabilizer_order": 1,
+            "retained_initial_witness_symmetries": 1,
+            "antipodally_self_invariant": false,
+            "self_antipodal_overlap_triangles": 0,
+            "overlap_with_initial_antipodal_witness": 0
+          }
+        },
+        {
+          "sweep_index": 7,
+          "proposal_index": 10920,
+          "accepted_event_index": 1123,
+          "total_parent_lco_score": 4.556126445078847,
+          "negative_transport_edges": 228,
+          "curvature_weight": 16,
+          "retention_R": 0.03333333333333333,
+          "newly_generated_N": 14,
+          "dual_components": 1,
+          "degree4_junctions": 0,
+          "nontrivial_belts": 68,
+          "symmetry": {
+            "ambient_curvature_stabilizer_order": 4,
+            "retained_initial_witness_symmetries": 1,
+            "antipodally_self_invariant": false,
+            "self_antipodal_overlap_triangles": 0,
+            "overlap_with_initial_antipodal_witness": 0
+          }
+        },
+        {
+          "sweep_index": 8,
+          "proposal_index": 12480,
+          "accepted_event_index": 1229,
+          "total_parent_lco_score": 4.3030902512420415,
+          "negative_transport_edges": 228,
+          "curvature_weight": 16,
+          "retention_R": 0.03333333333333333,
+          "newly_generated_N": 14,
+          "dual_components": 1,
+          "degree4_junctions": 0,
+          "nontrivial_belts": 68,
+          "symmetry": {
+            "ambient_curvature_stabilizer_order": 4,
+            "retained_initial_witness_symmetries": 1,
+            "antipodally_self_invariant": false,
+            "self_antipodal_overlap_triangles": 0,
+            "overlap_with_initial_antipodal_witness": 0
+          }
+        },
+        {
+          "sweep_index": 9,
+          "proposal_index": 14040,
+          "accepted_event_index": 1336,
+          "total_parent_lco_score": 4.172707741168909,
+          "negative_transport_edges": 228,
+          "curvature_weight": 16,
+          "retention_R": 0.03333333333333333,
+          "newly_generated_N": 14,
+          "dual_components": 1,
+          "degree4_junctions": 0,
+          "nontrivial_belts": 68,
+          "symmetry": {
+            "ambient_curvature_stabilizer_order": 4,
+            "retained_initial_witness_symmetries": 1,
+            "antipodally_self_invariant": false,
+            "self_antipodal_overlap_triangles": 0,
+            "overlap_with_initial_antipodal_witness": 0
+          }
+        },
+        {
+          "sweep_index": 10,
+          "proposal_index": 15600,
+          "accepted_event_index": 1439,
+          "total_parent_lco_score": 4.110156934807298,
+          "negative_transport_edges": 228,
+          "curvature_weight": 16,
+          "retention_R": 0.03333333333333333,
+          "newly_generated_N": 14,
+          "dual_components": 1,
+          "degree4_junctions": 0,
+          "nontrivial_belts": 68,
+          "symmetry": {
+            "ambient_curvature_stabilizer_order": 4,
+            "retained_initial_witness_symmetries": 1,
+            "antipodally_self_invariant": false,
+            "self_antipodal_overlap_triangles": 0,
+            "overlap_with_initial_antipodal_witness": 0
+          }
+        },
+        {
+          "sweep_index": 11,
+          "proposal_index": 17160,
+          "accepted_event_index": 1541,
+          "total_parent_lco_score": 4.076677126287914,
+          "negative_transport_edges": 228,
+          "curvature_weight": 16,
+          "retention_R": 0.03333333333333333,
+          "newly_generated_N": 14,
+          "dual_components": 1,
+          "degree4_junctions": 0,
+          "nontrivial_belts": 68,
+          "symmetry": {
+            "ambient_curvature_stabilizer_order": 4,
+            "retained_initial_witness_symmetries": 1,
+            "antipodally_self_invariant": false,
+            "self_antipodal_overlap_triangles": 0,
+            "overlap_with_initial_antipodal_witness": 0
+          }
+        },
+        {
+          "sweep_index": 12,
+          "proposal_index": 18720,
+          "accepted_event_index": 1641,
+          "total_parent_lco_score": 4.059132773364655,
+          "negative_transport_edges": 228,
+          "curvature_weight": 16,
+          "retention_R": 0.03333333333333333,
+          "newly_generated_N": 14,
+          "dual_components": 1,
+          "degree4_junctions": 0,
+          "nontrivial_belts": 68,
+          "symmetry": {
+            "ambient_curvature_stabilizer_order": 4,
+            "retained_initial_witness_symmetries": 1,
+            "antipodally_self_invariant": false,
+            "self_antipodal_overlap_triangles": 0,
+            "overlap_with_initial_antipodal_witness": 0
+          }
+        }
+      ]
+    }
+  }
+}

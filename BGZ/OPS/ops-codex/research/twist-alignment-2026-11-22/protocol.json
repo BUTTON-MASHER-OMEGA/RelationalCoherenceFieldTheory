@@ -1,0 +1,22 @@
+{
+ "date":"2026-11-22",
+ "seeds":[11,23,47],
+ "external_port_counts":[0,1,4,12,48,192],
+ "gamma_values":[0.0,0.5],
+ "mode_count":24,
+ "mode_resolution_stress":[12,48,96],
+ "maximum_sweeps":60,
+ "primary_schedule":"colored",
+ "primary_cases":{"A":[false,"uniform"],"B":[true,"uniform"],"C":[true,"competing"]},
+ "adversary_ports":[0,12,192],
+ "schedule_controls":["sequential","random","simultaneous"],
+ "score":"uniform mean plus population variance of relation mismatches and gamma-weighted memory mismatch",
+ "acceptance":"unique locally lowest-scored admissible candidate, only on strict current-score improvement; ties retain current mode",
+ "memory_anchor":"previous accepted active mode; full accepted-event log and pruning history retained",
+ "closure":"actual U(1) transport product around a fixed native triangle; no protected loop-label predicate",
+ "restriction":"primary vertex updates vary residual transports within fixed connection gauge orbit; edge-update adversary explicitly relaxes that restriction",
+ "epsilon":"candidate alternatives retained; deliberate all-vertex single-mode pruning flagged as outside residual-alternative profile",
+ "density":"external active relation count varied independently of initial connection, boundary frame, memory and seed; no canonical kappa conversion",
+ "joint_behavior_test":"internal raw mismatch and internal-only LCO decrease, holonomy remains nontrivial, independent interface mismatch increases; tolerance 1e-9",
+ "stop":"60 sweeps or two consecutive no-change sweeps; max-sweep is nonconvergence, no-change is only declared-policy stability"
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "claim": "All four original states replay exactly and all 74880 historical decisions match independent scoring",
+    "status": "VERIFIED"
+  },
+  {
+    "claim": "Report weighted-mean equation matches executable",
+    "status": "REFUTED: documentary discrepancy; executable matches operational contract"
+  },
+  {
+    "claim": "Original endpoints are elementary-event stationary",
+    "status": "REFUTED: mode opportunities remain in all four"
+  },
+  {
+    "claim": "All 7920 incident pairs evaluated for E1 and matched E2/E3 on all 12 snapshots",
+    "status": "VERIFIED"
+  },
+  {
+    "claim": "E2 and E3 provide independent acceptance mechanisms",
+    "status": "REFUTED: gates identical, commits distinguished"
+  },
+  {
+    "claim": "Expanded trajectory reaches zero curvature for adaptive witness under declared budget",
+    "status": "VERIFIED"
+  },
+  {
+    "claim": "Nonzero endpoints are fully stationary across tested grammars",
+    "status": "NOT ESTABLISHED"
+  },
+  {
+    "claim": "Candidate generation, scores, gates, commits are frame-sign and global O4 covariant",
+    "status": "VERIFIED within measured numerical tolerances"
+  },
+  {
+    "claim": "Local score descent implies full affected-region descent",
+    "status": "REFUTED"
+  },
+  {
+    "claim": "Global or continuous persistence/annihilation theorem",
+    "status": "NOT ESTABLISHED"
+  }
+]

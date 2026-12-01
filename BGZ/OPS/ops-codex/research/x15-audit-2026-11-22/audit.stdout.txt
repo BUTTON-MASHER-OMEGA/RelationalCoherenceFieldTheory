@@ -1,0 +1,213 @@
+{
+  "topology": {
+    "V": 15,
+    "E": 35,
+    "T": 25,
+    "rank_d0": 14,
+    "rank_d1": 20,
+    "dim_ker_d1": 15,
+    "betti_1_F2": 1
+  },
+  "minimum_support": 4,
+  "number_minimal_supports": 10,
+  "local_closed_star_centers": [
+    108,
+    114
+  ],
+  "moves": {
+    "reset": [
+      {
+        "flat": true,
+        "curved_triangles": 0,
+        "upper": -1.0,
+        "lower": -1.0
+      },
+      {
+        "flat": false,
+        "curved_triangles": 1,
+        "upper": 1.0,
+        "lower": -1.0
+      },
+      {
+        "flat": false,
+        "curved_triangles": 2,
+        "upper": 1.0,
+        "lower": -1.0
+      },
+      {
+        "flat": false,
+        "curved_triangles": 2,
+        "upper": 1.0,
+        "lower": 1.0
+      },
+      {
+        "flat": true,
+        "curved_triangles": 0,
+        "upper": 1.0,
+        "lower": 1.0
+      }
+    ],
+    "single_core_flip_accepted": 0,
+    "seam_shift": {
+      "flat": true,
+      "curved_triangles": 0,
+      "upper": -1.0,
+      "lower": -1.0
+    },
+    "chord_flip": {
+      "flat": true,
+      "curved_triangles": 0,
+      "upper": -1.0,
+      "lower": -1.0
+    },
+    "mode_move": {
+      "flat": true,
+      "curved_triangles": 0,
+      "upper": -1.0,
+      "lower": -1.0
+    },
+    "atomic_reset": {
+      "flat": true,
+      "curved_triangles": 0,
+      "upper": 1.0,
+      "lower": 1.0
+    }
+  },
+  "rotation_actions": {
+    "left_quaternion": {
+      "global_600cell_automorphism": true,
+      "partition_preserved": {
+        "carrier": false,
+        "ports": false,
+        "receivers": false,
+        "interior": false
+      },
+      "carrier_vertex_images": {
+        "94": 91,
+        "97": 95,
+        "98": 92,
+        "101": 99,
+        "102": 96,
+        "108": 87,
+        "109": 89,
+        "110": 88,
+        "111": 93,
+        "112": 90,
+        "113": 109,
+        "114": 108,
+        "115": 111,
+        "116": 110,
+        "117": 112
+      },
+      "cut_preserved": false,
+      "image_cut": [
+        [
+          87,
+          88
+        ],
+        [
+          87,
+          108
+        ],
+        [
+          91,
+          108
+        ],
+        [
+          108,
+          109
+        ]
+      ],
+      "uniform_candidate_modes_fixed": false,
+      "carrier_preserved_at_steps": {
+        "1": false,
+        "5": false,
+        "10": true
+      }
+    },
+    "quaternion_conjugation": {
+      "global_600cell_automorphism": true,
+      "partition_preserved": {
+        "carrier": true,
+        "ports": true,
+        "receivers": true,
+        "interior": true
+      },
+      "carrier_vertex_images": {
+        "94": 97,
+        "97": 101,
+        "98": 94,
+        "101": 102,
+        "102": 98,
+        "108": 109,
+        "109": 111,
+        "110": 108,
+        "111": 112,
+        "112": 110,
+        "113": 115,
+        "114": 113,
+        "115": 117,
+        "116": 114,
+        "117": 116
+      },
+      "cut_preserved": false,
+      "image_cut": [
+        [
+          97,
+          113
+        ],
+        [
+          108,
+          109
+        ],
+        [
+          109,
+          113
+        ],
+        [
+          113,
+          115
+        ]
+      ],
+      "uniform_candidate_modes_fixed": true,
+      "carrier_preserved_at_steps": {
+        "1": true,
+        "5": true,
+        "10": true
+      },
+      "rotated_candidate": {
+        "diagnostic": {
+          "flat": true,
+          "curved_triangles": 0,
+          "upper": -1.0000000000004061,
+          "lower": -1.0000000000004061
+        },
+        "admissibility": {
+          "admissible": true,
+          "flat_dual_edges": true,
+          "curved_triangle_count": 0,
+          "min_tetrahedral_resultant_norm": 2.0,
+          "tetrahedral_norms": [
+            4.0,
+            2.0,
+            4.0,
+            4.0,
+            4.0
+          ]
+        },
+        "projection": {
+          "globally_projectable_without_seam": false,
+          "max_spanning_tree_seam_defect_fro": 4.000000000001137,
+          "fundamental_loop_trace": -1.0000000000004061,
+          "failure_reason": "Nontrivial Z_2 cohomology [U] != 0 forces -I_4 branch-cut discontinuity in any single-valued R^4 section."
+        },
+        "identical_coupled_state": false
+      }
+    }
+  }
+}
+MATCHED False True {'internal_mismatch': 0.07136080802965863, 'interface_port_edge_mismatch': 0.09292458739828008, 'interface_clamp_mismatch': 0.01096465072495496, 'interface_total_mismatch': 0.07243460322994881, 'beyond_interface_mismatch': 0.01096465072495496, 'internal_lco_mean': 0.0732677149358156, 'flat': True, 'curved_triangles': 0, 'upper': 1.0, 'lower': 1.0, 'step': 0, 'beyond_grad_mean': 0.01096465072495496, 'reference_clamp_mismatch': 0.01096465072495496} {'internal_mismatch': 2.4351051630094878e-05, 'interface_port_edge_mismatch': 0.0004739366840490552, 'interface_clamp_mismatch': 0.008348870696944743, 'interface_total_mismatch': 0.002442670187272977, 'beyond_interface_mismatch': 0.008348870696944743, 'internal_lco_mean': 0.0001241030336073757, 'flat': True, 'curved_triangles': 0, 'upper': 1.0, 'lower': 1.0, 'step': 15, 'beyond_grad_mean': 0.008348870696944743, 'reference_clamp_mismatch': 0.008348870696944743}
+MATCHED False False {'internal_mismatch': 0.07136080802965863, 'interface_port_edge_mismatch': 0.09292458739828008, 'interface_clamp_mismatch': 0.0, 'interface_total_mismatch': 0.09292458739828008, 'beyond_interface_mismatch': 0.01096465072495496, 'internal_lco_mean': 0.0732677149358156, 'flat': True, 'curved_triangles': 0, 'upper': 1.0, 'lower': 1.0, 'step': 0, 'beyond_grad_mean': 0.01096465072495496, 'reference_clamp_mismatch': 0.01096465072495496} {'internal_mismatch': 4.1057290172552555e-05, 'interface_port_edge_mismatch': 2.2205398258900998e-05, 'interface_clamp_mismatch': 0.0, 'interface_total_mismatch': 2.2205398258900998e-05, 'beyond_interface_mismatch': 0.03707518717346081, 'internal_lco_mean': 3.0322540201345694e-05, 'flat': True, 'curved_triangles': 0, 'upper': 1.0, 'lower': 1.0, 'step': 15, 'beyond_grad_mean': 0.03707518717346081, 'reference_clamp_mismatch': 0.03707518717346081}
+MATCHED True True {'internal_mismatch': 0.2685919170402993, 'interface_port_edge_mismatch': 0.20933905363406022, 'interface_clamp_mismatch': 0.01096465072495496, 'interface_total_mismatch': 0.15974545290678394, 'beyond_interface_mismatch': 0.01096465072495496, 'internal_lco_mean': 0.411650039364995, 'flat': True, 'curved_triangles': 0, 'upper': -1.0, 'lower': -1.0, 'step': 0, 'beyond_grad_mean': 0.01096465072495496, 'reference_clamp_mismatch': 0.01096465072495496} {'internal_mismatch': 0.12702810759783872, 'interface_port_edge_mismatch': 0.0571615765805848, 'interface_clamp_mismatch': 0.1537989378740877, 'interface_total_mismatch': 0.08132091690396052, 'beyond_interface_mismatch': 0.1537989378740877, 'internal_lco_mean': 0.09974766300613855, 'flat': True, 'curved_triangles': 0, 'upper': -1.0, 'lower': -1.0, 'step': 15, 'beyond_grad_mean': 0.1537989378740877, 'reference_clamp_mismatch': 0.1537989378740877}
+MATCHED True False {'internal_mismatch': 0.2685919170402993, 'interface_port_edge_mismatch': 0.20933905363406022, 'interface_clamp_mismatch': 0.0, 'interface_total_mismatch': 0.20933905363406022, 'beyond_interface_mismatch': 0.01096465072495496, 'internal_lco_mean': 0.411650039364995, 'flat': True, 'curved_triangles': 0, 'upper': -1.0, 'lower': -1.0, 'step': 0, 'beyond_grad_mean': 0.01096465072495496, 'reference_clamp_mismatch': 0.01096465072495496} {'internal_mismatch': 0.12029502623281255, 'interface_port_edge_mismatch': 0.032816795937600125, 'interface_clamp_mismatch': 0.0, 'interface_total_mismatch': 0.032816795937600125, 'beyond_interface_mismatch': 0.3330327684437459, 'internal_lco_mean': 0.08738778741077732, 'flat': True, 'curved_triangles': 0, 'upper': -1.0, 'lower': -1.0, 'step': 15, 'beyond_grad_mean': 0.3330327684437459, 'reference_clamp_mismatch': 0.33303276844374585}
+PASS: independent geometry, F2 ranks, collapse certificate, bounded edits, controls, frame covariance, quaternion powers.

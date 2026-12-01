@@ -1,0 +1,50 @@
+[
+  {
+    "name": "fixture_a_constraint_count",
+    "seconds": 3.322894799988717,
+    "differences": [],
+    "difference_count": 0
+  },
+  {
+    "name": "fixture_b_coherence_fixed_degree",
+    "seconds": 0.9583670999854803,
+    "differences": [],
+    "difference_count": 0
+  },
+  {
+    "name": "fixture_c_connected_dependencies",
+    "seconds": 0.17479610000737011,
+    "differences": [],
+    "difference_count": 0
+  },
+  {
+    "name": "fixture_d_memory_experiments",
+    "seconds": 0.2135008000768721,
+    "differences": [],
+    "difference_count": 0
+  },
+  {
+    "name": "fixture_e_asymmetric_alignment",
+    "seconds": 8.529746099957265,
+    "differences": [],
+    "difference_count": 0
+  },
+  {
+    "name": "fixture_f_effective_gamma",
+    "seconds": 2.7459243000485003,
+    "differences": [],
+    "difference_count": 0
+  },
+  {
+    "name": "section14_phase_b1_comparisons",
+    "seconds": 0.01303499995265156,
+    "differences": [],
+    "difference_count": 0
+  },
+  {
+    "name": "section15_policy_experiments",
+    "seconds": 11.687056000111625,
+    "differences": [],
+    "difference_count": 0
+  }
+]

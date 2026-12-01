@@ -1,0 +1,21 @@
+{
+  "counts": {
+    "V": 120,
+    "E": 720,
+    "T": 1200,
+    "Tet": 600
+  },
+  "euler_characteristic": 0,
+  "graph_diameter": 5,
+  "distance_shell_sizes_from_any_vertex": {
+    "0": 1,
+    "1": 12,
+    "2": 32,
+    "3": 42,
+    "4": 32,
+    "5": 1
+  },
+  "closed_2_ball_size": 45,
+  "isomorphism_600cell_adjacency_txt_verified": true,
+  "isomorphism_120cell_adjacency_txt_verified": true
+}

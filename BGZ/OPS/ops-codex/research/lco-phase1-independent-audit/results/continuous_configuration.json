@@ -1,0 +1,26 @@
+{
+  "graphs": [
+    "star4",
+    "clamped_pair"
+  ],
+  "initial_angles_radians": {
+    "star4": [
+      0,
+      0.7853981633974483,
+      -1.0471975511965976,
+      3.141592653589793
+    ],
+    "clamped_pair": [
+      0,
+      0.7853981633974483,
+      2.0943951023931953,
+      0
+    ]
+  },
+  "generator": "At scheduled endpoint v, form normalize((1-alpha)m_v+alpha U_(v<-u)m_u); alpha=.5 and 1. Supplied neighbor and alpha are exogenous. Undefined zero vectors are rejected. Active-active edge flips also offered.",
+  "budget": 1024,
+  "tolerance": 1e-10,
+  "scheduling": "one fixed list, and its reverse, repeated",
+  "memory": "none, fixed gamma .5, EMA eta .25 after accepted mode changes",
+  "recurrence": "float64 mode bytes, transport bits, anchor bytes, scheduler phase; budget termination never interpreted as persistence"
+}

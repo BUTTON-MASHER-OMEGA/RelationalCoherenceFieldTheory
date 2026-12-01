@@ -1,0 +1,1209 @@
+{
+  "primary_runs": 108,
+  "primary_statuses": {
+    "stable_under_declared_policy": 97,
+    "max_sweeps": 11
+  },
+  "joint_behavior_primary_cases": 2,
+  "primary_twisted_runs": 72,
+  "primary_closure_changed": 0,
+  "edge_adversary_runs": 9,
+  "edge_adversary_closure_changed": 9,
+  "edge_adversary_flat_final": 9,
+  "aggregates": [
+    {
+      "case": "A",
+      "ports": 0,
+      "n": 6,
+      "statuses": {
+        "stable_under_declared_policy": 4,
+        "max_sweeps": 2
+      },
+      "joint_behavior_cases": 0,
+      "internal_mismatch": {
+        "mean": 0.0051900014587483,
+        "min": 0.0,
+        "max": 0.007572038602429148
+      },
+      "internal_lco": {
+        "mean": 0.008553206344804143,
+        "min": 0.0032167575311064563,
+        "max": 0.016428296444920686
+      },
+      "interface_mismatch": {
+        "mean": 0.41226726630292077,
+        "min": 0.3532993633261954,
+        "max": 0.49999999999999983
+      },
+      "directional_centroid_magnitude": {
+        "mean": 0.9940126992457512,
+        "min": 0.9914663412651351,
+        "max": 1.0000000000000002
+      },
+      "active_labels_changed": {
+        "mean": 106.16666666666667,
+        "min": 103.0,
+        "max": 111.0
+      },
+      "updates": {
+        "mean": 242.16666666666666,
+        "min": 176.0,
+        "max": 361.0
+      },
+      "nontrivial_triangle_holonomies": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "vertices_with_lower_scored_candidate": {
+        "mean": 0.6666666666666666,
+        "min": 0.0,
+        "max": 3.0
+      }
+    },
+    {
+      "case": "A",
+      "ports": 1,
+      "n": 6,
+      "statuses": {
+        "stable_under_declared_policy": 5,
+        "max_sweeps": 1
+      },
+      "joint_behavior_cases": 0,
+      "internal_mismatch": {
+        "mean": 0.004085745829227285,
+        "min": -2.220446049250313e-16,
+        "max": 0.00757203860242918
+      },
+      "internal_lco": {
+        "mean": 0.007707672061284208,
+        "min": 0.0032167575311062963,
+        "max": 0.01710843037949177
+      },
+      "interface_mismatch": {
+        "mean": 0.3176779649159522,
+        "min": 0.2862716095385403,
+        "max": 0.37918771097451387
+      },
+      "directional_centroid_magnitude": {
+        "mean": 0.9956860866278272,
+        "min": 0.9919817191223844,
+        "max": 1.0000000000000002
+      },
+      "active_labels_changed": {
+        "mean": 108.5,
+        "min": 104.0,
+        "max": 116.0
+      },
+      "updates": {
+        "mean": 214.0,
+        "min": 177.0,
+        "max": 267.0
+      },
+      "nontrivial_triangle_holonomies": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "vertices_with_lower_scored_candidate": {
+        "mean": 0.16666666666666666,
+        "min": 0.0,
+        "max": 1.0
+      }
+    },
+    {
+      "case": "A",
+      "ports": 4,
+      "n": 6,
+      "statuses": {
+        "stable_under_declared_policy": 5,
+        "max_sweeps": 1
+      },
+      "joint_behavior_cases": 0,
+      "internal_mismatch": {
+        "mean": 0.013834745529855023,
+        "min": 0.013629669484372543,
+        "max": 0.01457617430967624
+      },
+      "internal_lco": {
+        "mean": 0.015749389186330773,
+        "min": 0.012762604387301186,
+        "max": 0.020888815163894327
+      },
+      "interface_mismatch": {
+        "mean": 0.1291183256771418,
+        "min": 0.10899949058940389,
+        "max": 0.1339745962155613
+      },
+      "directional_centroid_magnitude": {
+        "mean": 0.993012658559933,
+        "min": 0.9888247064897128,
+        "max": 0.9945331891960681
+      },
+      "active_labels_changed": {
+        "mean": 106.5,
+        "min": 104.0,
+        "max": 108.0
+      },
+      "updates": {
+        "mean": 227.5,
+        "min": 204.0,
+        "max": 263.0
+      },
+      "nontrivial_triangle_holonomies": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "vertices_with_lower_scored_candidate": {
+        "mean": 0.16666666666666666,
+        "min": 0.0,
+        "max": 1.0
+      }
+    },
+    {
+      "case": "A",
+      "ports": 12,
+      "n": 6,
+      "statuses": {
+        "stable_under_declared_policy": 6
+      },
+      "joint_behavior_cases": 0,
+      "internal_mismatch": {
+        "mean": 0.013629669484372676,
+        "min": 0.013629669484372674,
+        "max": 0.013629669484372674
+      },
+      "internal_lco": {
+        "mean": 0.014213817987795,
+        "min": 0.012762604387301316,
+        "max": 0.0182296257578606
+      },
+      "interface_mismatch": {
+        "mean": 0.03407417371093169,
+        "min": 0.03407417371093169,
+        "max": 0.03407417371093169
+      },
+      "directional_centroid_magnitude": {
+        "mean": 0.9945331891960681,
+        "min": 0.994533189196068,
+        "max": 0.994533189196068
+      },
+      "active_labels_changed": {
+        "mean": 107.66666666666667,
+        "min": 102.0,
+        "max": 112.0
+      },
+      "updates": {
+        "mean": 276.5,
+        "min": 250.0,
+        "max": 304.0
+      },
+      "nontrivial_triangle_holonomies": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "vertices_with_lower_scored_candidate": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      }
+    },
+    {
+      "case": "A",
+      "ports": 48,
+      "n": 6,
+      "statuses": {
+        "stable_under_declared_policy": 6
+      },
+      "joint_behavior_cases": 0,
+      "internal_mismatch": {
+        "mean": 0.013629669484372676,
+        "min": 0.013629669484372674,
+        "max": 0.013629669484372674
+      },
+      "internal_lco": {
+        "mean": 0.013542675572257067,
+        "min": 0.012762604387301316,
+        "max": 0.014846673623003799
+      },
+      "interface_mismatch": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "directional_centroid_magnitude": {
+        "mean": 0.9945331891960677,
+        "min": 0.9945331891960677,
+        "max": 0.9945331891960677
+      },
+      "active_labels_changed": {
+        "mean": 111.0,
+        "min": 109.0,
+        "max": 115.0
+      },
+      "updates": {
+        "mean": 336.1666666666667,
+        "min": 321.0,
+        "max": 353.0
+      },
+      "nontrivial_triangle_holonomies": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "vertices_with_lower_scored_candidate": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      }
+    },
+    {
+      "case": "A",
+      "ports": 192,
+      "n": 6,
+      "statuses": {
+        "stable_under_declared_policy": 6
+      },
+      "joint_behavior_cases": 0,
+      "internal_mismatch": {
+        "mean": 0.013629669484372676,
+        "min": 0.013629669484372674,
+        "max": 0.013629669484372674
+      },
+      "internal_lco": {
+        "mean": 0.016490867771491592,
+        "min": 0.012762604387301316,
+        "max": 0.021006950751689537
+      },
+      "interface_mismatch": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "directional_centroid_magnitude": {
+        "mean": 0.9945331891960677,
+        "min": 0.9945331891960677,
+        "max": 0.9945331891960677
+      },
+      "active_labels_changed": {
+        "mean": 111.0,
+        "min": 109.0,
+        "max": 115.0
+      },
+      "updates": {
+        "mean": 272.1666666666667,
+        "min": 244.0,
+        "max": 290.0
+      },
+      "nontrivial_triangle_holonomies": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "vertices_with_lower_scored_candidate": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      }
+    },
+    {
+      "case": "B",
+      "ports": 0,
+      "n": 6,
+      "statuses": {
+        "stable_under_declared_policy": 4,
+        "max_sweeps": 2
+      },
+      "joint_behavior_cases": 0,
+      "internal_mismatch": {
+        "mean": 0.008474047853342727,
+        "min": 0.003632857257534632,
+        "max": 0.010920724624617037
+      },
+      "internal_lco": {
+        "mean": 0.015081136581615995,
+        "min": 0.007353285793538723,
+        "max": 0.0224100126485715
+      },
+      "interface_mismatch": {
+        "mean": 0.4164823093357521,
+        "min": 0.37256610169960175,
+        "max": 0.4913705507838937
+      },
+      "directional_centroid_magnitude": {
+        "mean": 0.9934576850168417,
+        "min": 0.9903283300906485,
+        "max": 0.9994320971048178
+      },
+      "active_labels_changed": {
+        "mean": 107.0,
+        "min": 104.0,
+        "max": 112.0
+      },
+      "updates": {
+        "mean": 256.6666666666667,
+        "min": 173.0,
+        "max": 379.0
+      },
+      "nontrivial_triangle_holonomies": {
+        "mean": 5.0,
+        "min": 5.0,
+        "max": 5.0
+      },
+      "vertices_with_lower_scored_candidate": {
+        "mean": 0.8333333333333334,
+        "min": 0.0,
+        "max": 3.0
+      }
+    },
+    {
+      "case": "B",
+      "ports": 1,
+      "n": 6,
+      "statuses": {
+        "stable_under_declared_policy": 5,
+        "max_sweeps": 1
+      },
+      "joint_behavior_cases": 0,
+      "internal_mismatch": {
+        "mean": 0.008013956169544785,
+        "min": 0.0036328572575344163,
+        "max": 0.011860779175953622
+      },
+      "internal_lco": {
+        "mean": 0.015080515374893326,
+        "min": 0.010485394629234448,
+        "max": 0.024323741926084993
+      },
+      "interface_mismatch": {
+        "mean": 0.31105635564104,
+        "min": 0.2796500002636282,
+        "max": 0.37256610169960175
+      },
+      "directional_centroid_magnitude": {
+        "mean": 0.9949345574194043,
+        "min": 0.9912740695358846,
+        "max": 0.9994320971048181
+      },
+      "active_labels_changed": {
+        "mean": 108.33333333333333,
+        "min": 104.0,
+        "max": 115.0
+      },
+      "updates": {
+        "mean": 216.16666666666666,
+        "min": 174.0,
+        "max": 271.0
+      },
+      "nontrivial_triangle_holonomies": {
+        "mean": 5.0,
+        "min": 5.0,
+        "max": 5.0
+      },
+      "vertices_with_lower_scored_candidate": {
+        "mean": 0.16666666666666666,
+        "min": 0.0,
+        "max": 1.0
+      }
+    },
+    {
+      "case": "B",
+      "ports": 4,
+      "n": 6,
+      "statuses": {
+        "stable_under_declared_policy": 6
+      },
+      "joint_behavior_cases": 0,
+      "internal_mismatch": {
+        "mean": 0.016128373913198688,
+        "min": 0.0070402746286278035,
+        "max": 0.01846696213117779
+      },
+      "internal_lco": {
+        "mean": 0.020594159936696336,
+        "min": 0.013305277492302167,
+        "max": 0.025111136884957475
+      },
+      "interface_mismatch": {
+        "mean": 0.12218079633654251,
+        "min": 0.10483697298504431,
+        "max": 0.12981207861120173
+      },
+      "directional_centroid_magnitude": {
+        "mean": 0.9931806339742809,
+        "min": 0.9887419263398455,
+        "max": 0.9978123096569744
+      },
+      "active_labels_changed": {
+        "mean": 105.33333333333333,
+        "min": 104.0,
+        "max": 108.0
+      },
+      "updates": {
+        "mean": 234.66666666666666,
+        "min": 213.0,
+        "max": 290.0
+      },
+      "nontrivial_triangle_holonomies": {
+        "mean": 5.0,
+        "min": 5.0,
+        "max": 5.0
+      },
+      "vertices_with_lower_scored_candidate": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      }
+    },
+    {
+      "case": "B",
+      "ports": 12,
+      "n": 6,
+      "statuses": {
+        "stable_under_declared_policy": 5,
+        "max_sweeps": 1
+      },
+      "joint_behavior_cases": 0,
+      "internal_mismatch": {
+        "mean": 0.01687747453781872,
+        "min": 0.01687747453781872,
+        "max": 0.01687747453781872
+      },
+      "internal_lco": {
+        "mean": 0.02118721722397683,
+        "min": 0.01973448557215415,
+        "max": 0.025193648982459925
+      },
+      "interface_mismatch": {
+        "mean": 0.03407417371093169,
+        "min": 0.03407417371093169,
+        "max": 0.03407417371093169
+      },
+      "directional_centroid_magnitude": {
+        "mean": 0.9941396648419848,
+        "min": 0.9941396648419849,
+        "max": 0.9941396648419849
+      },
+      "active_labels_changed": {
+        "mean": 107.66666666666667,
+        "min": 102.0,
+        "max": 112.0
+      },
+      "updates": {
+        "mean": 288.5,
+        "min": 251.0,
+        "max": 364.0
+      },
+      "nontrivial_triangle_holonomies": {
+        "mean": 5.0,
+        "min": 5.0,
+        "max": 5.0
+      },
+      "vertices_with_lower_scored_candidate": {
+        "mean": 0.16666666666666666,
+        "min": 0.0,
+        "max": 1.0
+      }
+    },
+    {
+      "case": "B",
+      "ports": 48,
+      "n": 6,
+      "statuses": {
+        "stable_under_declared_policy": 6
+      },
+      "joint_behavior_cases": 0,
+      "internal_mismatch": {
+        "mean": 0.01687747453781872,
+        "min": 0.01687747453781872,
+        "max": 0.01687747453781872
+      },
+      "internal_lco": {
+        "mean": 0.020510627776983145,
+        "min": 0.01973448557215415,
+        "max": 0.02181069684760312
+      },
+      "interface_mismatch": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "directional_centroid_magnitude": {
+        "mean": 0.9941396648419846,
+        "min": 0.9941396648419846,
+        "max": 0.9941396648419846
+      },
+      "active_labels_changed": {
+        "mean": 111.0,
+        "min": 109.0,
+        "max": 115.0
+      },
+      "updates": {
+        "mean": 336.6666666666667,
+        "min": 324.0,
+        "max": 351.0
+      },
+      "nontrivial_triangle_holonomies": {
+        "mean": 5.0,
+        "min": 5.0,
+        "max": 5.0
+      },
+      "vertices_with_lower_scored_candidate": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      }
+    },
+    {
+      "case": "B",
+      "ports": 192,
+      "n": 6,
+      "statuses": {
+        "stable_under_declared_policy": 6
+      },
+      "joint_behavior_cases": 0,
+      "internal_mismatch": {
+        "mean": 0.01687747453781872,
+        "min": 0.01687747453781872,
+        "max": 0.01687747453781872
+      },
+      "internal_lco": {
+        "mean": 0.023430824819280587,
+        "min": 0.01973448557215415,
+        "max": 0.027882444137157302
+      },
+      "interface_mismatch": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "directional_centroid_magnitude": {
+        "mean": 0.9941396648419846,
+        "min": 0.9941396648419846,
+        "max": 0.9941396648419846
+      },
+      "active_labels_changed": {
+        "mean": 111.0,
+        "min": 109.0,
+        "max": 115.0
+      },
+      "updates": {
+        "mean": 274.3333333333333,
+        "min": 248.0,
+        "max": 293.0
+      },
+      "nontrivial_triangle_holonomies": {
+        "mean": 5.0,
+        "min": 5.0,
+        "max": 5.0
+      },
+      "vertices_with_lower_scored_candidate": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      }
+    },
+    {
+      "case": "C",
+      "ports": 0,
+      "n": 6,
+      "statuses": {
+        "stable_under_declared_policy": 4,
+        "max_sweeps": 2
+      },
+      "joint_behavior_cases": 2,
+      "internal_mismatch": {
+        "mean": 0.008474047853342727,
+        "min": 0.003632857257534632,
+        "max": 0.010920724624617037
+      },
+      "internal_lco": {
+        "mean": 0.015081136581615995,
+        "min": 0.007353285793538723,
+        "max": 0.0224100126485715
+      },
+      "interface_mismatch": {
+        "mean": 1.0144820969353985,
+        "min": 1.006621609274912,
+        "max": 1.0238805077071245
+      },
+      "directional_centroid_magnitude": {
+        "mean": 0.9934576850168417,
+        "min": 0.9903283300906485,
+        "max": 0.9994320971048178
+      },
+      "active_labels_changed": {
+        "mean": 107.0,
+        "min": 104.0,
+        "max": 112.0
+      },
+      "updates": {
+        "mean": 256.6666666666667,
+        "min": 173.0,
+        "max": 379.0
+      },
+      "nontrivial_triangle_holonomies": {
+        "mean": 5.0,
+        "min": 5.0,
+        "max": 5.0
+      },
+      "vertices_with_lower_scored_candidate": {
+        "mean": 0.8333333333333334,
+        "min": 0.0,
+        "max": 3.0
+      }
+    },
+    {
+      "case": "C",
+      "ports": 1,
+      "n": 6,
+      "statuses": {
+        "stable_under_declared_policy": 6
+      },
+      "joint_behavior_cases": 0,
+      "internal_mismatch": {
+        "mean": 0.01667234099954047,
+        "min": 0.014900971628742495,
+        "max": 0.020143785760250152
+      },
+      "internal_lco": {
+        "mean": 0.02086421827241285,
+        "min": 0.016396449580035402,
+        "max": 0.026554268707567327
+      },
+      "interface_mismatch": {
+        "mean": 0.7970831703784089,
+        "min": 0.7392158731207283,
+        "max": 0.8254781495914579
+      },
+      "directional_centroid_magnitude": {
+        "mean": 0.9907225372998806,
+        "min": 0.9855561762464193,
+        "max": 0.9927403140412968
+      },
+      "active_labels_changed": {
+        "mean": 106.66666666666667,
+        "min": 105.0,
+        "max": 108.0
+      },
+      "updates": {
+        "mean": 241.0,
+        "min": 211.0,
+        "max": 273.0
+      },
+      "nontrivial_triangle_holonomies": {
+        "mean": 5.0,
+        "min": 5.0,
+        "max": 5.0
+      },
+      "vertices_with_lower_scored_candidate": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      }
+    },
+    {
+      "case": "C",
+      "ports": 4,
+      "n": 6,
+      "statuses": {
+        "stable_under_declared_policy": 6
+      },
+      "joint_behavior_cases": 0,
+      "internal_mismatch": {
+        "mean": 0.06592419590771925,
+        "min": 0.06519028394134199,
+        "max": 0.06741238824194319
+      },
+      "internal_lco": {
+        "mean": 0.06905098952417597,
+        "min": 0.06618307915787168,
+        "max": 0.07402854145244901
+      },
+      "interface_mismatch": {
+        "mean": 0.4405218760144985,
+        "min": 0.4323841635091064,
+        "max": 0.44669264167703454
+      },
+      "directional_centroid_magnitude": {
+        "mean": 0.944919437068661,
+        "min": 0.9418002683990963,
+        "max": 0.948337948471524
+      },
+      "active_labels_changed": {
+        "mean": 108.0,
+        "min": 104.0,
+        "max": 113.0
+      },
+      "updates": {
+        "mean": 303.1666666666667,
+        "min": 281.0,
+        "max": 334.0
+      },
+      "nontrivial_triangle_holonomies": {
+        "mean": 5.0,
+        "min": 5.0,
+        "max": 5.0
+      },
+      "vertices_with_lower_scored_candidate": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      }
+    },
+    {
+      "case": "C",
+      "ports": 12,
+      "n": 6,
+      "statuses": {
+        "stable_under_declared_policy": 6
+      },
+      "joint_behavior_cases": 0,
+      "internal_mismatch": {
+        "mean": 0.11916220105649493,
+        "min": 0.11634344823286655,
+        "max": 0.12125021513149403
+      },
+      "internal_lco": {
+        "mean": 0.12586779056016137,
+        "min": 0.12314337067347773,
+        "max": 0.12922464341883222
+      },
+      "interface_mismatch": {
+        "mean": 0.25901621088327215,
+        "min": 0.2531635631639797,
+        "max": 0.266406781713804
+      },
+      "directional_centroid_magnitude": {
+        "mean": 0.9111116581110986,
+        "min": 0.9073791090672707,
+        "max": 0.9138305789424658
+      },
+      "active_labels_changed": {
+        "mean": 108.0,
+        "min": 103.0,
+        "max": 113.0
+      },
+      "updates": {
+        "mean": 311.6666666666667,
+        "min": 288.0,
+        "max": 335.0
+      },
+      "nontrivial_triangle_holonomies": {
+        "mean": 5.0,
+        "min": 5.0,
+        "max": 5.0
+      },
+      "vertices_with_lower_scored_candidate": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      }
+    },
+    {
+      "case": "C",
+      "ports": 48,
+      "n": 6,
+      "statuses": {
+        "stable_under_declared_policy": 6
+      },
+      "joint_behavior_cases": 0,
+      "internal_mismatch": {
+        "mean": 0.21256840151338796,
+        "min": 0.21084844001496847,
+        "max": 0.2137037646469945
+      },
+      "internal_lco": {
+        "mean": 0.24428312895746104,
+        "min": 0.2427695468778929,
+        "max": 0.24645531878109342
+      },
+      "interface_mismatch": {
+        "mean": 0.08541189083136645,
+        "min": 0.0840243849632466,
+        "max": 0.08818690256760615
+      },
+      "directional_centroid_magnitude": {
+        "mean": 0.821762309571534,
+        "min": 0.81879128523094,
+        "max": 0.8267302579162233
+      },
+      "active_labels_changed": {
+        "mean": 109.66666666666667,
+        "min": 103.0,
+        "max": 113.0
+      },
+      "updates": {
+        "mean": 280.8333333333333,
+        "min": 252.0,
+        "max": 309.0
+      },
+      "nontrivial_triangle_holonomies": {
+        "mean": 5.0,
+        "min": 5.0,
+        "max": 5.0
+      },
+      "vertices_with_lower_scored_candidate": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      }
+    },
+    {
+      "case": "C",
+      "ports": 192,
+      "n": 6,
+      "statuses": {
+        "stable_under_declared_policy": 5,
+        "max_sweeps": 1
+      },
+      "joint_behavior_cases": 0,
+      "internal_mismatch": {
+        "mean": 0.2994863724240252,
+        "min": 0.296168359797028,
+        "max": 0.3008563025207471
+      },
+      "internal_lco": {
+        "mean": 0.3665843656290187,
+        "min": 0.36424931904409236,
+        "max": 0.369198637911895
+      },
+      "interface_mismatch": {
+        "mean": 0.01774696547444367,
+        "min": 0.017037086855465917,
+        "max": 0.01987660133137693
+      },
+      "directional_centroid_magnitude": {
+        "mean": 0.747426120000525,
+        "min": 0.7416122309578796,
+        "max": 0.7647122088848195
+      },
+      "active_labels_changed": {
+        "mean": 112.5,
+        "min": 107.0,
+        "max": 117.0
+      },
+      "updates": {
+        "mean": 271.0,
+        "min": 212.0,
+        "max": 332.0
+      },
+      "nontrivial_triangle_holonomies": {
+        "mean": 5.0,
+        "min": 5.0,
+        "max": 5.0
+      },
+      "vertices_with_lower_scored_candidate": {
+        "mean": 0.16666666666666666,
+        "min": 0.0,
+        "max": 1.0
+      }
+    }
+  ],
+  "schedule_controls": [
+    {
+      "ports": 0,
+      "boundary": "uniform",
+      "schedule": "sequential",
+      "status": "stable_under_declared_policy",
+      "different_active_indices_from_colored": 67,
+      "internal_mismatch": 0.003632857257534632,
+      "interface_mismatch": 0.4913705507838937
+    },
+    {
+      "ports": 0,
+      "boundary": "uniform",
+      "schedule": "random",
+      "status": "stable_under_declared_policy",
+      "different_active_indices_from_colored": 67,
+      "internal_mismatch": 0.003632857257534632,
+      "interface_mismatch": 0.4913705507838937
+    },
+    {
+      "ports": 0,
+      "boundary": "uniform",
+      "schedule": "simultaneous",
+      "status": "stable_under_declared_policy",
+      "different_active_indices_from_colored": 67,
+      "internal_mismatch": 0.003632857257534632,
+      "interface_mismatch": 0.4913705507838937
+    },
+    {
+      "ports": 0,
+      "boundary": "competing",
+      "schedule": "sequential",
+      "status": "stable_under_declared_policy",
+      "different_active_indices_from_colored": 65,
+      "internal_mismatch": 0.003632857257534632,
+      "interface_mismatch": 1.008629449216106
+    },
+    {
+      "ports": 0,
+      "boundary": "competing",
+      "schedule": "random",
+      "status": "stable_under_declared_policy",
+      "different_active_indices_from_colored": 65,
+      "internal_mismatch": 0.003632857257534632,
+      "interface_mismatch": 1.008629449216106
+    },
+    {
+      "ports": 0,
+      "boundary": "competing",
+      "schedule": "simultaneous",
+      "status": "stable_under_declared_policy",
+      "different_active_indices_from_colored": 65,
+      "internal_mismatch": 0.003632857257534632,
+      "interface_mismatch": 1.008629449216106
+    },
+    {
+      "ports": 12,
+      "boundary": "uniform",
+      "schedule": "sequential",
+      "status": "stable_under_declared_policy",
+      "different_active_indices_from_colored": 1,
+      "internal_mismatch": 0.01687747453781872,
+      "interface_mismatch": 0.03407417371093169
+    },
+    {
+      "ports": 12,
+      "boundary": "uniform",
+      "schedule": "random",
+      "status": "max_sweeps",
+      "different_active_indices_from_colored": 2,
+      "internal_mismatch": 0.018183010683586822,
+      "interface_mismatch": 0.0326544164729762
+    },
+    {
+      "ports": 12,
+      "boundary": "uniform",
+      "schedule": "simultaneous",
+      "status": "max_sweeps",
+      "different_active_indices_from_colored": 1,
+      "internal_mismatch": 0.01687747453781872,
+      "interface_mismatch": 0.03407417371093169
+    },
+    {
+      "ports": 12,
+      "boundary": "competing",
+      "schedule": "sequential",
+      "status": "stable_under_declared_policy",
+      "different_active_indices_from_colored": 9,
+      "internal_mismatch": 0.11824780039718444,
+      "interface_mismatch": 0.26179301238008584
+    },
+    {
+      "ports": 12,
+      "boundary": "competing",
+      "schedule": "random",
+      "status": "stable_under_declared_policy",
+      "different_active_indices_from_colored": 2,
+      "internal_mismatch": 0.11885640559719898,
+      "interface_mismatch": 0.2597851724388918
+    },
+    {
+      "ports": 12,
+      "boundary": "competing",
+      "schedule": "simultaneous",
+      "status": "stable_under_declared_policy",
+      "different_active_indices_from_colored": 9,
+      "internal_mismatch": 0.11824780039718444,
+      "interface_mismatch": 0.26179301238008584
+    },
+    {
+      "ports": 192,
+      "boundary": "uniform",
+      "schedule": "sequential",
+      "status": "stable_under_declared_policy",
+      "different_active_indices_from_colored": 1,
+      "internal_mismatch": 0.01687747453781872,
+      "interface_mismatch": 0.0
+    },
+    {
+      "ports": 192,
+      "boundary": "uniform",
+      "schedule": "random",
+      "status": "stable_under_declared_policy",
+      "different_active_indices_from_colored": 1,
+      "internal_mismatch": 0.01687747453781872,
+      "interface_mismatch": 0.0
+    },
+    {
+      "ports": 192,
+      "boundary": "uniform",
+      "schedule": "simultaneous",
+      "status": "stable_under_declared_policy",
+      "different_active_indices_from_colored": 1,
+      "internal_mismatch": 0.01687747453781872,
+      "interface_mismatch": 0.0
+    },
+    {
+      "ports": 192,
+      "boundary": "competing",
+      "schedule": "sequential",
+      "status": "stable_under_declared_policy",
+      "different_active_indices_from_colored": 14,
+      "internal_mismatch": 0.3054461900697356,
+      "interface_mismatch": 0.015617329617510431
+    },
+    {
+      "ports": 192,
+      "boundary": "competing",
+      "schedule": "random",
+      "status": "stable_under_declared_policy",
+      "different_active_indices_from_colored": 2,
+      "internal_mismatch": 0.3010450972650724,
+      "interface_mismatch": 0.017037086855465917
+    },
+    {
+      "ports": 192,
+      "boundary": "competing",
+      "schedule": "simultaneous",
+      "status": "max_sweeps",
+      "different_active_indices_from_colored": 7,
+      "internal_mismatch": 0.29768275253934157,
+      "interface_mismatch": 0.018456844093421406
+    }
+  ],
+  "joint_examples": [
+    {
+      "case": "C",
+      "parameters": {
+        "seed": 23,
+        "ports": 0,
+        "gamma": 0.0,
+        "schedule": "colored",
+        "boundary_kind": "competing",
+        "edge_adversary": false,
+        "dispersion": true,
+        "max_sweeps": 60
+      },
+      "initial": {
+        "sweep": 0,
+        "internal_mismatch": 0.6773948695590685,
+        "internal_lco": 0.9437110277843058,
+        "internal_dispersion": 0.3184234558836272,
+        "interface_mismatch": 0.9872581167919988,
+        "interface_max": 1.9659258262890682,
+        "coherence_score_mean": 0.9437110277843058,
+        "holonomy_real": -1.0,
+        "holonomy_imag": 0.0,
+        "holonomy_angle": 3.141592653589793,
+        "nontrivial_closure": true,
+        "closure_residual": 0.0,
+        "nontrivial_triangle_holonomies": 5,
+        "admissible_modes": 2880,
+        "occupied_vertices": 120,
+        "remaining_alternatives": 2760,
+        "vertices_with_lower_scored_candidate": 109,
+        "largest_available_local_score_gain": 1.4071340716299834,
+        "distinct_active_modes": 21,
+        "active_labels_changed": 0,
+        "directional_centroid_magnitude": 0.5824458466217373,
+        "memory_centroid_magnitude": 0.5824458466217373,
+        "memory_active_mismatch": -2.1279274638648835e-17,
+        "updates": 0,
+        "update_attempts": 0,
+        "edge_updates": 0
+      },
+      "final": {
+        "sweep": 6,
+        "internal_mismatch": 0.010920724624617037,
+        "internal_lco": 0.013544954167201537,
+        "internal_dispersion": 0.0034642852829396575,
+        "interface_mismatch": 1.0238805077071245,
+        "interface_max": 1.8660254037844388,
+        "coherence_score_mean": 0.013544954167201537,
+        "holonomy_real": -1.0,
+        "holonomy_imag": 0.0,
+        "holonomy_angle": 3.141592653589793,
+        "nontrivial_closure": true,
+        "closure_residual": 0.0,
+        "nontrivial_triangle_holonomies": 5,
+        "admissible_modes": 2880,
+        "occupied_vertices": 120,
+        "remaining_alternatives": 2760,
+        "vertices_with_lower_scored_candidate": 0,
+        "largest_available_local_score_gain": 9.71445146547012e-17,
+        "distinct_active_modes": 4,
+        "active_labels_changed": 105,
+        "directional_centroid_magnitude": 0.9905122945919825,
+        "memory_centroid_magnitude": 0.77730937349854,
+        "memory_active_mismatch": 0.21121487847200282,
+        "updates": 202,
+        "update_attempts": 720,
+        "edge_updates": 0
+      }
+    },
+    {
+      "case": "C",
+      "parameters": {
+        "seed": 23,
+        "ports": 0,
+        "gamma": 0.5,
+        "schedule": "colored",
+        "boundary_kind": "competing",
+        "edge_adversary": false,
+        "dispersion": true,
+        "max_sweeps": 60
+      },
+      "initial": {
+        "sweep": 0,
+        "internal_mismatch": 0.6773948695590685,
+        "internal_lco": 0.9437110277843058,
+        "internal_dispersion": 0.3184234558836272,
+        "interface_mismatch": 0.9872581167919988,
+        "interface_max": 1.9659258262890682,
+        "coherence_score_mean": 0.9437110277843058,
+        "holonomy_real": -1.0,
+        "holonomy_imag": 0.0,
+        "holonomy_angle": 3.141592653589793,
+        "nontrivial_closure": true,
+        "closure_residual": 0.0,
+        "nontrivial_triangle_holonomies": 5,
+        "admissible_modes": 2880,
+        "occupied_vertices": 120,
+        "remaining_alternatives": 2760,
+        "vertices_with_lower_scored_candidate": 109,
+        "largest_available_local_score_gain": 1.310413706580239,
+        "distinct_active_modes": 21,
+        "active_labels_changed": 0,
+        "directional_centroid_magnitude": 0.5824458466217373,
+        "memory_centroid_magnitude": 0.5824458466217373,
+        "memory_active_mismatch": -2.1279274638648835e-17,
+        "updates": 0,
+        "update_attempts": 0,
+        "edge_updates": 0
+      },
+      "final": {
+        "sweep": 60,
+        "internal_mismatch": 0.01082607414208669,
+        "internal_lco": 0.0224100126485715,
+        "internal_dispersion": 0.005659667756520737,
+        "interface_mismatch": 1.006621609274912,
+        "interface_max": 1.8660254037844388,
+        "coherence_score_mean": 0.0224100126485715,
+        "holonomy_real": -1.0,
+        "holonomy_imag": 0.0,
+        "holonomy_angle": 3.141592653589793,
+        "nontrivial_closure": true,
+        "closure_residual": 0.0,
+        "nontrivial_triangle_holonomies": 5,
+        "admissible_modes": 2880,
+        "occupied_vertices": 120,
+        "remaining_alternatives": 2760,
+        "vertices_with_lower_scored_candidate": 2,
+        "largest_available_local_score_gain": 0.0012899347998747077,
+        "distinct_active_modes": 4,
+        "active_labels_changed": 104,
+        "directional_centroid_magnitude": 0.9903283300906485,
+        "memory_centroid_magnitude": 0.8057363927908994,
+        "memory_active_mismatch": 0.1756831877832391,
+        "updates": 340,
+        "update_attempts": 7200,
+        "edge_updates": 0
+      }
+    }
+  ]
+}

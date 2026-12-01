@@ -1,0 +1,6 @@
+{
+  "rcf\\modules\\lco\\lco-operator.md": "17f84b63ceddbb6ca9de43cf2d79c081744ac98d66f3e33fa63171c9189f534f",
+  "rcf\\modules\\lco\\lco-memory.md": "c088554c19a687761eb76b4bb4a8e695fe7be2fcc82ee23edbd96cbd7e7a0def",
+  "rcf\\modules\\gco\\interface.md": "e54e4e5e2bdde20f54c2559838c41e1a6f8aed496b4789451d3e9570b9d80775",
+  "rcf\\src\\python\\rcf_core\\geometry\\polytopes\\regular_4d.py": "d343456dfd4c542d6b6a2a0693a77ee5af896caca3a4ebe3d13d23fa9f3e0780"
+}

@@ -1,0 +1,802 @@
+[
+  {
+    "label": "B1_C_fixed-native",
+    "transport_events": [
+      {
+        "proposal": 704,
+        "sweep": 1,
+        "family": "JOINT_EDGE",
+        "before_weight": 33,
+        "after_weight": 32,
+        "local_delta": -0.12003182940422352
+      },
+      {
+        "proposal": 720,
+        "sweep": 1,
+        "family": "JOINT_EDGE",
+        "before_weight": 32,
+        "after_weight": 31,
+        "local_delta": -0.1738686512568155
+      },
+      {
+        "proposal": 1469,
+        "sweep": 1,
+        "family": "JOINT_EDGE",
+        "before_weight": 31,
+        "after_weight": 30,
+        "local_delta": -0.11700295661605736
+      }
+    ],
+    "first_zero_event": null,
+    "accepted_by_family": {
+      "MODE_VERTEX": 600,
+      "JOINT_EDGE": 3
+    },
+    "final_weight": 30,
+    "exact_original_support_retained": false
+  },
+  {
+    "label": "B1_C_fixed-expanded",
+    "transport_events": [
+      {
+        "proposal": 4252,
+        "sweep": 1,
+        "family": "JOINT_EDGE",
+        "before_weight": 33,
+        "after_weight": 32,
+        "local_delta": -0.12003182940422352
+      },
+      {
+        "proposal": 4393,
+        "sweep": 1,
+        "family": "JOINT_EDGE",
+        "before_weight": 32,
+        "after_weight": 31,
+        "local_delta": -0.1738686512568155
+      },
+      {
+        "proposal": 5077,
+        "sweep": 1,
+        "family": "PAIR_JOINT",
+        "before_weight": 31,
+        "after_weight": 31,
+        "local_delta": -0.01576179507504627
+      },
+      {
+        "proposal": 6525,
+        "sweep": 1,
+        "family": "PAIR_JOINT",
+        "before_weight": 31,
+        "after_weight": 31,
+        "local_delta": -0.0060045997541744445
+      },
+      {
+        "proposal": 7884,
+        "sweep": 1,
+        "family": "JOINT_EDGE",
+        "before_weight": 31,
+        "after_weight": 30,
+        "local_delta": -0.11515663877846405
+      }
+    ],
+    "first_zero_event": null,
+    "accepted_by_family": {
+      "MODE_VERTEX": 587,
+      "JOINT_EDGE": 3,
+      "PAIR_JOINT": 2
+    },
+    "final_weight": 30,
+    "exact_original_support_retained": false
+  },
+  {
+    "label": "B1_W_fixed-native",
+    "transport_events": [],
+    "first_zero_event": null,
+    "accepted_by_family": {
+      "MODE_VERTEX": 593
+    },
+    "final_weight": 40,
+    "exact_original_support_retained": true
+  },
+  {
+    "label": "B1_W_fixed-expanded",
+    "transport_events": [
+      {
+        "proposal": 928,
+        "sweep": 1,
+        "family": "PAIR_JOINT",
+        "before_weight": 40,
+        "after_weight": 40,
+        "local_delta": -0.11993303353841278
+      },
+      {
+        "proposal": 1649,
+        "sweep": 1,
+        "family": "PAIR_JOINT",
+        "before_weight": 40,
+        "after_weight": 40,
+        "local_delta": -0.01839847957907914
+      },
+      {
+        "proposal": 2325,
+        "sweep": 1,
+        "family": "JOINT_EDGE",
+        "before_weight": 40,
+        "after_weight": 39,
+        "local_delta": -0.11985177323321361
+      },
+      {
+        "proposal": 2469,
+        "sweep": 1,
+        "family": "JOINT_EDGE",
+        "before_weight": 39,
+        "after_weight": 40,
+        "local_delta": -0.012368440594459518
+      },
+      {
+        "proposal": 3604,
+        "sweep": 1,
+        "family": "PAIR_JOINT",
+        "before_weight": 40,
+        "after_weight": 40,
+        "local_delta": -0.041300686909428896
+      },
+      {
+        "proposal": 5729,
+        "sweep": 1,
+        "family": "JOINT_EDGE",
+        "before_weight": 40,
+        "after_weight": 39,
+        "local_delta": -0.12681819043491965
+      },
+      {
+        "proposal": 6129,
+        "sweep": 1,
+        "family": "JOINT_EDGE",
+        "before_weight": 39,
+        "after_weight": 38,
+        "local_delta": -0.058558137323986514
+      },
+      {
+        "proposal": 7159,
+        "sweep": 1,
+        "family": "JOINT_EDGE",
+        "before_weight": 38,
+        "after_weight": 37,
+        "local_delta": -0.07696729208548969
+      },
+      {
+        "proposal": 8995,
+        "sweep": 1,
+        "family": "PAIR_JOINT",
+        "before_weight": 37,
+        "after_weight": 37,
+        "local_delta": -0.009942994189552024
+      },
+      {
+        "proposal": 9252,
+        "sweep": 1,
+        "family": "PAIR_JOINT",
+        "before_weight": 37,
+        "after_weight": 37,
+        "local_delta": -0.06924716130541464
+      },
+      {
+        "proposal": 9891,
+        "sweep": 2,
+        "family": "JOINT_EDGE",
+        "before_weight": 37,
+        "after_weight": 36,
+        "local_delta": -0.09224616986422984
+      },
+      {
+        "proposal": 10438,
+        "sweep": 2,
+        "family": "TRANSPORT_EDGE",
+        "before_weight": 36,
+        "after_weight": 35,
+        "local_delta": -0.16759882291139028
+      },
+      {
+        "proposal": 10496,
+        "sweep": 2,
+        "family": "JOINT_EDGE",
+        "before_weight": 35,
+        "after_weight": 34,
+        "local_delta": -0.11530239502619954
+      },
+      {
+        "proposal": 13435,
+        "sweep": 2,
+        "family": "JOINT_EDGE",
+        "before_weight": 34,
+        "after_weight": 33,
+        "local_delta": -0.07147347845297403
+      },
+      {
+        "proposal": 15464,
+        "sweep": 2,
+        "family": "PAIR_JOINT",
+        "before_weight": 33,
+        "after_weight": 33,
+        "local_delta": -0.05587355841536468
+      },
+      {
+        "proposal": 16210,
+        "sweep": 2,
+        "family": "PAIR_JOINT",
+        "before_weight": 33,
+        "after_weight": 33,
+        "local_delta": -0.054619713794892055
+      },
+      {
+        "proposal": 16232,
+        "sweep": 2,
+        "family": "JOINT_EDGE",
+        "before_weight": 33,
+        "after_weight": 32,
+        "local_delta": -0.09494588393630077
+      },
+      {
+        "proposal": 16239,
+        "sweep": 2,
+        "family": "PAIR_JOINT",
+        "before_weight": 32,
+        "after_weight": 32,
+        "local_delta": -0.0035519007247963863
+      },
+      {
+        "proposal": 24048,
+        "sweep": 3,
+        "family": "PAIR_JOINT",
+        "before_weight": 32,
+        "after_weight": 32,
+        "local_delta": -0.034138805397102234
+      },
+      {
+        "proposal": 24803,
+        "sweep": 3,
+        "family": "JOINT_EDGE",
+        "before_weight": 32,
+        "after_weight": 31,
+        "local_delta": -0.10209642509103312
+      },
+      {
+        "proposal": 24861,
+        "sweep": 3,
+        "family": "JOINT_EDGE",
+        "before_weight": 31,
+        "after_weight": 30,
+        "local_delta": -0.11677047001258833
+      },
+      {
+        "proposal": 25544,
+        "sweep": 3,
+        "family": "JOINT_EDGE",
+        "before_weight": 30,
+        "after_weight": 29,
+        "local_delta": -0.1105875486989798
+      },
+      {
+        "proposal": 25986,
+        "sweep": 3,
+        "family": "PAIR_JOINT",
+        "before_weight": 29,
+        "after_weight": 29,
+        "local_delta": -0.04152283393051892
+      },
+      {
+        "proposal": 27869,
+        "sweep": 3,
+        "family": "JOINT_EDGE",
+        "before_weight": 29,
+        "after_weight": 28,
+        "local_delta": -0.12798019127727922
+      },
+      {
+        "proposal": 28824,
+        "sweep": 4,
+        "family": "TRANSPORT_EDGE",
+        "before_weight": 28,
+        "after_weight": 27,
+        "local_delta": -0.006279011724844019
+      },
+      {
+        "proposal": 30023,
+        "sweep": 4,
+        "family": "JOINT_EDGE",
+        "before_weight": 27,
+        "after_weight": 28,
+        "local_delta": -0.0014873709535142554
+      },
+      {
+        "proposal": 32349,
+        "sweep": 4,
+        "family": "JOINT_EDGE",
+        "before_weight": 28,
+        "after_weight": 27,
+        "local_delta": -0.11258670745291943
+      },
+      {
+        "proposal": 32864,
+        "sweep": 4,
+        "family": "PAIR_JOINT",
+        "before_weight": 27,
+        "after_weight": 27,
+        "local_delta": -0.02000336453017937
+      },
+      {
+        "proposal": 33941,
+        "sweep": 4,
+        "family": "PAIR_JOINT",
+        "before_weight": 27,
+        "after_weight": 27,
+        "local_delta": -0.03618737169968289
+      },
+      {
+        "proposal": 34254,
+        "sweep": 4,
+        "family": "JOINT_EDGE",
+        "before_weight": 27,
+        "after_weight": 28,
+        "local_delta": -0.0017781145547800525
+      },
+      {
+        "proposal": 34762,
+        "sweep": 4,
+        "family": "JOINT_EDGE",
+        "before_weight": 28,
+        "after_weight": 27,
+        "local_delta": -0.1777554880266088
+      },
+      {
+        "proposal": 34897,
+        "sweep": 4,
+        "family": "TRANSPORT_EDGE",
+        "before_weight": 27,
+        "after_weight": 26,
+        "local_delta": -0.02582449369326112
+      },
+      {
+        "proposal": 37273,
+        "sweep": 4,
+        "family": "JOINT_EDGE",
+        "before_weight": 26,
+        "after_weight": 25,
+        "local_delta": -0.10982035645544286
+      },
+      {
+        "proposal": 37709,
+        "sweep": 4,
+        "family": "JOINT_EDGE",
+        "before_weight": 25,
+        "after_weight": 24,
+        "local_delta": -0.16300813975211526
+      },
+      {
+        "proposal": 38439,
+        "sweep": 5,
+        "family": "JOINT_EDGE",
+        "before_weight": 24,
+        "after_weight": 23,
+        "local_delta": -0.14348700630319794
+      },
+      {
+        "proposal": 40739,
+        "sweep": 5,
+        "family": "PAIR_JOINT",
+        "before_weight": 23,
+        "after_weight": 23,
+        "local_delta": -0.08299621658833722
+      },
+      {
+        "proposal": 41768,
+        "sweep": 5,
+        "family": "PAIR_JOINT",
+        "before_weight": 23,
+        "after_weight": 23,
+        "local_delta": -0.05947732034462305
+      },
+      {
+        "proposal": 41976,
+        "sweep": 5,
+        "family": "PAIR_JOINT",
+        "before_weight": 23,
+        "after_weight": 23,
+        "local_delta": -0.0034080741230528844
+      },
+      {
+        "proposal": 41977,
+        "sweep": 5,
+        "family": "JOINT_EDGE",
+        "before_weight": 23,
+        "after_weight": 22,
+        "local_delta": -0.06739852202430874
+      },
+      {
+        "proposal": 42486,
+        "sweep": 5,
+        "family": "JOINT_EDGE",
+        "before_weight": 22,
+        "after_weight": 21,
+        "local_delta": -0.0873862808459972
+      },
+      {
+        "proposal": 43903,
+        "sweep": 5,
+        "family": "JOINT_EDGE",
+        "before_weight": 21,
+        "after_weight": 20,
+        "local_delta": -0.11610701078951241
+      },
+      {
+        "proposal": 44001,
+        "sweep": 5,
+        "family": "PAIR_JOINT",
+        "before_weight": 20,
+        "after_weight": 20,
+        "local_delta": -0.10393475338561065
+      },
+      {
+        "proposal": 45297,
+        "sweep": 5,
+        "family": "PAIR_JOINT",
+        "before_weight": 20,
+        "after_weight": 22,
+        "local_delta": -0.013592177294182273
+      },
+      {
+        "proposal": 45762,
+        "sweep": 5,
+        "family": "JOINT_EDGE",
+        "before_weight": 22,
+        "after_weight": 19,
+        "local_delta": -0.6009933257201666
+      },
+      {
+        "proposal": 46443,
+        "sweep": 5,
+        "family": "PAIR_JOINT",
+        "before_weight": 19,
+        "after_weight": 15,
+        "local_delta": -0.5806498673259188
+      },
+      {
+        "proposal": 50384,
+        "sweep": 6,
+        "family": "TRANSPORT_EDGE",
+        "before_weight": 15,
+        "after_weight": 10,
+        "local_delta": -0.4042686108360814
+      }
+    ],
+    "first_zero_event": null,
+    "accepted_by_family": {
+      "MODE_VERTEX": 809,
+      "PAIR_JOINT": 18,
+      "JOINT_EDGE": 24,
+      "TRANSPORT_EDGE": 4
+    },
+    "final_weight": 10,
+    "exact_original_support_retained": false
+  },
+  {
+    "label": "B1_C_adaptive-native",
+    "transport_events": [],
+    "first_zero_event": null,
+    "accepted_by_family": {
+      "MODE_VERTEX": 802
+    },
+    "final_weight": 37,
+    "exact_original_support_retained": true
+  },
+  {
+    "label": "B1_C_adaptive-expanded",
+    "transport_events": [
+      {
+        "proposal": 5547,
+        "sweep": 1,
+        "family": "PAIR_JOINT",
+        "before_weight": 37,
+        "after_weight": 37,
+        "local_delta": -0.07873379621041399
+      },
+      {
+        "proposal": 8256,
+        "sweep": 1,
+        "family": "PAIR_JOINT",
+        "before_weight": 37,
+        "after_weight": 37,
+        "local_delta": -0.0241207535438841
+      },
+      {
+        "proposal": 13676,
+        "sweep": 2,
+        "family": "PAIR_JOINT",
+        "before_weight": 37,
+        "after_weight": 37,
+        "local_delta": -0.1113146427445123
+      },
+      {
+        "proposal": 13853,
+        "sweep": 2,
+        "family": "JOINT_EDGE",
+        "before_weight": 37,
+        "after_weight": 36,
+        "local_delta": -0.07768410964046057
+      },
+      {
+        "proposal": 14569,
+        "sweep": 2,
+        "family": "TRANSPORT_EDGE",
+        "before_weight": 36,
+        "after_weight": 35,
+        "local_delta": -0.05437579769519074
+      },
+      {
+        "proposal": 14846,
+        "sweep": 2,
+        "family": "JOINT_EDGE",
+        "before_weight": 35,
+        "after_weight": 34,
+        "local_delta": -0.054597841228766986
+      },
+      {
+        "proposal": 16487,
+        "sweep": 2,
+        "family": "JOINT_EDGE",
+        "before_weight": 34,
+        "after_weight": 33,
+        "local_delta": -0.1046324352010295
+      },
+      {
+        "proposal": 26721,
+        "sweep": 3,
+        "family": "PAIR_JOINT",
+        "before_weight": 33,
+        "after_weight": 33,
+        "local_delta": -0.06212668300844759
+      },
+      {
+        "proposal": 32598,
+        "sweep": 4,
+        "family": "JOINT_EDGE",
+        "before_weight": 33,
+        "after_weight": 32,
+        "local_delta": -0.07539632020620496
+      },
+      {
+        "proposal": 61886,
+        "sweep": 7,
+        "family": "PAIR_JOINT",
+        "before_weight": 32,
+        "after_weight": 32,
+        "local_delta": -0.0007872992083628461
+      },
+      {
+        "proposal": 63360,
+        "sweep": 7,
+        "family": "PAIR_JOINT",
+        "before_weight": 32,
+        "after_weight": 32,
+        "local_delta": -0.057107348397059
+      },
+      {
+        "proposal": 63461,
+        "sweep": 7,
+        "family": "PAIR_JOINT",
+        "before_weight": 32,
+        "after_weight": 32,
+        "local_delta": -0.014281290995518003
+      },
+      {
+        "proposal": 66630,
+        "sweep": 8,
+        "family": "JOINT_EDGE",
+        "before_weight": 32,
+        "after_weight": 31,
+        "local_delta": -0.09659013284062679
+      },
+      {
+        "proposal": 71263,
+        "sweep": 8,
+        "family": "JOINT_EDGE",
+        "before_weight": 31,
+        "after_weight": 30,
+        "local_delta": -0.06716825324003844
+      }
+    ],
+    "first_zero_event": null,
+    "accepted_by_family": {
+      "MODE_VERTEX": 796,
+      "PAIR_JOINT": 7,
+      "JOINT_EDGE": 6,
+      "TRANSPORT_EDGE": 1
+    },
+    "final_weight": 30,
+    "exact_original_support_retained": false
+  },
+  {
+    "label": "B1_W_adaptive-native",
+    "transport_events": [],
+    "first_zero_event": null,
+    "accepted_by_family": {
+      "MODE_VERTEX": 783
+    },
+    "final_weight": 16,
+    "exact_original_support_retained": true
+  },
+  {
+    "label": "B1_W_adaptive-expanded",
+    "transport_events": [
+      {
+        "proposal": 1906,
+        "sweep": 1,
+        "family": "PAIR_JOINT",
+        "before_weight": 16,
+        "after_weight": 16,
+        "local_delta": -0.038108836008740044
+      },
+      {
+        "proposal": 2631,
+        "sweep": 1,
+        "family": "PAIR_JOINT",
+        "before_weight": 16,
+        "after_weight": 16,
+        "local_delta": -0.032189540408835926
+      },
+      {
+        "proposal": 2699,
+        "sweep": 1,
+        "family": "PAIR_TRANSPORT",
+        "before_weight": 16,
+        "after_weight": 12,
+        "local_delta": -0.4044767167183414
+      },
+      {
+        "proposal": 3037,
+        "sweep": 1,
+        "family": "JOINT_EDGE",
+        "before_weight": 12,
+        "after_weight": 11,
+        "local_delta": -0.3457088817975087
+      },
+      {
+        "proposal": 5217,
+        "sweep": 1,
+        "family": "TRANSPORT_EDGE",
+        "before_weight": 11,
+        "after_weight": 8,
+        "local_delta": -0.5550453819349066
+      },
+      {
+        "proposal": 5502,
+        "sweep": 1,
+        "family": "JOINT_EDGE",
+        "before_weight": 8,
+        "after_weight": 5,
+        "local_delta": -0.4058492666759901
+      },
+      {
+        "proposal": 7843,
+        "sweep": 1,
+        "family": "JOINT_EDGE",
+        "before_weight": 5,
+        "after_weight": 0,
+        "local_delta": -0.7712744794909511
+      }
+    ],
+    "first_zero_event": {
+      "record": {
+        "proposal": 7843,
+        "sweep": 1,
+        "family": "JOINT_EDGE",
+        "site": 476,
+        "accepted": true,
+        "local_delta": -0.7712744794909511,
+        "best_keep": 0.8115145001144409,
+        "delta": {
+          "modes": {
+            "67": {
+              "prev": [
+                0.30513359986872074,
+                -0.7927682449973316,
+                -0.5273460709268899,
+                0.017835846853401296
+              ],
+              "next": [
+                0.32420455019345973,
+                -0.8002449290835327,
+                -0.49853436433740744,
+                0.07722014429308832
+              ]
+            },
+            "85": {
+              "prev": [
+                0.4061642558391115,
+                -0.7064975787042742,
+                -0.2439949358851205,
+                0.5256978598264165
+              ],
+              "next": [
+                0.3607617532137509,
+                -0.7941054556912062,
+                -0.4175365595263247,
+                0.25477579186124155
+              ]
+            }
+          },
+          "anchors": {
+            "67": {
+              "prev": [
+                0.13607613351132294,
+                -0.7867521123374134,
+                -0.556916423142526,
+                -0.228797939797022
+              ],
+              "next": [
+                0.18542837900943737,
+                -0.8001368945066867,
+                -0.5491925881014023,
+                -0.15422310942790515
+              ]
+            },
+            "85": {
+              "prev": [
+                0.28249752830559816,
+                -0.28149685041235595,
+                0.09908919983110517,
+                0.9116666058302141
+              ],
+              "next": [
+                0.3338521992094798,
+                -0.4527597073438113,
+                -0.03323146090729692,
+                0.8261035204469879
+              ]
+            }
+          },
+          "transports": {
+            "476": {
+              "prev": 1,
+              "next": 0
+            }
+          }
+        },
+        "accepted_index": 103,
+        "precommit_delta": -0.7712744794909511,
+        "anchor_delta": -0.004672491275789732
+      },
+      "edges": [
+        [
+          67,
+          85
+        ]
+      ],
+      "before_curvature": [
+        604,
+        839,
+        848,
+        852,
+        853
+      ],
+      "single_constituent_acceptance": {
+        "transport": [
+          true
+        ],
+        "joint": [
+          true
+        ]
+      }
+    },
+    "accepted_by_family": {
+      "MODE_VERTEX": 953,
+      "PAIR_JOINT": 2,
+      "PAIR_TRANSPORT": 1,
+      "JOINT_EDGE": 3,
+      "TRANSPORT_EDGE": 1
+    },
+    "final_weight": 0,
+    "exact_original_support_retained": false
+  }
+]

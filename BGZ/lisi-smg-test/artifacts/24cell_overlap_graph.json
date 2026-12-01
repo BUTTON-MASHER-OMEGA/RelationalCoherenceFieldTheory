@@ -1,0 +1,4875 @@
+{
+  "schema": "lisi-smg-test.24cell-overlap-graph.v1",
+  "nodes": [
+    "C00",
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06",
+    "C07",
+    "C08",
+    "C09",
+    "C10",
+    "C11",
+    "C12",
+    "C13",
+    "C14",
+    "C15",
+    "C16",
+    "C17",
+    "C18",
+    "C19",
+    "C20",
+    "C21",
+    "C22",
+    "C23",
+    "C24"
+  ],
+  "complete_pair_relations": [
+    {
+      "left": "C00",
+      "right": "C01",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        1,
+        6,
+        7,
+        61,
+        66,
+        67
+      ]
+    },
+    {
+      "left": "C00",
+      "right": "C02",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        1,
+        45,
+        46,
+        61,
+        105,
+        106
+      ]
+    },
+    {
+      "left": "C00",
+      "right": "C03",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        1,
+        19,
+        20,
+        61,
+        79,
+        80
+      ]
+    },
+    {
+      "left": "C00",
+      "right": "C04",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        1,
+        48,
+        54,
+        61,
+        108,
+        114
+      ]
+    },
+    {
+      "left": "C00",
+      "right": "C05",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        6,
+        41,
+        46,
+        66,
+        101,
+        106
+      ]
+    },
+    {
+      "left": "C00",
+      "right": "C06",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C00",
+      "right": "C07",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        21,
+        46,
+        54,
+        81,
+        106,
+        114
+      ]
+    },
+    {
+      "left": "C00",
+      "right": "C08",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        19,
+        41,
+        54,
+        79,
+        101,
+        114
+      ]
+    },
+    {
+      "left": "C00",
+      "right": "C09",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C00",
+      "right": "C10",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        7,
+        41,
+        45,
+        67,
+        101,
+        105
+      ]
+    },
+    {
+      "left": "C00",
+      "right": "C11",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C00",
+      "right": "C12",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        21,
+        45,
+        48,
+        81,
+        105,
+        108
+      ]
+    },
+    {
+      "left": "C00",
+      "right": "C13",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        20,
+        41,
+        48,
+        80,
+        101,
+        108
+      ]
+    },
+    {
+      "left": "C00",
+      "right": "C14",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C00",
+      "right": "C15",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        7,
+        20,
+        21,
+        67,
+        80,
+        81
+      ]
+    },
+    {
+      "left": "C00",
+      "right": "C16",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        7,
+        50,
+        54,
+        67,
+        110,
+        114
+      ]
+    },
+    {
+      "left": "C00",
+      "right": "C17",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C00",
+      "right": "C18",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        20,
+        46,
+        50,
+        80,
+        106,
+        110
+      ]
+    },
+    {
+      "left": "C00",
+      "right": "C19",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C00",
+      "right": "C20",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        6,
+        48,
+        50,
+        66,
+        108,
+        110
+      ]
+    },
+    {
+      "left": "C00",
+      "right": "C21",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        6,
+        19,
+        21,
+        66,
+        79,
+        81
+      ]
+    },
+    {
+      "left": "C00",
+      "right": "C22",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C00",
+      "right": "C23",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C00",
+      "right": "C24",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        19,
+        45,
+        50,
+        79,
+        105,
+        110
+      ]
+    },
+    {
+      "left": "C01",
+      "right": "C02",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        1,
+        32,
+        33,
+        61,
+        92,
+        93
+      ]
+    },
+    {
+      "left": "C01",
+      "right": "C03",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        1,
+        52,
+        53,
+        61,
+        112,
+        113
+      ]
+    },
+    {
+      "left": "C01",
+      "right": "C04",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        1,
+        25,
+        26,
+        61,
+        85,
+        86
+      ]
+    },
+    {
+      "left": "C01",
+      "right": "C05",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        6,
+        30,
+        33,
+        66,
+        90,
+        93
+      ]
+    },
+    {
+      "left": "C01",
+      "right": "C06",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        27,
+        33,
+        52,
+        87,
+        93,
+        112
+      ]
+    },
+    {
+      "left": "C01",
+      "right": "C07",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C01",
+      "right": "C08",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C01",
+      "right": "C09",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        25,
+        30,
+        52,
+        85,
+        90,
+        112
+      ]
+    },
+    {
+      "left": "C01",
+      "right": "C10",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        7,
+        30,
+        32,
+        67,
+        90,
+        92
+      ]
+    },
+    {
+      "left": "C01",
+      "right": "C11",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        27,
+        32,
+        53,
+        87,
+        92,
+        113
+      ]
+    },
+    {
+      "left": "C01",
+      "right": "C12",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C01",
+      "right": "C13",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C01",
+      "right": "C14",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        26,
+        30,
+        53,
+        86,
+        90,
+        113
+      ]
+    },
+    {
+      "left": "C01",
+      "right": "C15",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        7,
+        51,
+        52,
+        67,
+        111,
+        112
+      ]
+    },
+    {
+      "left": "C01",
+      "right": "C16",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        7,
+        26,
+        27,
+        67,
+        86,
+        87
+      ]
+    },
+    {
+      "left": "C01",
+      "right": "C17",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C01",
+      "right": "C18",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C01",
+      "right": "C19",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        26,
+        33,
+        51,
+        86,
+        93,
+        111
+      ]
+    },
+    {
+      "left": "C01",
+      "right": "C20",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        6,
+        25,
+        27,
+        66,
+        85,
+        87
+      ]
+    },
+    {
+      "left": "C01",
+      "right": "C21",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        6,
+        51,
+        53,
+        66,
+        111,
+        113
+      ]
+    },
+    {
+      "left": "C01",
+      "right": "C22",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C01",
+      "right": "C23",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        25,
+        32,
+        51,
+        85,
+        92,
+        111
+      ]
+    },
+    {
+      "left": "C01",
+      "right": "C24",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C02",
+      "right": "C03",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        1,
+        35,
+        36,
+        61,
+        95,
+        96
+      ]
+    },
+    {
+      "left": "C02",
+      "right": "C04",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        1,
+        28,
+        37,
+        61,
+        88,
+        97
+      ]
+    },
+    {
+      "left": "C02",
+      "right": "C05",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        33,
+        46,
+        60,
+        93,
+        106,
+        120
+      ]
+    },
+    {
+      "left": "C02",
+      "right": "C06",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        10,
+        33,
+        36,
+        70,
+        93,
+        96
+      ]
+    },
+    {
+      "left": "C02",
+      "right": "C07",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        10,
+        37,
+        46,
+        70,
+        97,
+        106
+      ]
+    },
+    {
+      "left": "C02",
+      "right": "C08",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C02",
+      "right": "C09",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C02",
+      "right": "C10",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        32,
+        45,
+        60,
+        92,
+        105,
+        120
+      ]
+    },
+    {
+      "left": "C02",
+      "right": "C11",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        10,
+        32,
+        35,
+        70,
+        92,
+        95
+      ]
+    },
+    {
+      "left": "C02",
+      "right": "C12",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        10,
+        28,
+        45,
+        70,
+        88,
+        105
+      ]
+    },
+    {
+      "left": "C02",
+      "right": "C13",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C02",
+      "right": "C14",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C02",
+      "right": "C15",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C02",
+      "right": "C16",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C02",
+      "right": "C17",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        28,
+        35,
+        60,
+        88,
+        95,
+        120
+      ]
+    },
+    {
+      "left": "C02",
+      "right": "C18",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        11,
+        35,
+        46,
+        71,
+        95,
+        106
+      ]
+    },
+    {
+      "left": "C02",
+      "right": "C19",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        11,
+        28,
+        33,
+        71,
+        88,
+        93
+      ]
+    },
+    {
+      "left": "C02",
+      "right": "C20",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C02",
+      "right": "C21",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C02",
+      "right": "C22",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        36,
+        37,
+        60,
+        96,
+        97,
+        120
+      ]
+    },
+    {
+      "left": "C02",
+      "right": "C23",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        11,
+        32,
+        37,
+        71,
+        92,
+        97
+      ]
+    },
+    {
+      "left": "C02",
+      "right": "C24",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        11,
+        36,
+        45,
+        71,
+        96,
+        105
+      ]
+    },
+    {
+      "left": "C03",
+      "right": "C04",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        1,
+        12,
+        13,
+        61,
+        72,
+        73
+      ]
+    },
+    {
+      "left": "C03",
+      "right": "C05",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C03",
+      "right": "C06",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        16,
+        36,
+        52,
+        76,
+        96,
+        112
+      ]
+    },
+    {
+      "left": "C03",
+      "right": "C07",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C03",
+      "right": "C08",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        13,
+        16,
+        19,
+        73,
+        76,
+        79
+      ]
+    },
+    {
+      "left": "C03",
+      "right": "C09",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        13,
+        52,
+        59,
+        73,
+        112,
+        119
+      ]
+    },
+    {
+      "left": "C03",
+      "right": "C10",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C03",
+      "right": "C11",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        16,
+        35,
+        53,
+        76,
+        95,
+        113
+      ]
+    },
+    {
+      "left": "C03",
+      "right": "C12",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C03",
+      "right": "C13",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        12,
+        16,
+        20,
+        72,
+        76,
+        80
+      ]
+    },
+    {
+      "left": "C03",
+      "right": "C14",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        12,
+        53,
+        59,
+        72,
+        113,
+        119
+      ]
+    },
+    {
+      "left": "C03",
+      "right": "C15",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        20,
+        47,
+        52,
+        80,
+        107,
+        112
+      ]
+    },
+    {
+      "left": "C03",
+      "right": "C16",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C03",
+      "right": "C17",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        13,
+        35,
+        47,
+        73,
+        95,
+        107
+      ]
+    },
+    {
+      "left": "C03",
+      "right": "C18",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        20,
+        35,
+        59,
+        80,
+        95,
+        119
+      ]
+    },
+    {
+      "left": "C03",
+      "right": "C19",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C03",
+      "right": "C20",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C03",
+      "right": "C21",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        19,
+        47,
+        53,
+        79,
+        107,
+        113
+      ]
+    },
+    {
+      "left": "C03",
+      "right": "C22",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        12,
+        36,
+        47,
+        72,
+        96,
+        107
+      ]
+    },
+    {
+      "left": "C03",
+      "right": "C23",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C03",
+      "right": "C24",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        19,
+        36,
+        59,
+        79,
+        96,
+        119
+      ]
+    },
+    {
+      "left": "C04",
+      "right": "C05",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C04",
+      "right": "C06",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C04",
+      "right": "C07",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        22,
+        37,
+        54,
+        82,
+        97,
+        114
+      ]
+    },
+    {
+      "left": "C04",
+      "right": "C08",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        13,
+        54,
+        58,
+        73,
+        114,
+        118
+      ]
+    },
+    {
+      "left": "C04",
+      "right": "C09",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        13,
+        22,
+        25,
+        73,
+        82,
+        85
+      ]
+    },
+    {
+      "left": "C04",
+      "right": "C10",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C04",
+      "right": "C11",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C04",
+      "right": "C12",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        22,
+        28,
+        48,
+        82,
+        88,
+        108
+      ]
+    },
+    {
+      "left": "C04",
+      "right": "C13",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        12,
+        48,
+        58,
+        72,
+        108,
+        118
+      ]
+    },
+    {
+      "left": "C04",
+      "right": "C14",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        12,
+        22,
+        26,
+        72,
+        82,
+        86
+      ]
+    },
+    {
+      "left": "C04",
+      "right": "C15",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C04",
+      "right": "C16",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        26,
+        34,
+        54,
+        86,
+        94,
+        114
+      ]
+    },
+    {
+      "left": "C04",
+      "right": "C17",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        13,
+        28,
+        34,
+        73,
+        88,
+        94
+      ]
+    },
+    {
+      "left": "C04",
+      "right": "C18",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C04",
+      "right": "C19",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        26,
+        28,
+        58,
+        86,
+        88,
+        118
+      ]
+    },
+    {
+      "left": "C04",
+      "right": "C20",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        25,
+        34,
+        48,
+        85,
+        94,
+        108
+      ]
+    },
+    {
+      "left": "C04",
+      "right": "C21",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C04",
+      "right": "C22",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        12,
+        34,
+        37,
+        72,
+        94,
+        97
+      ]
+    },
+    {
+      "left": "C04",
+      "right": "C23",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        25,
+        37,
+        58,
+        85,
+        97,
+        118
+      ]
+    },
+    {
+      "left": "C04",
+      "right": "C24",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C05",
+      "right": "C06",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        2,
+        33,
+        44,
+        62,
+        93,
+        104
+      ]
+    },
+    {
+      "left": "C05",
+      "right": "C07",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        2,
+        43,
+        46,
+        62,
+        103,
+        106
+      ]
+    },
+    {
+      "left": "C05",
+      "right": "C08",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        2,
+        39,
+        41,
+        62,
+        99,
+        101
+      ]
+    },
+    {
+      "left": "C05",
+      "right": "C09",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        2,
+        30,
+        40,
+        62,
+        90,
+        100
+      ]
+    },
+    {
+      "left": "C05",
+      "right": "C10",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        30,
+        41,
+        60,
+        90,
+        101,
+        120
+      ]
+    },
+    {
+      "left": "C05",
+      "right": "C11",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C05",
+      "right": "C12",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C05",
+      "right": "C13",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        14,
+        41,
+        44,
+        74,
+        101,
+        104
+      ]
+    },
+    {
+      "left": "C05",
+      "right": "C14",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        14,
+        30,
+        43,
+        74,
+        90,
+        103
+      ]
+    },
+    {
+      "left": "C05",
+      "right": "C15",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C05",
+      "right": "C16",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C05",
+      "right": "C17",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        39,
+        40,
+        60,
+        99,
+        100,
+        120
+      ]
+    },
+    {
+      "left": "C05",
+      "right": "C18",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        14,
+        40,
+        46,
+        74,
+        100,
+        106
+      ]
+    },
+    {
+      "left": "C05",
+      "right": "C19",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        14,
+        33,
+        39,
+        74,
+        93,
+        99
+      ]
+    },
+    {
+      "left": "C05",
+      "right": "C20",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        6,
+        40,
+        44,
+        66,
+        100,
+        104
+      ]
+    },
+    {
+      "left": "C05",
+      "right": "C21",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        6,
+        39,
+        43,
+        66,
+        99,
+        103
+      ]
+    },
+    {
+      "left": "C05",
+      "right": "C22",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        43,
+        44,
+        60,
+        103,
+        104,
+        120
+      ]
+    },
+    {
+      "left": "C05",
+      "right": "C23",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C05",
+      "right": "C24",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C06",
+      "right": "C07",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        2,
+        9,
+        10,
+        62,
+        69,
+        70
+      ]
+    },
+    {
+      "left": "C06",
+      "right": "C08",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        2,
+        16,
+        23,
+        62,
+        76,
+        83
+      ]
+    },
+    {
+      "left": "C06",
+      "right": "C09",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        2,
+        52,
+        56,
+        62,
+        112,
+        116
+      ]
+    },
+    {
+      "left": "C06",
+      "right": "C10",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C06",
+      "right": "C11",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        10,
+        16,
+        27,
+        70,
+        76,
+        87
+      ]
+    },
+    {
+      "left": "C06",
+      "right": "C12",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        10,
+        56,
+        57,
+        70,
+        116,
+        117
+      ]
+    },
+    {
+      "left": "C06",
+      "right": "C13",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        16,
+        44,
+        57,
+        76,
+        104,
+        117
+      ]
+    },
+    {
+      "left": "C06",
+      "right": "C14",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C06",
+      "right": "C15",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        9,
+        52,
+        57,
+        69,
+        112,
+        117
+      ]
+    },
+    {
+      "left": "C06",
+      "right": "C16",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        9,
+        23,
+        27,
+        69,
+        83,
+        87
+      ]
+    },
+    {
+      "left": "C06",
+      "right": "C17",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C06",
+      "right": "C18",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C06",
+      "right": "C19",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        23,
+        33,
+        57,
+        83,
+        93,
+        117
+      ]
+    },
+    {
+      "left": "C06",
+      "right": "C20",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        27,
+        44,
+        56,
+        87,
+        104,
+        116
+      ]
+    },
+    {
+      "left": "C06",
+      "right": "C21",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C06",
+      "right": "C22",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        9,
+        36,
+        44,
+        69,
+        96,
+        104
+      ]
+    },
+    {
+      "left": "C06",
+      "right": "C23",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C06",
+      "right": "C24",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        23,
+        36,
+        56,
+        83,
+        96,
+        116
+      ]
+    },
+    {
+      "left": "C07",
+      "right": "C08",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        2,
+        49,
+        54,
+        62,
+        109,
+        114
+      ]
+    },
+    {
+      "left": "C07",
+      "right": "C09",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        2,
+        17,
+        22,
+        62,
+        77,
+        82
+      ]
+    },
+    {
+      "left": "C07",
+      "right": "C10",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C07",
+      "right": "C11",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        10,
+        49,
+        55,
+        70,
+        109,
+        115
+      ]
+    },
+    {
+      "left": "C07",
+      "right": "C12",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        10,
+        21,
+        22,
+        70,
+        81,
+        82
+      ]
+    },
+    {
+      "left": "C07",
+      "right": "C13",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C07",
+      "right": "C14",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        22,
+        43,
+        55,
+        82,
+        103,
+        115
+      ]
+    },
+    {
+      "left": "C07",
+      "right": "C15",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        9,
+        17,
+        21,
+        69,
+        77,
+        81
+      ]
+    },
+    {
+      "left": "C07",
+      "right": "C16",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        9,
+        54,
+        55,
+        69,
+        114,
+        115
+      ]
+    },
+    {
+      "left": "C07",
+      "right": "C17",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C07",
+      "right": "C18",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        17,
+        46,
+        55,
+        77,
+        106,
+        115
+      ]
+    },
+    {
+      "left": "C07",
+      "right": "C19",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C07",
+      "right": "C20",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C07",
+      "right": "C21",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        21,
+        43,
+        49,
+        81,
+        103,
+        109
+      ]
+    },
+    {
+      "left": "C07",
+      "right": "C22",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        9,
+        37,
+        43,
+        69,
+        97,
+        103
+      ]
+    },
+    {
+      "left": "C07",
+      "right": "C23",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        17,
+        37,
+        49,
+        77,
+        97,
+        109
+      ]
+    },
+    {
+      "left": "C07",
+      "right": "C24",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C08",
+      "right": "C09",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        2,
+        13,
+        15,
+        62,
+        73,
+        75
+      ]
+    },
+    {
+      "left": "C08",
+      "right": "C10",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        15,
+        31,
+        41,
+        75,
+        91,
+        101
+      ]
+    },
+    {
+      "left": "C08",
+      "right": "C11",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        16,
+        31,
+        49,
+        76,
+        91,
+        109
+      ]
+    },
+    {
+      "left": "C08",
+      "right": "C12",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C08",
+      "right": "C13",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        16,
+        41,
+        58,
+        76,
+        101,
+        118
+      ]
+    },
+    {
+      "left": "C08",
+      "right": "C14",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C08",
+      "right": "C15",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C08",
+      "right": "C16",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        23,
+        31,
+        54,
+        83,
+        91,
+        114
+      ]
+    },
+    {
+      "left": "C08",
+      "right": "C17",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        13,
+        31,
+        39,
+        73,
+        91,
+        99
+      ]
+    },
+    {
+      "left": "C08",
+      "right": "C18",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C08",
+      "right": "C19",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        23,
+        39,
+        58,
+        83,
+        99,
+        118
+      ]
+    },
+    {
+      "left": "C08",
+      "right": "C20",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C08",
+      "right": "C21",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        19,
+        39,
+        49,
+        79,
+        99,
+        109
+      ]
+    },
+    {
+      "left": "C08",
+      "right": "C22",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C08",
+      "right": "C23",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        15,
+        49,
+        58,
+        75,
+        109,
+        118
+      ]
+    },
+    {
+      "left": "C08",
+      "right": "C24",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        15,
+        19,
+        23,
+        75,
+        79,
+        83
+      ]
+    },
+    {
+      "left": "C09",
+      "right": "C10",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        15,
+        30,
+        42,
+        75,
+        90,
+        102
+      ]
+    },
+    {
+      "left": "C09",
+      "right": "C11",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C09",
+      "right": "C12",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        22,
+        42,
+        56,
+        82,
+        102,
+        116
+      ]
+    },
+    {
+      "left": "C09",
+      "right": "C13",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C09",
+      "right": "C14",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        22,
+        30,
+        59,
+        82,
+        90,
+        119
+      ]
+    },
+    {
+      "left": "C09",
+      "right": "C15",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        17,
+        42,
+        52,
+        77,
+        102,
+        112
+      ]
+    },
+    {
+      "left": "C09",
+      "right": "C16",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C09",
+      "right": "C17",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        13,
+        40,
+        42,
+        73,
+        100,
+        102
+      ]
+    },
+    {
+      "left": "C09",
+      "right": "C18",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        17,
+        40,
+        59,
+        77,
+        100,
+        119
+      ]
+    },
+    {
+      "left": "C09",
+      "right": "C19",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C09",
+      "right": "C20",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        25,
+        40,
+        56,
+        85,
+        100,
+        116
+      ]
+    },
+    {
+      "left": "C09",
+      "right": "C21",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C09",
+      "right": "C22",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C09",
+      "right": "C23",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        15,
+        17,
+        25,
+        75,
+        77,
+        85
+      ]
+    },
+    {
+      "left": "C09",
+      "right": "C24",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        15,
+        56,
+        59,
+        75,
+        116,
+        119
+      ]
+    },
+    {
+      "left": "C10",
+      "right": "C11",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        3,
+        31,
+        32,
+        63,
+        91,
+        92
+      ]
+    },
+    {
+      "left": "C10",
+      "right": "C12",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        3,
+        42,
+        45,
+        63,
+        102,
+        105
+      ]
+    },
+    {
+      "left": "C10",
+      "right": "C13",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        3,
+        38,
+        41,
+        63,
+        98,
+        101
+      ]
+    },
+    {
+      "left": "C10",
+      "right": "C14",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        3,
+        29,
+        30,
+        63,
+        89,
+        90
+      ]
+    },
+    {
+      "left": "C10",
+      "right": "C15",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        7,
+        38,
+        42,
+        67,
+        98,
+        102
+      ]
+    },
+    {
+      "left": "C10",
+      "right": "C16",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        7,
+        29,
+        31,
+        67,
+        89,
+        91
+      ]
+    },
+    {
+      "left": "C10",
+      "right": "C17",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        31,
+        42,
+        60,
+        91,
+        102,
+        120
+      ]
+    },
+    {
+      "left": "C10",
+      "right": "C18",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C10",
+      "right": "C19",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C10",
+      "right": "C20",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C10",
+      "right": "C21",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C10",
+      "right": "C22",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        29,
+        38,
+        60,
+        89,
+        98,
+        120
+      ]
+    },
+    {
+      "left": "C10",
+      "right": "C23",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        15,
+        32,
+        38,
+        75,
+        92,
+        98
+      ]
+    },
+    {
+      "left": "C10",
+      "right": "C24",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        15,
+        29,
+        45,
+        75,
+        89,
+        105
+      ]
+    },
+    {
+      "left": "C11",
+      "right": "C12",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        3,
+        8,
+        10,
+        63,
+        68,
+        70
+      ]
+    },
+    {
+      "left": "C11",
+      "right": "C13",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        3,
+        16,
+        18,
+        63,
+        76,
+        78
+      ]
+    },
+    {
+      "left": "C11",
+      "right": "C14",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        3,
+        53,
+        55,
+        63,
+        113,
+        115
+      ]
+    },
+    {
+      "left": "C11",
+      "right": "C15",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C11",
+      "right": "C16",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        27,
+        31,
+        55,
+        87,
+        91,
+        115
+      ]
+    },
+    {
+      "left": "C11",
+      "right": "C17",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        8,
+        31,
+        35,
+        68,
+        91,
+        95
+      ]
+    },
+    {
+      "left": "C11",
+      "right": "C18",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        18,
+        35,
+        55,
+        78,
+        95,
+        115
+      ]
+    },
+    {
+      "left": "C11",
+      "right": "C19",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C11",
+      "right": "C20",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        8,
+        18,
+        27,
+        68,
+        78,
+        87
+      ]
+    },
+    {
+      "left": "C11",
+      "right": "C21",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        8,
+        49,
+        53,
+        68,
+        109,
+        113
+      ]
+    },
+    {
+      "left": "C11",
+      "right": "C22",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C11",
+      "right": "C23",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        18,
+        32,
+        49,
+        78,
+        92,
+        109
+      ]
+    },
+    {
+      "left": "C11",
+      "right": "C24",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C12",
+      "right": "C13",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        3,
+        48,
+        57,
+        63,
+        108,
+        117
+      ]
+    },
+    {
+      "left": "C12",
+      "right": "C14",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        3,
+        22,
+        24,
+        63,
+        82,
+        84
+      ]
+    },
+    {
+      "left": "C12",
+      "right": "C15",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        21,
+        42,
+        57,
+        81,
+        102,
+        117
+      ]
+    },
+    {
+      "left": "C12",
+      "right": "C16",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C12",
+      "right": "C17",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        8,
+        28,
+        42,
+        68,
+        88,
+        102
+      ]
+    },
+    {
+      "left": "C12",
+      "right": "C18",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C12",
+      "right": "C19",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        24,
+        28,
+        57,
+        84,
+        88,
+        117
+      ]
+    },
+    {
+      "left": "C12",
+      "right": "C20",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        8,
+        48,
+        56,
+        68,
+        108,
+        116
+      ]
+    },
+    {
+      "left": "C12",
+      "right": "C21",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        8,
+        21,
+        24,
+        68,
+        81,
+        84
+      ]
+    },
+    {
+      "left": "C12",
+      "right": "C22",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C12",
+      "right": "C23",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C12",
+      "right": "C24",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        24,
+        45,
+        56,
+        84,
+        105,
+        116
+      ]
+    },
+    {
+      "left": "C13",
+      "right": "C14",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        3,
+        12,
+        14,
+        63,
+        72,
+        74
+      ]
+    },
+    {
+      "left": "C13",
+      "right": "C15",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        20,
+        38,
+        57,
+        80,
+        98,
+        117
+      ]
+    },
+    {
+      "left": "C13",
+      "right": "C16",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C13",
+      "right": "C17",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C13",
+      "right": "C18",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        14,
+        18,
+        20,
+        74,
+        78,
+        80
+      ]
+    },
+    {
+      "left": "C13",
+      "right": "C19",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        14,
+        57,
+        58,
+        74,
+        117,
+        118
+      ]
+    },
+    {
+      "left": "C13",
+      "right": "C20",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        18,
+        44,
+        48,
+        78,
+        104,
+        108
+      ]
+    },
+    {
+      "left": "C13",
+      "right": "C21",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C13",
+      "right": "C22",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        12,
+        38,
+        44,
+        72,
+        98,
+        104
+      ]
+    },
+    {
+      "left": "C13",
+      "right": "C23",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        18,
+        38,
+        58,
+        78,
+        98,
+        118
+      ]
+    },
+    {
+      "left": "C13",
+      "right": "C24",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C14",
+      "right": "C15",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C14",
+      "right": "C16",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        26,
+        29,
+        55,
+        86,
+        89,
+        115
+      ]
+    },
+    {
+      "left": "C14",
+      "right": "C17",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C14",
+      "right": "C18",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        14,
+        55,
+        59,
+        74,
+        115,
+        119
+      ]
+    },
+    {
+      "left": "C14",
+      "right": "C19",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        14,
+        24,
+        26,
+        74,
+        84,
+        86
+      ]
+    },
+    {
+      "left": "C14",
+      "right": "C20",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C14",
+      "right": "C21",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        24,
+        43,
+        53,
+        84,
+        103,
+        113
+      ]
+    },
+    {
+      "left": "C14",
+      "right": "C22",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        12,
+        29,
+        43,
+        72,
+        89,
+        103
+      ]
+    },
+    {
+      "left": "C14",
+      "right": "C23",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C14",
+      "right": "C24",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        24,
+        29,
+        59,
+        84,
+        89,
+        119
+      ]
+    },
+    {
+      "left": "C15",
+      "right": "C16",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        4,
+        7,
+        9,
+        64,
+        67,
+        69
+      ]
+    },
+    {
+      "left": "C15",
+      "right": "C17",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        4,
+        42,
+        47,
+        64,
+        102,
+        107
+      ]
+    },
+    {
+      "left": "C15",
+      "right": "C18",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        4,
+        17,
+        20,
+        64,
+        77,
+        80
+      ]
+    },
+    {
+      "left": "C15",
+      "right": "C19",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        4,
+        51,
+        57,
+        64,
+        111,
+        117
+      ]
+    },
+    {
+      "left": "C15",
+      "right": "C20",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C15",
+      "right": "C21",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        21,
+        47,
+        51,
+        81,
+        107,
+        111
+      ]
+    },
+    {
+      "left": "C15",
+      "right": "C22",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        9,
+        38,
+        47,
+        69,
+        98,
+        107
+      ]
+    },
+    {
+      "left": "C15",
+      "right": "C23",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        17,
+        38,
+        51,
+        77,
+        98,
+        111
+      ]
+    },
+    {
+      "left": "C15",
+      "right": "C24",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C16",
+      "right": "C17",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        4,
+        31,
+        34,
+        64,
+        91,
+        94
+      ]
+    },
+    {
+      "left": "C16",
+      "right": "C18",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        4,
+        50,
+        55,
+        64,
+        110,
+        115
+      ]
+    },
+    {
+      "left": "C16",
+      "right": "C19",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        4,
+        23,
+        26,
+        64,
+        83,
+        86
+      ]
+    },
+    {
+      "left": "C16",
+      "right": "C20",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        27,
+        34,
+        50,
+        87,
+        94,
+        110
+      ]
+    },
+    {
+      "left": "C16",
+      "right": "C21",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C16",
+      "right": "C22",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        9,
+        29,
+        34,
+        69,
+        89,
+        94
+      ]
+    },
+    {
+      "left": "C16",
+      "right": "C23",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C16",
+      "right": "C24",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        23,
+        29,
+        50,
+        83,
+        89,
+        110
+      ]
+    },
+    {
+      "left": "C17",
+      "right": "C18",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        4,
+        35,
+        40,
+        64,
+        95,
+        100
+      ]
+    },
+    {
+      "left": "C17",
+      "right": "C19",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        4,
+        28,
+        39,
+        64,
+        88,
+        99
+      ]
+    },
+    {
+      "left": "C17",
+      "right": "C20",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        8,
+        34,
+        40,
+        68,
+        94,
+        100
+      ]
+    },
+    {
+      "left": "C17",
+      "right": "C21",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        8,
+        39,
+        47,
+        68,
+        99,
+        107
+      ]
+    },
+    {
+      "left": "C17",
+      "right": "C22",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        34,
+        47,
+        60,
+        94,
+        107,
+        120
+      ]
+    },
+    {
+      "left": "C17",
+      "right": "C23",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C17",
+      "right": "C24",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C18",
+      "right": "C19",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        4,
+        11,
+        14,
+        64,
+        71,
+        74
+      ]
+    },
+    {
+      "left": "C18",
+      "right": "C20",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        18,
+        40,
+        50,
+        78,
+        100,
+        110
+      ]
+    },
+    {
+      "left": "C18",
+      "right": "C21",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C18",
+      "right": "C22",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C18",
+      "right": "C23",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        11,
+        17,
+        18,
+        71,
+        77,
+        78
+      ]
+    },
+    {
+      "left": "C18",
+      "right": "C24",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        11,
+        50,
+        59,
+        71,
+        110,
+        119
+      ]
+    },
+    {
+      "left": "C19",
+      "right": "C20",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C19",
+      "right": "C21",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        24,
+        39,
+        51,
+        84,
+        99,
+        111
+      ]
+    },
+    {
+      "left": "C19",
+      "right": "C22",
+      "intersection_size": 0,
+      "intersection_vertices": []
+    },
+    {
+      "left": "C19",
+      "right": "C23",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        11,
+        51,
+        58,
+        71,
+        111,
+        118
+      ]
+    },
+    {
+      "left": "C19",
+      "right": "C24",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        11,
+        23,
+        24,
+        71,
+        83,
+        84
+      ]
+    },
+    {
+      "left": "C20",
+      "right": "C21",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        5,
+        6,
+        8,
+        65,
+        66,
+        68
+      ]
+    },
+    {
+      "left": "C20",
+      "right": "C22",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        5,
+        34,
+        44,
+        65,
+        94,
+        104
+      ]
+    },
+    {
+      "left": "C20",
+      "right": "C23",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        5,
+        18,
+        25,
+        65,
+        78,
+        85
+      ]
+    },
+    {
+      "left": "C20",
+      "right": "C24",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        5,
+        50,
+        56,
+        65,
+        110,
+        116
+      ]
+    },
+    {
+      "left": "C21",
+      "right": "C22",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        5,
+        43,
+        47,
+        65,
+        103,
+        107
+      ]
+    },
+    {
+      "left": "C21",
+      "right": "C23",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        5,
+        49,
+        51,
+        65,
+        109,
+        111
+      ]
+    },
+    {
+      "left": "C21",
+      "right": "C24",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        5,
+        19,
+        24,
+        65,
+        79,
+        84
+      ]
+    },
+    {
+      "left": "C22",
+      "right": "C23",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        5,
+        37,
+        38,
+        65,
+        97,
+        98
+      ]
+    },
+    {
+      "left": "C22",
+      "right": "C24",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        5,
+        29,
+        36,
+        65,
+        89,
+        96
+      ]
+    },
+    {
+      "left": "C23",
+      "right": "C24",
+      "intersection_size": 6,
+      "intersection_vertices": [
+        5,
+        11,
+        15,
+        65,
+        71,
+        75
+      ]
+    }
+  ],
+  "overlap_cardinality_histogram": {
+    "0": 100,
+    "6": 200
+  },
+  "disjointness_adjacency": {
+    "C00": [
+      "C06",
+      "C09",
+      "C11",
+      "C14",
+      "C17",
+      "C19",
+      "C22",
+      "C23"
+    ],
+    "C01": [
+      "C07",
+      "C08",
+      "C12",
+      "C13",
+      "C17",
+      "C18",
+      "C22",
+      "C24"
+    ],
+    "C02": [
+      "C08",
+      "C09",
+      "C13",
+      "C14",
+      "C15",
+      "C16",
+      "C20",
+      "C21"
+    ],
+    "C03": [
+      "C05",
+      "C07",
+      "C10",
+      "C12",
+      "C16",
+      "C19",
+      "C20",
+      "C23"
+    ],
+    "C04": [
+      "C05",
+      "C06",
+      "C10",
+      "C11",
+      "C15",
+      "C18",
+      "C21",
+      "C24"
+    ],
+    "C05": [
+      "C03",
+      "C04",
+      "C11",
+      "C12",
+      "C15",
+      "C16",
+      "C23",
+      "C24"
+    ],
+    "C06": [
+      "C00",
+      "C04",
+      "C10",
+      "C14",
+      "C17",
+      "C18",
+      "C21",
+      "C23"
+    ],
+    "C07": [
+      "C01",
+      "C03",
+      "C10",
+      "C13",
+      "C17",
+      "C19",
+      "C20",
+      "C24"
+    ],
+    "C08": [
+      "C01",
+      "C02",
+      "C12",
+      "C14",
+      "C15",
+      "C18",
+      "C20",
+      "C22"
+    ],
+    "C09": [
+      "C00",
+      "C02",
+      "C11",
+      "C13",
+      "C16",
+      "C19",
+      "C21",
+      "C22"
+    ],
+    "C10": [
+      "C03",
+      "C04",
+      "C06",
+      "C07",
+      "C18",
+      "C19",
+      "C20",
+      "C21"
+    ],
+    "C11": [
+      "C00",
+      "C04",
+      "C05",
+      "C09",
+      "C15",
+      "C19",
+      "C22",
+      "C24"
+    ],
+    "C12": [
+      "C01",
+      "C03",
+      "C05",
+      "C08",
+      "C16",
+      "C18",
+      "C22",
+      "C23"
+    ],
+    "C13": [
+      "C01",
+      "C02",
+      "C07",
+      "C09",
+      "C16",
+      "C17",
+      "C21",
+      "C24"
+    ],
+    "C14": [
+      "C00",
+      "C02",
+      "C06",
+      "C08",
+      "C15",
+      "C17",
+      "C20",
+      "C23"
+    ],
+    "C15": [
+      "C02",
+      "C04",
+      "C05",
+      "C08",
+      "C11",
+      "C14",
+      "C20",
+      "C24"
+    ],
+    "C16": [
+      "C02",
+      "C03",
+      "C05",
+      "C09",
+      "C12",
+      "C13",
+      "C21",
+      "C23"
+    ],
+    "C17": [
+      "C00",
+      "C01",
+      "C06",
+      "C07",
+      "C13",
+      "C14",
+      "C23",
+      "C24"
+    ],
+    "C18": [
+      "C01",
+      "C04",
+      "C06",
+      "C08",
+      "C10",
+      "C12",
+      "C21",
+      "C22"
+    ],
+    "C19": [
+      "C00",
+      "C03",
+      "C07",
+      "C09",
+      "C10",
+      "C11",
+      "C20",
+      "C22"
+    ],
+    "C20": [
+      "C02",
+      "C03",
+      "C07",
+      "C08",
+      "C10",
+      "C14",
+      "C15",
+      "C19"
+    ],
+    "C21": [
+      "C02",
+      "C04",
+      "C06",
+      "C09",
+      "C10",
+      "C13",
+      "C16",
+      "C18"
+    ],
+    "C22": [
+      "C00",
+      "C01",
+      "C08",
+      "C09",
+      "C11",
+      "C12",
+      "C18",
+      "C19"
+    ],
+    "C23": [
+      "C00",
+      "C03",
+      "C05",
+      "C06",
+      "C12",
+      "C14",
+      "C16",
+      "C17"
+    ],
+    "C24": [
+      "C01",
+      "C04",
+      "C05",
+      "C07",
+      "C11",
+      "C13",
+      "C15",
+      "C17"
+    ]
+  },
+  "disjointness_invariants": {
+    "vertices": 25,
+    "edges": 100,
+    "degree_distribution": {
+      "8": 25
+    },
+    "connected": true,
+    "diameter": 2,
+    "per_vertex_distance_distribution_classes": [
+      {
+        "distance_distribution": {
+          "0": 1,
+          "1": 8,
+          "2": 16
+        },
+        "vertex_count": 25
+      }
+    ]
+  },
+  "source_vertex_cell_incidence_distribution": {
+    "5": 120
+  },
+  "partitions": [
+    {
+      "partition_id": "P00",
+      "cells": [
+        "C00",
+        "C06",
+        "C14",
+        "C17",
+        "C23"
+      ],
+      "covered_source_vertices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120
+      ]
+    },
+    {
+      "partition_id": "P01",
+      "cells": [
+        "C00",
+        "C09",
+        "C11",
+        "C19",
+        "C22"
+      ],
+      "covered_source_vertices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120
+      ]
+    },
+    {
+      "partition_id": "P02",
+      "cells": [
+        "C01",
+        "C07",
+        "C13",
+        "C17",
+        "C24"
+      ],
+      "covered_source_vertices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120
+      ]
+    },
+    {
+      "partition_id": "P03",
+      "cells": [
+        "C01",
+        "C08",
+        "C12",
+        "C18",
+        "C22"
+      ],
+      "covered_source_vertices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120
+      ]
+    },
+    {
+      "partition_id": "P04",
+      "cells": [
+        "C02",
+        "C08",
+        "C14",
+        "C15",
+        "C20"
+      ],
+      "covered_source_vertices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120
+      ]
+    },
+    {
+      "partition_id": "P05",
+      "cells": [
+        "C02",
+        "C09",
+        "C13",
+        "C16",
+        "C21"
+      ],
+      "covered_source_vertices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120
+      ]
+    },
+    {
+      "partition_id": "P06",
+      "cells": [
+        "C03",
+        "C05",
+        "C12",
+        "C16",
+        "C23"
+      ],
+      "covered_source_vertices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120
+      ]
+    },
+    {
+      "partition_id": "P07",
+      "cells": [
+        "C03",
+        "C07",
+        "C10",
+        "C19",
+        "C20"
+      ],
+      "covered_source_vertices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120
+      ]
+    },
+    {
+      "partition_id": "P08",
+      "cells": [
+        "C04",
+        "C05",
+        "C11",
+        "C15",
+        "C24"
+      ],
+      "covered_source_vertices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120
+      ]
+    },
+    {
+      "partition_id": "P09",
+      "cells": [
+        "C04",
+        "C06",
+        "C10",
+        "C18",
+        "C21"
+      ],
+      "covered_source_vertices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120
+      ]
+    }
+  ],
+  "partition_families": [
+    [
+      "P00",
+      "P03",
+      "P05",
+      "P07",
+      "P08"
+    ],
+    [
+      "P01",
+      "P02",
+      "P04",
+      "P06",
+      "P09"
+    ]
+  ],
+  "symmetry": {
+    "isomorphic_to_5_by_5_rook_graph": true,
+    "vertex_orbits": 1,
+    "unordered_pair_orbits": [
+      "disjoint",
+      "six-vertex intersection"
+    ],
+    "automorphism_group_order": 28800,
+    "grid_label_ambiguity": "independent permutations of the two five-element partition families, plus exchange of the families"
+  },
+  "ambient_embedding_orbits": {
+    "cell_orbit_count": 1,
+    "all_cells_in_one_ambient_600cell_automorphism_orbit": true,
+    "unordered_pair_orbits": [
+      {
+        "intersection_size": 0,
+        "pair_count": 100,
+        "single_ambient_orbit": true
+      },
+      {
+        "intersection_size": 6,
+        "pair_count": 200,
+        "single_ambient_orbit": true
+      }
+    ],
+    "method": "colored graph isomorphism of the ambient 600-cell adjacency"
+  }
+}

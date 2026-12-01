@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-22",
+  "python": "3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, 15:03:56) [MSC v.1929 64 bit (AMD64)]",
+  "sha256": {
+    "analysis.json": "904dd071cce175fdef384a3817ffd7bef50ecc6a6c0ea893649e1661c5de631d",
+    "analysis.txt": "b8140c039e72378ea4f7de7dcf180fa174c0b47dd58cb3c4c3c07b21c55ea65f",
+    "analyze.py": "314f7c1ea433815b095de7aa704adc853aaf5eb87c7012bd7a8226a33ee26adb",
+    "ARCHITECTURE.md": "9dc0cf4e04c30ae38333519de86e6d7a9e2bd8615bf4b6b069ac2a661e68942d",
+    "connection-spectrum.json": "ffa1a52cb3d3e12cd7e286d3e39b33d6e41c8089ac8ae1a26ae086db07fa7bbd",
+    "constraint-sweep.png": "5a8225d381a0939c60fff84d01c7e4d733d1e11782b97dc767fbc04855a57a3a",
+    "continuous-unwinding.json": "deddd00399672ac30ae95c8e4f4cef92c9a3b5ebdc411b950ded4cc510a9610e",
+    "geometry-audit.json": "0d1795ce9efef2b10376dc9bd911d453a15a142e2c5fdcffdc5e7538571de233",
+    "lco_adapter.py": "c90eb3507504ea4bfae60356b6b944854f5a6e44fe9021e9b88b8f3b4ff9a699",
+    "mode-pruning.json": "bdba2553b779d13855b480c0c0dee42d6de4dbb529862bf13dda2e04b1a12d84",
+    "protocol.json": "44c0da88b77b849260e60fb688bb8a31f84cfe9f46a22950e7af573a56fe0929",
+    "raw-runs.jsonl.gz": "e8a76f540ae13c3bb537c9c3277be3d39321f0232fc11c8cf05986918a445349",
+    "README.md": "72ebf1c6eee32aa09bf3926ee9ea4369759ee61212017abe3887d055006e864b",
+    "REPORT.md": "740af2f62c377b5ec777307416a0dc704b2772eb762898d74c2ecb1f68e9dc56",
+    "repository.py": "3a81d1c2c5354761c537b95285c7ddd73ebc1868246e61e8d86a787cf014271b",
+    "RESULTS.md": "f64592f73d0a013162066f0a73eb89c055a0e1f3d970c224c8e377477f978173",
+    "run.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "run.stdout.txt": "55cf9fe75b36775005520828237086d910ae0119d29107f5077350255f8a6c96",
+    "runs-summary.json": "457b7a765cc0fee58b23d667f8536833c19c5889b50c2e3344fb96f1e840066e",
+    "run_experiments.py": "ffb5834cb8ca18d8f8ab659b6338b9cf57bb6ae1738701c016b2bae0bac9745c",
+    "simulation.py": "5152c90ba5941f72852eca778ce8a5166650325e4a1c0d90c95362c2cdafa79d",
+    "source-manifest.json": "23837a2145c5cc1eb3acf40337081b8fb5f1baf89437e025ada6e1af3836b789",
+    "tests.stderr.txt": "a955ccb9f2d3d9e093047e5b3675a1f3e3b7be8904f025df66d5887890c26f6c",
+    "tests.stdout.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "test_experiment.py": "7f0ae271481649712759d41c9e07291132e244f73beaf45c865b02daf328ae0c"
+  },
+  "checks": "source/code/protocol unchanged; 167 complete raw records; scientific counts and local document links verified"
+}

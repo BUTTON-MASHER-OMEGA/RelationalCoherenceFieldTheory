@@ -1,0 +1,258 @@
+[
+  {
+    "scenario": "Ctrl1A",
+    "memory": "fixed",
+    "preserving_minus_mode_range": [
+      0.06611570247933884,
+      0.06611570247933884
+    ],
+    "changing_minus_mode_range": [
+      12.531672262396693,
+      12.531672262396695
+    ],
+    "changing_minus_mode_original_anchor_range": [
+      12.531672262396693,
+      12.531672262396695
+    ]
+  },
+  {
+    "scenario": "Ctrl1A",
+    "memory": "sliding",
+    "preserving_minus_mode_range": [
+      0.06611570247933884,
+      0.06611570247933884
+    ],
+    "changing_minus_mode_range": [
+      12.531672262396693,
+      12.531672262396695
+    ],
+    "changing_minus_mode_original_anchor_range": [
+      12.531672262396693,
+      12.531672262396695
+    ]
+  },
+  {
+    "scenario": "Ctrl1B",
+    "memory": "fixed",
+    "preserving_minus_mode_range": [
+      -1.1953125,
+      -1.1953125
+    ],
+    "changing_minus_mode_range": [
+      11.273859762396695,
+      12.281672262396693
+    ],
+    "changing_minus_mode_original_anchor_range": [
+      11.273859762396695,
+      12.281672262396693
+    ]
+  },
+  {
+    "scenario": "Ctrl1B",
+    "memory": "sliding",
+    "preserving_minus_mode_range": [
+      -1.1953125,
+      -1.1953125
+    ],
+    "changing_minus_mode_range": [
+      11.273859762396695,
+      12.281672262396693
+    ],
+    "changing_minus_mode_original_anchor_range": [
+      11.273859762396695,
+      12.281672262396693
+    ]
+  },
+  {
+    "scenario": "Ctrl2",
+    "memory": "fixed",
+    "preserving_minus_mode_range": [
+      0.04646440714634004,
+      0.06610157696614245
+    ],
+    "changing_minus_mode_range": [
+      -0.07146089432914993,
+      3.642949722263383
+    ],
+    "changing_minus_mode_original_anchor_range": [
+      -0.07146089432914993,
+      3.6429497222633827
+    ]
+  },
+  {
+    "scenario": "Ctrl2",
+    "memory": "sliding",
+    "preserving_minus_mode_range": [
+      -0.015834696152483507,
+      0.06073967259181867
+    ],
+    "changing_minus_mode_range": [
+      -0.2870368662759548,
+      3.4252915981886436
+    ],
+    "changing_minus_mode_original_anchor_range": [
+      -0.09260224620167468,
+      3.5735070296899076
+    ]
+  },
+  {
+    "scenario": "Ctrl3",
+    "memory": "fixed",
+    "preserving_minus_mode_range": [
+      0.06051856063091621,
+      0.06054187177810233
+    ],
+    "changing_minus_mode_range": [
+      0.47604654698335025,
+      0.48130759327285244
+    ],
+    "changing_minus_mode_original_anchor_range": [
+      0.47604654698335025,
+      0.48130759327285244
+    ]
+  },
+  {
+    "scenario": "Ctrl3",
+    "memory": "sliding",
+    "preserving_minus_mode_range": [
+      0.009291659292255838,
+      0.06059293654144504
+    ],
+    "changing_minus_mode_range": [
+      0.28238072331227915,
+      0.32729426913428183
+    ],
+    "changing_minus_mode_original_anchor_range": [
+      0.45085392601694696,
+      0.46858782060719417
+    ]
+  },
+  {
+    "scenario": "Exp4A",
+    "memory": "fixed",
+    "preserving_minus_mode_range": [
+      -1.176958693610905,
+      -1.1769341321514157
+    ],
+    "changing_minus_mode_range": [
+      -0.828625045582144,
+      -0.8032595054586738
+    ],
+    "changing_minus_mode_original_anchor_range": [
+      -0.828625045582144,
+      -0.8032595054586738
+    ]
+  },
+  {
+    "scenario": "Exp4A",
+    "memory": "sliding",
+    "preserving_minus_mode_range": [
+      -1.2661502656643244,
+      -1.1769586936105036
+    ],
+    "changing_minus_mode_range": [
+      -1.0663119321122247,
+      -1.0185561793022293
+    ],
+    "changing_minus_mode_original_anchor_range": [
+      -0.8474187650820271,
+      -0.8276448208915412
+    ]
+  },
+  {
+    "scenario": "Exp4B",
+    "memory": "fixed",
+    "preserving_minus_mode_range": [
+      0.05729972425877894,
+      0.059394878347182045
+    ],
+    "changing_minus_mode_range": [
+      0.020609080820441106,
+      0.0337116334795271
+    ],
+    "changing_minus_mode_original_anchor_range": [
+      0.020609080820441106,
+      0.0337116334795271
+    ]
+  },
+  {
+    "scenario": "Exp4B",
+    "memory": "sliding",
+    "preserving_minus_mode_range": [
+      -0.006196971502468562,
+      -0.0006593164075197055
+    ],
+    "changing_minus_mode_range": [
+      -0.19727297948110434,
+      -0.18810823168118262
+    ],
+    "changing_minus_mode_original_anchor_range": [
+      0.001816296669012285,
+      0.029447360538365608
+    ]
+  },
+  {
+    "scenario": "Exp4C",
+    "memory": "fixed",
+    "preserving_minus_mode_range": [
+      -0.25729615894749713,
+      0.06087550974882516
+    ],
+    "changing_minus_mode_range": [
+      -0.3187541254706501,
+      0.09584388776551012
+    ],
+    "changing_minus_mode_original_anchor_range": [
+      -0.3187541254706501,
+      0.09584388776551012
+    ]
+  },
+  {
+    "scenario": "Exp4C",
+    "memory": "sliding",
+    "preserving_minus_mode_range": [
+      -0.35904401615518644,
+      0.061755317272757626
+    ],
+    "changing_minus_mode_range": [
+      -0.5423135359788664,
+      -0.13515971486918077
+    ],
+    "changing_minus_mode_original_anchor_range": [
+      -0.32067673381203576,
+      0.08261583713342535
+    ]
+  },
+  {
+    "scenario": "Exp4D",
+    "memory": "fixed",
+    "preserving_minus_mode_range": [
+      0.058545586354550094,
+      0.06172424109372332
+    ],
+    "changing_minus_mode_range": [
+      0.07672715801693575,
+      0.09137559681168361
+    ],
+    "changing_minus_mode_original_anchor_range": [
+      0.07672715801693575,
+      0.09137559681168361
+    ]
+  },
+  {
+    "scenario": "Exp4D",
+    "memory": "sliding",
+    "preserving_minus_mode_range": [
+      0.01715701632012112,
+      0.05941336622048898
+    ],
+    "changing_minus_mode_range": [
+      -0.1475116179991195,
+      -0.13614409813730333
+    ],
+    "changing_minus_mode_original_anchor_range": [
+      0.046119282054394306,
+      0.08125964214859094
+    ]
+  }
+]

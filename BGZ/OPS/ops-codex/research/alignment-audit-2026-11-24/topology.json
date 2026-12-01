@@ -1,0 +1,253 @@
+{
+  "V": 80,
+  "E": 330,
+  "T": 400,
+  "rank_d0": 79,
+  "rank_d1": 240,
+  "betti1": 11,
+  "cycle_basis": [
+    {
+      "path": [
+        108,
+        109,
+        111,
+        112,
+        110,
+        108
+      ],
+      "initial_holonomies": {
+        "Ctrl1A": 1.0,
+        "Ctrl1B": 1.0,
+        "Ctrl2": -1.0,
+        "Ctrl3": -1.0,
+        "Exp4A": -1.0,
+        "Exp4B": -1.0,
+        "Exp4C": -1.0,
+        "Exp4D": -1.0
+      }
+    },
+    {
+      "path": [
+        2,
+        3,
+        5,
+        6,
+        4,
+        2
+      ],
+      "initial_holonomies": {
+        "Ctrl1A": 1.0,
+        "Ctrl1B": 1.0,
+        "Ctrl2": 1.0,
+        "Ctrl3": -1.0,
+        "Exp4A": -1.0,
+        "Exp4B": -1.0,
+        "Exp4C": -1.0,
+        "Exp4D": -1.0
+      }
+    },
+    {
+      "path": [
+        76,
+        87,
+        77,
+        35,
+        13,
+        34,
+        76
+      ],
+      "initial_holonomies": {
+        "Ctrl1A": 1.0,
+        "Ctrl1B": 1.0,
+        "Ctrl2": -1.0,
+        "Ctrl3": 1.0,
+        "Exp4A": 1.0,
+        "Exp4B": 1.0,
+        "Exp4C": -1.0,
+        "Exp4D": 1.0
+      }
+    },
+    {
+      "path": [
+        76,
+        88,
+        78,
+        36,
+        14,
+        34,
+        76
+      ],
+      "initial_holonomies": {
+        "Ctrl1A": 1.0,
+        "Ctrl1B": 1.0,
+        "Ctrl2": 1.0,
+        "Ctrl3": 1.0,
+        "Exp4A": 1.0,
+        "Exp4B": 1.0,
+        "Exp4C": -1.0,
+        "Exp4D": 1.0
+      }
+    },
+    {
+      "path": [
+        76,
+        87,
+        89,
+        79,
+        37,
+        15,
+        13,
+        34,
+        76
+      ],
+      "initial_holonomies": {
+        "Ctrl1A": 1.0,
+        "Ctrl1B": 1.0,
+        "Ctrl2": -1.0,
+        "Ctrl3": 1.0,
+        "Exp4A": 1.0,
+        "Exp4B": 1.0,
+        "Exp4C": -1.0,
+        "Exp4D": 1.0
+      }
+    },
+    {
+      "path": [
+        76,
+        88,
+        90,
+        80,
+        38,
+        16,
+        14,
+        34,
+        76
+      ],
+      "initial_holonomies": {
+        "Ctrl1A": 1.0,
+        "Ctrl1B": 1.0,
+        "Ctrl2": 1.0,
+        "Ctrl3": 1.0,
+        "Exp4A": 1.0,
+        "Exp4B": 1.0,
+        "Exp4C": -1.0,
+        "Exp4D": 1.0
+      }
+    },
+    {
+      "path": [
+        76,
+        91,
+        81,
+        39,
+        17,
+        34,
+        76
+      ],
+      "initial_holonomies": {
+        "Ctrl1A": 1.0,
+        "Ctrl1B": 1.0,
+        "Ctrl2": -1.0,
+        "Ctrl3": 1.0,
+        "Exp4A": 1.0,
+        "Exp4B": 1.0,
+        "Exp4C": -1.0,
+        "Exp4D": 1.0
+      }
+    },
+    {
+      "path": [
+        76,
+        92,
+        82,
+        40,
+        18,
+        34,
+        76
+      ],
+      "initial_holonomies": {
+        "Ctrl1A": 1.0,
+        "Ctrl1B": 1.0,
+        "Ctrl2": 1.0,
+        "Ctrl3": 1.0,
+        "Exp4A": 1.0,
+        "Exp4B": 1.0,
+        "Exp4C": 1.0,
+        "Exp4D": 1.0
+      }
+    },
+    {
+      "path": [
+        76,
+        91,
+        97,
+        83,
+        41,
+        23,
+        17,
+        34,
+        76
+      ],
+      "initial_holonomies": {
+        "Ctrl1A": 1.0,
+        "Ctrl1B": 1.0,
+        "Ctrl2": -1.0,
+        "Ctrl3": 1.0,
+        "Exp4A": 1.0,
+        "Exp4B": 1.0,
+        "Exp4C": -1.0,
+        "Exp4D": 1.0
+      }
+    },
+    {
+      "path": [
+        76,
+        92,
+        98,
+        84,
+        42,
+        24,
+        18,
+        34,
+        76
+      ],
+      "initial_holonomies": {
+        "Ctrl1A": 1.0,
+        "Ctrl1B": 1.0,
+        "Ctrl2": 1.0,
+        "Ctrl3": 1.0,
+        "Exp4A": 1.0,
+        "Exp4B": 1.0,
+        "Exp4C": -1.0,
+        "Exp4D": 1.0
+      }
+    },
+    {
+      "path": [
+        76,
+        87,
+        77,
+        95,
+        101,
+        85,
+        43,
+        11,
+        5,
+        3,
+        2,
+        34,
+        76
+      ],
+      "initial_holonomies": {
+        "Ctrl1A": 1.0,
+        "Ctrl1B": 1.0,
+        "Ctrl2": -1.0,
+        "Ctrl3": 1.0,
+        "Exp4A": 1.0,
+        "Exp4B": 1.0,
+        "Exp4C": -1.0,
+        "Exp4D": 1.0
+      }
+    }
+  ]
+}

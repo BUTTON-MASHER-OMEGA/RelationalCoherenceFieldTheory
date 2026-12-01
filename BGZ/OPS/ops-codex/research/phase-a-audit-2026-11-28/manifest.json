@@ -1,0 +1,60 @@
+{
+  "date": "2026-11-28",
+  "revisions": {
+    "rcf": "57af06b5ac7c73b66839f70ebba3293399a1c880",
+    "rcmt": "666ed97aaa1d11f82d0a9881e99bb0c9cae2d225"
+  },
+  "environment": {
+    "python": "3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, 15:03:56) [MSC v.1929 64 bit (AMD64)]",
+    "numpy": "1.26.4",
+    "networkx": "3.5",
+    "scipy": "1.16.3",
+    "platform": "Windows-11-10.0.26200-SP0"
+  },
+  "source_hashes": {
+    "projects\\ops-antigravity\\research\\phase_a_600cell_ensemble\\ops_phase_a_600cell_ensemble.py": "6f3c457aa1c0de970c320ec294e39dcecc4c17e78d358c916f0dfd3a219cee13",
+    "projects\\ops-antigravity\\research\\phase_a_600cell_ensemble\\OPS_Phase_A_Complete_600Cell_Ensemble_Report.md": "8b0414d8af1cee58efe85feec42d28153efdf8b4081ebdcc715344f26b90c12a",
+    "projects\\ops-antigravity\\research\\phase_a_600cell_ensemble\\reproducibility_manifest.json": "a750eb1869c63a99df5bf675c9e97f88c228fef936fcab91bf50e4a645479eb0",
+    "projects\\ops-antigravity\\research\\phase_a_600cell_ensemble\\data\\automorphism_group_summary.npz": "f3a558014f8a8349007d79cc990fb1c2193cb18bad03aa5a439d2f32142abf90",
+    "projects\\ops-antigravity\\research\\phase_a_600cell_ensemble\\data\\canonical_axial_cycles_and_x40_ensemble.json": "aca8b4fe572b1cdda44cde7436397ec7e29c1467b6097b7bf82d16b152e6bc67",
+    "projects\\ops-antigravity\\research\\phase_a_600cell_ensemble\\data\\coboundary_and_loop_matrices.npz": "b9376b59f720e2debebeb4c8af1976ca8e373e3ee1c5f96c81e525006d4d4d9b",
+    "projects\\ops-antigravity\\research\\phase_a_600cell_ensemble\\data\\ensemble_incidence_and_overlap.npz": "d6d1c04b4682c3f47dd9c238a4572e489ffd0e8f7af13e4ebea3101f2a21e3ef",
+    "projects\\ops-antigravity\\research\\phase_a_600cell_ensemble\\data\\ensemble_overlap_catalog.json": "061fd152a195e1c511697cfc293b83fbdd78dcd6692e648780fcf58685f941c7",
+    "projects\\ops-antigravity\\research\\phase_a_600cell_ensemble\\data\\loop_diagnostic_summary.json": "9214292bebd90901fd0eac953d40fa8770f23d8b6d23a0e7cb2d157e939bceeb",
+    "projects\\ops-antigravity\\research\\phase_a_600cell_ensemble\\data\\parent_simplex_incidence.npz": "31baf40bddab915d53ccdf2ece05c73f542a278d296b56276fe85b17a537817f",
+    "projects\\ops-antigravity\\research\\phase_a_600cell_ensemble\\data\\parent_simplex_summary.json": "87784a5532d6d7157c3a371857f4dbad6eaef9768256604c993393131a64a917",
+    "projects\\ops-antigravity\\research\\phase_a_600cell_ensemble\\data\\primal_to_dual_incidence.npz": "694477c0c3f32b0bf9f4770450d1621ccea74d07b4fab2848854e9ca068a1756",
+    "projects\\ops-antigravity\\research\\phase_a_600cell_ensemble\\data\\primal_to_dual_mapping.json": "93f952345364ca38178e5e4bc116bf5f18e39da2672b682e6aeaf097e8c64447",
+    "projects\\ops-antigravity\\research\\phase_a_600cell_ensemble\\data\\single_edge_calibration.json": "69163a277d26636d929649dbd96a907df590c036f8ca19515ea42f4e4df636b3",
+    "projects\\ops-antigravity\\research\\phase_a_600cell_ensemble\\data\\single_edge_response_matrices.npz": "df5b65f0c04044d8ec82df84123f5a3a8c66bce3c91a7630ed3392e00af434bc",
+    "projects\\ops-antigravity\\research\\phase_a_600cell_ensemble\\data\\symmetry_and_controls_verification.json": "c621ff5392c5adcd08604d38aa296720398ee67e912bc16cdbba866fa50e72bc",
+    "projects\\ops-antigravity\\research\\phase_a_600cell_ensemble\\figures\\fig1_x40_embedded_in_600cell.png": "a7fc5c31fcfc9d0e11f5b183b9d60ad5ed79d49cda919ee174794e5c8a48fee1",
+    "projects\\ops-antigravity\\research\\phase_a_600cell_ensemble\\figures\\fig2_ensemble_overlap_and_partition_obstruction.png": "b126ad822eda35f17c20413cd55a377aa20b39c6536269620b4d90fb5aba8bbe",
+    "projects\\ops-antigravity\\research\\phase_a_600cell_ensemble\\figures\\fig3_single_edge_primal_dual_calibration.png": "6b44ffc8f8bdc9a1fd77ae9f1ab294e17072848c56bdf2498c66da785042605c",
+    "rcf\\src\\python\\rcf_core\\geometry\\polytopes\\regular_4d.py": "d343456dfd4c542d6b6a2a0693a77ee5af896caca3a4ebe3d13d23fa9f3e0780",
+    "rcf\\src\\existing_python\\120cell_adjacency.txt": "699318ee54bfb8ebecce242fab927ff5c196a0ef0de950e3d73cf745d3f42293"
+  },
+  "audit_code_hashes": {
+    "core.py": "f69a3dfee619fa73a0eb6145c5acbc4f2387f356f6234228362f382efd0a5806",
+    "extra.py": "fb155761c628342a0af06e5f86391cb6f67b7b7b061e89cda993673155909da7",
+    "symmetry.py": "61f26935d8bc26e20dbec4aaeeb3af35bed54f08bb3a4cd9e7b4c0868d508626",
+    "topology.py": "30d278363d0474caff65f7f0b620b7352e43a2d5c9c71aed57e6557183a785ec",
+    "verify.py": "b4756d51bb5b165ae253af8d708a9464eaabf03efa697901f4a3669a6478aaf9"
+  },
+  "commands": [
+    "core.py",
+    "symmetry.py",
+    "topology.py",
+    "extra.py",
+    "verify.py"
+  ],
+  "all_inputs_read_only": true,
+  "working_directory": "C:\\Users\\blaur\\projects\\theory",
+  "exact_commands": [
+    "& C:\\Users\\blaur\\anaconda3\\envs\\glyphnet\\python.exe -X utf8 -B projects/ops-codex/research/phase-a-audit-2026-11-28/core.py",
+    "& C:\\Users\\blaur\\anaconda3\\envs\\glyphnet\\python.exe -X utf8 -B projects/ops-codex/research/phase-a-audit-2026-11-28/symmetry.py",
+    "& C:\\Users\\blaur\\anaconda3\\envs\\glyphnet\\python.exe -X utf8 -B projects/ops-codex/research/phase-a-audit-2026-11-28/topology.py",
+    "& C:\\Users\\blaur\\anaconda3\\envs\\glyphnet\\python.exe -X utf8 -B projects/ops-codex/research/phase-a-audit-2026-11-28/extra.py",
+    "& C:\\Users\\blaur\\anaconda3\\envs\\glyphnet\\python.exe -X utf8 -B projects/ops-codex/research/phase-a-audit-2026-11-28/verify.py"
+  ]
+}

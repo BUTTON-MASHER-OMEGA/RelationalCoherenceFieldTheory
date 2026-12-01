@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-24",
+  "sources": {
+    "projects\\ops-antigravity\\research\\rcmt_twist_alignment_vs_annihilation.py": "77f5a3ccb2fcec5f4bac250bf8bd399a7fc7b456d76073babc17927d82d3659c",
+    "projects\\ops-antigravity\\research\\RCMT_Twist_Alignment_vs_Annihilation_Report.md": "6eb68766615e2bf5f283a85f019748dccbccda1baa81dd13443b5f821647fd09"
+  },
+  "audit_sha256": "c90ea5632158c39587309ff75c21300a23c61f3e9c4d16285d7ba114da23c08d",
+  "runtime_seconds": 22.15581789999851,
+  "python": "3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, 15:03:56) [MSC v.1929 64 bit (AMD64)]",
+  "numpy": "1.26.4"
+}

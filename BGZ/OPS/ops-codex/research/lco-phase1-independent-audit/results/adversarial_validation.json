@@ -1,0 +1,57 @@
+[
+  {
+    "label": "memory_gamma_out_of_bounds",
+    "evaluator_admissible": true,
+    "commit": "ValueError: Memory gamma=2.0 at 'a' exceeds [0,1] while strict_upstream_gamma_bounds=True.",
+    "unchanged": true
+  },
+  {
+    "label": "memory_wrong_dimension",
+    "evaluator_exception": "ValueError: shapes (2,) and (3,) not aligned: 2 (dim 0) != 3 (dim 0)",
+    "commit": "ValueError: Memory anchor at 'a' has dim 3 != 2.",
+    "unchanged": true
+  },
+  {
+    "label": "unknown_initiator",
+    "evaluator_exception": "KeyError: 'missing'",
+    "commit": "success",
+    "unchanged": false
+  },
+  {
+    "label": "invalid_mode",
+    "evaluator_admissible": false,
+    "commit": "ValueError: Cannot normalize near-zero vector (norm=0.000e+00 <= 1.000e-12).",
+    "unchanged": true
+  },
+  {
+    "label": "partial_invalid_commit",
+    "evaluator_admissible": false,
+    "commit": "ValueError: Cannot normalize near-zero vector (norm=0.000e+00 <= 1.000e-12).",
+    "unchanged": true
+  },
+  {
+    "label": "memory_only_path",
+    "path_result": {
+      "n_steps": 1,
+      "cumulative_benefit_B": 0.0,
+      "cumulative_resistance_R": 0.0,
+      "cumulative_net_delta_L": 0.0,
+      "peak_intermediate_mismatch_excursion": 0.0,
+      "endpoint_benefit_B": 0.0,
+      "endpoint_resistance_R": 0.0,
+      "endpoint_net_delta_L": 0.0,
+      "path_excess_resistance_over_endpoint": 0.0,
+      "step_records": [
+        {
+          "step_index": 0,
+          "label": "",
+          "B": 0.0,
+          "R": 0.0,
+          "delta_L": 0.0,
+          "total_mismatch_after": 0.0
+        }
+      ]
+    },
+    "independent_total_with_memory_delta": 1.0
+  }
+]

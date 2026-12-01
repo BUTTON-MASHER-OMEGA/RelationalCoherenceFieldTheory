@@ -1,0 +1,120 @@
+[
+  {
+    "scenario": "Ctrl1A",
+    "carrier": "A",
+    "skipped_trivial": true,
+    "before_sign": 1.0
+  },
+  {
+    "scenario": "Ctrl1A",
+    "carrier": "B",
+    "skipped_trivial": true,
+    "before_sign": 1.0
+  },
+  {
+    "scenario": "Ctrl1B",
+    "carrier": "A",
+    "skipped_trivial": true,
+    "before_sign": 1.0
+  },
+  {
+    "scenario": "Ctrl1B",
+    "carrier": "B",
+    "skipped_trivial": true,
+    "before_sign": 1.0
+  },
+  {
+    "scenario": "Ctrl2",
+    "carrier": "A",
+    "signed_joint_delta": -0.07146089432914993,
+    "accepted": true,
+    "before_sign": -1.0,
+    "after_sign": 1.0
+  },
+  {
+    "scenario": "Ctrl2",
+    "carrier": "B",
+    "skipped_trivial": true,
+    "before_sign": 1.0
+  },
+  {
+    "scenario": "Ctrl3",
+    "carrier": "A",
+    "signed_joint_delta": 0.48130759327285244,
+    "accepted": false,
+    "before_sign": -1.0,
+    "after_sign": -1.0
+  },
+  {
+    "scenario": "Ctrl3",
+    "carrier": "B",
+    "signed_joint_delta": 0.47858024889249184,
+    "accepted": false,
+    "before_sign": -1.0,
+    "after_sign": -1.0
+  },
+  {
+    "scenario": "Exp4A",
+    "carrier": "A",
+    "signed_joint_delta": -0.5761586179190821,
+    "accepted": true,
+    "before_sign": -1.0,
+    "after_sign": 1.0
+  },
+  {
+    "scenario": "Exp4A",
+    "carrier": "B",
+    "signed_joint_delta": 1.094991331641126,
+    "accepted": false,
+    "before_sign": -1.0,
+    "after_sign": -1.0
+  },
+  {
+    "scenario": "Exp4B",
+    "carrier": "A",
+    "signed_joint_delta": 0.32058217070844486,
+    "accepted": false,
+    "before_sign": -1.0,
+    "after_sign": -1.0
+  },
+  {
+    "scenario": "Exp4B",
+    "carrier": "B",
+    "signed_joint_delta": 0.3021274965789009,
+    "accepted": false,
+    "before_sign": -1.0,
+    "after_sign": -1.0
+  },
+  {
+    "scenario": "Exp4C",
+    "carrier": "A",
+    "signed_joint_delta": -0.15235696623429118,
+    "accepted": true,
+    "before_sign": -1.0,
+    "after_sign": 1.0
+  },
+  {
+    "scenario": "Exp4C",
+    "carrier": "B",
+    "signed_joint_delta": -0.15495574699272985,
+    "accepted": true,
+    "before_sign": -1.0,
+    "after_sign": 1.0
+  },
+  {
+    "scenario": "Exp4D",
+    "carrier": "A",
+    "signed_joint_delta": 0.4896934107936832,
+    "accepted": false,
+    "before_sign": -1.0,
+    "after_sign": -1.0
+  },
+  {
+    "scenario": "Exp4D",
+    "carrier": "B",
+    "signed_joint_delta": 0.4780028168540751,
+    "accepted": false,
+    "before_sign": -1.0,
+    "after_sign": -1.0
+  }
+]

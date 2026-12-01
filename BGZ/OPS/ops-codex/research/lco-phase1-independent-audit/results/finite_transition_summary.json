@@ -1,0 +1,325 @@
+[
+  {
+    "graph": "star4",
+    "profile": "P1_initiating_B1",
+    "states": 2048,
+    "actions_per_state": 19,
+    "accepted_transitions": 11968,
+    "stationary_states": 32,
+    "nontrivial_SCC_count": 0,
+    "largest_nontrivial_SCC": 0,
+    "accepted_categories": {
+      "generation_with_benefit": 192,
+      "pure_resolution": 10336,
+      "net_resolution": 1440
+    },
+    "example_cycle": null
+  },
+  {
+    "graph": "star4",
+    "profile": "P2_complete_B1",
+    "states": 2048,
+    "actions_per_state": 19,
+    "accepted_transitions": 11968,
+    "stationary_states": 32,
+    "nontrivial_SCC_count": 0,
+    "largest_nontrivial_SCC": 0,
+    "accepted_categories": {
+      "generation_with_benefit": 192,
+      "pure_resolution": 10336,
+      "net_resolution": 1440
+    },
+    "example_cycle": null
+  },
+  {
+    "graph": "star4",
+    "profile": "P3_total_relational",
+    "states": 2048,
+    "actions_per_state": 19,
+    "accepted_transitions": 11968,
+    "stationary_states": 32,
+    "nontrivial_SCC_count": 0,
+    "largest_nontrivial_SCC": 0,
+    "accepted_categories": {
+      "pure_resolution": 10336,
+      "net_resolution": 1632
+    },
+    "example_cycle": null
+  },
+  {
+    "graph": "star4",
+    "profile": "P4_P1_and_B_positive",
+    "states": 2048,
+    "actions_per_state": 19,
+    "accepted_transitions": 11968,
+    "stationary_states": 32,
+    "nontrivial_SCC_count": 0,
+    "largest_nontrivial_SCC": 0,
+    "accepted_categories": {
+      "generation_with_benefit": 192,
+      "pure_resolution": 10336,
+      "net_resolution": 1440
+    },
+    "example_cycle": null
+  },
+  {
+    "graph": "star4",
+    "profile": "P5_initiating_mean",
+    "states": 2048,
+    "actions_per_state": 19,
+    "accepted_transitions": 11968,
+    "stationary_states": 32,
+    "nontrivial_SCC_count": 0,
+    "largest_nontrivial_SCC": 0,
+    "accepted_categories": {
+      "pure_resolution": 10336,
+      "net_resolution": 1632
+    },
+    "example_cycle": null
+  },
+  {
+    "graph": "star4",
+    "profile": "P6_initiating_pure",
+    "states": 2048,
+    "actions_per_state": 19,
+    "accepted_transitions": 11968,
+    "stationary_states": 32,
+    "nontrivial_SCC_count": 16,
+    "largest_nontrivial_SCC": 36,
+    "accepted_categories": {
+      "generation_with_benefit": 576,
+      "pure_resolution": 10336,
+      "net_resolution": 1056
+    },
+    "example_cycle": [
+      {
+        "source": [
+          [
+            2,
+            3,
+            3,
+            2
+          ],
+          [
+            0,
+            1,
+            1
+          ]
+        ],
+        "target": [
+          [
+            2,
+            2,
+            3,
+            2
+          ],
+          [
+            0,
+            1,
+            1
+          ]
+        ],
+        "action": [
+          "mode",
+          1,
+          2
+        ],
+        "B": 1.0,
+        "R": 0.0
+      },
+      {
+        "source": [
+          [
+            2,
+            2,
+            3,
+            2
+          ],
+          [
+            0,
+            1,
+            1
+          ]
+        ],
+        "target": [
+          [
+            3,
+            2,
+            3,
+            2
+          ],
+          [
+            0,
+            1,
+            1
+          ]
+        ],
+        "action": [
+          "mode",
+          0,
+          3
+        ],
+        "B": 1.0,
+        "R": 2.0
+      },
+      {
+        "source": [
+          [
+            3,
+            2,
+            3,
+            2
+          ],
+          [
+            0,
+            1,
+            1
+          ]
+        ],
+        "target": [
+          [
+            3,
+            3,
+            3,
+            2
+          ],
+          [
+            0,
+            1,
+            1
+          ]
+        ],
+        "action": [
+          "mode",
+          1,
+          3
+        ],
+        "B": 1.0,
+        "R": 0.0
+      },
+      {
+        "source": [
+          [
+            3,
+            3,
+            3,
+            2
+          ],
+          [
+            0,
+            1,
+            1
+          ]
+        ],
+        "target": [
+          [
+            2,
+            3,
+            3,
+            2
+          ],
+          [
+            0,
+            1,
+            1
+          ]
+        ],
+        "action": [
+          "mode",
+          0,
+          2
+        ],
+        "B": 1.0,
+        "R": 2.0
+      }
+    ]
+  },
+  {
+    "graph": "frustrated_triangle",
+    "profile": "P1_initiating_B1",
+    "states": 512,
+    "actions_per_state": 15,
+    "accepted_transitions": 2016,
+    "stationary_states": 112,
+    "nontrivial_SCC_count": 0,
+    "largest_nontrivial_SCC": 0,
+    "accepted_categories": {
+      "balanced_redistribution": 384,
+      "pure_resolution": 1632
+    },
+    "example_cycle": null
+  },
+  {
+    "graph": "frustrated_triangle",
+    "profile": "P2_complete_B1",
+    "states": 512,
+    "actions_per_state": 15,
+    "accepted_transitions": 2016,
+    "stationary_states": 112,
+    "nontrivial_SCC_count": 0,
+    "largest_nontrivial_SCC": 0,
+    "accepted_categories": {
+      "balanced_redistribution": 384,
+      "pure_resolution": 1632
+    },
+    "example_cycle": null
+  },
+  {
+    "graph": "frustrated_triangle",
+    "profile": "P3_total_relational",
+    "states": 512,
+    "actions_per_state": 15,
+    "accepted_transitions": 1632,
+    "stationary_states": 112,
+    "nontrivial_SCC_count": 0,
+    "largest_nontrivial_SCC": 0,
+    "accepted_categories": {
+      "pure_resolution": 1632
+    },
+    "example_cycle": null
+  },
+  {
+    "graph": "frustrated_triangle",
+    "profile": "P4_P1_and_B_positive",
+    "states": 512,
+    "actions_per_state": 15,
+    "accepted_transitions": 2016,
+    "stationary_states": 112,
+    "nontrivial_SCC_count": 0,
+    "largest_nontrivial_SCC": 0,
+    "accepted_categories": {
+      "balanced_redistribution": 384,
+      "pure_resolution": 1632
+    },
+    "example_cycle": null
+  },
+  {
+    "graph": "frustrated_triangle",
+    "profile": "P5_initiating_mean",
+    "states": 512,
+    "actions_per_state": 15,
+    "accepted_transitions": 1632,
+    "stationary_states": 112,
+    "nontrivial_SCC_count": 0,
+    "largest_nontrivial_SCC": 0,
+    "accepted_categories": {
+      "pure_resolution": 1632
+    },
+    "example_cycle": null
+  },
+  {
+    "graph": "frustrated_triangle",
+    "profile": "P6_initiating_pure",
+    "states": 512,
+    "actions_per_state": 15,
+    "accepted_transitions": 1968,
+    "stationary_states": 112,
+    "nontrivial_SCC_count": 0,
+    "largest_nontrivial_SCC": 0,
+    "accepted_categories": {
+      "balanced_redistribution": 384,
+      "pure_resolution": 1584
+    },
+    "example_cycle": null
+  }
+]

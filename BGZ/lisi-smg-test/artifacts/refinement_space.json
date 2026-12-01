@@ -1,0 +1,540 @@
+{
+  "schema": "phase6b.refinement-space.v1",
+  "immutability": {
+    "inputs_read_only": true,
+    "prior_artifact_sha256": {
+      "24cell_incidence.json": "f7a4ee9b7b311040e7da64d172fd234b0918cbbaf567ca5fda257d12093d887b",
+      "24cell_overlap_graph.json": "79af5d3fd5877595f35318c57eb59f5b065a73c0c0ef7236b270d1788cb4a9e2",
+      "bridge_graph.json": "65e6f84cb34d7b0599b5b8fc32dcdbe4e37d3758f3b1cc4397aa346b63398a28",
+      "fiber_graph.json": "2126c5db3ff9c6d6e5fdf1af7bcd4abd550f7539af54a207422eabe39bfc7725",
+      "fiber_orbits.json": "7147931ed36e77a6b3006380610382b3fd35d97f8f90aee5ef13de0c6125f1ff",
+      "inscribed_24cells.json": "4e74a3853d13ac7dd8b6b84f07b78c06c9be1cb1e88ca964a85ca34c48104d64",
+      "interface_map.json": "feb40f4b7c1375fc1412ffa9095dfe114efbec86c2c0786e9011fa8390a4e7ca",
+      "intrinsic_partitions.json": "88e442e964163c2fadb54f5918ccecf1582bc4ca6878f8666d503d2b2d51ed45",
+      "lisi_120cell_transport.json": "ba8fce2aaa318c1d750c4314653949eee44440ace4077ccd05b8e9c2d644afcb",
+      "lisi_24cell_embedding.json": "58b5346e7fe9ccc12befa34cd2cf6a05badb2201a552c3d03be5876879c7396b",
+      "minimal_generators.json": "0cc6105b29dc22474099a8008bd8f5f16c5fdfffec39d0e83b659e50803ab5b3",
+      "phase12_dual_incidence.json": "3f9c34be873eff9807fe16c177200b939f47e951f904c490710ca5e708588402",
+      "preservation_table.json": "1a759817797c1637d069d60d014b873ad660a12d578fe3d1746cfaf41cea1808",
+      "unmatched_structures.json": "03c16a843b40d15765bd0ebc9315c488f363fbd203f3985a48f7e7ea7b2ad591"
+    },
+    "reference_sha256": {
+      "lisi_pdf": "b28adc84db955ee87afe74432a5e4bb855ca955db804b611f26b9fb30613a030",
+      "smg": "8fceb36dac01495f311f1224dee1e334868c2d23634a6a9290805db7720dcb3a"
+    }
+  },
+  "classification_contract": {
+    "mathematically_required": "present in and forced by the verified input structure",
+    "mathematically_admissible": "can be added consistently but is not selected by the verified input structure",
+    "mathematically_unconstrained": "not determined by the verified structure; arbitrary decorations form an unbounded family"
+  },
+  "mathematically_required": {
+    "generation_partition": {
+      "block_count": 3,
+      "block_size": 8,
+      "blocks": [
+        [
+          "F00",
+          "F01",
+          "F07",
+          "F08",
+          "F15",
+          "F19",
+          "F21",
+          "F23"
+        ],
+        [
+          "F02",
+          "F03",
+          "F04",
+          "F10",
+          "F11",
+          "F17",
+          "F18",
+          "F22"
+        ],
+        [
+          "F05",
+          "F06",
+          "F09",
+          "F12",
+          "F13",
+          "F14",
+          "F16",
+          "F20"
+        ]
+      ],
+      "induced_verified_action_order": 3,
+      "induced_action_type": "C3",
+      "transitive": true
+    },
+    "antipodal_pairs_per_generation": [
+      [
+        "P00",
+        "P05",
+        "P06",
+        "P10"
+      ],
+      [
+        "P01",
+        "P02",
+        "P08",
+        "P11"
+      ],
+      [
+        "P03",
+        "P04",
+        "P07",
+        "P09"
+      ]
+    ],
+    "generation_quotient": {
+      "within_generation_edges": 0,
+      "between_generation_edge_counts": {
+        "G0-G1": 32,
+        "G0-G2": 32,
+        "G1-G2": 32
+      },
+      "fiber_neighbor_profile_distribution": {
+        "(0, 4, 4)": 8,
+        "(4, 0, 4)": 8,
+        "(4, 4, 0)": 8
+      },
+      "all_triangles_are_generation_transversals": true,
+      "triangle_profile_distribution": {
+        "(1, 1, 1)": 96
+      },
+      "all_octahedra_have_two_fibers_per_generation": true,
+      "octahedron_profile_distribution": {
+        "(2, 2, 2)": 24
+      },
+      "all_residual_stars_attach_two_fibers_per_generation": true,
+      "star_profile_distribution": {
+        "(2, 2, 2)": 24
+      }
+    },
+    "antipodal_pair_quotient": {
+      "vertices": 12,
+      "simple_edges": 48,
+      "edge_multiplicity_distribution": {
+        "2": 48
+      },
+      "is_complete_tripartite_K4_4_4_with_multiplicity_2": true
+    }
+  },
+  "natural_refinements": {
+    "compatible_block_chains": [
+      {
+        "path_id": "Q0",
+        "chain": "8-fiber generation -> two 4-fiber blocks -> four 2-fiber antipodal pairs -> fibers",
+        "refines_generation_system": true,
+        "is_refined_by_pair_system": true,
+        "generation_splits": [
+          {
+            "generation_id": "G0",
+            "quad_blocks": [
+              [
+                "F00",
+                "F01",
+                "F07",
+                "F19"
+              ],
+              [
+                "F08",
+                "F15",
+                "F21",
+                "F23"
+              ]
+            ],
+            "pair_blocks_per_quad": [
+              [
+                "P00",
+                "P05"
+              ],
+              [
+                "P06",
+                "P10"
+              ]
+            ]
+          },
+          {
+            "generation_id": "G1",
+            "quad_blocks": [
+              [
+                "F02",
+                "F03",
+                "F04",
+                "F11"
+              ],
+              [
+                "F10",
+                "F17",
+                "F18",
+                "F22"
+              ]
+            ],
+            "pair_blocks_per_quad": [
+              [
+                "P01",
+                "P02"
+              ],
+              [
+                "P08",
+                "P11"
+              ]
+            ]
+          },
+          {
+            "generation_id": "G2",
+            "quad_blocks": [
+              [
+                "F05",
+                "F06",
+                "F13",
+                "F20"
+              ],
+              [
+                "F09",
+                "F12",
+                "F14",
+                "F16"
+              ]
+            ],
+            "pair_blocks_per_quad": [
+              [
+                "P03",
+                "P04"
+              ],
+              [
+                "P07",
+                "P09"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "path_id": "Q1",
+        "chain": "8-fiber generation -> two 4-fiber blocks -> four 2-fiber antipodal pairs -> fibers",
+        "refines_generation_system": true,
+        "is_refined_by_pair_system": true,
+        "generation_splits": [
+          {
+            "generation_id": "G0",
+            "quad_blocks": [
+              [
+                "F00",
+                "F01",
+                "F08",
+                "F21"
+              ],
+              [
+                "F07",
+                "F15",
+                "F19",
+                "F23"
+              ]
+            ],
+            "pair_blocks_per_quad": [
+              [
+                "P00",
+                "P06"
+              ],
+              [
+                "P05",
+                "P10"
+              ]
+            ]
+          },
+          {
+            "generation_id": "G1",
+            "quad_blocks": [
+              [
+                "F02",
+                "F11",
+                "F17",
+                "F18"
+              ],
+              [
+                "F03",
+                "F04",
+                "F10",
+                "F22"
+              ]
+            ],
+            "pair_blocks_per_quad": [
+              [
+                "P01",
+                "P11"
+              ],
+              [
+                "P02",
+                "P08"
+              ]
+            ]
+          },
+          {
+            "generation_id": "G2",
+            "quad_blocks": [
+              [
+                "F05",
+                "F09",
+                "F12",
+                "F20"
+              ],
+              [
+                "F06",
+                "F13",
+                "F14",
+                "F16"
+              ]
+            ],
+            "pair_blocks_per_quad": [
+              [
+                "P03",
+                "P07"
+              ],
+              [
+                "P04",
+                "P09"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "path_id": "Q2",
+        "chain": "8-fiber generation -> two 4-fiber blocks -> four 2-fiber antipodal pairs -> fibers",
+        "refines_generation_system": true,
+        "is_refined_by_pair_system": true,
+        "generation_splits": [
+          {
+            "generation_id": "G0",
+            "quad_blocks": [
+              [
+                "F00",
+                "F01",
+                "F15",
+                "F23"
+              ],
+              [
+                "F07",
+                "F08",
+                "F19",
+                "F21"
+              ]
+            ],
+            "pair_blocks_per_quad": [
+              [
+                "P00",
+                "P10"
+              ],
+              [
+                "P05",
+                "P06"
+              ]
+            ]
+          },
+          {
+            "generation_id": "G1",
+            "quad_blocks": [
+              [
+                "F02",
+                "F10",
+                "F11",
+                "F22"
+              ],
+              [
+                "F03",
+                "F04",
+                "F17",
+                "F18"
+              ]
+            ],
+            "pair_blocks_per_quad": [
+              [
+                "P01",
+                "P08"
+              ],
+              [
+                "P02",
+                "P11"
+              ]
+            ]
+          },
+          {
+            "generation_id": "G2",
+            "quad_blocks": [
+              [
+                "F05",
+                "F14",
+                "F16",
+                "F20"
+              ],
+              [
+                "F06",
+                "F09",
+                "F12",
+                "F13"
+              ]
+            ],
+            "pair_blocks_per_quad": [
+              [
+                "P03",
+                "P09"
+              ],
+              [
+                "P04",
+                "P07"
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "direct_chain": "8-fiber generation -> four antipodal pairs -> fibers",
+    "three_size4_systems_are_alternatives_not_an_ordering": true,
+    "collective_size4_family_is_canonical_under_verified_action": true,
+    "local_size4_splits_exhaust_three_pair_matchings": true,
+    "fiber_vertex_orbit_refinement": [
+      {
+        "orbit_id": "V00",
+        "global_size": 96,
+        "per_fiber_counts": [
+          4
+        ]
+      },
+      {
+        "orbit_id": "V01",
+        "global_size": 96,
+        "per_fiber_counts": [
+          4
+        ]
+      },
+      {
+        "orbit_id": "V02",
+        "global_size": 96,
+        "per_fiber_counts": [
+          4
+        ]
+      },
+      {
+        "orbit_id": "V03",
+        "global_size": 96,
+        "per_fiber_counts": [
+          4
+        ]
+      },
+      {
+        "orbit_id": "V05",
+        "global_size": 96,
+        "per_fiber_counts": [
+          4
+        ]
+      }
+    ],
+    "verified_action_orbit_predicates": {
+      "target_vertex_orbits": 11,
+      "target_edge_orbits": 16,
+      "star_orbits": 3,
+      "triangle_orbits": 3,
+      "octahedron_orbits": 3,
+      "pentagon_orbits": 3,
+      "bridge_orbits": 1
+    },
+    "full_action_coarsening": {
+      "target_vertex_orbit_count": 4,
+      "star_orbit_count": 1,
+      "bridge_orbit_count": 1
+    }
+  },
+  "design_freedom": {
+    "generation_orderings": {
+      "choice_count": 6,
+      "verified_action_orbit_sizes": [
+        3,
+        3
+      ],
+      "fixed_ordering_count": 0
+    },
+    "one_pair_per_generation_sections": {
+      "choice_count": 64,
+      "verified_action_orbit_count": 4,
+      "verified_action_orbit_sizes": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "representatives": [
+        [
+          "P00",
+          "P01",
+          "P03"
+        ],
+        [
+          "P00",
+          "P01",
+          "P04"
+        ],
+        [
+          "P00",
+          "P01",
+          "P07"
+        ],
+        [
+          "P00",
+          "P01",
+          "P09"
+        ]
+      ],
+      "fixed_section_count": 0,
+      "representative_stabilizer_orders": [
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    "local_pair_actions": [
+      {
+        "generation_id": "G0",
+        "stabilizer_order": 32,
+        "induced_local_action_order": 4,
+        "local_orbit_sizes": [
+          4
+        ],
+        "transitive_on_four_pairs": true
+      },
+      {
+        "generation_id": "G1",
+        "stabilizer_order": 32,
+        "induced_local_action_order": 4,
+        "local_orbit_sizes": [
+          4
+        ],
+        "transitive_on_four_pairs": true
+      },
+      {
+        "generation_id": "G2",
+        "stabilizer_order": 32,
+        "induced_local_action_order": 4,
+        "local_orbit_sizes": [
+          4
+        ],
+        "transitive_on_four_pairs": true
+      }
+    ],
+    "unbounded_decorations": "Arbitrary labels, weights, operators, and added relations are not finitely enumerable without a declared extension language."
+  },
+  "unconstrained_structures": [
+    "names and interpretations of carriers",
+    "ordering of the three generation blocks",
+    "selection among the three compatible size-4 block systems",
+    "selection of one pair from the four-pair local orbit",
+    "meaning assigned to bridges, stars, facets, cycles, or boundaries",
+    "choice of projection codomain and projection labels",
+    "operator choice and spectral data not present in verified artifacts",
+    "implementation indexing, seeds, and representative choices"
+  ]
+}

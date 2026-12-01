@@ -1,0 +1,226 @@
+{
+  "schema": "phase6d.local-four-lattice.v1",
+  "raw": {
+    "type": [
+      "Boolean algebra B4",
+      "Boolean lattice",
+      "face poset of a 3-simplex",
+      "4-cube vertex graph"
+    ],
+    "rank_counts": {
+      "0": 1,
+      "1": 4,
+      "2": 6,
+      "3": 4,
+      "4": 1
+    },
+    "cover_edge_count": 32,
+    "cover_edges": [
+      [
+        "0x0",
+        "0x1"
+      ],
+      [
+        "0x0",
+        "0x2"
+      ],
+      [
+        "0x0",
+        "0x4"
+      ],
+      [
+        "0x0",
+        "0x8"
+      ],
+      [
+        "0x1",
+        "0x3"
+      ],
+      [
+        "0x1",
+        "0x5"
+      ],
+      [
+        "0x1",
+        "0x9"
+      ],
+      [
+        "0x2",
+        "0x3"
+      ],
+      [
+        "0x2",
+        "0x6"
+      ],
+      [
+        "0x2",
+        "0xa"
+      ],
+      [
+        "0x3",
+        "0x7"
+      ],
+      [
+        "0x3",
+        "0xb"
+      ],
+      [
+        "0x4",
+        "0x5"
+      ],
+      [
+        "0x4",
+        "0x6"
+      ],
+      [
+        "0x4",
+        "0xc"
+      ],
+      [
+        "0x5",
+        "0x7"
+      ],
+      [
+        "0x5",
+        "0xd"
+      ],
+      [
+        "0x6",
+        "0x7"
+      ],
+      [
+        "0x6",
+        "0xe"
+      ],
+      [
+        "0x7",
+        "0xf"
+      ],
+      [
+        "0x8",
+        "0x9"
+      ],
+      [
+        "0x8",
+        "0xa"
+      ],
+      [
+        "0x8",
+        "0xc"
+      ],
+      [
+        "0x9",
+        "0xb"
+      ],
+      [
+        "0x9",
+        "0xd"
+      ],
+      [
+        "0xa",
+        "0xb"
+      ],
+      [
+        "0xa",
+        "0xe"
+      ],
+      [
+        "0xb",
+        "0xf"
+      ],
+      [
+        "0xc",
+        "0xd"
+      ],
+      [
+        "0xc",
+        "0xe"
+      ],
+      [
+        "0xd",
+        "0xf"
+      ],
+      [
+        "0xe",
+        "0xf"
+      ]
+    ]
+  },
+  "orbit_poset": {
+    "rank_counts": {
+      "0": 1,
+      "1": 1,
+      "2": 3,
+      "3": 1,
+      "4": 1
+    },
+    "cover_edges": [
+      [
+        "L0",
+        "L1"
+      ],
+      [
+        "L1",
+        "L2"
+      ],
+      [
+        "L1",
+        "L3"
+      ],
+      [
+        "L1",
+        "L4"
+      ],
+      [
+        "L2",
+        "L5"
+      ],
+      [
+        "L3",
+        "L5"
+      ],
+      [
+        "L4",
+        "L5"
+      ],
+      [
+        "L5",
+        "L6"
+      ]
+    ],
+    "diagram_layers": [
+      [
+        "L0"
+      ],
+      [
+        "L1"
+      ],
+      [
+        "L2",
+        "L3",
+        "L4"
+      ],
+      [
+        "L5"
+      ],
+      [
+        "L6"
+      ]
+    ],
+    "is_lattice": true,
+    "is_distributive": false,
+    "middle_interval_type": "M3 diamond lattice",
+    "distributivity_counterexample": {
+      "x": "L2",
+      "y": "L3",
+      "z": "L4",
+      "x_meet_y_join_z": "L2",
+      "x_meet_y_join_x_meet_z": "L1"
+    }
+  },
+  "complement": {
+    "is_order_reversing_involution_on_orbits": true,
+    "is_lattice_complement_on_orbit_lattice": false,
+    "reason": "each occupancy-two orbit is fixed by set complementation, so its meet with its image is itself rather than the lattice bottom"
+  }
+}

@@ -1,0 +1,49 @@
+# Research report: twist-preserving alignment under external constraint
+
+2026-11-22. Independent implementation and adversarial validation. Research findings only.
+
+**The full motivating behavior was not demonstrated.** The tested local LCO profile reduces internal mismatch from noisy initialization, and mode labels can reorganize while a loop product remains nontrivial. However, that persistence follows from freezing the underlying connection. Allowing a specified local connection update flattens closure in all nine adversarial runs. Increasing external influence improves interface alignment; it does not produce the proposed combination of progressively better internal coherence and increasing interface mismatch in the active-port matrix.
+
+This is a useful negative result for a disclosed U(1) adapter on the actual repository 600-cell graph. It is not a refutation of every realization of RCMT twist. The repository does not currently supply the mathematical carrier and admissible transport transitions needed to test that stronger proposition directly.
+
+## What was implemented and established
+
+**Verified:** upstream constructors produce the actual120-vertex,720-edge,1,200-triangle,600-tetrahedron 600-cell structure used by every run. Scoring imports the upstream abstract LCO interface and instantiates its documented example: uniform mean mismatch plus population variance, including γ-weighted memory. This is an implementation of documented machinery, rather than reuse of an existing concrete simulator. The source geometry and normative documents remain unchanged; inspected file hashes and commit SHAs are recorded.
+
+**Adapter:** unit complex modes at vertices, reciprocal edge transports, a24-vertex inscribed D4 interface-port set, indexed external relations, previous-accepted-mode anchors, finite candidate banks, strict local acceptance and explicit schedules. These choices are not derived RCMT architecture. In particular, reorientation is not RCD eliminative alignment; monotone mode elimination is tested separately. No projected spacetime, physical distance, redshift, scale factor or conserved mismatch flux is supplied.
+
+**Derived:** the loop product of effective residual transports equals the underlying connection product. With fixed U, vertex phases cancel around each loop. Thus unchanged W under primary refinement is an algebraic identity, not emergent twist resistance. The seeded seam also creates nontrivial products on five elementary triangles: the configuration is locally curved and does not realize the stronger “locally trivial, globally nontrivial” twist description in `rcmt/global/invariants/twist.md`. The distinction from quaternion multiplicative closure and Hopf-style mapping is documented in `ARCHITECTURE.md`.
+
+**Verified:** all108 primary runs lower internal raw mismatch and internal-only LCO from initialization. None of90 primary runs with active external ports meets the joint internal-improvement/nontrivial-closure/interface-increase criterion. Two zero-port controls do, so internal/interface mismatch can vary oppositely without external causation. Strong uniform constraints drive interface mismatch to zero while leaving internal holonomy nontrivial. Competing constraints lower interface mismatch while raising internal residual relative to weakly constrained endpoints. The A–G decision ledger and exact data are in `RESULTS.md` and `analysis.json`.
+
+**Verified negative controls:** all nine locally scored edge-repair adversaries remove the seeded holonomy. Continuous unit-phase unwinding is possible without changing adjacency. Candidate counts and centroid fidelity fail as substitutes for closure: either can remain unchanged after W fails, and centroid can change under a frame transformation while W persists. Alternative causal schedules change endpoints; transported relabeling and commuting-event controls pass.
+
+**Unknown:** whether a fully specified RCMT twist realization would resist its own allowed LCO-compatible moves, and whether any such realization supports the intended boundary behavior. The present test does not supply an answer by labeling the adapter's restrictions as topology.
+
+## Answers to the six research questions
+
+1. **Can a nontrivially twisted relational configuration become more internally coherent under external constraint?** **Verified for the holonomy proxy, conditional on the adapter:** yes, internal measures decrease from noisy initialization with active external relations. **Unknown for RCMT's stronger twist.** Increasing strength is not demonstrated to cause increasing internal coherence: competing constraints make final internal residual worse as ports increase, while zero-port runs already refine strongly.
+
+2. **Can closure survive without protecting individual mode labels?** **Verified and Derived:** yes for fixed-connection loop holonomy; at least102 vertex indices change in each twisted-uniform primary run. The invariant survives because only vertex modes vary, not because the LCO discovers a protected sector. Unfreezing the seam under a local policy removes it9/9 times. No individual-label conservation is necessary or sufficient.
+
+3. **Can internal mismatch decrease while interface mismatch increases?** **Verified in two controls**, both seed23, competing reference frame, zero active ports, γ0 or0.5. Raw internal mismatch falls from0.677395 to approximately0.010921 or0.010826; interface mismatch rises from0.987258 to1.023881 or1.006622. These are counterfactual-interface measurements without external forcing. **Not observed in any of90 active-port primary runs.** No general impossibility theorem follows.
+
+4. **Which outcomes belong to the LCO and which to adapters?** **Normative:** local mismatch, externally supplied memory weighting, uniform dispersion and scalar candidate scores. **Policy:** accepting unique strict improvements; scoring itself guarantees no descent or convergence. **Adapters:** carrier/transport, frozen connection, ports, candidate bank, anchor mutation, pruning thresholds and schedule. Closure preservation is entirely due to the allowed connection orbit. Global internal improvement is an observed aggregate, not an LCO theorem. Interface trade-offs depend on supplied relations and dynamics.
+
+5. **Evidence of a stable constraint-dominated regime rather than simple elimination or collapse?** **Verified in a limited operational sense:**97/108 primary runs stop under the declared finite-bank policy while retaining all2880 candidates and120 occupied vertices. Thus those states are not obtained by eliminating candidate bands. **Unknown as a robust structural regime:** similar plateaus occur without twist;11 runs hit the cap; causal schedules change endpoints; finite resolution changes residuals; tied-choice stagnation is possible. Uniform interface alignment can be complete despite loop holonomy, and allowing edge updates flattens closure. No robust twist-supported phase or physical mechanism is established.
+
+6. **What is required for an independent projection-scale connection?** **Unknown/undefined currently.** Specify a genuine substrate state/transport sector, its admissible transformations, an actual projection operator and target carrier, and an independently normalized scale observable compatible with finite/local interfaces. Establish which relational data the map consumes, what it preserves or discards, and why changing those data changes projected scale. Neither mismatch nor centroid can be declared length. A graph/connection spectrum is an independent relational diagnostic, but native adjacency is fixed and the connection spectrum is invariant under the primary vertex-frame action: its minimum is approximately0 for trivial U and0.027155 for seeded U. It therefore supplies no alignment-driven shrinking scale in this experiment. No physical frequency or amplitude follows.
+
+## Discrepancies requiring interpretation, not upstream editing
+
+The RCMT twist/holonomy prose asserts LCO resistance but does not provide the executable transport carrier, allowed moves or proof obligation needed here. Our minimal adapter demonstrates why those omissions matter. Its counterexample contradicts any unconditional claim for arbitrary unit-edge transport dynamics; it does not test an unspecified stronger globally protected construction.
+
+RCD alignment means elimination, whereas the main requested refinement narrative can also mean active-mode selection. Both were kept separate. Port multiplicity is a broad external-strength sweep, not the temporal module's bounded κ. The selected D4 subset is not a geometric boundary of the closed600-cell. These distinctions prevent attractive numerical behavior from being promoted into the wrong architectural category.
+
+## Bounded next step
+
+Before another broad simulation, specify one finite transport model that actually realizes the intended global twist and declare its full move set. Ask whether its loop/closure class is invariant under those moves for an algebraic or topological reason, and exhibit the move that would break it if restrictions are relaxed. This is a precise, low-cost proof obligation; it avoids rerunning an experiment whose answer is fixed by freezing U.
+
+Boundary transport and eventual120-cell admissibility additionally need an explicit local mismatch kernel, gradient-record update/persistence semantics, a120-cell admissibility predicate, and a separate projectability contract. No observed internal improvement supplies any of these automatically. The projection-size hypothesis remains undefined pending an independently specified operator.
+
+Exact commands, raw traces, seeds, criteria and source provenance accompany this report. No prior agent outputs were consulted. Investigation stops here; no downstream physical model or authoritative contract change was attempted.

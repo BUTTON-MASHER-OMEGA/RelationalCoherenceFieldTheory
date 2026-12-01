@@ -1,0 +1,2344 @@
+{
+  "B1_C_fixed": {
+    "first_proposed": {
+      "proposal_index": 1,
+      "sweep_index": 1,
+      "step_in_sweep": 1,
+      "accepted_event_index": null,
+      "event_type": "JOINT_EDGE",
+      "local_state_before": {
+        "target_edge_id": 479,
+        "target_edge": [
+          68,
+          69
+        ],
+        "edge_transport_before": 0,
+        "endpoint_modes_before": {
+          "68": [
+            0.5628752304816984,
+            -0.3861624075784707,
+            0.6928186593581658,
+            0.23249166679373306
+          ],
+          "69": [
+            0.3774542895034817,
+            0.2005255117836119,
+            0.13675626943563476,
+            0.8936528975107675
+          ]
+        },
+        "endpoint_anchors_before": {
+          "68": [
+            0.5628752304816984,
+            -0.3861624075784707,
+            0.6928186593581658,
+            0.23249166679373306
+          ],
+          "69": [
+            0.3774542895034817,
+            0.2005255117836119,
+            0.13675626943563476,
+            0.8936528975107675
+          ]
+        },
+        "endpoint_dot_product": 0.4375384027158615,
+        "transported_alignment_before": 0.4375384027158615,
+        "read_region_vertex_count": 19,
+        "read_region_edge_count": 23,
+        "read_transports_before": {
+          "221": 0,
+          "222": 0,
+          "242": 0,
+          "249": 0,
+          "304": 0,
+          "310": 0,
+          "330": 0,
+          "331": 0,
+          "438": 0,
+          "439": 0,
+          "456": 0,
+          "462": 0,
+          "479": 0,
+          "480": 0,
+          "481": 0,
+          "482": 0,
+          "483": 0,
+          "484": 0,
+          "485": 0,
+          "486": 0,
+          "487": 0,
+          "488": 0,
+          "489": 0
+        }
+      },
+      "proposed_edge_flip": {
+        "edge_id": 479,
+        "edge": [
+          68,
+          69
+        ],
+        "prev_transport": 0,
+        "candidate_transport": 1
+      },
+      "admissible": true,
+      "accepted": false,
+      "decision_reason": "rejected_dominated_by_mode_only_keep",
+      "score_before": {
+        "C_eval": 2.266657883997663,
+        "C_u": 1.1856059622513926,
+        "ell_bar_u": 0.9303724953592591,
+        "disp_u": 0.2552334668921334,
+        "ell_mem_u": -1.1102230246251565e-16,
+        "C_v": 1.0810519217462704,
+        "ell_bar_v": 0.8854003329414215,
+        "disp_v": 0.19565158880484892,
+        "ell_mem_v": 5.551115123125783e-17,
+        "C_best_keep_mode_only": 1.785330570098802
+      },
+      "score_after": {
+        "C_eval": 2.0600011960098676,
+        "C_u": 0.9955846620823553,
+        "ell_bar_u": 0.8143414434048771,
+        "disp_u": 0.1812432186774782,
+        "ell_mem_u": 0.0992014718271223,
+        "C_v": 1.0644165339275125,
+        "ell_bar_v": 0.8354083454846516,
+        "disp_v": 0.22900818844286086,
+        "ell_mem_v": 0.07771456625000242
+      },
+      "committed_delta": {},
+      "memory_modified": false,
+      "diagnostics_before": {
+        "curvature_weight": 0,
+        "dual_components_count": 0,
+        "degree4_junctions": 0,
+        "nontrivial_belt_readings": 0,
+        "isoclinic_529_nonzero": 0,
+        "axial_585_nonzero": 0,
+        "double_601_nonzero": 0
+      },
+      "diagnostics_after": {
+        "curvature_weight": 0,
+        "newly_curved_triangles_count": 0,
+        "removed_curved_triangles_count": 0,
+        "dual_components_count": 0,
+        "degree4_junctions": 0,
+        "merges": 0,
+        "splits": 0,
+        "original_12_pentagons": null,
+        "nontrivial_belt_readings": 0,
+        "changed_belt_reading_indices": [],
+        "isoclinic_529_nonzero": 0,
+        "axial_585_nonzero": 0,
+        "double_601_nonzero": 0,
+        "symmetry_after": {
+          "ambient_curvature_stabilizer_order": 14400,
+          "retained_initial_witness_symmetries": null,
+          "antipodally_self_invariant": true,
+          "self_antipodal_overlap_triangles": 0,
+          "overlap_with_initial_antipodal_witness": null
+        }
+      }
+    },
+    "first_rejected": {
+      "proposal_index": 1,
+      "sweep_index": 1,
+      "step_in_sweep": 1,
+      "accepted_event_index": null,
+      "event_type": "JOINT_EDGE",
+      "local_state_before": {
+        "target_edge_id": 479,
+        "target_edge": [
+          68,
+          69
+        ],
+        "edge_transport_before": 0,
+        "endpoint_modes_before": {
+          "68": [
+            0.5628752304816984,
+            -0.3861624075784707,
+            0.6928186593581658,
+            0.23249166679373306
+          ],
+          "69": [
+            0.3774542895034817,
+            0.2005255117836119,
+            0.13675626943563476,
+            0.8936528975107675
+          ]
+        },
+        "endpoint_anchors_before": {
+          "68": [
+            0.5628752304816984,
+            -0.3861624075784707,
+            0.6928186593581658,
+            0.23249166679373306
+          ],
+          "69": [
+            0.3774542895034817,
+            0.2005255117836119,
+            0.13675626943563476,
+            0.8936528975107675
+          ]
+        },
+        "endpoint_dot_product": 0.4375384027158615,
+        "transported_alignment_before": 0.4375384027158615,
+        "read_region_vertex_count": 19,
+        "read_region_edge_count": 23,
+        "read_transports_before": {
+          "221": 0,
+          "222": 0,
+          "242": 0,
+          "249": 0,
+          "304": 0,
+          "310": 0,
+          "330": 0,
+          "331": 0,
+          "438": 0,
+          "439": 0,
+          "456": 0,
+          "462": 0,
+          "479": 0,
+          "480": 0,
+          "481": 0,
+          "482": 0,
+          "483": 0,
+          "484": 0,
+          "485": 0,
+          "486": 0,
+          "487": 0,
+          "488": 0,
+          "489": 0
+        }
+      },
+      "proposed_edge_flip": {
+        "edge_id": 479,
+        "edge": [
+          68,
+          69
+        ],
+        "prev_transport": 0,
+        "candidate_transport": 1
+      },
+      "admissible": true,
+      "accepted": false,
+      "decision_reason": "rejected_dominated_by_mode_only_keep",
+      "score_before": {
+        "C_eval": 2.266657883997663,
+        "C_u": 1.1856059622513926,
+        "ell_bar_u": 0.9303724953592591,
+        "disp_u": 0.2552334668921334,
+        "ell_mem_u": -1.1102230246251565e-16,
+        "C_v": 1.0810519217462704,
+        "ell_bar_v": 0.8854003329414215,
+        "disp_v": 0.19565158880484892,
+        "ell_mem_v": 5.551115123125783e-17,
+        "C_best_keep_mode_only": 1.785330570098802
+      },
+      "score_after": {
+        "C_eval": 2.0600011960098676,
+        "C_u": 0.9955846620823553,
+        "ell_bar_u": 0.8143414434048771,
+        "disp_u": 0.1812432186774782,
+        "ell_mem_u": 0.0992014718271223,
+        "C_v": 1.0644165339275125,
+        "ell_bar_v": 0.8354083454846516,
+        "disp_v": 0.22900818844286086,
+        "ell_mem_v": 0.07771456625000242
+      },
+      "committed_delta": {},
+      "memory_modified": false,
+      "diagnostics_before": {
+        "curvature_weight": 0,
+        "dual_components_count": 0,
+        "degree4_junctions": 0,
+        "nontrivial_belt_readings": 0,
+        "isoclinic_529_nonzero": 0,
+        "axial_585_nonzero": 0,
+        "double_601_nonzero": 0
+      },
+      "diagnostics_after": {
+        "curvature_weight": 0,
+        "newly_curved_triangles_count": 0,
+        "removed_curved_triangles_count": 0,
+        "dual_components_count": 0,
+        "degree4_junctions": 0,
+        "merges": 0,
+        "splits": 0,
+        "original_12_pentagons": null,
+        "nontrivial_belt_readings": 0,
+        "changed_belt_reading_indices": [],
+        "isoclinic_529_nonzero": 0,
+        "axial_585_nonzero": 0,
+        "double_601_nonzero": 0,
+        "symmetry_after": {
+          "ambient_curvature_stabilizer_order": 14400,
+          "retained_initial_witness_symmetries": null,
+          "antipodally_self_invariant": true,
+          "self_antipodal_overlap_triangles": 0,
+          "overlap_with_initial_antipodal_witness": null
+        }
+      }
+    },
+    "first_accepted": {
+      "proposal_index": 2,
+      "sweep_index": 1,
+      "step_in_sweep": 2,
+      "accepted_event_index": 1,
+      "event_type": "JOINT_EDGE",
+      "local_state_before": {
+        "target_edge_id": 281,
+        "target_edge": [
+          35,
+          77
+        ],
+        "edge_transport_before": 0,
+        "endpoint_modes_before": {
+          "35": [
+            0.49901727151956765,
+            0.22279538586126327,
+            0.13331290175386068,
+            -0.8267839191651362
+          ],
+          "77": [
+            0.6232844975172246,
+            0.7582746167538849,
+            -0.18205907081010578,
+            -0.05822830477706581
+          ]
+        },
+        "endpoint_anchors_before": {
+          "35": [
+            0.49901727151956765,
+            0.22279538586126327,
+            0.13331290175386068,
+            -0.8267839191651362
+          ],
+          "77": [
+            0.6232844975172246,
+            0.7582746167538849,
+            -0.18205907081010578,
+            -0.05822830477706581
+          ]
+        },
+        "endpoint_dot_product": 0.5038412181695912,
+        "transported_alignment_before": 0.5038412181695912,
+        "read_region_vertex_count": 19,
+        "read_region_edge_count": 23,
+        "read_transports_before": {
+          "41": 0,
+          "119": 0,
+          "134": 0,
+          "150": 0,
+          "179": 0,
+          "194": 0,
+          "276": 0,
+          "277": 0,
+          "278": 0,
+          "279": 0,
+          "280": 0,
+          "281": 0,
+          "348": 0,
+          "361": 0,
+          "398": 0,
+          "410": 0,
+          "428": 0,
+          "528": 0,
+          "529": 0,
+          "530": 0,
+          "531": 0,
+          "532": 0,
+          "533": 0
+        }
+      },
+      "proposed_edge_flip": {
+        "edge_id": 281,
+        "edge": [
+          35,
+          77
+        ],
+        "prev_transport": 0,
+        "candidate_transport": 1
+      },
+      "admissible": true,
+      "accepted": true,
+      "decision_reason": "accepted_strict_joint_descent",
+      "score_before": {
+        "C_eval": 2.6410324532773726,
+        "C_u": 1.5350625919618814,
+        "ell_bar_u": 1.120427017596333,
+        "disp_u": 0.4146355743655486,
+        "ell_mem_u": 0.0,
+        "C_v": 1.1059698613154911,
+        "ell_bar_v": 0.8443291437383764,
+        "disp_v": 0.26164071757711477,
+        "ell_mem_v": 0.0,
+        "C_best_keep_mode_only": 2.1673987828251566
+      },
+      "score_after": {
+        "C_eval": 2.095500116700142,
+        "C_u": 0.9855196755315457,
+        "ell_bar_u": 0.819538401425837,
+        "disp_u": 0.1659812741057087,
+        "ell_mem_u": 0.16775123591260713,
+        "C_v": 1.1099804411685963,
+        "ell_bar_v": 0.7814652312160855,
+        "disp_v": 0.3285152099525108,
+        "ell_mem_v": 0.06357810312187953
+      },
+      "committed_delta": {
+        "transports": {
+          "281": {
+            "prev": 0,
+            "next": 1
+          }
+        },
+        "modes": {
+          "35": {
+            "prev": [
+              0.49901727151956765,
+              0.22279538586126327,
+              0.13331290175386068,
+              -0.8267839191651362
+            ],
+            "next": [
+              0.7486454033009172,
+              -0.6351833342828942,
+              0.16709388885038914,
+              -0.09028745358312956
+            ]
+          },
+          "77": {
+            "prev": [
+              0.6232844975172246,
+              0.7582746167538849,
+              -0.18205907081010578,
+              -0.05822830477706581
+            ],
+            "next": [
+              0.3240969303625972,
+              0.5424978688407521,
+              -0.7655114298234172,
+              0.12103508930261171
+            ]
+          }
+        }
+      },
+      "memory_modified": false,
+      "diagnostics_before": {
+        "curvature_weight": 0,
+        "dual_components_count": 0,
+        "degree4_junctions": 0,
+        "nontrivial_belt_readings": 0,
+        "isoclinic_529_nonzero": 0,
+        "axial_585_nonzero": 0,
+        "double_601_nonzero": 0
+      },
+      "diagnostics_after": {
+        "curvature_weight": 5,
+        "newly_curved_triangles_count": 5,
+        "removed_curved_triangles_count": 0,
+        "dual_components_count": 1,
+        "degree4_junctions": 0,
+        "merges": 0,
+        "splits": 0,
+        "original_12_pentagons": null,
+        "nontrivial_belt_readings": 10,
+        "changed_belt_reading_indices": [
+          506,
+          509,
+          514,
+          517,
+          577,
+          578,
+          657,
+          658,
+          721,
+          722
+        ],
+        "isoclinic_529_nonzero": 21,
+        "axial_585_nonzero": 79,
+        "double_601_nonzero": 23,
+        "symmetry_after": {
+          "ambient_curvature_stabilizer_order": 20,
+          "retained_initial_witness_symmetries": null,
+          "antipodally_self_invariant": false,
+          "self_antipodal_overlap_triangles": 0,
+          "overlap_with_initial_antipodal_witness": null
+        }
+      }
+    }
+  },
+  "B1_W_fixed": {
+    "first_proposed": {
+      "proposal_index": 1,
+      "sweep_index": 1,
+      "step_in_sweep": 1,
+      "accepted_event_index": null,
+      "event_type": "JOINT_EDGE",
+      "local_state_before": {
+        "target_edge_id": 479,
+        "target_edge": [
+          68,
+          69
+        ],
+        "edge_transport_before": 0,
+        "endpoint_modes_before": {
+          "68": [
+            0.5628752304816984,
+            -0.3861624075784707,
+            0.6928186593581658,
+            0.23249166679373306
+          ],
+          "69": [
+            0.3774542895034817,
+            0.2005255117836119,
+            0.13675626943563476,
+            0.8936528975107675
+          ]
+        },
+        "endpoint_anchors_before": {
+          "68": [
+            0.5628752304816984,
+            -0.3861624075784707,
+            0.6928186593581658,
+            0.23249166679373306
+          ],
+          "69": [
+            0.3774542895034817,
+            0.2005255117836119,
+            0.13675626943563476,
+            0.8936528975107675
+          ]
+        },
+        "endpoint_dot_product": 0.4375384027158615,
+        "transported_alignment_before": 0.4375384027158615,
+        "read_region_vertex_count": 19,
+        "read_region_edge_count": 23,
+        "read_transports_before": {
+          "221": 0,
+          "222": 0,
+          "242": 0,
+          "249": 0,
+          "304": 0,
+          "310": 0,
+          "330": 0,
+          "331": 0,
+          "438": 0,
+          "439": 0,
+          "456": 0,
+          "462": 0,
+          "479": 0,
+          "480": 0,
+          "481": 0,
+          "482": 0,
+          "483": 0,
+          "484": 0,
+          "485": 0,
+          "486": 0,
+          "487": 0,
+          "488": 0,
+          "489": 0
+        }
+      },
+      "proposed_edge_flip": {
+        "edge_id": 479,
+        "edge": [
+          68,
+          69
+        ],
+        "prev_transport": 0,
+        "candidate_transport": 1
+      },
+      "admissible": true,
+      "accepted": false,
+      "decision_reason": "rejected_dominated_by_mode_only_keep",
+      "score_before": {
+        "C_eval": 2.266657883997663,
+        "C_u": 1.1856059622513926,
+        "ell_bar_u": 0.9303724953592591,
+        "disp_u": 0.2552334668921334,
+        "ell_mem_u": -1.1102230246251565e-16,
+        "C_v": 1.0810519217462704,
+        "ell_bar_v": 0.8854003329414215,
+        "disp_v": 0.19565158880484892,
+        "ell_mem_v": 5.551115123125783e-17,
+        "C_best_keep_mode_only": 1.785330570098802
+      },
+      "score_after": {
+        "C_eval": 2.0600011960098676,
+        "C_u": 0.9955846620823553,
+        "ell_bar_u": 0.8143414434048771,
+        "disp_u": 0.1812432186774782,
+        "ell_mem_u": 0.0992014718271223,
+        "C_v": 1.0644165339275125,
+        "ell_bar_v": 0.8354083454846516,
+        "disp_v": 0.22900818844286086,
+        "ell_mem_v": 0.07771456625000242
+      },
+      "committed_delta": {},
+      "memory_modified": false,
+      "diagnostics_before": {
+        "curvature_weight": 60,
+        "dual_components_count": 12,
+        "degree4_junctions": 0,
+        "nontrivial_belt_readings": 0,
+        "isoclinic_529_nonzero": 132,
+        "axial_585_nonzero": 69,
+        "double_601_nonzero": 128
+      },
+      "diagnostics_after": {
+        "curvature_weight": 60,
+        "newly_curved_triangles_count": 0,
+        "removed_curved_triangles_count": 0,
+        "dual_components_count": 12,
+        "degree4_junctions": 0,
+        "merges": 0,
+        "splits": 0,
+        "original_12_pentagons": {
+          "exact_isolated_count": 12,
+          "exact_merged_count": 0,
+          "partial_count": 0,
+          "removed_count": 0,
+          "per_pentagon": [
+            {
+              "pentagon_id": 0,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 1,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 2,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 3,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 4,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 5,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 6,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 7,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 8,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 9,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 10,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 11,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            }
+          ]
+        },
+        "nontrivial_belt_readings": 0,
+        "changed_belt_reading_indices": [],
+        "isoclinic_529_nonzero": 132,
+        "axial_585_nonzero": 69,
+        "double_601_nonzero": 128,
+        "symmetry_after": {
+          "ambient_curvature_stabilizer_order": 120,
+          "retained_initial_witness_symmetries": 120,
+          "antipodally_self_invariant": false,
+          "self_antipodal_overlap_triangles": 0,
+          "overlap_with_initial_antipodal_witness": 0
+        }
+      }
+    },
+    "first_rejected": {
+      "proposal_index": 1,
+      "sweep_index": 1,
+      "step_in_sweep": 1,
+      "accepted_event_index": null,
+      "event_type": "JOINT_EDGE",
+      "local_state_before": {
+        "target_edge_id": 479,
+        "target_edge": [
+          68,
+          69
+        ],
+        "edge_transport_before": 0,
+        "endpoint_modes_before": {
+          "68": [
+            0.5628752304816984,
+            -0.3861624075784707,
+            0.6928186593581658,
+            0.23249166679373306
+          ],
+          "69": [
+            0.3774542895034817,
+            0.2005255117836119,
+            0.13675626943563476,
+            0.8936528975107675
+          ]
+        },
+        "endpoint_anchors_before": {
+          "68": [
+            0.5628752304816984,
+            -0.3861624075784707,
+            0.6928186593581658,
+            0.23249166679373306
+          ],
+          "69": [
+            0.3774542895034817,
+            0.2005255117836119,
+            0.13675626943563476,
+            0.8936528975107675
+          ]
+        },
+        "endpoint_dot_product": 0.4375384027158615,
+        "transported_alignment_before": 0.4375384027158615,
+        "read_region_vertex_count": 19,
+        "read_region_edge_count": 23,
+        "read_transports_before": {
+          "221": 0,
+          "222": 0,
+          "242": 0,
+          "249": 0,
+          "304": 0,
+          "310": 0,
+          "330": 0,
+          "331": 0,
+          "438": 0,
+          "439": 0,
+          "456": 0,
+          "462": 0,
+          "479": 0,
+          "480": 0,
+          "481": 0,
+          "482": 0,
+          "483": 0,
+          "484": 0,
+          "485": 0,
+          "486": 0,
+          "487": 0,
+          "488": 0,
+          "489": 0
+        }
+      },
+      "proposed_edge_flip": {
+        "edge_id": 479,
+        "edge": [
+          68,
+          69
+        ],
+        "prev_transport": 0,
+        "candidate_transport": 1
+      },
+      "admissible": true,
+      "accepted": false,
+      "decision_reason": "rejected_dominated_by_mode_only_keep",
+      "score_before": {
+        "C_eval": 2.266657883997663,
+        "C_u": 1.1856059622513926,
+        "ell_bar_u": 0.9303724953592591,
+        "disp_u": 0.2552334668921334,
+        "ell_mem_u": -1.1102230246251565e-16,
+        "C_v": 1.0810519217462704,
+        "ell_bar_v": 0.8854003329414215,
+        "disp_v": 0.19565158880484892,
+        "ell_mem_v": 5.551115123125783e-17,
+        "C_best_keep_mode_only": 1.785330570098802
+      },
+      "score_after": {
+        "C_eval": 2.0600011960098676,
+        "C_u": 0.9955846620823553,
+        "ell_bar_u": 0.8143414434048771,
+        "disp_u": 0.1812432186774782,
+        "ell_mem_u": 0.0992014718271223,
+        "C_v": 1.0644165339275125,
+        "ell_bar_v": 0.8354083454846516,
+        "disp_v": 0.22900818844286086,
+        "ell_mem_v": 0.07771456625000242
+      },
+      "committed_delta": {},
+      "memory_modified": false,
+      "diagnostics_before": {
+        "curvature_weight": 60,
+        "dual_components_count": 12,
+        "degree4_junctions": 0,
+        "nontrivial_belt_readings": 0,
+        "isoclinic_529_nonzero": 132,
+        "axial_585_nonzero": 69,
+        "double_601_nonzero": 128
+      },
+      "diagnostics_after": {
+        "curvature_weight": 60,
+        "newly_curved_triangles_count": 0,
+        "removed_curved_triangles_count": 0,
+        "dual_components_count": 12,
+        "degree4_junctions": 0,
+        "merges": 0,
+        "splits": 0,
+        "original_12_pentagons": {
+          "exact_isolated_count": 12,
+          "exact_merged_count": 0,
+          "partial_count": 0,
+          "removed_count": 0,
+          "per_pentagon": [
+            {
+              "pentagon_id": 0,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 1,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 2,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 3,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 4,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 5,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 6,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 7,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 8,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 9,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 10,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 11,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            }
+          ]
+        },
+        "nontrivial_belt_readings": 0,
+        "changed_belt_reading_indices": [],
+        "isoclinic_529_nonzero": 132,
+        "axial_585_nonzero": 69,
+        "double_601_nonzero": 128,
+        "symmetry_after": {
+          "ambient_curvature_stabilizer_order": 120,
+          "retained_initial_witness_symmetries": 120,
+          "antipodally_self_invariant": false,
+          "self_antipodal_overlap_triangles": 0,
+          "overlap_with_initial_antipodal_witness": 0
+        }
+      }
+    },
+    "first_accepted": {
+      "proposal_index": 2,
+      "sweep_index": 1,
+      "step_in_sweep": 2,
+      "accepted_event_index": 1,
+      "event_type": "JOINT_EDGE",
+      "local_state_before": {
+        "target_edge_id": 281,
+        "target_edge": [
+          35,
+          77
+        ],
+        "edge_transport_before": 0,
+        "endpoint_modes_before": {
+          "35": [
+            0.49901727151956765,
+            0.22279538586126327,
+            0.13331290175386068,
+            -0.8267839191651362
+          ],
+          "77": [
+            0.6232844975172246,
+            0.7582746167538849,
+            -0.18205907081010578,
+            -0.05822830477706581
+          ]
+        },
+        "endpoint_anchors_before": {
+          "35": [
+            0.49901727151956765,
+            0.22279538586126327,
+            0.13331290175386068,
+            -0.8267839191651362
+          ],
+          "77": [
+            0.6232844975172246,
+            0.7582746167538849,
+            -0.18205907081010578,
+            -0.05822830477706581
+          ]
+        },
+        "endpoint_dot_product": 0.5038412181695912,
+        "transported_alignment_before": 0.5038412181695912,
+        "read_region_vertex_count": 19,
+        "read_region_edge_count": 23,
+        "read_transports_before": {
+          "41": 0,
+          "119": 0,
+          "134": 0,
+          "150": 0,
+          "179": 0,
+          "194": 0,
+          "276": 0,
+          "277": 0,
+          "278": 0,
+          "279": 0,
+          "280": 0,
+          "281": 0,
+          "348": 0,
+          "361": 0,
+          "398": 0,
+          "410": 0,
+          "428": 0,
+          "528": 0,
+          "529": 0,
+          "530": 0,
+          "531": 0,
+          "532": 0,
+          "533": 0
+        }
+      },
+      "proposed_edge_flip": {
+        "edge_id": 281,
+        "edge": [
+          35,
+          77
+        ],
+        "prev_transport": 0,
+        "candidate_transport": 1
+      },
+      "admissible": true,
+      "accepted": true,
+      "decision_reason": "accepted_strict_joint_descent",
+      "score_before": {
+        "C_eval": 2.6410324532773726,
+        "C_u": 1.5350625919618814,
+        "ell_bar_u": 1.120427017596333,
+        "disp_u": 0.4146355743655486,
+        "ell_mem_u": 0.0,
+        "C_v": 1.1059698613154911,
+        "ell_bar_v": 0.8443291437383764,
+        "disp_v": 0.26164071757711477,
+        "ell_mem_v": 0.0,
+        "C_best_keep_mode_only": 2.1673987828251566
+      },
+      "score_after": {
+        "C_eval": 2.095500116700142,
+        "C_u": 0.9855196755315457,
+        "ell_bar_u": 0.819538401425837,
+        "disp_u": 0.1659812741057087,
+        "ell_mem_u": 0.16775123591260713,
+        "C_v": 1.1099804411685963,
+        "ell_bar_v": 0.7814652312160855,
+        "disp_v": 0.3285152099525108,
+        "ell_mem_v": 0.06357810312187953
+      },
+      "committed_delta": {
+        "transports": {
+          "281": {
+            "prev": 0,
+            "next": 1
+          }
+        },
+        "modes": {
+          "35": {
+            "prev": [
+              0.49901727151956765,
+              0.22279538586126327,
+              0.13331290175386068,
+              -0.8267839191651362
+            ],
+            "next": [
+              0.7486454033009172,
+              -0.6351833342828942,
+              0.16709388885038914,
+              -0.09028745358312956
+            ]
+          },
+          "77": {
+            "prev": [
+              0.6232844975172246,
+              0.7582746167538849,
+              -0.18205907081010578,
+              -0.05822830477706581
+            ],
+            "next": [
+              0.3240969303625972,
+              0.5424978688407521,
+              -0.7655114298234172,
+              0.12103508930261171
+            ]
+          }
+        }
+      },
+      "memory_modified": false,
+      "diagnostics_before": {
+        "curvature_weight": 60,
+        "dual_components_count": 12,
+        "degree4_junctions": 0,
+        "nontrivial_belt_readings": 0,
+        "isoclinic_529_nonzero": 132,
+        "axial_585_nonzero": 69,
+        "double_601_nonzero": 128
+      },
+      "diagnostics_after": {
+        "curvature_weight": 65,
+        "newly_curved_triangles_count": 5,
+        "removed_curved_triangles_count": 0,
+        "dual_components_count": 13,
+        "degree4_junctions": 0,
+        "merges": 0,
+        "splits": 0,
+        "original_12_pentagons": {
+          "exact_isolated_count": 12,
+          "exact_merged_count": 0,
+          "partial_count": 0,
+          "removed_count": 0,
+          "per_pentagon": [
+            {
+              "pentagon_id": 0,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 1,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 2,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 3,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 4,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 5,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 6,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 7,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 8,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 9,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 10,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 11,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            }
+          ]
+        },
+        "nontrivial_belt_readings": 10,
+        "changed_belt_reading_indices": [
+          506,
+          509,
+          514,
+          517,
+          577,
+          578,
+          657,
+          658,
+          721,
+          722
+        ],
+        "isoclinic_529_nonzero": 145,
+        "axial_585_nonzero": 130,
+        "double_601_nonzero": 141,
+        "symmetry_after": {
+          "ambient_curvature_stabilizer_order": 2,
+          "retained_initial_witness_symmetries": 2,
+          "antipodally_self_invariant": false,
+          "self_antipodal_overlap_triangles": 0,
+          "overlap_with_initial_antipodal_witness": 0
+        }
+      }
+    }
+  },
+  "B1_C_adaptive": {
+    "first_proposed": {
+      "proposal_index": 1,
+      "sweep_index": 1,
+      "step_in_sweep": 1,
+      "accepted_event_index": null,
+      "event_type": "JOINT_EDGE",
+      "local_state_before": {
+        "target_edge_id": 479,
+        "target_edge": [
+          68,
+          69
+        ],
+        "edge_transport_before": 0,
+        "endpoint_modes_before": {
+          "68": [
+            0.5628752304816984,
+            -0.3861624075784707,
+            0.6928186593581658,
+            0.23249166679373306
+          ],
+          "69": [
+            0.3774542895034817,
+            0.2005255117836119,
+            0.13675626943563476,
+            0.8936528975107675
+          ]
+        },
+        "endpoint_anchors_before": {
+          "68": [
+            0.5628752304816984,
+            -0.3861624075784707,
+            0.6928186593581658,
+            0.23249166679373306
+          ],
+          "69": [
+            0.3774542895034817,
+            0.2005255117836119,
+            0.13675626943563476,
+            0.8936528975107675
+          ]
+        },
+        "endpoint_dot_product": 0.4375384027158615,
+        "transported_alignment_before": 0.4375384027158615,
+        "read_region_vertex_count": 19,
+        "read_region_edge_count": 23,
+        "read_transports_before": {
+          "221": 0,
+          "222": 0,
+          "242": 0,
+          "249": 0,
+          "304": 0,
+          "310": 0,
+          "330": 0,
+          "331": 0,
+          "438": 0,
+          "439": 0,
+          "456": 0,
+          "462": 0,
+          "479": 0,
+          "480": 0,
+          "481": 0,
+          "482": 0,
+          "483": 0,
+          "484": 0,
+          "485": 0,
+          "486": 0,
+          "487": 0,
+          "488": 0,
+          "489": 0
+        }
+      },
+      "proposed_edge_flip": {
+        "edge_id": 479,
+        "edge": [
+          68,
+          69
+        ],
+        "prev_transport": 0,
+        "candidate_transport": 1
+      },
+      "admissible": true,
+      "accepted": false,
+      "decision_reason": "rejected_dominated_by_mode_only_keep",
+      "score_before": {
+        "C_eval": 2.266657883997663,
+        "C_u": 1.1856059622513926,
+        "ell_bar_u": 0.9303724953592591,
+        "disp_u": 0.2552334668921334,
+        "ell_mem_u": -1.1102230246251565e-16,
+        "C_v": 1.0810519217462704,
+        "ell_bar_v": 0.8854003329414215,
+        "disp_v": 0.19565158880484892,
+        "ell_mem_v": 5.551115123125783e-17,
+        "C_best_keep_mode_only": 1.785330570098802
+      },
+      "score_after": {
+        "C_eval": 2.0600011960098676,
+        "C_u": 0.9955846620823553,
+        "ell_bar_u": 0.8143414434048771,
+        "disp_u": 0.1812432186774782,
+        "ell_mem_u": 0.0992014718271223,
+        "C_v": 1.0644165339275125,
+        "ell_bar_v": 0.8354083454846516,
+        "disp_v": 0.22900818844286086,
+        "ell_mem_v": 0.07771456625000242
+      },
+      "committed_delta": {},
+      "memory_modified": false,
+      "diagnostics_before": {
+        "curvature_weight": 0,
+        "dual_components_count": 0,
+        "degree4_junctions": 0,
+        "nontrivial_belt_readings": 0,
+        "isoclinic_529_nonzero": 0,
+        "axial_585_nonzero": 0,
+        "double_601_nonzero": 0
+      },
+      "diagnostics_after": {
+        "curvature_weight": 0,
+        "newly_curved_triangles_count": 0,
+        "removed_curved_triangles_count": 0,
+        "dual_components_count": 0,
+        "degree4_junctions": 0,
+        "merges": 0,
+        "splits": 0,
+        "original_12_pentagons": null,
+        "nontrivial_belt_readings": 0,
+        "changed_belt_reading_indices": [],
+        "isoclinic_529_nonzero": 0,
+        "axial_585_nonzero": 0,
+        "double_601_nonzero": 0,
+        "symmetry_after": {
+          "ambient_curvature_stabilizer_order": 14400,
+          "retained_initial_witness_symmetries": null,
+          "antipodally_self_invariant": true,
+          "self_antipodal_overlap_triangles": 0,
+          "overlap_with_initial_antipodal_witness": null
+        }
+      }
+    },
+    "first_rejected": {
+      "proposal_index": 1,
+      "sweep_index": 1,
+      "step_in_sweep": 1,
+      "accepted_event_index": null,
+      "event_type": "JOINT_EDGE",
+      "local_state_before": {
+        "target_edge_id": 479,
+        "target_edge": [
+          68,
+          69
+        ],
+        "edge_transport_before": 0,
+        "endpoint_modes_before": {
+          "68": [
+            0.5628752304816984,
+            -0.3861624075784707,
+            0.6928186593581658,
+            0.23249166679373306
+          ],
+          "69": [
+            0.3774542895034817,
+            0.2005255117836119,
+            0.13675626943563476,
+            0.8936528975107675
+          ]
+        },
+        "endpoint_anchors_before": {
+          "68": [
+            0.5628752304816984,
+            -0.3861624075784707,
+            0.6928186593581658,
+            0.23249166679373306
+          ],
+          "69": [
+            0.3774542895034817,
+            0.2005255117836119,
+            0.13675626943563476,
+            0.8936528975107675
+          ]
+        },
+        "endpoint_dot_product": 0.4375384027158615,
+        "transported_alignment_before": 0.4375384027158615,
+        "read_region_vertex_count": 19,
+        "read_region_edge_count": 23,
+        "read_transports_before": {
+          "221": 0,
+          "222": 0,
+          "242": 0,
+          "249": 0,
+          "304": 0,
+          "310": 0,
+          "330": 0,
+          "331": 0,
+          "438": 0,
+          "439": 0,
+          "456": 0,
+          "462": 0,
+          "479": 0,
+          "480": 0,
+          "481": 0,
+          "482": 0,
+          "483": 0,
+          "484": 0,
+          "485": 0,
+          "486": 0,
+          "487": 0,
+          "488": 0,
+          "489": 0
+        }
+      },
+      "proposed_edge_flip": {
+        "edge_id": 479,
+        "edge": [
+          68,
+          69
+        ],
+        "prev_transport": 0,
+        "candidate_transport": 1
+      },
+      "admissible": true,
+      "accepted": false,
+      "decision_reason": "rejected_dominated_by_mode_only_keep",
+      "score_before": {
+        "C_eval": 2.266657883997663,
+        "C_u": 1.1856059622513926,
+        "ell_bar_u": 0.9303724953592591,
+        "disp_u": 0.2552334668921334,
+        "ell_mem_u": -1.1102230246251565e-16,
+        "C_v": 1.0810519217462704,
+        "ell_bar_v": 0.8854003329414215,
+        "disp_v": 0.19565158880484892,
+        "ell_mem_v": 5.551115123125783e-17,
+        "C_best_keep_mode_only": 1.785330570098802
+      },
+      "score_after": {
+        "C_eval": 2.0600011960098676,
+        "C_u": 0.9955846620823553,
+        "ell_bar_u": 0.8143414434048771,
+        "disp_u": 0.1812432186774782,
+        "ell_mem_u": 0.0992014718271223,
+        "C_v": 1.0644165339275125,
+        "ell_bar_v": 0.8354083454846516,
+        "disp_v": 0.22900818844286086,
+        "ell_mem_v": 0.07771456625000242
+      },
+      "committed_delta": {},
+      "memory_modified": false,
+      "diagnostics_before": {
+        "curvature_weight": 0,
+        "dual_components_count": 0,
+        "degree4_junctions": 0,
+        "nontrivial_belt_readings": 0,
+        "isoclinic_529_nonzero": 0,
+        "axial_585_nonzero": 0,
+        "double_601_nonzero": 0
+      },
+      "diagnostics_after": {
+        "curvature_weight": 0,
+        "newly_curved_triangles_count": 0,
+        "removed_curved_triangles_count": 0,
+        "dual_components_count": 0,
+        "degree4_junctions": 0,
+        "merges": 0,
+        "splits": 0,
+        "original_12_pentagons": null,
+        "nontrivial_belt_readings": 0,
+        "changed_belt_reading_indices": [],
+        "isoclinic_529_nonzero": 0,
+        "axial_585_nonzero": 0,
+        "double_601_nonzero": 0,
+        "symmetry_after": {
+          "ambient_curvature_stabilizer_order": 14400,
+          "retained_initial_witness_symmetries": null,
+          "antipodally_self_invariant": true,
+          "self_antipodal_overlap_triangles": 0,
+          "overlap_with_initial_antipodal_witness": null
+        }
+      }
+    },
+    "first_accepted": {
+      "proposal_index": 2,
+      "sweep_index": 1,
+      "step_in_sweep": 2,
+      "accepted_event_index": 1,
+      "event_type": "JOINT_EDGE",
+      "local_state_before": {
+        "target_edge_id": 281,
+        "target_edge": [
+          35,
+          77
+        ],
+        "edge_transport_before": 0,
+        "endpoint_modes_before": {
+          "35": [
+            0.49901727151956765,
+            0.22279538586126327,
+            0.13331290175386068,
+            -0.8267839191651362
+          ],
+          "77": [
+            0.6232844975172246,
+            0.7582746167538849,
+            -0.18205907081010578,
+            -0.05822830477706581
+          ]
+        },
+        "endpoint_anchors_before": {
+          "35": [
+            0.49901727151956765,
+            0.22279538586126327,
+            0.13331290175386068,
+            -0.8267839191651362
+          ],
+          "77": [
+            0.6232844975172246,
+            0.7582746167538849,
+            -0.18205907081010578,
+            -0.05822830477706581
+          ]
+        },
+        "endpoint_dot_product": 0.5038412181695912,
+        "transported_alignment_before": 0.5038412181695912,
+        "read_region_vertex_count": 19,
+        "read_region_edge_count": 23,
+        "read_transports_before": {
+          "41": 0,
+          "119": 0,
+          "134": 0,
+          "150": 0,
+          "179": 0,
+          "194": 0,
+          "276": 0,
+          "277": 0,
+          "278": 0,
+          "279": 0,
+          "280": 0,
+          "281": 0,
+          "348": 0,
+          "361": 0,
+          "398": 0,
+          "410": 0,
+          "428": 0,
+          "528": 0,
+          "529": 0,
+          "530": 0,
+          "531": 0,
+          "532": 0,
+          "533": 0
+        }
+      },
+      "proposed_edge_flip": {
+        "edge_id": 281,
+        "edge": [
+          35,
+          77
+        ],
+        "prev_transport": 0,
+        "candidate_transport": 1
+      },
+      "admissible": true,
+      "accepted": true,
+      "decision_reason": "accepted_strict_joint_descent",
+      "score_before": {
+        "C_eval": 2.6410324532773726,
+        "C_u": 1.5350625919618814,
+        "ell_bar_u": 1.120427017596333,
+        "disp_u": 0.4146355743655486,
+        "ell_mem_u": 0.0,
+        "C_v": 1.1059698613154911,
+        "ell_bar_v": 0.8443291437383764,
+        "disp_v": 0.26164071757711477,
+        "ell_mem_v": 0.0,
+        "C_best_keep_mode_only": 2.1673987828251566
+      },
+      "score_after": {
+        "C_eval": 2.095500116700142,
+        "C_u": 0.9855196755315457,
+        "ell_bar_u": 0.819538401425837,
+        "disp_u": 0.1659812741057087,
+        "ell_mem_u": 0.16775123591260713,
+        "C_v": 1.1099804411685963,
+        "ell_bar_v": 0.7814652312160855,
+        "disp_v": 0.3285152099525108,
+        "ell_mem_v": 0.06357810312187953
+      },
+      "committed_delta": {
+        "transports": {
+          "281": {
+            "prev": 0,
+            "next": 1
+          }
+        },
+        "modes": {
+          "35": {
+            "prev": [
+              0.49901727151956765,
+              0.22279538586126327,
+              0.13331290175386068,
+              -0.8267839191651362
+            ],
+            "next": [
+              0.7486454033009172,
+              -0.6351833342828942,
+              0.16709388885038914,
+              -0.09028745358312956
+            ]
+          },
+          "77": {
+            "prev": [
+              0.6232844975172246,
+              0.7582746167538849,
+              -0.18205907081010578,
+              -0.05822830477706581
+            ],
+            "next": [
+              0.3240969303625972,
+              0.5424978688407521,
+              -0.7655114298234172,
+              0.12103508930261171
+            ]
+          }
+        },
+        "anchors": {
+          "35": {
+            "prev": [
+              0.49901727151956765,
+              0.22279538586126327,
+              0.13331290175386068,
+              -0.8267839191651362
+            ],
+            "next": [
+              0.6489811937785156,
+              0.009595241839044456,
+              0.1638660309642504,
+              -0.7428857687100261
+            ]
+          },
+          "77": {
+            "prev": [
+              0.6232844975172246,
+              0.7582746167538849,
+              -0.18205907081010578,
+              -0.05822830477706581
+            ],
+            "next": [
+              0.5766743598322545,
+              0.7405259398007699,
+              -0.3447740660730822,
+              -0.014101721798424184
+            ]
+          }
+        }
+      },
+      "memory_modified": true,
+      "diagnostics_before": {
+        "curvature_weight": 0,
+        "dual_components_count": 0,
+        "degree4_junctions": 0,
+        "nontrivial_belt_readings": 0,
+        "isoclinic_529_nonzero": 0,
+        "axial_585_nonzero": 0,
+        "double_601_nonzero": 0
+      },
+      "diagnostics_after": {
+        "curvature_weight": 5,
+        "newly_curved_triangles_count": 5,
+        "removed_curved_triangles_count": 0,
+        "dual_components_count": 1,
+        "degree4_junctions": 0,
+        "merges": 0,
+        "splits": 0,
+        "original_12_pentagons": null,
+        "nontrivial_belt_readings": 10,
+        "changed_belt_reading_indices": [
+          506,
+          509,
+          514,
+          517,
+          577,
+          578,
+          657,
+          658,
+          721,
+          722
+        ],
+        "isoclinic_529_nonzero": 21,
+        "axial_585_nonzero": 79,
+        "double_601_nonzero": 23,
+        "symmetry_after": {
+          "ambient_curvature_stabilizer_order": 20,
+          "retained_initial_witness_symmetries": null,
+          "antipodally_self_invariant": false,
+          "self_antipodal_overlap_triangles": 0,
+          "overlap_with_initial_antipodal_witness": null
+        }
+      }
+    }
+  },
+  "B1_W_adaptive": {
+    "first_proposed": {
+      "proposal_index": 1,
+      "sweep_index": 1,
+      "step_in_sweep": 1,
+      "accepted_event_index": null,
+      "event_type": "JOINT_EDGE",
+      "local_state_before": {
+        "target_edge_id": 479,
+        "target_edge": [
+          68,
+          69
+        ],
+        "edge_transport_before": 0,
+        "endpoint_modes_before": {
+          "68": [
+            0.5628752304816984,
+            -0.3861624075784707,
+            0.6928186593581658,
+            0.23249166679373306
+          ],
+          "69": [
+            0.3774542895034817,
+            0.2005255117836119,
+            0.13675626943563476,
+            0.8936528975107675
+          ]
+        },
+        "endpoint_anchors_before": {
+          "68": [
+            0.5628752304816984,
+            -0.3861624075784707,
+            0.6928186593581658,
+            0.23249166679373306
+          ],
+          "69": [
+            0.3774542895034817,
+            0.2005255117836119,
+            0.13675626943563476,
+            0.8936528975107675
+          ]
+        },
+        "endpoint_dot_product": 0.4375384027158615,
+        "transported_alignment_before": 0.4375384027158615,
+        "read_region_vertex_count": 19,
+        "read_region_edge_count": 23,
+        "read_transports_before": {
+          "221": 0,
+          "222": 0,
+          "242": 0,
+          "249": 0,
+          "304": 0,
+          "310": 0,
+          "330": 0,
+          "331": 0,
+          "438": 0,
+          "439": 0,
+          "456": 0,
+          "462": 0,
+          "479": 0,
+          "480": 0,
+          "481": 0,
+          "482": 0,
+          "483": 0,
+          "484": 0,
+          "485": 0,
+          "486": 0,
+          "487": 0,
+          "488": 0,
+          "489": 0
+        }
+      },
+      "proposed_edge_flip": {
+        "edge_id": 479,
+        "edge": [
+          68,
+          69
+        ],
+        "prev_transport": 0,
+        "candidate_transport": 1
+      },
+      "admissible": true,
+      "accepted": false,
+      "decision_reason": "rejected_dominated_by_mode_only_keep",
+      "score_before": {
+        "C_eval": 2.266657883997663,
+        "C_u": 1.1856059622513926,
+        "ell_bar_u": 0.9303724953592591,
+        "disp_u": 0.2552334668921334,
+        "ell_mem_u": -1.1102230246251565e-16,
+        "C_v": 1.0810519217462704,
+        "ell_bar_v": 0.8854003329414215,
+        "disp_v": 0.19565158880484892,
+        "ell_mem_v": 5.551115123125783e-17,
+        "C_best_keep_mode_only": 1.785330570098802
+      },
+      "score_after": {
+        "C_eval": 2.0600011960098676,
+        "C_u": 0.9955846620823553,
+        "ell_bar_u": 0.8143414434048771,
+        "disp_u": 0.1812432186774782,
+        "ell_mem_u": 0.0992014718271223,
+        "C_v": 1.0644165339275125,
+        "ell_bar_v": 0.8354083454846516,
+        "disp_v": 0.22900818844286086,
+        "ell_mem_v": 0.07771456625000242
+      },
+      "committed_delta": {},
+      "memory_modified": false,
+      "diagnostics_before": {
+        "curvature_weight": 60,
+        "dual_components_count": 12,
+        "degree4_junctions": 0,
+        "nontrivial_belt_readings": 0,
+        "isoclinic_529_nonzero": 132,
+        "axial_585_nonzero": 69,
+        "double_601_nonzero": 128
+      },
+      "diagnostics_after": {
+        "curvature_weight": 60,
+        "newly_curved_triangles_count": 0,
+        "removed_curved_triangles_count": 0,
+        "dual_components_count": 12,
+        "degree4_junctions": 0,
+        "merges": 0,
+        "splits": 0,
+        "original_12_pentagons": {
+          "exact_isolated_count": 12,
+          "exact_merged_count": 0,
+          "partial_count": 0,
+          "removed_count": 0,
+          "per_pentagon": [
+            {
+              "pentagon_id": 0,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 1,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 2,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 3,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 4,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 5,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 6,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 7,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 8,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 9,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 10,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 11,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            }
+          ]
+        },
+        "nontrivial_belt_readings": 0,
+        "changed_belt_reading_indices": [],
+        "isoclinic_529_nonzero": 132,
+        "axial_585_nonzero": 69,
+        "double_601_nonzero": 128,
+        "symmetry_after": {
+          "ambient_curvature_stabilizer_order": 120,
+          "retained_initial_witness_symmetries": 120,
+          "antipodally_self_invariant": false,
+          "self_antipodal_overlap_triangles": 0,
+          "overlap_with_initial_antipodal_witness": 0
+        }
+      }
+    },
+    "first_rejected": {
+      "proposal_index": 1,
+      "sweep_index": 1,
+      "step_in_sweep": 1,
+      "accepted_event_index": null,
+      "event_type": "JOINT_EDGE",
+      "local_state_before": {
+        "target_edge_id": 479,
+        "target_edge": [
+          68,
+          69
+        ],
+        "edge_transport_before": 0,
+        "endpoint_modes_before": {
+          "68": [
+            0.5628752304816984,
+            -0.3861624075784707,
+            0.6928186593581658,
+            0.23249166679373306
+          ],
+          "69": [
+            0.3774542895034817,
+            0.2005255117836119,
+            0.13675626943563476,
+            0.8936528975107675
+          ]
+        },
+        "endpoint_anchors_before": {
+          "68": [
+            0.5628752304816984,
+            -0.3861624075784707,
+            0.6928186593581658,
+            0.23249166679373306
+          ],
+          "69": [
+            0.3774542895034817,
+            0.2005255117836119,
+            0.13675626943563476,
+            0.8936528975107675
+          ]
+        },
+        "endpoint_dot_product": 0.4375384027158615,
+        "transported_alignment_before": 0.4375384027158615,
+        "read_region_vertex_count": 19,
+        "read_region_edge_count": 23,
+        "read_transports_before": {
+          "221": 0,
+          "222": 0,
+          "242": 0,
+          "249": 0,
+          "304": 0,
+          "310": 0,
+          "330": 0,
+          "331": 0,
+          "438": 0,
+          "439": 0,
+          "456": 0,
+          "462": 0,
+          "479": 0,
+          "480": 0,
+          "481": 0,
+          "482": 0,
+          "483": 0,
+          "484": 0,
+          "485": 0,
+          "486": 0,
+          "487": 0,
+          "488": 0,
+          "489": 0
+        }
+      },
+      "proposed_edge_flip": {
+        "edge_id": 479,
+        "edge": [
+          68,
+          69
+        ],
+        "prev_transport": 0,
+        "candidate_transport": 1
+      },
+      "admissible": true,
+      "accepted": false,
+      "decision_reason": "rejected_dominated_by_mode_only_keep",
+      "score_before": {
+        "C_eval": 2.266657883997663,
+        "C_u": 1.1856059622513926,
+        "ell_bar_u": 0.9303724953592591,
+        "disp_u": 0.2552334668921334,
+        "ell_mem_u": -1.1102230246251565e-16,
+        "C_v": 1.0810519217462704,
+        "ell_bar_v": 0.8854003329414215,
+        "disp_v": 0.19565158880484892,
+        "ell_mem_v": 5.551115123125783e-17,
+        "C_best_keep_mode_only": 1.785330570098802
+      },
+      "score_after": {
+        "C_eval": 2.0600011960098676,
+        "C_u": 0.9955846620823553,
+        "ell_bar_u": 0.8143414434048771,
+        "disp_u": 0.1812432186774782,
+        "ell_mem_u": 0.0992014718271223,
+        "C_v": 1.0644165339275125,
+        "ell_bar_v": 0.8354083454846516,
+        "disp_v": 0.22900818844286086,
+        "ell_mem_v": 0.07771456625000242
+      },
+      "committed_delta": {},
+      "memory_modified": false,
+      "diagnostics_before": {
+        "curvature_weight": 60,
+        "dual_components_count": 12,
+        "degree4_junctions": 0,
+        "nontrivial_belt_readings": 0,
+        "isoclinic_529_nonzero": 132,
+        "axial_585_nonzero": 69,
+        "double_601_nonzero": 128
+      },
+      "diagnostics_after": {
+        "curvature_weight": 60,
+        "newly_curved_triangles_count": 0,
+        "removed_curved_triangles_count": 0,
+        "dual_components_count": 12,
+        "degree4_junctions": 0,
+        "merges": 0,
+        "splits": 0,
+        "original_12_pentagons": {
+          "exact_isolated_count": 12,
+          "exact_merged_count": 0,
+          "partial_count": 0,
+          "removed_count": 0,
+          "per_pentagon": [
+            {
+              "pentagon_id": 0,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 1,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 2,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 3,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 4,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 5,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 6,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 7,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 8,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 9,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 10,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 11,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            }
+          ]
+        },
+        "nontrivial_belt_readings": 0,
+        "changed_belt_reading_indices": [],
+        "isoclinic_529_nonzero": 132,
+        "axial_585_nonzero": 69,
+        "double_601_nonzero": 128,
+        "symmetry_after": {
+          "ambient_curvature_stabilizer_order": 120,
+          "retained_initial_witness_symmetries": 120,
+          "antipodally_self_invariant": false,
+          "self_antipodal_overlap_triangles": 0,
+          "overlap_with_initial_antipodal_witness": 0
+        }
+      }
+    },
+    "first_accepted": {
+      "proposal_index": 2,
+      "sweep_index": 1,
+      "step_in_sweep": 2,
+      "accepted_event_index": 1,
+      "event_type": "JOINT_EDGE",
+      "local_state_before": {
+        "target_edge_id": 281,
+        "target_edge": [
+          35,
+          77
+        ],
+        "edge_transport_before": 0,
+        "endpoint_modes_before": {
+          "35": [
+            0.49901727151956765,
+            0.22279538586126327,
+            0.13331290175386068,
+            -0.8267839191651362
+          ],
+          "77": [
+            0.6232844975172246,
+            0.7582746167538849,
+            -0.18205907081010578,
+            -0.05822830477706581
+          ]
+        },
+        "endpoint_anchors_before": {
+          "35": [
+            0.49901727151956765,
+            0.22279538586126327,
+            0.13331290175386068,
+            -0.8267839191651362
+          ],
+          "77": [
+            0.6232844975172246,
+            0.7582746167538849,
+            -0.18205907081010578,
+            -0.05822830477706581
+          ]
+        },
+        "endpoint_dot_product": 0.5038412181695912,
+        "transported_alignment_before": 0.5038412181695912,
+        "read_region_vertex_count": 19,
+        "read_region_edge_count": 23,
+        "read_transports_before": {
+          "41": 0,
+          "119": 0,
+          "134": 0,
+          "150": 0,
+          "179": 0,
+          "194": 0,
+          "276": 0,
+          "277": 0,
+          "278": 0,
+          "279": 0,
+          "280": 0,
+          "281": 0,
+          "348": 0,
+          "361": 0,
+          "398": 0,
+          "410": 0,
+          "428": 0,
+          "528": 0,
+          "529": 0,
+          "530": 0,
+          "531": 0,
+          "532": 0,
+          "533": 0
+        }
+      },
+      "proposed_edge_flip": {
+        "edge_id": 281,
+        "edge": [
+          35,
+          77
+        ],
+        "prev_transport": 0,
+        "candidate_transport": 1
+      },
+      "admissible": true,
+      "accepted": true,
+      "decision_reason": "accepted_strict_joint_descent",
+      "score_before": {
+        "C_eval": 2.6410324532773726,
+        "C_u": 1.5350625919618814,
+        "ell_bar_u": 1.120427017596333,
+        "disp_u": 0.4146355743655486,
+        "ell_mem_u": 0.0,
+        "C_v": 1.1059698613154911,
+        "ell_bar_v": 0.8443291437383764,
+        "disp_v": 0.26164071757711477,
+        "ell_mem_v": 0.0,
+        "C_best_keep_mode_only": 2.1673987828251566
+      },
+      "score_after": {
+        "C_eval": 2.095500116700142,
+        "C_u": 0.9855196755315457,
+        "ell_bar_u": 0.819538401425837,
+        "disp_u": 0.1659812741057087,
+        "ell_mem_u": 0.16775123591260713,
+        "C_v": 1.1099804411685963,
+        "ell_bar_v": 0.7814652312160855,
+        "disp_v": 0.3285152099525108,
+        "ell_mem_v": 0.06357810312187953
+      },
+      "committed_delta": {
+        "transports": {
+          "281": {
+            "prev": 0,
+            "next": 1
+          }
+        },
+        "modes": {
+          "35": {
+            "prev": [
+              0.49901727151956765,
+              0.22279538586126327,
+              0.13331290175386068,
+              -0.8267839191651362
+            ],
+            "next": [
+              0.7486454033009172,
+              -0.6351833342828942,
+              0.16709388885038914,
+              -0.09028745358312956
+            ]
+          },
+          "77": {
+            "prev": [
+              0.6232844975172246,
+              0.7582746167538849,
+              -0.18205907081010578,
+              -0.05822830477706581
+            ],
+            "next": [
+              0.3240969303625972,
+              0.5424978688407521,
+              -0.7655114298234172,
+              0.12103508930261171
+            ]
+          }
+        },
+        "anchors": {
+          "35": {
+            "prev": [
+              0.49901727151956765,
+              0.22279538586126327,
+              0.13331290175386068,
+              -0.8267839191651362
+            ],
+            "next": [
+              0.6489811937785156,
+              0.009595241839044456,
+              0.1638660309642504,
+              -0.7428857687100261
+            ]
+          },
+          "77": {
+            "prev": [
+              0.6232844975172246,
+              0.7582746167538849,
+              -0.18205907081010578,
+              -0.05822830477706581
+            ],
+            "next": [
+              0.5766743598322545,
+              0.7405259398007699,
+              -0.3447740660730822,
+              -0.014101721798424184
+            ]
+          }
+        }
+      },
+      "memory_modified": true,
+      "diagnostics_before": {
+        "curvature_weight": 60,
+        "dual_components_count": 12,
+        "degree4_junctions": 0,
+        "nontrivial_belt_readings": 0,
+        "isoclinic_529_nonzero": 132,
+        "axial_585_nonzero": 69,
+        "double_601_nonzero": 128
+      },
+      "diagnostics_after": {
+        "curvature_weight": 65,
+        "newly_curved_triangles_count": 5,
+        "removed_curved_triangles_count": 0,
+        "dual_components_count": 13,
+        "degree4_junctions": 0,
+        "merges": 0,
+        "splits": 0,
+        "original_12_pentagons": {
+          "exact_isolated_count": 12,
+          "exact_merged_count": 0,
+          "partial_count": 0,
+          "removed_count": 0,
+          "per_pentagon": [
+            {
+              "pentagon_id": 0,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 1,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 2,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 3,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 4,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 5,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 6,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 7,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 8,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 9,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 10,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            },
+            {
+              "pentagon_id": 11,
+              "retained_edges": 5,
+              "status": "exact_isolated"
+            }
+          ]
+        },
+        "nontrivial_belt_readings": 10,
+        "changed_belt_reading_indices": [
+          506,
+          509,
+          514,
+          517,
+          577,
+          578,
+          657,
+          658,
+          721,
+          722
+        ],
+        "isoclinic_529_nonzero": 145,
+        "axial_585_nonzero": 130,
+        "double_601_nonzero": 141,
+        "symmetry_after": {
+          "ambient_curvature_stabilizer_order": 2,
+          "retained_initial_witness_symmetries": 2,
+          "antipodally_self_invariant": false,
+          "self_antipodal_overlap_triangles": 0,
+          "overlap_with_initial_antipodal_witness": 0
+        }
+      }
+    }
+  }
+}

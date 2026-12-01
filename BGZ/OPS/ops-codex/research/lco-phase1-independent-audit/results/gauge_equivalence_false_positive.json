@@ -1,0 +1,41 @@
+{
+  "subject_verdict": {
+    "equivalent": true,
+    "reason": "local_frame_gauge_equivalent",
+    "max_edge_inner_diff": 0.0,
+    "max_gram_diff": 0.0,
+    "max_holonomy_diff": 0.0
+  },
+  "modes": [
+    1,
+    0,
+    0
+  ],
+  "edges": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "state_A_chord_angles": [
+    1.5707963267948966,
+    1.0471975511965976
+  ],
+  "state_B_chord_angles": [
+    1.5707963267948966,
+    -1.0471975511965976
+  ],
+  "joint_holonomy_product_traces": [
+    -0.7320508075688772,
+    2.732050807568877
+  ],
+  "proof": "Any frame equivalence simultaneously conjugates both loop holonomies at vertex 0. The trace of their ordered product must agree. It does not. Individual spectra and Gram matrices do not suffice."
+}

@@ -1,0 +1,4 @@
+B1_C_fixed replay 33 1
+B1_W_fixed replay 40 1
+B1_C_adaptive replay 37 1
+B1_W_adaptive replay 16 1

@@ -1,0 +1,23 @@
+{
+  "A2-footprints.json": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f",
+  "additional-checks.json": "d11c7baf8a7d74201aab91868350a17e6f699dcdcd3bcff4e969f17d05acf258",
+  "audit.py": "c90ea5632158c39587309ff75c21300a23c61f3e9c4d16285d7ba114da23c08d",
+  "audit.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "audit.stdout.txt": "d04c57cf354a4e8ed75e715b14044c695a4766e2098784b7f7886159fdb656d1",
+  "B1-signed.json": "e01071cb9cfe68ec16295cc79a6b94b803aa76bd50950f73b79053fcb10181bf",
+  "checks.py": "70db74c414c2c04ed2dec46cd9e031fabe40b1b269cc1eeb841ecf8f04a4a266",
+  "checks.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "checks.stdout.txt": "ca4e4c542b3f1dc42fbb87ab356b9b10d18222cacfa919705a899f1243937606",
+  "coverage.json": "b85090580eb790e1e8e283b214109f4d00d832c8a45c0a7a8b8d94df812c5d82",
+  "headlines.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "headlines.txt": "ca2926c7ef220e6f97f0b56c1de5026cced2890517e82cb1d2273c6dc6e3c783",
+  "manifest.json": "6a06971ce515e1d8f752705c2e6c4caed0440817d55907424d5b6222572570b1",
+  "matched-table.json": "e5d6b755e5bb541f4d7b988f4d8aeca48c5f5d4936d4c8175f9fbed5be11d7f8",
+  "matched.json": "6a958aeb22783ffcb4c10e9249b221767a26fdbbad8fce8cb618e8323383db3e",
+  "projection.json": "8ed5e42d9c9ea7563c52d5eb7f1e98897d96e4a369d377e50cfdd4ab1442016c",
+  "README.md": "64d6c712b4ef7271877c8e546a09afe90fef6afd1ce4751e5d3589e2eb38010c",
+  "REPORT.md": "c5f38e8fe4ac4b370fca440f8efefa4944db6827e3407f1760470473e4fdde43",
+  "reviewed-upstream-hashes.json": "1c11f1ebb9b4e9d97deebf1104020e239848aed827bf486a4bb9e45cfcbfa3d7",
+  "summary.json": "bca7bd60afbc1f145baf3491ea9e9b35ba1b4c4dcb3d105ca5f64bf0e244871d",
+  "topology.json": "5feb4d70b18b42a4f87fb355f70484a5d295de79bd0a5fcd4bd151e0f99df6fa"
+}

@@ -1,0 +1,2210 @@
+{
+  "uniform_participation_multiplicities": {
+    "vertex": 240,
+    "edge": 160,
+    "triangle": 120,
+    "tetrahedron": 96
+  },
+  "total_unordered_carrier_pairs": 258840,
+  "pairwise_overlap_distributions": {
+    "V": {
+      "0": 10080,
+      "1": 18000,
+      "5": 10800,
+      "6": 21600,
+      "7": 10800,
+      "9": 7200,
+      "10": 15120,
+      "11": 3600,
+      "12": 21600,
+      "13": 7200,
+      "14": 28800,
+      "16": 7200,
+      "17": 18000,
+      "18": 14400,
+      "19": 18000,
+      "20": 15120,
+      "21": 3600,
+      "26": 14400,
+      "27": 10800,
+      "30": 720,
+      "36": 1800
+    },
+    "E": {
+      "0": 28080,
+      "6": 3600,
+      "7": 7200,
+      "9": 21600,
+      "12": 10800,
+      "13": 7200,
+      "15": 720,
+      "22": 14400,
+      "24": 3600,
+      "25": 7200,
+      "27": 7200,
+      "32": 7200,
+      "34": 7200,
+      "36": 14400,
+      "41": 14400,
+      "46": 10800,
+      "49": 14400,
+      "50": 14400,
+      "53": 14400,
+      "54": 10800,
+      "56": 7200,
+      "60": 720,
+      "63": 3600,
+      "75": 7200,
+      "78": 7200,
+      "85": 3600,
+      "88": 7200,
+      "110": 720,
+      "130": 1800
+    },
+    "T": {
+      "0": 28080,
+      "2": 3600,
+      "3": 7200,
+      "4": 28800,
+      "5": 720,
+      "6": 10800,
+      "18": 14400,
+      "19": 10800,
+      "21": 7200,
+      "32": 7200,
+      "33": 21600,
+      "44": 25200,
+      "45": 7200,
+      "46": 7200,
+      "48": 7200,
+      "50": 14400,
+      "52": 7200,
+      "53": 7200,
+      "54": 3600,
+      "56": 7200,
+      "60": 720,
+      "65": 10800,
+      "74": 7200,
+      "85": 3600,
+      "93": 7200,
+      "130": 720,
+      "148": 1800
+    },
+    "Tet": {
+      "0": 79200,
+      "5": 18000,
+      "6": 14400,
+      "11": 28800,
+      "13": 7200,
+      "14": 18000,
+      "15": 7200,
+      "16": 36000,
+      "18": 10800,
+      "19": 7200,
+      "20": 720,
+      "21": 7200,
+      "22": 7200,
+      "23": 3600,
+      "28": 3600,
+      "33": 7200,
+      "50": 720,
+      "56": 1800
+    },
+    "joint_V_E_T_Tet": {
+      "(0,0,0,0)": 10080,
+      "(1,0,0,0)": 18000,
+      "(5,6,2,0)": 3600,
+      "(5,7,3,0)": 7200,
+      "(6,9,4,0)": 21600,
+      "(7,12,6,0)": 10800,
+      "(9,13,4,0)": 7200,
+      "(10,15,5,0)": 720,
+      "(10,22,18,5)": 14400,
+      "(11,24,19,5)": 3600,
+      "(12,25,19,6)": 7200,
+      "(12,27,21,6)": 7200,
+      "(12,32,32,11)": 7200,
+      "(13,34,33,11)": 7200,
+      "(14,36,33,11)": 14400,
+      "(14,41,44,16)": 14400,
+      "(16,50,56,21)": 7200,
+      "(17,46,44,14)": 10800,
+      "(17,50,53,19)": 7200,
+      "(18,49,45,13)": 7200,
+      "(18,49,46,15)": 7200,
+      "(19,53,50,16)": 14400,
+      "(19,54,54,18)": 3600,
+      "(20,54,48,14)": 7200,
+      "(20,56,52,16)": 7200,
+      "(20,60,60,20)": 720,
+      "(21,63,65,23)": 3600,
+      "(26,75,65,18)": 7200,
+      "(26,78,74,22)": 7200,
+      "(27,85,85,28)": 3600,
+      "(27,88,93,33)": 7200,
+      "(30,110,130,50)": 720,
+      "(36,130,148,56)": 1800
+    }
+  },
+  "disjointness_and_partition": {
+    "vertex_disjoint_pairs": 10080,
+    "edge_disjoint_pairs": 28080,
+    "triangle_disjoint_pairs": 28080,
+    "tetrahedron_disjoint_pairs": 79200,
+    "max_mutually_vertex_disjoint_carriers": 2,
+    "max_mutually_vertex_disjoint_witness": [
+      0,
+      718
+    ],
+    "max_mutually_edge_disjoint_carriers": 2,
+    "max_mutually_edge_disjoint_witness": [
+      0,
+      719
+    ],
+    "max_mutually_triangle_disjoint_carriers": 2,
+    "max_mutually_triangle_disjoint_witness": [
+      0,
+      719
+    ],
+    "max_mutually_tetrahedron_disjoint_carriers": 3,
+    "max_mutually_tetrahedron_disjoint_witness": [
+      0,
+      379,
+      711
+    ],
+    "parent_partitionable_into_disjoint_x40s": false,
+    "disjoint_pair_40v_complement_analysis": [
+      {
+        "orbit_rep_partner_of_0": 647,
+        "partners_per_x40": 1,
+        "pair_count": 360,
+        "same_axial_cycle": true,
+        "center_graph_distance": 5,
+        "complement_40v_edge_count": 90,
+        "complement_degree_histogram": {
+          "2": 6,
+          "4": 20,
+          "6": 10,
+          "7": 4
+        }
+      },
+      {
+        "orbit_rep_partner_of_0": 569,
+        "partners_per_x40": 2,
+        "pair_count": 720,
+        "same_axial_cycle": true,
+        "center_graph_distance": 4,
+        "complement_40v_edge_count": 120,
+        "complement_degree_histogram": {
+          "2": 7,
+          "4": 10,
+          "7": 12,
+          "9": 10,
+          "12": 1
+        }
+      },
+      {
+        "orbit_rep_partner_of_0": 648,
+        "partners_per_x40": 5,
+        "pair_count": 1800,
+        "same_axial_cycle": false,
+        "center_graph_distance": 5,
+        "complement_40v_edge_count": 88,
+        "complement_degree_histogram": {
+          "2": 6,
+          "4": 12,
+          "5": 16,
+          "6": 6
+        }
+      },
+      {
+        "orbit_rep_partner_of_0": 519,
+        "partners_per_x40": 20,
+        "pair_count": 7200,
+        "same_axial_cycle": false,
+        "center_graph_distance": 4,
+        "complement_40v_edge_count": 121,
+        "complement_degree_histogram": {
+          "1": 1,
+          "2": 5,
+          "3": 1,
+          "4": 6,
+          "5": 4,
+          "7": 9,
+          "8": 7,
+          "9": 6,
+          "11": 1
+        }
+      }
+    ]
+  },
+  "relational_isomorphism_classes_35": [
+    {
+      "iso_class_id": 0,
+      "V": 0,
+      "E": 0,
+      "T": 0,
+      "Tet": 0,
+      "components": [],
+      "degree_histogram": {},
+      "f2_cohomology_dims": {
+        "H0": 0,
+        "H1": 0,
+        "H2": 0,
+        "H3": 0
+      },
+      "aut_orbit_count": 4,
+      "orbit_pair_counts": [
+        7200,
+        720,
+        360,
+        1800
+      ],
+      "total_unordered_pairs": 10080,
+      "representative_pairs": [
+        [
+          0,
+          519
+        ],
+        [
+          0,
+          569
+        ],
+        [
+          0,
+          647
+        ],
+        [
+          0,
+          648
+        ]
+      ]
+    },
+    {
+      "iso_class_id": 1,
+      "V": 1,
+      "E": 0,
+      "T": 0,
+      "Tet": 0,
+      "components": [
+        1
+      ],
+      "degree_histogram": {
+        "0": 1
+      },
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 0,
+        "H2": 0,
+        "H3": 0
+      },
+      "aut_orbit_count": 3,
+      "orbit_pair_counts": [
+        7200,
+        7200,
+        3600
+      ],
+      "total_unordered_pairs": 18000,
+      "representative_pairs": [
+        [
+          0,
+          355
+        ],
+        [
+          0,
+          357
+        ],
+        [
+          0,
+          359
+        ]
+      ]
+    },
+    {
+      "iso_class_id": 2,
+      "V": 5,
+      "E": 6,
+      "T": 2,
+      "Tet": 0,
+      "components": [
+        5
+      ],
+      "degree_histogram": {
+        "2": 4,
+        "4": 1
+      },
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 0,
+        "H2": 0,
+        "H3": 0
+      },
+      "aut_orbit_count": 1,
+      "orbit_pair_counts": [
+        3600
+      ],
+      "total_unordered_pairs": 3600,
+      "representative_pairs": [
+        [
+          0,
+          352
+        ]
+      ]
+    },
+    {
+      "iso_class_id": 3,
+      "V": 5,
+      "E": 7,
+      "T": 3,
+      "Tet": 0,
+      "components": [
+        5
+      ],
+      "degree_histogram": {
+        "2": 2,
+        "3": 2,
+        "4": 1
+      },
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 0,
+        "H2": 0,
+        "H3": 0
+      },
+      "aut_orbit_count": 1,
+      "orbit_pair_counts": [
+        7200
+      ],
+      "total_unordered_pairs": 7200,
+      "representative_pairs": [
+        [
+          0,
+          315
+        ]
+      ]
+    },
+    {
+      "iso_class_id": 4,
+      "V": 6,
+      "E": 9,
+      "T": 4,
+      "Tet": 0,
+      "components": [
+        6
+      ],
+      "degree_histogram": {
+        "2": 2,
+        "3": 3,
+        "5": 1
+      },
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 0,
+        "H2": 0,
+        "H3": 0
+      },
+      "aut_orbit_count": 2,
+      "orbit_pair_counts": [
+        7200,
+        14400
+      ],
+      "total_unordered_pairs": 21600,
+      "representative_pairs": [
+        [
+          0,
+          249
+        ],
+        [
+          0,
+          259
+        ]
+      ]
+    },
+    {
+      "iso_class_id": 5,
+      "V": 7,
+      "E": 12,
+      "T": 6,
+      "Tet": 0,
+      "components": [
+        7
+      ],
+      "degree_histogram": {
+        "3": 6,
+        "6": 1
+      },
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 0,
+        "H2": 0,
+        "H3": 0
+      },
+      "aut_orbit_count": 2,
+      "orbit_pair_counts": [
+        7200,
+        3600
+      ],
+      "total_unordered_pairs": 10800,
+      "representative_pairs": [
+        [
+          0,
+          246
+        ],
+        [
+          0,
+          248
+        ]
+      ]
+    },
+    {
+      "iso_class_id": 6,
+      "V": 9,
+      "E": 13,
+      "T": 4,
+      "Tet": 0,
+      "components": [
+        9
+      ],
+      "degree_histogram": {
+        "2": 4,
+        "3": 2,
+        "4": 3
+      },
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 1,
+        "H2": 0,
+        "H3": 0
+      },
+      "aut_orbit_count": 1,
+      "orbit_pair_counts": [
+        7200
+      ],
+      "total_unordered_pairs": 7200,
+      "representative_pairs": [
+        [
+          0,
+          262
+        ]
+      ]
+    },
+    {
+      "iso_class_id": 7,
+      "V": 10,
+      "E": 15,
+      "T": 5,
+      "Tet": 0,
+      "components": [
+        10
+      ],
+      "degree_histogram": {
+        "2": 5,
+        "4": 5
+      },
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 1,
+        "H2": 0,
+        "H3": 0
+      },
+      "aut_orbit_count": 1,
+      "orbit_pair_counts": [
+        720
+      ],
+      "total_unordered_pairs": 720,
+      "representative_pairs": [
+        [
+          0,
+          354
+        ]
+      ]
+    },
+    {
+      "iso_class_id": 8,
+      "V": 10,
+      "E": 22,
+      "T": 18,
+      "Tet": 5,
+      "components": [
+        10
+      ],
+      "degree_histogram": {
+        "2": 3,
+        "4": 1,
+        "5": 2,
+        "6": 4
+      },
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 0,
+        "H2": 0,
+        "H3": 0
+      },
+      "aut_orbit_count": 1,
+      "orbit_pair_counts": [
+        7200
+      ],
+      "total_unordered_pairs": 7200,
+      "representative_pairs": [
+        [
+          0,
+          66
+        ]
+      ]
+    },
+    {
+      "iso_class_id": 9,
+      "V": 10,
+      "E": 22,
+      "T": 18,
+      "Tet": 5,
+      "components": [
+        10
+      ],
+      "degree_histogram": {
+        "2": 3,
+        "5": 4,
+        "6": 3
+      },
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 0,
+        "H2": 0,
+        "H3": 0
+      },
+      "aut_orbit_count": 1,
+      "orbit_pair_counts": [
+        7200
+      ],
+      "total_unordered_pairs": 7200,
+      "representative_pairs": [
+        [
+          0,
+          68
+        ]
+      ]
+    },
+    {
+      "iso_class_id": 10,
+      "V": 11,
+      "E": 24,
+      "T": 19,
+      "Tet": 5,
+      "components": [
+        11
+      ],
+      "degree_histogram": {
+        "2": 4,
+        "5": 2,
+        "6": 5
+      },
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 0,
+        "H2": 0,
+        "H3": 0
+      },
+      "aut_orbit_count": 1,
+      "orbit_pair_counts": [
+        3600
+      ],
+      "total_unordered_pairs": 3600,
+      "representative_pairs": [
+        [
+          0,
+          65
+        ]
+      ]
+    },
+    {
+      "iso_class_id": 11,
+      "V": 12,
+      "E": 25,
+      "T": 19,
+      "Tet": 6,
+      "components": [
+        12
+      ],
+      "degree_histogram": {
+        "2": 3,
+        "4": 4,
+        "5": 2,
+        "6": 3
+      },
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 1,
+        "H2": 0,
+        "H3": 0
+      },
+      "aut_orbit_count": 1,
+      "orbit_pair_counts": [
+        7200
+      ],
+      "total_unordered_pairs": 7200,
+      "representative_pairs": [
+        [
+          0,
+          70
+        ]
+      ]
+    },
+    {
+      "iso_class_id": 12,
+      "V": 12,
+      "E": 27,
+      "T": 21,
+      "Tet": 6,
+      "components": [
+        12
+      ],
+      "degree_histogram": {
+        "2": 1,
+        "4": 6,
+        "5": 2,
+        "6": 3
+      },
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 1,
+        "H2": 0,
+        "H3": 0
+      },
+      "aut_orbit_count": 1,
+      "orbit_pair_counts": [
+        7200
+      ],
+      "total_unordered_pairs": 7200,
+      "representative_pairs": [
+        [
+          0,
+          94
+        ]
+      ]
+    },
+    {
+      "iso_class_id": 13,
+      "V": 12,
+      "E": 32,
+      "T": 32,
+      "Tet": 11,
+      "components": [
+        12
+      ],
+      "degree_histogram": {
+        "2": 1,
+        "4": 4,
+        "6": 5,
+        "8": 2
+      },
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 0,
+        "H2": 0,
+        "H3": 0
+      },
+      "aut_orbit_count": 1,
+      "orbit_pair_counts": [
+        7200
+      ],
+      "total_unordered_pairs": 7200,
+      "representative_pairs": [
+        [
+          0,
+          36
+        ]
+      ]
+    },
+    {
+      "iso_class_id": 14,
+      "V": 13,
+      "E": 34,
+      "T": 33,
+      "Tet": 11,
+      "components": [
+        13
+      ],
+      "degree_histogram": {
+        "3": 2,
+        "4": 3,
+        "5": 2,
+        "6": 3,
+        "7": 2,
+        "8": 1
+      },
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 0,
+        "H2": 0,
+        "H3": 0
+      },
+      "aut_orbit_count": 1,
+      "orbit_pair_counts": [
+        7200
+      ],
+      "total_unordered_pairs": 7200,
+      "representative_pairs": [
+        [
+          0,
+          35
+        ]
+      ]
+    },
+    {
+      "iso_class_id": 15,
+      "V": 14,
+      "E": 36,
+      "T": 33,
+      "Tet": 11,
+      "components": [
+        14
+      ],
+      "degree_histogram": {
+        "2": 1,
+        "4": 5,
+        "5": 2,
+        "6": 3,
+        "7": 2,
+        "8": 1
+      },
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 1,
+        "H2": 0,
+        "H3": 0
+      },
+      "aut_orbit_count": 1,
+      "orbit_pair_counts": [
+        14400
+      ],
+      "total_unordered_pairs": 14400,
+      "representative_pairs": [
+        [
+          0,
+          63
+        ]
+      ]
+    },
+    {
+      "iso_class_id": 16,
+      "V": 14,
+      "E": 41,
+      "T": 44,
+      "Tet": 16,
+      "components": [
+        14
+      ],
+      "degree_histogram": {
+        "4": 5,
+        "6": 5,
+        "7": 1,
+        "8": 2,
+        "9": 1
+      },
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 0,
+        "H2": 0,
+        "H3": 0
+      },
+      "aut_orbit_count": 1,
+      "orbit_pair_counts": [
+        14400
+      ],
+      "total_unordered_pairs": 14400,
+      "representative_pairs": [
+        [
+          0,
+          7
+        ]
+      ]
+    },
+    {
+      "iso_class_id": 17,
+      "V": 16,
+      "E": 50,
+      "T": 56,
+      "Tet": 21,
+      "components": [
+        16
+      ],
+      "degree_histogram": {
+        "4": 4,
+        "6": 8,
+        "9": 4
+      },
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 0,
+        "H2": 0,
+        "H3": 0
+      },
+      "aut_orbit_count": 2,
+      "orbit_pair_counts": [
+        3600,
+        3600
+      ],
+      "total_unordered_pairs": 7200,
+      "representative_pairs": [
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          8
+        ]
+      ]
+    },
+    {
+      "iso_class_id": 18,
+      "V": 17,
+      "E": 46,
+      "T": 44,
+      "Tet": 14,
+      "components": [
+        17
+      ],
+      "degree_histogram": {
+        "3": 4,
+        "5": 6,
+        "6": 2,
+        "7": 2,
+        "8": 3
+      },
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 0,
+        "H2": 0,
+        "H3": 0
+      },
+      "aut_orbit_count": 1,
+      "orbit_pair_counts": [
+        7200
+      ],
+      "total_unordered_pairs": 7200,
+      "representative_pairs": [
+        [
+          0,
+          20
+        ]
+      ]
+    },
+    {
+      "iso_class_id": 19,
+      "V": 17,
+      "E": 46,
+      "T": 44,
+      "Tet": 14,
+      "components": [
+        17
+      ],
+      "degree_histogram": {
+        "3": 4,
+        "5": 4,
+        "6": 4,
+        "7": 4,
+        "8": 1
+      },
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 0,
+        "H2": 0,
+        "H3": 0
+      },
+      "aut_orbit_count": 1,
+      "orbit_pair_counts": [
+        3600
+      ],
+      "total_unordered_pairs": 3600,
+      "representative_pairs": [
+        [
+          0,
+          81
+        ]
+      ]
+    },
+    {
+      "iso_class_id": 20,
+      "V": 17,
+      "E": 50,
+      "T": 53,
+      "Tet": 19,
+      "components": [
+        17
+      ],
+      "degree_histogram": {
+        "3": 2,
+        "5": 8,
+        "7": 2,
+        "8": 5
+      },
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 0,
+        "H2": 0,
+        "H3": 0
+      },
+      "aut_orbit_count": 1,
+      "orbit_pair_counts": [
+        7200
+      ],
+      "total_unordered_pairs": 7200,
+      "representative_pairs": [
+        [
+          0,
+          21
+        ]
+      ]
+    },
+    {
+      "iso_class_id": 21,
+      "V": 18,
+      "E": 49,
+      "T": 45,
+      "Tet": 13,
+      "components": [
+        18
+      ],
+      "degree_histogram": {
+        "4": 7,
+        "5": 4,
+        "6": 2,
+        "7": 2,
+        "8": 3
+      },
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 0,
+        "H2": 0,
+        "H3": 0
+      },
+      "aut_orbit_count": 1,
+      "orbit_pair_counts": [
+        7200
+      ],
+      "total_unordered_pairs": 7200,
+      "representative_pairs": [
+        [
+          0,
+          79
+        ]
+      ]
+    },
+    {
+      "iso_class_id": 22,
+      "V": 18,
+      "E": 49,
+      "T": 46,
+      "Tet": 15,
+      "components": [
+        18
+      ],
+      "degree_histogram": {
+        "3": 2,
+        "5": 9,
+        "6": 2,
+        "7": 5
+      },
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 1,
+        "H2": 0,
+        "H3": 0
+      },
+      "aut_orbit_count": 1,
+      "orbit_pair_counts": [
+        7200
+      ],
+      "total_unordered_pairs": 7200,
+      "representative_pairs": [
+        [
+          0,
+          48
+        ]
+      ]
+    },
+    {
+      "iso_class_id": 23,
+      "V": 19,
+      "E": 53,
+      "T": 50,
+      "Tet": 16,
+      "components": [
+        19
+      ],
+      "degree_histogram": {
+        "3": 1,
+        "4": 4,
+        "5": 6,
+        "6": 2,
+        "7": 3,
+        "8": 3
+      },
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 1,
+        "H2": 0,
+        "H3": 0
+      },
+      "aut_orbit_count": 1,
+      "orbit_pair_counts": [
+        14400
+      ],
+      "total_unordered_pairs": 14400,
+      "representative_pairs": [
+        [
+          0,
+          30
+        ]
+      ]
+    },
+    {
+      "iso_class_id": 24,
+      "V": 19,
+      "E": 54,
+      "T": 54,
+      "Tet": 18,
+      "components": [
+        19
+      ],
+      "degree_histogram": {
+        "4": 8,
+        "5": 2,
+        "7": 6,
+        "8": 3
+      },
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 0,
+        "H2": 0,
+        "H3": 0
+      },
+      "aut_orbit_count": 1,
+      "orbit_pair_counts": [
+        3600
+      ],
+      "total_unordered_pairs": 3600,
+      "representative_pairs": [
+        [
+          0,
+          75
+        ]
+      ]
+    },
+    {
+      "iso_class_id": 25,
+      "V": 20,
+      "E": 54,
+      "T": 48,
+      "Tet": 14,
+      "components": [
+        20
+      ],
+      "degree_histogram": {
+        "4": 5,
+        "5": 8,
+        "6": 2,
+        "7": 4,
+        "8": 1
+      },
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 1,
+        "H2": 0,
+        "H3": 0
+      },
+      "aut_orbit_count": 1,
+      "orbit_pair_counts": [
+        7200
+      ],
+      "total_unordered_pairs": 7200,
+      "representative_pairs": [
+        [
+          0,
+          18
+        ]
+      ]
+    },
+    {
+      "iso_class_id": 26,
+      "V": 20,
+      "E": 56,
+      "T": 52,
+      "Tet": 16,
+      "components": [
+        20
+      ],
+      "degree_histogram": {
+        "4": 5,
+        "5": 6,
+        "6": 3,
+        "7": 4,
+        "8": 2
+      },
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 1,
+        "H2": 0,
+        "H3": 0
+      },
+      "aut_orbit_count": 1,
+      "orbit_pair_counts": [
+        7200
+      ],
+      "total_unordered_pairs": 7200,
+      "representative_pairs": [
+        [
+          0,
+          76
+        ]
+      ]
+    },
+    {
+      "iso_class_id": 27,
+      "V": 20,
+      "E": 60,
+      "T": 60,
+      "Tet": 20,
+      "components": [
+        20
+      ],
+      "degree_histogram": {
+        "5": 10,
+        "7": 10
+      },
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 1,
+        "H2": 0,
+        "H3": 0
+      },
+      "aut_orbit_count": 1,
+      "orbit_pair_counts": [
+        720
+      ],
+      "total_unordered_pairs": 720,
+      "representative_pairs": [
+        [
+          0,
+          169
+        ]
+      ]
+    },
+    {
+      "iso_class_id": 28,
+      "V": 21,
+      "E": 63,
+      "T": 65,
+      "Tet": 23,
+      "components": [
+        21
+      ],
+      "degree_histogram": {
+        "4": 5,
+        "5": 4,
+        "6": 4,
+        "7": 4,
+        "8": 2,
+        "9": 2
+      },
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 1,
+        "H2": 0,
+        "H3": 0
+      },
+      "aut_orbit_count": 1,
+      "orbit_pair_counts": [
+        3600
+      ],
+      "total_unordered_pairs": 3600,
+      "representative_pairs": [
+        [
+          0,
+          16
+        ]
+      ]
+    },
+    {
+      "iso_class_id": 29,
+      "V": 26,
+      "E": 75,
+      "T": 65,
+      "Tet": 18,
+      "components": [
+        26
+      ],
+      "degree_histogram": {
+        "4": 5,
+        "5": 8,
+        "6": 4,
+        "7": 6,
+        "8": 3
+      },
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 3,
+        "H2": 0,
+        "H3": 0
+      },
+      "aut_orbit_count": 1,
+      "orbit_pair_counts": [
+        7200
+      ],
+      "total_unordered_pairs": 7200,
+      "representative_pairs": [
+        [
+          0,
+          60
+        ]
+      ]
+    },
+    {
+      "iso_class_id": 30,
+      "V": 26,
+      "E": 78,
+      "T": 74,
+      "Tet": 22,
+      "components": [
+        26
+      ],
+      "degree_histogram": {
+        "4": 4,
+        "5": 6,
+        "6": 6,
+        "7": 6,
+        "8": 4
+      },
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 1,
+        "H2": 0,
+        "H3": 0
+      },
+      "aut_orbit_count": 1,
+      "orbit_pair_counts": [
+        7200
+      ],
+      "total_unordered_pairs": 7200,
+      "representative_pairs": [
+        [
+          0,
+          19
+        ]
+      ]
+    },
+    {
+      "iso_class_id": 31,
+      "V": 27,
+      "E": 85,
+      "T": 85,
+      "Tet": 28,
+      "components": [
+        27
+      ],
+      "degree_histogram": {
+        "4": 2,
+        "5": 6,
+        "6": 9,
+        "7": 4,
+        "8": 4,
+        "9": 2
+      },
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 2,
+        "H2": 0,
+        "H3": 0
+      },
+      "aut_orbit_count": 1,
+      "orbit_pair_counts": [
+        3600
+      ],
+      "total_unordered_pairs": 3600,
+      "representative_pairs": [
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "iso_class_id": 32,
+      "V": 27,
+      "E": 88,
+      "T": 93,
+      "Tet": 33,
+      "components": [
+        27
+      ],
+      "degree_histogram": {
+        "4": 1,
+        "5": 4,
+        "6": 12,
+        "7": 4,
+        "8": 2,
+        "9": 4
+      },
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 2,
+        "H2": 0,
+        "H3": 0
+      },
+      "aut_orbit_count": 1,
+      "orbit_pair_counts": [
+        7200
+      ],
+      "total_unordered_pairs": 7200,
+      "representative_pairs": [
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "iso_class_id": 33,
+      "V": 30,
+      "E": 110,
+      "T": 130,
+      "Tet": 50,
+      "components": [
+        30
+      ],
+      "degree_histogram": {
+        "6": 10,
+        "7": 10,
+        "8": 5,
+        "10": 5
+      },
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 1,
+        "H2": 0,
+        "H3": 0
+      },
+      "aut_orbit_count": 1,
+      "orbit_pair_counts": [
+        720
+      ],
+      "total_unordered_pairs": 720,
+      "representative_pairs": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "iso_class_id": 34,
+      "V": 36,
+      "E": 130,
+      "T": 148,
+      "Tet": 56,
+      "components": [
+        36
+      ],
+      "degree_histogram": {
+        "5": 4,
+        "6": 8,
+        "7": 12,
+        "9": 12
+      },
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 3,
+        "H2": 0,
+        "H3": 0
+      },
+      "aut_orbit_count": 1,
+      "orbit_pair_counts": [
+        1800
+      ],
+      "total_unordered_pairs": 1800,
+      "representative_pairs": [
+        [
+          0,
+          5
+        ]
+      ]
+    }
+  ],
+  "automorphism_pair_orbits_43": [
+    {
+      "orbit_rep_partner_of_0": 519,
+      "iso_class_id": 0,
+      "degree_from_single_x40": 20,
+      "unordered_pair_count": 7200,
+      "same_axial_cycle_as_0": false,
+      "center_graph_distance": 4,
+      "V": 0,
+      "E": 0,
+      "T": 0,
+      "Tet": 0,
+      "f2_cohomology_dims": {
+        "H0": 0,
+        "H1": 0,
+        "H2": 0,
+        "H3": 0
+      }
+    },
+    {
+      "orbit_rep_partner_of_0": 569,
+      "iso_class_id": 0,
+      "degree_from_single_x40": 2,
+      "unordered_pair_count": 720,
+      "same_axial_cycle_as_0": true,
+      "center_graph_distance": 4,
+      "V": 0,
+      "E": 0,
+      "T": 0,
+      "Tet": 0,
+      "f2_cohomology_dims": {
+        "H0": 0,
+        "H1": 0,
+        "H2": 0,
+        "H3": 0
+      }
+    },
+    {
+      "orbit_rep_partner_of_0": 647,
+      "iso_class_id": 0,
+      "degree_from_single_x40": 1,
+      "unordered_pair_count": 360,
+      "same_axial_cycle_as_0": true,
+      "center_graph_distance": 5,
+      "V": 0,
+      "E": 0,
+      "T": 0,
+      "Tet": 0,
+      "f2_cohomology_dims": {
+        "H0": 0,
+        "H1": 0,
+        "H2": 0,
+        "H3": 0
+      }
+    },
+    {
+      "orbit_rep_partner_of_0": 648,
+      "iso_class_id": 0,
+      "degree_from_single_x40": 5,
+      "unordered_pair_count": 1800,
+      "same_axial_cycle_as_0": false,
+      "center_graph_distance": 5,
+      "V": 0,
+      "E": 0,
+      "T": 0,
+      "Tet": 0,
+      "f2_cohomology_dims": {
+        "H0": 0,
+        "H1": 0,
+        "H2": 0,
+        "H3": 0
+      }
+    },
+    {
+      "orbit_rep_partner_of_0": 355,
+      "iso_class_id": 1,
+      "degree_from_single_x40": 20,
+      "unordered_pair_count": 7200,
+      "same_axial_cycle_as_0": false,
+      "center_graph_distance": 4,
+      "V": 1,
+      "E": 0,
+      "T": 0,
+      "Tet": 0,
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 0,
+        "H2": 0,
+        "H3": 0
+      }
+    },
+    {
+      "orbit_rep_partner_of_0": 357,
+      "iso_class_id": 1,
+      "degree_from_single_x40": 20,
+      "unordered_pair_count": 7200,
+      "same_axial_cycle_as_0": false,
+      "center_graph_distance": 4,
+      "V": 1,
+      "E": 0,
+      "T": 0,
+      "Tet": 0,
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 0,
+        "H2": 0,
+        "H3": 0
+      }
+    },
+    {
+      "orbit_rep_partner_of_0": 359,
+      "iso_class_id": 1,
+      "degree_from_single_x40": 10,
+      "unordered_pair_count": 3600,
+      "same_axial_cycle_as_0": false,
+      "center_graph_distance": 4,
+      "V": 1,
+      "E": 0,
+      "T": 0,
+      "Tet": 0,
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 0,
+        "H2": 0,
+        "H3": 0
+      }
+    },
+    {
+      "orbit_rep_partner_of_0": 352,
+      "iso_class_id": 2,
+      "degree_from_single_x40": 10,
+      "unordered_pair_count": 3600,
+      "same_axial_cycle_as_0": false,
+      "center_graph_distance": 4,
+      "V": 5,
+      "E": 6,
+      "T": 2,
+      "Tet": 0,
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 0,
+        "H2": 0,
+        "H3": 0
+      }
+    },
+    {
+      "orbit_rep_partner_of_0": 315,
+      "iso_class_id": 3,
+      "degree_from_single_x40": 20,
+      "unordered_pair_count": 7200,
+      "same_axial_cycle_as_0": false,
+      "center_graph_distance": 4,
+      "V": 5,
+      "E": 7,
+      "T": 3,
+      "Tet": 0,
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 0,
+        "H2": 0,
+        "H3": 0
+      }
+    },
+    {
+      "orbit_rep_partner_of_0": 249,
+      "iso_class_id": 4,
+      "degree_from_single_x40": 20,
+      "unordered_pair_count": 7200,
+      "same_axial_cycle_as_0": false,
+      "center_graph_distance": 4,
+      "V": 6,
+      "E": 9,
+      "T": 4,
+      "Tet": 0,
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 0,
+        "H2": 0,
+        "H3": 0
+      }
+    },
+    {
+      "orbit_rep_partner_of_0": 259,
+      "iso_class_id": 4,
+      "degree_from_single_x40": 40,
+      "unordered_pair_count": 14400,
+      "same_axial_cycle_as_0": false,
+      "center_graph_distance": 4,
+      "V": 6,
+      "E": 9,
+      "T": 4,
+      "Tet": 0,
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 0,
+        "H2": 0,
+        "H3": 0
+      }
+    },
+    {
+      "orbit_rep_partner_of_0": 246,
+      "iso_class_id": 5,
+      "degree_from_single_x40": 20,
+      "unordered_pair_count": 7200,
+      "same_axial_cycle_as_0": false,
+      "center_graph_distance": 4,
+      "V": 7,
+      "E": 12,
+      "T": 6,
+      "Tet": 0,
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 0,
+        "H2": 0,
+        "H3": 0
+      }
+    },
+    {
+      "orbit_rep_partner_of_0": 248,
+      "iso_class_id": 5,
+      "degree_from_single_x40": 10,
+      "unordered_pair_count": 3600,
+      "same_axial_cycle_as_0": false,
+      "center_graph_distance": 4,
+      "V": 7,
+      "E": 12,
+      "T": 6,
+      "Tet": 0,
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 0,
+        "H2": 0,
+        "H3": 0
+      }
+    },
+    {
+      "orbit_rep_partner_of_0": 262,
+      "iso_class_id": 6,
+      "degree_from_single_x40": 20,
+      "unordered_pair_count": 7200,
+      "same_axial_cycle_as_0": false,
+      "center_graph_distance": 3,
+      "V": 9,
+      "E": 13,
+      "T": 4,
+      "Tet": 0,
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 1,
+        "H2": 0,
+        "H3": 0
+      }
+    },
+    {
+      "orbit_rep_partner_of_0": 354,
+      "iso_class_id": 7,
+      "degree_from_single_x40": 2,
+      "unordered_pair_count": 720,
+      "same_axial_cycle_as_0": true,
+      "center_graph_distance": 3,
+      "V": 10,
+      "E": 15,
+      "T": 5,
+      "Tet": 0,
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 1,
+        "H2": 0,
+        "H3": 0
+      }
+    },
+    {
+      "orbit_rep_partner_of_0": 66,
+      "iso_class_id": 8,
+      "degree_from_single_x40": 20,
+      "unordered_pair_count": 7200,
+      "same_axial_cycle_as_0": false,
+      "center_graph_distance": 3,
+      "V": 10,
+      "E": 22,
+      "T": 18,
+      "Tet": 5,
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 0,
+        "H2": 0,
+        "H3": 0
+      }
+    },
+    {
+      "orbit_rep_partner_of_0": 68,
+      "iso_class_id": 9,
+      "degree_from_single_x40": 20,
+      "unordered_pair_count": 7200,
+      "same_axial_cycle_as_0": false,
+      "center_graph_distance": 3,
+      "V": 10,
+      "E": 22,
+      "T": 18,
+      "Tet": 5,
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 0,
+        "H2": 0,
+        "H3": 0
+      }
+    },
+    {
+      "orbit_rep_partner_of_0": 65,
+      "iso_class_id": 10,
+      "degree_from_single_x40": 10,
+      "unordered_pair_count": 3600,
+      "same_axial_cycle_as_0": false,
+      "center_graph_distance": 3,
+      "V": 11,
+      "E": 24,
+      "T": 19,
+      "Tet": 5,
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 0,
+        "H2": 0,
+        "H3": 0
+      }
+    },
+    {
+      "orbit_rep_partner_of_0": 70,
+      "iso_class_id": 11,
+      "degree_from_single_x40": 20,
+      "unordered_pair_count": 7200,
+      "same_axial_cycle_as_0": false,
+      "center_graph_distance": 3,
+      "V": 12,
+      "E": 25,
+      "T": 19,
+      "Tet": 6,
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 1,
+        "H2": 0,
+        "H3": 0
+      }
+    },
+    {
+      "orbit_rep_partner_of_0": 94,
+      "iso_class_id": 12,
+      "degree_from_single_x40": 20,
+      "unordered_pair_count": 7200,
+      "same_axial_cycle_as_0": false,
+      "center_graph_distance": 3,
+      "V": 12,
+      "E": 27,
+      "T": 21,
+      "Tet": 6,
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 1,
+        "H2": 0,
+        "H3": 0
+      }
+    },
+    {
+      "orbit_rep_partner_of_0": 36,
+      "iso_class_id": 13,
+      "degree_from_single_x40": 20,
+      "unordered_pair_count": 7200,
+      "same_axial_cycle_as_0": false,
+      "center_graph_distance": 3,
+      "V": 12,
+      "E": 32,
+      "T": 32,
+      "Tet": 11,
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 0,
+        "H2": 0,
+        "H3": 0
+      }
+    },
+    {
+      "orbit_rep_partner_of_0": 35,
+      "iso_class_id": 14,
+      "degree_from_single_x40": 20,
+      "unordered_pair_count": 7200,
+      "same_axial_cycle_as_0": false,
+      "center_graph_distance": 3,
+      "V": 13,
+      "E": 34,
+      "T": 33,
+      "Tet": 11,
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 0,
+        "H2": 0,
+        "H3": 0
+      }
+    },
+    {
+      "orbit_rep_partner_of_0": 63,
+      "iso_class_id": 15,
+      "degree_from_single_x40": 40,
+      "unordered_pair_count": 14400,
+      "same_axial_cycle_as_0": false,
+      "center_graph_distance": 3,
+      "V": 14,
+      "E": 36,
+      "T": 33,
+      "Tet": 11,
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 1,
+        "H2": 0,
+        "H3": 0
+      }
+    },
+    {
+      "orbit_rep_partner_of_0": 7,
+      "iso_class_id": 16,
+      "degree_from_single_x40": 40,
+      "unordered_pair_count": 14400,
+      "same_axial_cycle_as_0": false,
+      "center_graph_distance": 3,
+      "V": 14,
+      "E": 41,
+      "T": 44,
+      "Tet": 16,
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 0,
+        "H2": 0,
+        "H3": 0
+      }
+    },
+    {
+      "orbit_rep_partner_of_0": 6,
+      "iso_class_id": 17,
+      "degree_from_single_x40": 10,
+      "unordered_pair_count": 3600,
+      "same_axial_cycle_as_0": false,
+      "center_graph_distance": 3,
+      "V": 16,
+      "E": 50,
+      "T": 56,
+      "Tet": 21,
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 0,
+        "H2": 0,
+        "H3": 0
+      }
+    },
+    {
+      "orbit_rep_partner_of_0": 8,
+      "iso_class_id": 17,
+      "degree_from_single_x40": 10,
+      "unordered_pair_count": 3600,
+      "same_axial_cycle_as_0": false,
+      "center_graph_distance": 3,
+      "V": 16,
+      "E": 50,
+      "T": 56,
+      "Tet": 21,
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 0,
+        "H2": 0,
+        "H3": 0
+      }
+    },
+    {
+      "orbit_rep_partner_of_0": 20,
+      "iso_class_id": 18,
+      "degree_from_single_x40": 20,
+      "unordered_pair_count": 7200,
+      "same_axial_cycle_as_0": false,
+      "center_graph_distance": 2,
+      "V": 17,
+      "E": 46,
+      "T": 44,
+      "Tet": 14,
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 0,
+        "H2": 0,
+        "H3": 0
+      }
+    },
+    {
+      "orbit_rep_partner_of_0": 81,
+      "iso_class_id": 19,
+      "degree_from_single_x40": 10,
+      "unordered_pair_count": 3600,
+      "same_axial_cycle_as_0": false,
+      "center_graph_distance": 2,
+      "V": 17,
+      "E": 46,
+      "T": 44,
+      "Tet": 14,
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 0,
+        "H2": 0,
+        "H3": 0
+      }
+    },
+    {
+      "orbit_rep_partner_of_0": 21,
+      "iso_class_id": 20,
+      "degree_from_single_x40": 20,
+      "unordered_pair_count": 7200,
+      "same_axial_cycle_as_0": false,
+      "center_graph_distance": 2,
+      "V": 17,
+      "E": 50,
+      "T": 53,
+      "Tet": 19,
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 0,
+        "H2": 0,
+        "H3": 0
+      }
+    },
+    {
+      "orbit_rep_partner_of_0": 79,
+      "iso_class_id": 21,
+      "degree_from_single_x40": 20,
+      "unordered_pair_count": 7200,
+      "same_axial_cycle_as_0": false,
+      "center_graph_distance": 2,
+      "V": 18,
+      "E": 49,
+      "T": 45,
+      "Tet": 13,
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 0,
+        "H2": 0,
+        "H3": 0
+      }
+    },
+    {
+      "orbit_rep_partner_of_0": 48,
+      "iso_class_id": 22,
+      "degree_from_single_x40": 20,
+      "unordered_pair_count": 7200,
+      "same_axial_cycle_as_0": false,
+      "center_graph_distance": 2,
+      "V": 18,
+      "E": 49,
+      "T": 46,
+      "Tet": 15,
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 1,
+        "H2": 0,
+        "H3": 0
+      }
+    },
+    {
+      "orbit_rep_partner_of_0": 30,
+      "iso_class_id": 23,
+      "degree_from_single_x40": 40,
+      "unordered_pair_count": 14400,
+      "same_axial_cycle_as_0": false,
+      "center_graph_distance": 2,
+      "V": 19,
+      "E": 53,
+      "T": 50,
+      "Tet": 16,
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 1,
+        "H2": 0,
+        "H3": 0
+      }
+    },
+    {
+      "orbit_rep_partner_of_0": 75,
+      "iso_class_id": 24,
+      "degree_from_single_x40": 10,
+      "unordered_pair_count": 3600,
+      "same_axial_cycle_as_0": false,
+      "center_graph_distance": 2,
+      "V": 19,
+      "E": 54,
+      "T": 54,
+      "Tet": 18,
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 0,
+        "H2": 0,
+        "H3": 0
+      }
+    },
+    {
+      "orbit_rep_partner_of_0": 18,
+      "iso_class_id": 25,
+      "degree_from_single_x40": 20,
+      "unordered_pair_count": 7200,
+      "same_axial_cycle_as_0": false,
+      "center_graph_distance": 2,
+      "V": 20,
+      "E": 54,
+      "T": 48,
+      "Tet": 14,
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 1,
+        "H2": 0,
+        "H3": 0
+      }
+    },
+    {
+      "orbit_rep_partner_of_0": 76,
+      "iso_class_id": 26,
+      "degree_from_single_x40": 20,
+      "unordered_pair_count": 7200,
+      "same_axial_cycle_as_0": false,
+      "center_graph_distance": 2,
+      "V": 20,
+      "E": 56,
+      "T": 52,
+      "Tet": 16,
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 1,
+        "H2": 0,
+        "H3": 0
+      }
+    },
+    {
+      "orbit_rep_partner_of_0": 169,
+      "iso_class_id": 27,
+      "degree_from_single_x40": 2,
+      "unordered_pair_count": 720,
+      "same_axial_cycle_as_0": true,
+      "center_graph_distance": 2,
+      "V": 20,
+      "E": 60,
+      "T": 60,
+      "Tet": 20,
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 1,
+        "H2": 0,
+        "H3": 0
+      }
+    },
+    {
+      "orbit_rep_partner_of_0": 16,
+      "iso_class_id": 28,
+      "degree_from_single_x40": 10,
+      "unordered_pair_count": 3600,
+      "same_axial_cycle_as_0": false,
+      "center_graph_distance": 2,
+      "V": 21,
+      "E": 63,
+      "T": 65,
+      "Tet": 23,
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 1,
+        "H2": 0,
+        "H3": 0
+      }
+    },
+    {
+      "orbit_rep_partner_of_0": 60,
+      "iso_class_id": 29,
+      "degree_from_single_x40": 20,
+      "unordered_pair_count": 7200,
+      "same_axial_cycle_as_0": false,
+      "center_graph_distance": 1,
+      "V": 26,
+      "E": 75,
+      "T": 65,
+      "Tet": 18,
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 3,
+        "H2": 0,
+        "H3": 0
+      }
+    },
+    {
+      "orbit_rep_partner_of_0": 19,
+      "iso_class_id": 30,
+      "degree_from_single_x40": 20,
+      "unordered_pair_count": 7200,
+      "same_axial_cycle_as_0": false,
+      "center_graph_distance": 1,
+      "V": 26,
+      "E": 78,
+      "T": 74,
+      "Tet": 22,
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 1,
+        "H2": 0,
+        "H3": 0
+      }
+    },
+    {
+      "orbit_rep_partner_of_0": 2,
+      "iso_class_id": 31,
+      "degree_from_single_x40": 10,
+      "unordered_pair_count": 3600,
+      "same_axial_cycle_as_0": false,
+      "center_graph_distance": 1,
+      "V": 27,
+      "E": 85,
+      "T": 85,
+      "Tet": 28,
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 2,
+        "H2": 0,
+        "H3": 0
+      }
+    },
+    {
+      "orbit_rep_partner_of_0": 3,
+      "iso_class_id": 32,
+      "degree_from_single_x40": 20,
+      "unordered_pair_count": 7200,
+      "same_axial_cycle_as_0": false,
+      "center_graph_distance": 1,
+      "V": 27,
+      "E": 88,
+      "T": 93,
+      "Tet": 33,
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 2,
+        "H2": 0,
+        "H3": 0
+      }
+    },
+    {
+      "orbit_rep_partner_of_0": 1,
+      "iso_class_id": 33,
+      "degree_from_single_x40": 2,
+      "unordered_pair_count": 720,
+      "same_axial_cycle_as_0": true,
+      "center_graph_distance": 1,
+      "V": 30,
+      "E": 110,
+      "T": 130,
+      "Tet": 50,
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 1,
+        "H2": 0,
+        "H3": 0
+      }
+    },
+    {
+      "orbit_rep_partner_of_0": 5,
+      "iso_class_id": 34,
+      "degree_from_single_x40": 5,
+      "unordered_pair_count": 1800,
+      "same_axial_cycle_as_0": false,
+      "center_graph_distance": 0,
+      "V": 36,
+      "E": 130,
+      "T": 148,
+      "Tet": 56,
+      "f2_cohomology_dims": {
+        "H0": 1,
+        "H1": 3,
+        "H2": 0,
+        "H3": 0
+      }
+    }
+  ]
+}

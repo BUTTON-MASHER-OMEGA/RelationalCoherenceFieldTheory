@@ -1,0 +1,620 @@
+{
+  "schema": "phase6c.configuration-space.v1",
+  "immutability": {
+    "inputs_read_only": true,
+    "prior_artifact_sha256": {
+      "24cell_incidence.json": "f7a4ee9b7b311040e7da64d172fd234b0918cbbaf567ca5fda257d12093d887b",
+      "24cell_overlap_graph.json": "79af5d3fd5877595f35318c57eb59f5b065a73c0c0ef7236b270d1788cb4a9e2",
+      "admissible_extensions.json": "15d08be11f18696f01796a1b4b5c8ecbe6da4677cd0d1939c4f789ec082fb74d",
+      "bridge_graph.json": "65e6f84cb34d7b0599b5b8fc32dcdbe4e37d3758f3b1cc4397aa346b63398a28",
+      "fiber_graph.json": "2126c5db3ff9c6d6e5fdf1af7bcd4abd550f7539af54a207422eabe39bfc7725",
+      "fiber_orbits.json": "7147931ed36e77a6b3006380610382b3fd35d97f8f90aee5ef13de0c6125f1ff",
+      "inscribed_24cells.json": "4e74a3853d13ac7dd8b6b84f07b78c06c9be1cb1e88ca964a85ca34c48104d64",
+      "interface_map.json": "feb40f4b7c1375fc1412ffa9095dfe114efbec86c2c0786e9011fa8390a4e7ca",
+      "intrinsic_partitions.json": "88e442e964163c2fadb54f5918ccecf1582bc4ca6878f8666d503d2b2d51ed45",
+      "lisi_120cell_transport.json": "ba8fce2aaa318c1d750c4314653949eee44440ace4077ccd05b8e9c2d644afcb",
+      "lisi_24cell_embedding.json": "58b5346e7fe9ccc12befa34cd2cf6a05badb2201a552c3d03be5876879c7396b",
+      "minimal_discriminators.json": "1d7a7033430da49f2bb0b9d3a592a9e5abe9eb20d7c26e2259e8083a451dd2b6",
+      "minimal_generators.json": "0cc6105b29dc22474099a8008bd8f5f16c5fdfffec39d0e83b659e50803ab5b3",
+      "phase12_dual_incidence.json": "3f9c34be873eff9807fe16c177200b939f47e951f904c490710ca5e708588402",
+      "preservation_table.json": "1a759817797c1637d069d60d014b873ad660a12d578fe3d1746cfaf41cea1808",
+      "refinement_space.json": "88f79e9aaa89f2f589a97b7806f352e81f410893e66654136edb7f08991cf026",
+      "unmatched_structures.json": "03c16a843b40d15765bd0ebc9315c488f363fbd203f3985a48f7e7ea7b2ad591"
+    }
+  },
+  "definition": {
+    "carrier_set": "24 canonical transported fibers F00..F23",
+    "active_configuration": "a subset A of the carrier set; membership is an abstract binary marking",
+    "equivalent_configuration": "two subsets in the same orbit under the verified order-96 transported action",
+    "excluded_alternatives": "vertex-level, edge-level, motif-level, and heterogeneous markings require separate carrier declarations and are not inferred"
+  },
+  "raw_configuration_count": 16777216,
+  "occupancy_counts": {
+    "0": 1,
+    "1": 24,
+    "2": 276,
+    "3": 2024,
+    "4": 10626,
+    "5": 42504,
+    "6": 134596,
+    "7": 346104,
+    "8": 735471,
+    "9": 1307504,
+    "10": 1961256,
+    "11": 2496144,
+    "12": 2704156,
+    "13": 2496144,
+    "14": 1961256,
+    "15": 1307504,
+    "16": 735471,
+    "17": 346104,
+    "18": 134596,
+    "19": 42504,
+    "20": 10626,
+    "21": 2024,
+    "22": 276,
+    "23": 24,
+    "24": 1
+  },
+  "orbit_count": 177976,
+  "orbit_counts_by_occupancy": {
+    "0": 1,
+    "1": 1,
+    "2": 6,
+    "3": 32,
+    "4": 132,
+    "5": 484,
+    "6": 1490,
+    "7": 3729,
+    "8": 7851,
+    "9": 13886,
+    "10": 20744,
+    "11": 26348,
+    "12": 28568,
+    "13": 26348,
+    "14": 20744,
+    "15": 13886,
+    "16": 7851,
+    "17": 3729,
+    "18": 1490,
+    "19": 484,
+    "20": 132,
+    "21": 32,
+    "22": 6,
+    "23": 1,
+    "24": 1
+  },
+  "incidence_contract": {
+    "active_fibers": "members of A",
+    "active_internal_bridges": "quotient edges with both endpoints in A",
+    "boundary_bridges": "quotient edges with exactly one endpoint in A",
+    "active_quotient_graph": "subgraph induced by A",
+    "star_overlap": "number of a residual star's six attached fibers lying in A",
+    "partition_profile": "occupancy of A in generation, quad, and antipodal-pair blocks",
+    "motif_containment": "a quotient triangle or octahedron is contained when all its fibers lie in A",
+    "verified_invariant_vertex_subsets": "the active fiber union meets each of the five verified 96-vertex fiber orbits in 4*|A| vertices"
+  },
+  "quantities_determined_by_occupancy_alone": {
+    "active_fibers": "k",
+    "active_target_vertices_in_fibers": "20*k",
+    "internal_dodecahedral_edges_before_cross_fiber_bridges": "30*k",
+    "sum_of_quotient_degrees": "8*k",
+    "intersection_with_each_verified_96_vertex_fiber_orbit": "4*k",
+    "inactive_fibers": "24-k"
+  },
+  "distinguished_configurations": {
+    "maximal_verified_symmetry": {
+      "orbit_ids": [
+        0,
+        177975
+      ],
+      "description": "empty and full markings are the only fixed configurations because the fiber action is transitive"
+    },
+    "minimum_stabilizer_order": 1,
+    "minimum_stabilizer_orbit_count": 171882,
+    "stabilizer_order_distribution": {
+      "1": 171882,
+      "2": 5428,
+      "3": 114,
+      "4": 490,
+      "6": 8,
+      "8": 26,
+      "12": 6,
+      "16": 12,
+      "24": 6,
+      "32": 2,
+      "96": 2
+    },
+    "generation_block_orbit_ids": [
+      155808
+    ],
+    "star_attachment_orbit_ids": [
+      960,
+      10159,
+      28919
+    ],
+    "pair_configuration_orbits_by_separation": {
+      "(3, 12, 0)": [
+        2
+      ],
+      "(2, 7, 0)": [
+        3
+      ],
+      "(1, 1, 1)": [
+        4
+      ],
+      "(2, 5, 0)": [
+        6,
+        98,
+        204
+      ]
+    },
+    "maximum_independent_occupancy": 8,
+    "maximum_independent_orbit_ids": [
+      155808
+    ],
+    "self_complementary_orbit_count": 56
+  },
+  "edge_extrema_by_occupancy": {
+    "0": {
+      "minimum_edges": 0,
+      "maximum_edges": 0,
+      "minimum_orbits": [
+        0
+      ],
+      "maximum_orbits": [
+        0
+      ]
+    },
+    "1": {
+      "minimum_edges": 0,
+      "maximum_edges": 0,
+      "minimum_orbits": [
+        1
+      ],
+      "maximum_orbits": [
+        1
+      ]
+    },
+    "2": {
+      "minimum_edges": 0,
+      "maximum_edges": 1,
+      "minimum_orbits": [
+        2,
+        3,
+        6,
+        98,
+        204
+      ],
+      "maximum_orbits": [
+        4
+      ]
+    },
+    "3": {
+      "minimum_edges": 0,
+      "maximum_edges": 3,
+      "minimum_orbits": [
+        7,
+        14,
+        26,
+        28,
+        99,
+        103,
+        116,
+        205,
+        1114,
+        1262,
+        1625
+      ],
+      "maximum_orbits": [
+        37,
+        147,
+        158
+      ]
+    },
+    "4": {
+      "minimum_edges": 0,
+      "maximum_edges": 5,
+      "minimum_orbits": [
+        206,
+        987,
+        1008,
+        1116,
+        1629,
+        1633,
+        2464,
+        2665,
+        7079,
+        7231,
+        9888,
+        11278,
+        36220
+      ],
+      "maximum_orbits": [
+        159,
+        162,
+        269
+      ]
+    },
+    "5": {
+      "minimum_edges": 0,
+      "maximum_edges": 8,
+      "minimum_orbits": [
+        1640,
+        7255,
+        11280,
+        11487,
+        15182,
+        36244
+      ],
+      "maximum_orbits": [
+        380,
+        581,
+        724
+      ]
+    },
+    "6": {
+      "minimum_edges": 0,
+      "maximum_edges": 12,
+      "minimum_orbits": [
+        15563,
+        35017,
+        36518,
+        38746
+      ],
+      "maximum_orbits": [
+        960,
+        10159,
+        28919
+      ]
+    },
+    "7": {
+      "minimum_edges": 0,
+      "maximum_edges": 14,
+      "minimum_orbits": [
+        38771
+      ],
+      "maximum_orbits": [
+        961,
+        10161,
+        28922
+      ]
+    },
+    "8": {
+      "minimum_edges": 0,
+      "maximum_edges": 17,
+      "minimum_orbits": [
+        155808
+      ],
+      "maximum_orbits": [
+        966,
+        968,
+        10226,
+        10250,
+        28980,
+        29113
+      ]
+    },
+    "9": {
+      "minimum_edges": 4,
+      "maximum_edges": 21,
+      "minimum_orbits": [
+        155809,
+        155811
+      ],
+      "maximum_orbits": [
+        10454,
+        29176,
+        41523
+      ]
+    },
+    "10": {
+      "minimum_edges": 8,
+      "maximum_edges": 24,
+      "minimum_orbits": [
+        155810,
+        155812,
+        155815,
+        155821,
+        155828,
+        155847,
+        155864,
+        155917,
+        155920
+      ],
+      "maximum_orbits": [
+        10479,
+        18350,
+        24079,
+        24082,
+        29182,
+        41538,
+        41594,
+        41605,
+        57439
+      ]
+    },
+    "11": {
+      "minimum_edges": 12,
+      "maximum_edges": 28,
+      "minimum_orbits": [
+        155816,
+        155824,
+        155829,
+        155836,
+        155848,
+        155852,
+        155865,
+        155923,
+        155928,
+        155933,
+        156031,
+        156085,
+        156087,
+        156345,
+        156360,
+        158889
+      ],
+      "maximum_orbits": [
+        24085,
+        24092,
+        24544,
+        41615,
+        57503,
+        65850,
+        70923
+      ]
+    },
+    "12": {
+      "minimum_edges": 16,
+      "maximum_edges": 32,
+      "minimum_orbits": [
+        155866,
+        155937,
+        156016,
+        156019,
+        156033,
+        156093,
+        156097,
+        156346,
+        156367,
+        156375,
+        156382,
+        156383,
+        158895,
+        158903,
+        158906,
+        158910,
+        159072,
+        159192,
+        160556,
+        163939,
+        163951,
+        164436,
+        164552,
+        167140,
+        174564,
+        176165
+      ],
+      "maximum_orbits": [
+        24095,
+        24549,
+        65853,
+        65857,
+        65860,
+        66180,
+        70931,
+        77883
+      ]
+    },
+    "13": {
+      "minimum_edges": 20,
+      "maximum_edges": 36,
+      "minimum_orbits": [
+        156104,
+        156384,
+        158914,
+        159200,
+        159204,
+        163890,
+        163945,
+        163955,
+        163959,
+        163963,
+        164439,
+        164555,
+        167146,
+        169094,
+        174569,
+        176166
+      ],
+      "maximum_orbits": [
+        24558,
+        65864,
+        66185,
+        67305,
+        77901,
+        100791,
+        109262
+      ]
+    },
+    "14": {
+      "minimum_edges": 24,
+      "maximum_edges": 40,
+      "minimum_orbits": [
+        159208,
+        163967,
+        164479,
+        164559,
+        164769,
+        167211,
+        174664,
+        176167,
+        176343
+      ],
+      "maximum_orbits": [
+        66194,
+        67309,
+        67313,
+        81877,
+        89613,
+        89677,
+        99520,
+        100802,
+        109265
+      ]
+    },
+    "15": {
+      "minimum_edges": 28,
+      "maximum_edges": 45,
+      "minimum_orbits": [
+        164777,
+        176344
+      ],
+      "maximum_orbits": [
+        90104,
+        120770,
+        138692
+      ]
+    },
+    "16": {
+      "minimum_edges": 32,
+      "maximum_edges": 49,
+      "minimum_orbits": [
+        177933
+      ],
+      "maximum_orbits": [
+        90110,
+        101101,
+        120778,
+        121042,
+        138693,
+        139005
+      ]
+    },
+    "17": {
+      "minimum_edges": 40,
+      "maximum_edges": 54,
+      "minimum_orbits": [
+        177934
+      ],
+      "maximum_orbits": [
+        123009,
+        138694,
+        148237
+      ]
+    },
+    "18": {
+      "minimum_edges": 48,
+      "maximum_edges": 60,
+      "minimum_orbits": [
+        177935,
+        177936,
+        177938,
+        177940
+      ],
+      "maximum_orbits": [
+        169273,
+        173115,
+        174479
+      ]
+    },
+    "19": {
+      "minimum_edges": 56,
+      "maximum_edges": 64,
+      "minimum_orbits": [
+        177937,
+        177939,
+        177941,
+        177943,
+        177945,
+        177947
+      ],
+      "maximum_orbits": [
+        169276,
+        173117,
+        174480
+      ]
+    },
+    "20": {
+      "minimum_edges": 64,
+      "maximum_edges": 69,
+      "minimum_orbits": [
+        177942,
+        177944,
+        177946,
+        177948,
+        177949,
+        177950,
+        177951,
+        177953,
+        177955,
+        177959,
+        177961,
+        177966,
+        177970
+      ],
+      "maximum_orbits": [
+        170677,
+        173322,
+        174482
+      ]
+    },
+    "21": {
+      "minimum_edges": 72,
+      "maximum_edges": 75,
+      "minimum_orbits": [
+        177952,
+        177954,
+        177956,
+        177957,
+        177960,
+        177962,
+        177963,
+        177965,
+        177967,
+        177968,
+        177971
+      ],
+      "maximum_orbits": [
+        174563,
+        177465,
+        177850
+      ]
+    },
+    "22": {
+      "minimum_edges": 80,
+      "maximum_edges": 81,
+      "minimum_orbits": [
+        177958,
+        177964,
+        177969,
+        177972,
+        177973
+      ],
+      "maximum_orbits": [
+        177932
+      ]
+    },
+    "23": {
+      "minimum_edges": 88,
+      "maximum_edges": 88,
+      "minimum_orbits": [
+        177974
+      ],
+      "maximum_orbits": [
+        177974
+      ]
+    },
+    "24": {
+      "minimum_edges": 96,
+      "maximum_edges": 96,
+      "minimum_orbits": [
+        177975
+      ],
+      "maximum_orbits": [
+        177975
+      ]
+    }
+  }
+}

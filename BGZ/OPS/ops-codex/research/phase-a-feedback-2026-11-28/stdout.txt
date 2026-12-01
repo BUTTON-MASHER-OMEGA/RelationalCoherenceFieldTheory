@@ -1,0 +1,64 @@
+{
+  "subgroup_types": {
+    "axial": {
+      "subgroups": 72,
+      "full_parent_cycle_rank": 585
+    },
+    "isoclinic": {
+      "subgroups": 12,
+      "full_parent_cycle_rank": 529
+    },
+    "double_angle": {
+      "subgroups": 72,
+      "full_parent_cycle_rank": 601
+    }
+  },
+  "axial_plus_isoclinic_rank": 593,
+  "proper_classes": [
+    {
+      "type": "axial",
+      "proper_subgroup_conjugacy_class_size": 72
+    },
+    {
+      "type": "isoclinic",
+      "proper_subgroup_conjugacy_class_size": 6
+    },
+    {
+      "type": "isoclinic",
+      "proper_subgroup_conjugacy_class_size": 6
+    },
+    {
+      "type": "double_angle",
+      "proper_subgroup_conjugacy_class_size": 72
+    }
+  ],
+  "three_edge_paths": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2,
+      4,
+      3,
+      1
+    ],
+    [
+      0,
+      5,
+      7,
+      6,
+      1
+    ],
+    [
+      0,
+      20,
+      22,
+      21,
+      1
+    ]
+  ],
+  "runtime": 3.3914848000276834
+}
+ALL FEEDBACK CHECKS PASSED

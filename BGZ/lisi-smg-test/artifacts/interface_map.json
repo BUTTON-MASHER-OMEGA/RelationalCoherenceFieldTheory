@@ -1,0 +1,480 @@
+{
+  "schema": "phase6.interface-map.v1",
+  "immutability": {
+    "inputs_read_only": true,
+    "smg_sha256": "8fceb36dac01495f311f1224dee1e334868c2d23634a6a9290805db7720dcb3a",
+    "phase5_artifact_sha256": {
+      "fiber_graph": "2126c5db3ff9c6d6e5fdf1af7bcd4abd550f7539af54a207422eabe39bfc7725",
+      "bridge_graph": "65e6f84cb34d7b0599b5b8fc32dcdbe4e37d3758f3b1cc4397aa346b63398a28",
+      "fiber_orbits": "7147931ed36e77a6b3006380610382b3fd35d97f8f90aee5ef13de0c6125f1ff",
+      "intrinsic_partitions": "88e442e964163c2fadb54f5918ccecf1582bc4ca6878f8666d503d2b2d51ed45",
+      "minimal_generators": "0cc6105b29dc22474099a8008bd8f5f16c5fdfffec39d0e83b659e50803ab5b3"
+    }
+  },
+  "object_inventories": {
+    "transported": {
+      "fibers": 24,
+      "quotient_vertices": 24,
+      "antipodal_pairs": 12,
+      "residual_stars": 24,
+      "octahedral_facets": 24,
+      "bridges": 96,
+      "lifted_nine_cycles": 96,
+      "target_vertices": 600,
+      "residual_vertices": 120
+    },
+    "smg": {
+      "base_modes": 12,
+      "plateaus": 3,
+      "composite_modes": 36,
+      "Octet": 8,
+      "Triplet": 3,
+      "Singlet": 1
+    }
+  },
+  "interfaces": {
+    "I_base12": {
+      "classification": "PARTIAL_ASSUMPTION_DEPENDENT",
+      "domain": "12 antipodal pair carriers",
+      "codomain": "BaseMode_Index[1..12]",
+      "witness_map": {
+        "P00": 1,
+        "P01": 2,
+        "P02": 3,
+        "P03": 4,
+        "P04": 5,
+        "P05": 6,
+        "P06": 7,
+        "P07": 8,
+        "P08": 9,
+        "P09": 10,
+        "P10": 11,
+        "P11": 12
+      },
+      "exact_properties": [
+        "cardinality",
+        "bijection"
+      ],
+      "failed_or_unsupported_properties": [
+        "SMG 8+3+1 partition has no invariant transported counterpart on the 12 pairs",
+        "witness depends on lexicographic target IDs"
+      ]
+    },
+    "I_plateau3": {
+      "classification": "PARTIAL_ASSUMPTION_DEPENDENT",
+      "domain": "unique invariant partition into three eight-fiber blocks",
+      "codomain": "ordered Gamma_Plateaus[A,B,C]",
+      "witness_map": {
+        "B0": "A",
+        "B1": "B",
+        "B2": "C"
+      },
+      "blocks": {
+        "B0": [
+          "F00",
+          "F01",
+          "F07",
+          "F08",
+          "F15",
+          "F19",
+          "F21",
+          "F23"
+        ],
+        "B1": [
+          "F02",
+          "F03",
+          "F04",
+          "F10",
+          "F11",
+          "F17",
+          "F18",
+          "F22"
+        ],
+        "B2": [
+          "F05",
+          "F06",
+          "F09",
+          "F12",
+          "F13",
+          "F14",
+          "F16",
+          "F20"
+        ]
+      },
+      "exact_properties": [
+        "three-block cardinality"
+      ],
+      "failed_or_unsupported_properties": [
+        "transported blocks are unordered",
+        "transported blocks contain 8 fibers rather than 12 composite modes"
+      ]
+    },
+    "I_heterogeneous36": {
+      "classification": "PARTIAL_ASSUMPTION_DEPENDENT",
+      "domain": "24 fibers plus their 12 containing antipodal pairs",
+      "codomain": "Plateau[3] x BaseMode[12]",
+      "witness_map": [
+        {
+          "transported_carrier": "F00",
+          "carrier_type": "fiber",
+          "smg_mode": [
+            1,
+            "A"
+          ],
+          "subset": "Octet"
+        },
+        {
+          "transported_carrier": "F01",
+          "carrier_type": "fiber",
+          "smg_mode": [
+            2,
+            "A"
+          ],
+          "subset": "Octet"
+        },
+        {
+          "transported_carrier": "F07",
+          "carrier_type": "fiber",
+          "smg_mode": [
+            3,
+            "A"
+          ],
+          "subset": "Octet"
+        },
+        {
+          "transported_carrier": "F08",
+          "carrier_type": "fiber",
+          "smg_mode": [
+            4,
+            "A"
+          ],
+          "subset": "Octet"
+        },
+        {
+          "transported_carrier": "F15",
+          "carrier_type": "fiber",
+          "smg_mode": [
+            5,
+            "A"
+          ],
+          "subset": "Octet"
+        },
+        {
+          "transported_carrier": "F19",
+          "carrier_type": "fiber",
+          "smg_mode": [
+            6,
+            "A"
+          ],
+          "subset": "Octet"
+        },
+        {
+          "transported_carrier": "F21",
+          "carrier_type": "fiber",
+          "smg_mode": [
+            7,
+            "A"
+          ],
+          "subset": "Octet"
+        },
+        {
+          "transported_carrier": "F23",
+          "carrier_type": "fiber",
+          "smg_mode": [
+            8,
+            "A"
+          ],
+          "subset": "Octet"
+        },
+        {
+          "transported_carrier": "P00",
+          "carrier_type": "antipodal_pair",
+          "smg_mode": [
+            9,
+            "A"
+          ],
+          "subset": "Triplet"
+        },
+        {
+          "transported_carrier": "P05",
+          "carrier_type": "antipodal_pair",
+          "smg_mode": [
+            10,
+            "A"
+          ],
+          "subset": "Triplet"
+        },
+        {
+          "transported_carrier": "P06",
+          "carrier_type": "antipodal_pair",
+          "smg_mode": [
+            11,
+            "A"
+          ],
+          "subset": "Triplet"
+        },
+        {
+          "transported_carrier": "P10",
+          "carrier_type": "antipodal_pair",
+          "smg_mode": [
+            12,
+            "A"
+          ],
+          "subset": "Singlet"
+        },
+        {
+          "transported_carrier": "F02",
+          "carrier_type": "fiber",
+          "smg_mode": [
+            1,
+            "B"
+          ],
+          "subset": "Octet"
+        },
+        {
+          "transported_carrier": "F03",
+          "carrier_type": "fiber",
+          "smg_mode": [
+            2,
+            "B"
+          ],
+          "subset": "Octet"
+        },
+        {
+          "transported_carrier": "F04",
+          "carrier_type": "fiber",
+          "smg_mode": [
+            3,
+            "B"
+          ],
+          "subset": "Octet"
+        },
+        {
+          "transported_carrier": "F10",
+          "carrier_type": "fiber",
+          "smg_mode": [
+            4,
+            "B"
+          ],
+          "subset": "Octet"
+        },
+        {
+          "transported_carrier": "F11",
+          "carrier_type": "fiber",
+          "smg_mode": [
+            5,
+            "B"
+          ],
+          "subset": "Octet"
+        },
+        {
+          "transported_carrier": "F17",
+          "carrier_type": "fiber",
+          "smg_mode": [
+            6,
+            "B"
+          ],
+          "subset": "Octet"
+        },
+        {
+          "transported_carrier": "F18",
+          "carrier_type": "fiber",
+          "smg_mode": [
+            7,
+            "B"
+          ],
+          "subset": "Octet"
+        },
+        {
+          "transported_carrier": "F22",
+          "carrier_type": "fiber",
+          "smg_mode": [
+            8,
+            "B"
+          ],
+          "subset": "Octet"
+        },
+        {
+          "transported_carrier": "P01",
+          "carrier_type": "antipodal_pair",
+          "smg_mode": [
+            9,
+            "B"
+          ],
+          "subset": "Triplet"
+        },
+        {
+          "transported_carrier": "P02",
+          "carrier_type": "antipodal_pair",
+          "smg_mode": [
+            10,
+            "B"
+          ],
+          "subset": "Triplet"
+        },
+        {
+          "transported_carrier": "P08",
+          "carrier_type": "antipodal_pair",
+          "smg_mode": [
+            11,
+            "B"
+          ],
+          "subset": "Triplet"
+        },
+        {
+          "transported_carrier": "P11",
+          "carrier_type": "antipodal_pair",
+          "smg_mode": [
+            12,
+            "B"
+          ],
+          "subset": "Singlet"
+        },
+        {
+          "transported_carrier": "F05",
+          "carrier_type": "fiber",
+          "smg_mode": [
+            1,
+            "C"
+          ],
+          "subset": "Octet"
+        },
+        {
+          "transported_carrier": "F06",
+          "carrier_type": "fiber",
+          "smg_mode": [
+            2,
+            "C"
+          ],
+          "subset": "Octet"
+        },
+        {
+          "transported_carrier": "F09",
+          "carrier_type": "fiber",
+          "smg_mode": [
+            3,
+            "C"
+          ],
+          "subset": "Octet"
+        },
+        {
+          "transported_carrier": "F12",
+          "carrier_type": "fiber",
+          "smg_mode": [
+            4,
+            "C"
+          ],
+          "subset": "Octet"
+        },
+        {
+          "transported_carrier": "F13",
+          "carrier_type": "fiber",
+          "smg_mode": [
+            5,
+            "C"
+          ],
+          "subset": "Octet"
+        },
+        {
+          "transported_carrier": "F14",
+          "carrier_type": "fiber",
+          "smg_mode": [
+            6,
+            "C"
+          ],
+          "subset": "Octet"
+        },
+        {
+          "transported_carrier": "F16",
+          "carrier_type": "fiber",
+          "smg_mode": [
+            7,
+            "C"
+          ],
+          "subset": "Octet"
+        },
+        {
+          "transported_carrier": "F20",
+          "carrier_type": "fiber",
+          "smg_mode": [
+            8,
+            "C"
+          ],
+          "subset": "Octet"
+        },
+        {
+          "transported_carrier": "P03",
+          "carrier_type": "antipodal_pair",
+          "smg_mode": [
+            9,
+            "C"
+          ],
+          "subset": "Triplet"
+        },
+        {
+          "transported_carrier": "P04",
+          "carrier_type": "antipodal_pair",
+          "smg_mode": [
+            10,
+            "C"
+          ],
+          "subset": "Triplet"
+        },
+        {
+          "transported_carrier": "P07",
+          "carrier_type": "antipodal_pair",
+          "smg_mode": [
+            11,
+            "C"
+          ],
+          "subset": "Triplet"
+        },
+        {
+          "transported_carrier": "P09",
+          "carrier_type": "antipodal_pair",
+          "smg_mode": [
+            12,
+            "C"
+          ],
+          "subset": "Singlet"
+        }
+      ],
+      "exact_properties": [
+        "36 record cardinality",
+        "three groups each shaped as 8 singleton fibers plus 4 pair carriers"
+      ],
+      "failed_or_unsupported_properties": [
+        "domain mixes two carrier ranks",
+        "pair carriers contain fibers already used as separate records",
+        "no invariant split of each four-pair set into 3+1",
+        "SMG declares no corresponding containment relation"
+      ],
+      "assumptions": [
+        "lexicographic ordering of the three transported blocks",
+        "lexicographic choice of one pair as Singlet in each block",
+        "forgetting carrier type and containment"
+      ]
+    },
+    "I_adjacency": {
+      "classification": "NO_TESTABLE_CORRESPONDENCE",
+      "reason": "SMG names an upstream adjacency graph but supplies no vertices or edges"
+    },
+    "I_symmetry": {
+      "classification": "NO_CORRESPONDENCE",
+      "reason": "SMG supplies no explicit permutation action, orbit decomposition, or stabilizer"
+    },
+    "I_hierarchy": {
+      "classification": "INDEPENDENT_WITH_ASSUMPTION_DEPENDENT_FORGETFUL_PROJECTION",
+      "reason": "The heterogeneous 36-record witness reaches the SMG index shape only after discarding carrier rank, containment, adjacency, and symmetry."
+    }
+  },
+  "verified_structural_facts": {
+    "pair_carriers_form_one_verified_action_orbit": true,
+    "three_eight_fiber_block_system_is_unique": true,
+    "each_eight_fiber_block_contains_four_pair_carriers": true,
+    "four_pairs_are_transitive_under_each_block_stabilizer": true,
+    "smg_adjacency_is_opaque": true,
+    "smg_explicit_automorphism_action_present": false
+  },
+  "overall_verdict": "NO_FULL_STRUCTURE_PRESERVING_CORRESPONDENCE_ESTABLISHED"
+}

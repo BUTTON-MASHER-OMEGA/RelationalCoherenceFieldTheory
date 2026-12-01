@@ -1,0 +1,27 @@
+[
+  {
+    "stage": "core",
+    "seconds": 10.9108439,
+    "exit_code": 0
+  },
+  {
+    "stage": "symmetry",
+    "seconds": 15.6934332,
+    "exit_code": 0
+  },
+  {
+    "stage": "topology",
+    "seconds": 3.1787273,
+    "exit_code": 0
+  },
+  {
+    "stage": "extra",
+    "seconds": 8.5288653,
+    "exit_code": 0
+  },
+  {
+    "stage": "verify",
+    "seconds": 4.5247673,
+    "exit_code": 0
+  }
+]
