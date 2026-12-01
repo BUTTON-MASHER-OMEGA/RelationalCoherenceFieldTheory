@@ -1,0 +1,87 @@
+{
+  "schema": "phase6.preservation-table.v1",
+  "rows": [
+    {
+      "interface": "I_base12",
+      "source_information": "12 antipodal pair carriers",
+      "preserved": [
+        "count",
+        "distinct identity under witness"
+      ],
+      "discarded": [
+        "two-fiber containment",
+        "quotient separation",
+        "order-96 action",
+        "antipodal origin"
+      ],
+      "no_counterpart": [
+        "SMG 8+3+1 subset ownership"
+      ],
+      "classification": "PARTIAL"
+    },
+    {
+      "interface": "I_plateau3",
+      "source_information": "three eight-fiber blocks",
+      "preserved": [
+        "three-block count",
+        "block membership"
+      ],
+      "discarded": [
+        "lack of intrinsic block ordering",
+        "fiber adjacency"
+      ],
+      "no_counterpart": [
+        "12-mode population per SMG plateau"
+      ],
+      "classification": "PARTIAL"
+    },
+    {
+      "interface": "I_heterogeneous36",
+      "source_information": "24 fibers plus 12 pair carriers",
+      "preserved": [
+        "total count 36",
+        "three 8+4 group sizes"
+      ],
+      "discarded": [
+        "carrier type",
+        "pair containment",
+        "all target adjacency",
+        "bridge incidence",
+        "residual-star incidence",
+        "automorphism action"
+      ],
+      "no_counterpart": [
+        "canonical 3+1 split within each four-pair set"
+      ],
+      "classification": "PARTIAL_ASSUMPTION_DEPENDENT"
+    },
+    {
+      "interface": "I_adjacency",
+      "source_information": "complete fiber, bridge, quotient, and residual incidence",
+      "preserved": [],
+      "discarded": [],
+      "no_counterpart": [
+        "explicit SMG graph payload"
+      ],
+      "classification": "UNRESOLVED"
+    },
+    {
+      "interface": "I_symmetry",
+      "source_information": "order-96 action and order-576 full partition symmetry",
+      "preserved": [],
+      "discarded": [],
+      "no_counterpart": [
+        "SMG permutation action",
+        "SMG orbits",
+        "SMG stabilizers"
+      ],
+      "classification": "NO_CORRESPONDENCE"
+    }
+  ],
+  "classification_counts": {
+    "PARTIAL": 2,
+    "PARTIAL_ASSUMPTION_DEPENDENT": 1,
+    "UNRESOLVED": 1,
+    "NO_CORRESPONDENCE": 1
+  }
+}

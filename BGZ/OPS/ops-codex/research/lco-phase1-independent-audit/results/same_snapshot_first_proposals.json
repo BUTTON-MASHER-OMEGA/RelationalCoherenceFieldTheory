@@ -1,0 +1,1748 @@
+[
+  {
+    "graph": "star4",
+    "initial": "coherent",
+    "memory": "none",
+    "codes": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bits": [
+      0,
+      0,
+      0
+    ],
+    "action": [
+      "mode",
+      0,
+      0
+    ],
+    "B": 0.0,
+    "R": 0.0,
+    "score_differences": {
+      "P1_initiating_B1": 0.0,
+      "P2_complete_B1": 0.0,
+      "P3_total_relational": 0.0,
+      "P4_P1_and_B_positive": 0.0,
+      "P5_initiating_mean": 0.0,
+      "P6_initiating_pure": 0.0
+    },
+    "accepted": {
+      "P1_initiating_B1": false,
+      "P2_complete_B1": false,
+      "P3_total_relational": false,
+      "P4_P1_and_B_positive": false,
+      "P5_initiating_mean": false,
+      "P6_initiating_pure": false
+    }
+  },
+  {
+    "graph": "star4",
+    "initial": "coherent",
+    "memory": "fixed",
+    "codes": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bits": [
+      0,
+      0,
+      0
+    ],
+    "action": [
+      "mode",
+      0,
+      0
+    ],
+    "B": 0.0,
+    "R": 0.0,
+    "score_differences": {
+      "P1_initiating_B1": 0.0,
+      "P2_complete_B1": 0.0,
+      "P3_total_relational": 0.0,
+      "P4_P1_and_B_positive": 0.0,
+      "P5_initiating_mean": 0.0,
+      "P6_initiating_pure": 0.0
+    },
+    "accepted": {
+      "P1_initiating_B1": false,
+      "P2_complete_B1": false,
+      "P3_total_relational": false,
+      "P4_P1_and_B_positive": false,
+      "P5_initiating_mean": false,
+      "P6_initiating_pure": false
+    }
+  },
+  {
+    "graph": "star4",
+    "initial": "coherent",
+    "memory": "EMA025",
+    "codes": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bits": [
+      0,
+      0,
+      0
+    ],
+    "action": [
+      "mode",
+      0,
+      0
+    ],
+    "B": 0.0,
+    "R": 0.0,
+    "score_differences": {
+      "P1_initiating_B1": 0.0,
+      "P2_complete_B1": 0.0,
+      "P3_total_relational": 0.0,
+      "P4_P1_and_B_positive": 0.0,
+      "P5_initiating_mean": 0.0,
+      "P6_initiating_pure": 0.0
+    },
+    "accepted": {
+      "P1_initiating_B1": false,
+      "P2_complete_B1": false,
+      "P3_total_relational": false,
+      "P4_P1_and_B_positive": false,
+      "P5_initiating_mean": false,
+      "P6_initiating_pure": false
+    }
+  },
+  {
+    "graph": "star4",
+    "initial": "partial",
+    "memory": "none",
+    "codes": [
+      0,
+      0,
+      0,
+      2
+    ],
+    "bits": [
+      0,
+      0,
+      0
+    ],
+    "action": [
+      "mode",
+      0,
+      0
+    ],
+    "B": 0.0,
+    "R": 0.0,
+    "score_differences": {
+      "P1_initiating_B1": 0.0,
+      "P2_complete_B1": 0.0,
+      "P3_total_relational": 0.0,
+      "P4_P1_and_B_positive": 0.0,
+      "P5_initiating_mean": 0.0,
+      "P6_initiating_pure": 0.0
+    },
+    "accepted": {
+      "P1_initiating_B1": false,
+      "P2_complete_B1": false,
+      "P3_total_relational": false,
+      "P4_P1_and_B_positive": false,
+      "P5_initiating_mean": false,
+      "P6_initiating_pure": false
+    }
+  },
+  {
+    "graph": "star4",
+    "initial": "partial",
+    "memory": "fixed",
+    "codes": [
+      0,
+      0,
+      0,
+      2
+    ],
+    "bits": [
+      0,
+      0,
+      0
+    ],
+    "action": [
+      "mode",
+      0,
+      0
+    ],
+    "B": 0.0,
+    "R": 0.0,
+    "score_differences": {
+      "P1_initiating_B1": 0.0,
+      "P2_complete_B1": 0.0,
+      "P3_total_relational": 0.0,
+      "P4_P1_and_B_positive": 0.0,
+      "P5_initiating_mean": 0.0,
+      "P6_initiating_pure": 0.0
+    },
+    "accepted": {
+      "P1_initiating_B1": false,
+      "P2_complete_B1": false,
+      "P3_total_relational": false,
+      "P4_P1_and_B_positive": false,
+      "P5_initiating_mean": false,
+      "P6_initiating_pure": false
+    }
+  },
+  {
+    "graph": "star4",
+    "initial": "partial",
+    "memory": "EMA025",
+    "codes": [
+      0,
+      0,
+      0,
+      2
+    ],
+    "bits": [
+      0,
+      0,
+      0
+    ],
+    "action": [
+      "mode",
+      0,
+      0
+    ],
+    "B": 0.0,
+    "R": 0.0,
+    "score_differences": {
+      "P1_initiating_B1": 0.0,
+      "P2_complete_B1": 0.0,
+      "P3_total_relational": 0.0,
+      "P4_P1_and_B_positive": 0.0,
+      "P5_initiating_mean": 0.0,
+      "P6_initiating_pure": 0.0
+    },
+    "accepted": {
+      "P1_initiating_B1": false,
+      "P2_complete_B1": false,
+      "P3_total_relational": false,
+      "P4_P1_and_B_positive": false,
+      "P5_initiating_mean": false,
+      "P6_initiating_pure": false
+    }
+  },
+  {
+    "graph": "star4",
+    "initial": "alternating",
+    "memory": "none",
+    "codes": [
+      0,
+      2,
+      0,
+      2
+    ],
+    "bits": [
+      0,
+      0,
+      0
+    ],
+    "action": [
+      "mode",
+      0,
+      0
+    ],
+    "B": 0.0,
+    "R": 0.0,
+    "score_differences": {
+      "P1_initiating_B1": 0.0,
+      "P2_complete_B1": 0.0,
+      "P3_total_relational": 0.0,
+      "P4_P1_and_B_positive": 0.0,
+      "P5_initiating_mean": 0.0,
+      "P6_initiating_pure": 0.0
+    },
+    "accepted": {
+      "P1_initiating_B1": false,
+      "P2_complete_B1": false,
+      "P3_total_relational": false,
+      "P4_P1_and_B_positive": false,
+      "P5_initiating_mean": false,
+      "P6_initiating_pure": false
+    }
+  },
+  {
+    "graph": "star4",
+    "initial": "alternating",
+    "memory": "fixed",
+    "codes": [
+      0,
+      2,
+      0,
+      2
+    ],
+    "bits": [
+      0,
+      0,
+      0
+    ],
+    "action": [
+      "mode",
+      0,
+      0
+    ],
+    "B": 0.0,
+    "R": 0.0,
+    "score_differences": {
+      "P1_initiating_B1": 0.0,
+      "P2_complete_B1": 0.0,
+      "P3_total_relational": 0.0,
+      "P4_P1_and_B_positive": 0.0,
+      "P5_initiating_mean": 0.0,
+      "P6_initiating_pure": 0.0
+    },
+    "accepted": {
+      "P1_initiating_B1": false,
+      "P2_complete_B1": false,
+      "P3_total_relational": false,
+      "P4_P1_and_B_positive": false,
+      "P5_initiating_mean": false,
+      "P6_initiating_pure": false
+    }
+  },
+  {
+    "graph": "star4",
+    "initial": "alternating",
+    "memory": "EMA025",
+    "codes": [
+      0,
+      2,
+      0,
+      2
+    ],
+    "bits": [
+      0,
+      0,
+      0
+    ],
+    "action": [
+      "mode",
+      0,
+      0
+    ],
+    "B": 0.0,
+    "R": 0.0,
+    "score_differences": {
+      "P1_initiating_B1": 0.0,
+      "P2_complete_B1": 0.0,
+      "P3_total_relational": 0.0,
+      "P4_P1_and_B_positive": 0.0,
+      "P5_initiating_mean": 0.0,
+      "P6_initiating_pure": 0.0
+    },
+    "accepted": {
+      "P1_initiating_B1": false,
+      "P2_complete_B1": false,
+      "P3_total_relational": false,
+      "P4_P1_and_B_positive": false,
+      "P5_initiating_mean": false,
+      "P6_initiating_pure": false
+    }
+  },
+  {
+    "graph": "chain4",
+    "initial": "coherent",
+    "memory": "none",
+    "codes": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bits": [
+      0,
+      0,
+      0
+    ],
+    "action": [
+      "mode",
+      0,
+      0
+    ],
+    "B": 0.0,
+    "R": 0.0,
+    "score_differences": {
+      "P1_initiating_B1": 0.0,
+      "P2_complete_B1": 0.0,
+      "P3_total_relational": 0.0,
+      "P4_P1_and_B_positive": 0.0,
+      "P5_initiating_mean": 0.0,
+      "P6_initiating_pure": 0.0
+    },
+    "accepted": {
+      "P1_initiating_B1": false,
+      "P2_complete_B1": false,
+      "P3_total_relational": false,
+      "P4_P1_and_B_positive": false,
+      "P5_initiating_mean": false,
+      "P6_initiating_pure": false
+    }
+  },
+  {
+    "graph": "chain4",
+    "initial": "coherent",
+    "memory": "fixed",
+    "codes": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bits": [
+      0,
+      0,
+      0
+    ],
+    "action": [
+      "mode",
+      0,
+      0
+    ],
+    "B": 0.0,
+    "R": 0.0,
+    "score_differences": {
+      "P1_initiating_B1": 0.0,
+      "P2_complete_B1": 0.0,
+      "P3_total_relational": 0.0,
+      "P4_P1_and_B_positive": 0.0,
+      "P5_initiating_mean": 0.0,
+      "P6_initiating_pure": 0.0
+    },
+    "accepted": {
+      "P1_initiating_B1": false,
+      "P2_complete_B1": false,
+      "P3_total_relational": false,
+      "P4_P1_and_B_positive": false,
+      "P5_initiating_mean": false,
+      "P6_initiating_pure": false
+    }
+  },
+  {
+    "graph": "chain4",
+    "initial": "coherent",
+    "memory": "EMA025",
+    "codes": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bits": [
+      0,
+      0,
+      0
+    ],
+    "action": [
+      "mode",
+      0,
+      0
+    ],
+    "B": 0.0,
+    "R": 0.0,
+    "score_differences": {
+      "P1_initiating_B1": 0.0,
+      "P2_complete_B1": 0.0,
+      "P3_total_relational": 0.0,
+      "P4_P1_and_B_positive": 0.0,
+      "P5_initiating_mean": 0.0,
+      "P6_initiating_pure": 0.0
+    },
+    "accepted": {
+      "P1_initiating_B1": false,
+      "P2_complete_B1": false,
+      "P3_total_relational": false,
+      "P4_P1_and_B_positive": false,
+      "P5_initiating_mean": false,
+      "P6_initiating_pure": false
+    }
+  },
+  {
+    "graph": "chain4",
+    "initial": "partial",
+    "memory": "none",
+    "codes": [
+      0,
+      1,
+      2,
+      0
+    ],
+    "bits": [
+      0,
+      0,
+      0
+    ],
+    "action": [
+      "mode",
+      0,
+      0
+    ],
+    "B": 0.0,
+    "R": 0.0,
+    "score_differences": {
+      "P1_initiating_B1": 0.0,
+      "P2_complete_B1": 0.0,
+      "P3_total_relational": 0.0,
+      "P4_P1_and_B_positive": 0.0,
+      "P5_initiating_mean": 0.0,
+      "P6_initiating_pure": 0.0
+    },
+    "accepted": {
+      "P1_initiating_B1": false,
+      "P2_complete_B1": false,
+      "P3_total_relational": false,
+      "P4_P1_and_B_positive": false,
+      "P5_initiating_mean": false,
+      "P6_initiating_pure": false
+    }
+  },
+  {
+    "graph": "chain4",
+    "initial": "partial",
+    "memory": "fixed",
+    "codes": [
+      0,
+      1,
+      2,
+      0
+    ],
+    "bits": [
+      0,
+      0,
+      0
+    ],
+    "action": [
+      "mode",
+      0,
+      0
+    ],
+    "B": 0.0,
+    "R": 0.0,
+    "score_differences": {
+      "P1_initiating_B1": 0.0,
+      "P2_complete_B1": 0.0,
+      "P3_total_relational": 0.0,
+      "P4_P1_and_B_positive": 0.0,
+      "P5_initiating_mean": 0.0,
+      "P6_initiating_pure": 0.0
+    },
+    "accepted": {
+      "P1_initiating_B1": false,
+      "P2_complete_B1": false,
+      "P3_total_relational": false,
+      "P4_P1_and_B_positive": false,
+      "P5_initiating_mean": false,
+      "P6_initiating_pure": false
+    }
+  },
+  {
+    "graph": "chain4",
+    "initial": "partial",
+    "memory": "EMA025",
+    "codes": [
+      0,
+      1,
+      2,
+      0
+    ],
+    "bits": [
+      0,
+      0,
+      0
+    ],
+    "action": [
+      "mode",
+      0,
+      0
+    ],
+    "B": 0.0,
+    "R": 0.0,
+    "score_differences": {
+      "P1_initiating_B1": 0.0,
+      "P2_complete_B1": 0.0,
+      "P3_total_relational": 0.0,
+      "P4_P1_and_B_positive": 0.0,
+      "P5_initiating_mean": 0.0,
+      "P6_initiating_pure": 0.0
+    },
+    "accepted": {
+      "P1_initiating_B1": false,
+      "P2_complete_B1": false,
+      "P3_total_relational": false,
+      "P4_P1_and_B_positive": false,
+      "P5_initiating_mean": false,
+      "P6_initiating_pure": false
+    }
+  },
+  {
+    "graph": "chain4",
+    "initial": "alternating",
+    "memory": "none",
+    "codes": [
+      0,
+      2,
+      0,
+      2
+    ],
+    "bits": [
+      0,
+      0,
+      0
+    ],
+    "action": [
+      "mode",
+      0,
+      0
+    ],
+    "B": 0.0,
+    "R": 0.0,
+    "score_differences": {
+      "P1_initiating_B1": 0.0,
+      "P2_complete_B1": 0.0,
+      "P3_total_relational": 0.0,
+      "P4_P1_and_B_positive": 0.0,
+      "P5_initiating_mean": 0.0,
+      "P6_initiating_pure": 0.0
+    },
+    "accepted": {
+      "P1_initiating_B1": false,
+      "P2_complete_B1": false,
+      "P3_total_relational": false,
+      "P4_P1_and_B_positive": false,
+      "P5_initiating_mean": false,
+      "P6_initiating_pure": false
+    }
+  },
+  {
+    "graph": "chain4",
+    "initial": "alternating",
+    "memory": "fixed",
+    "codes": [
+      0,
+      2,
+      0,
+      2
+    ],
+    "bits": [
+      0,
+      0,
+      0
+    ],
+    "action": [
+      "mode",
+      0,
+      0
+    ],
+    "B": 0.0,
+    "R": 0.0,
+    "score_differences": {
+      "P1_initiating_B1": 0.0,
+      "P2_complete_B1": 0.0,
+      "P3_total_relational": 0.0,
+      "P4_P1_and_B_positive": 0.0,
+      "P5_initiating_mean": 0.0,
+      "P6_initiating_pure": 0.0
+    },
+    "accepted": {
+      "P1_initiating_B1": false,
+      "P2_complete_B1": false,
+      "P3_total_relational": false,
+      "P4_P1_and_B_positive": false,
+      "P5_initiating_mean": false,
+      "P6_initiating_pure": false
+    }
+  },
+  {
+    "graph": "chain4",
+    "initial": "alternating",
+    "memory": "EMA025",
+    "codes": [
+      0,
+      2,
+      0,
+      2
+    ],
+    "bits": [
+      0,
+      0,
+      0
+    ],
+    "action": [
+      "mode",
+      0,
+      0
+    ],
+    "B": 0.0,
+    "R": 0.0,
+    "score_differences": {
+      "P1_initiating_B1": 0.0,
+      "P2_complete_B1": 0.0,
+      "P3_total_relational": 0.0,
+      "P4_P1_and_B_positive": 0.0,
+      "P5_initiating_mean": 0.0,
+      "P6_initiating_pure": 0.0
+    },
+    "accepted": {
+      "P1_initiating_B1": false,
+      "P2_complete_B1": false,
+      "P3_total_relational": false,
+      "P4_P1_and_B_positive": false,
+      "P5_initiating_mean": false,
+      "P6_initiating_pure": false
+    }
+  },
+  {
+    "graph": "frustrated_triangle",
+    "initial": "coherent",
+    "memory": "none",
+    "codes": [
+      0,
+      0,
+      0
+    ],
+    "bits": [
+      0,
+      0,
+      1
+    ],
+    "action": [
+      "mode",
+      0,
+      0
+    ],
+    "B": 0.0,
+    "R": 0.0,
+    "score_differences": {
+      "P1_initiating_B1": 0.0,
+      "P2_complete_B1": 0.0,
+      "P3_total_relational": 0.0,
+      "P4_P1_and_B_positive": 0.0,
+      "P5_initiating_mean": 0.0,
+      "P6_initiating_pure": 0.0
+    },
+    "accepted": {
+      "P1_initiating_B1": false,
+      "P2_complete_B1": false,
+      "P3_total_relational": false,
+      "P4_P1_and_B_positive": false,
+      "P5_initiating_mean": false,
+      "P6_initiating_pure": false
+    }
+  },
+  {
+    "graph": "frustrated_triangle",
+    "initial": "coherent",
+    "memory": "fixed",
+    "codes": [
+      0,
+      0,
+      0
+    ],
+    "bits": [
+      0,
+      0,
+      1
+    ],
+    "action": [
+      "mode",
+      0,
+      0
+    ],
+    "B": 0.0,
+    "R": 0.0,
+    "score_differences": {
+      "P1_initiating_B1": 0.0,
+      "P2_complete_B1": 0.0,
+      "P3_total_relational": 0.0,
+      "P4_P1_and_B_positive": 0.0,
+      "P5_initiating_mean": 0.0,
+      "P6_initiating_pure": 0.0
+    },
+    "accepted": {
+      "P1_initiating_B1": false,
+      "P2_complete_B1": false,
+      "P3_total_relational": false,
+      "P4_P1_and_B_positive": false,
+      "P5_initiating_mean": false,
+      "P6_initiating_pure": false
+    }
+  },
+  {
+    "graph": "frustrated_triangle",
+    "initial": "coherent",
+    "memory": "EMA025",
+    "codes": [
+      0,
+      0,
+      0
+    ],
+    "bits": [
+      0,
+      0,
+      1
+    ],
+    "action": [
+      "mode",
+      0,
+      0
+    ],
+    "B": 0.0,
+    "R": 0.0,
+    "score_differences": {
+      "P1_initiating_B1": 0.0,
+      "P2_complete_B1": 0.0,
+      "P3_total_relational": 0.0,
+      "P4_P1_and_B_positive": 0.0,
+      "P5_initiating_mean": 0.0,
+      "P6_initiating_pure": 0.0
+    },
+    "accepted": {
+      "P1_initiating_B1": false,
+      "P2_complete_B1": false,
+      "P3_total_relational": false,
+      "P4_P1_and_B_positive": false,
+      "P5_initiating_mean": false,
+      "P6_initiating_pure": false
+    }
+  },
+  {
+    "graph": "frustrated_triangle",
+    "initial": "partial",
+    "memory": "none",
+    "codes": [
+      0,
+      0,
+      0
+    ],
+    "bits": [
+      0,
+      0,
+      1
+    ],
+    "action": [
+      "mode",
+      0,
+      0
+    ],
+    "B": 0.0,
+    "R": 0.0,
+    "score_differences": {
+      "P1_initiating_B1": 0.0,
+      "P2_complete_B1": 0.0,
+      "P3_total_relational": 0.0,
+      "P4_P1_and_B_positive": 0.0,
+      "P5_initiating_mean": 0.0,
+      "P6_initiating_pure": 0.0
+    },
+    "accepted": {
+      "P1_initiating_B1": false,
+      "P2_complete_B1": false,
+      "P3_total_relational": false,
+      "P4_P1_and_B_positive": false,
+      "P5_initiating_mean": false,
+      "P6_initiating_pure": false
+    }
+  },
+  {
+    "graph": "frustrated_triangle",
+    "initial": "partial",
+    "memory": "fixed",
+    "codes": [
+      0,
+      0,
+      0
+    ],
+    "bits": [
+      0,
+      0,
+      1
+    ],
+    "action": [
+      "mode",
+      0,
+      0
+    ],
+    "B": 0.0,
+    "R": 0.0,
+    "score_differences": {
+      "P1_initiating_B1": 0.0,
+      "P2_complete_B1": 0.0,
+      "P3_total_relational": 0.0,
+      "P4_P1_and_B_positive": 0.0,
+      "P5_initiating_mean": 0.0,
+      "P6_initiating_pure": 0.0
+    },
+    "accepted": {
+      "P1_initiating_B1": false,
+      "P2_complete_B1": false,
+      "P3_total_relational": false,
+      "P4_P1_and_B_positive": false,
+      "P5_initiating_mean": false,
+      "P6_initiating_pure": false
+    }
+  },
+  {
+    "graph": "frustrated_triangle",
+    "initial": "partial",
+    "memory": "EMA025",
+    "codes": [
+      0,
+      0,
+      0
+    ],
+    "bits": [
+      0,
+      0,
+      1
+    ],
+    "action": [
+      "mode",
+      0,
+      0
+    ],
+    "B": 0.0,
+    "R": 0.0,
+    "score_differences": {
+      "P1_initiating_B1": 0.0,
+      "P2_complete_B1": 0.0,
+      "P3_total_relational": 0.0,
+      "P4_P1_and_B_positive": 0.0,
+      "P5_initiating_mean": 0.0,
+      "P6_initiating_pure": 0.0
+    },
+    "accepted": {
+      "P1_initiating_B1": false,
+      "P2_complete_B1": false,
+      "P3_total_relational": false,
+      "P4_P1_and_B_positive": false,
+      "P5_initiating_mean": false,
+      "P6_initiating_pure": false
+    }
+  },
+  {
+    "graph": "frustrated_triangle",
+    "initial": "alternating",
+    "memory": "none",
+    "codes": [
+      0,
+      2,
+      0
+    ],
+    "bits": [
+      0,
+      0,
+      1
+    ],
+    "action": [
+      "mode",
+      0,
+      0
+    ],
+    "B": 0.0,
+    "R": 0.0,
+    "score_differences": {
+      "P1_initiating_B1": 0.0,
+      "P2_complete_B1": 0.0,
+      "P3_total_relational": 0.0,
+      "P4_P1_and_B_positive": 0.0,
+      "P5_initiating_mean": 0.0,
+      "P6_initiating_pure": 0.0
+    },
+    "accepted": {
+      "P1_initiating_B1": false,
+      "P2_complete_B1": false,
+      "P3_total_relational": false,
+      "P4_P1_and_B_positive": false,
+      "P5_initiating_mean": false,
+      "P6_initiating_pure": false
+    }
+  },
+  {
+    "graph": "frustrated_triangle",
+    "initial": "alternating",
+    "memory": "fixed",
+    "codes": [
+      0,
+      2,
+      0
+    ],
+    "bits": [
+      0,
+      0,
+      1
+    ],
+    "action": [
+      "mode",
+      0,
+      0
+    ],
+    "B": 0.0,
+    "R": 0.0,
+    "score_differences": {
+      "P1_initiating_B1": 0.0,
+      "P2_complete_B1": 0.0,
+      "P3_total_relational": 0.0,
+      "P4_P1_and_B_positive": 0.0,
+      "P5_initiating_mean": 0.0,
+      "P6_initiating_pure": 0.0
+    },
+    "accepted": {
+      "P1_initiating_B1": false,
+      "P2_complete_B1": false,
+      "P3_total_relational": false,
+      "P4_P1_and_B_positive": false,
+      "P5_initiating_mean": false,
+      "P6_initiating_pure": false
+    }
+  },
+  {
+    "graph": "frustrated_triangle",
+    "initial": "alternating",
+    "memory": "EMA025",
+    "codes": [
+      0,
+      2,
+      0
+    ],
+    "bits": [
+      0,
+      0,
+      1
+    ],
+    "action": [
+      "mode",
+      0,
+      0
+    ],
+    "B": 0.0,
+    "R": 0.0,
+    "score_differences": {
+      "P1_initiating_B1": 0.0,
+      "P2_complete_B1": 0.0,
+      "P3_total_relational": 0.0,
+      "P4_P1_and_B_positive": 0.0,
+      "P5_initiating_mean": 0.0,
+      "P6_initiating_pure": 0.0
+    },
+    "accepted": {
+      "P1_initiating_B1": false,
+      "P2_complete_B1": false,
+      "P3_total_relational": false,
+      "P4_P1_and_B_positive": false,
+      "P5_initiating_mean": false,
+      "P6_initiating_pure": false
+    }
+  },
+  {
+    "graph": "coupled_regions",
+    "initial": "coherent",
+    "memory": "none",
+    "codes": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bits": [
+      0,
+      0,
+      0
+    ],
+    "action": [
+      "mode",
+      0,
+      0
+    ],
+    "B": 0.0,
+    "R": 0.0,
+    "score_differences": {
+      "P1_initiating_B1": 0.0,
+      "P2_complete_B1": 0.0,
+      "P3_total_relational": 0.0,
+      "P4_P1_and_B_positive": 0.0,
+      "P5_initiating_mean": 0.0,
+      "P6_initiating_pure": 0.0
+    },
+    "accepted": {
+      "P1_initiating_B1": false,
+      "P2_complete_B1": false,
+      "P3_total_relational": false,
+      "P4_P1_and_B_positive": false,
+      "P5_initiating_mean": false,
+      "P6_initiating_pure": false
+    }
+  },
+  {
+    "graph": "coupled_regions",
+    "initial": "coherent",
+    "memory": "fixed",
+    "codes": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bits": [
+      0,
+      0,
+      0
+    ],
+    "action": [
+      "mode",
+      0,
+      0
+    ],
+    "B": 0.0,
+    "R": 0.0,
+    "score_differences": {
+      "P1_initiating_B1": 0.0,
+      "P2_complete_B1": 0.0,
+      "P3_total_relational": 0.0,
+      "P4_P1_and_B_positive": 0.0,
+      "P5_initiating_mean": 0.0,
+      "P6_initiating_pure": 0.0
+    },
+    "accepted": {
+      "P1_initiating_B1": false,
+      "P2_complete_B1": false,
+      "P3_total_relational": false,
+      "P4_P1_and_B_positive": false,
+      "P5_initiating_mean": false,
+      "P6_initiating_pure": false
+    }
+  },
+  {
+    "graph": "coupled_regions",
+    "initial": "coherent",
+    "memory": "EMA025",
+    "codes": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bits": [
+      0,
+      0,
+      0
+    ],
+    "action": [
+      "mode",
+      0,
+      0
+    ],
+    "B": 0.0,
+    "R": 0.0,
+    "score_differences": {
+      "P1_initiating_B1": 0.0,
+      "P2_complete_B1": 0.0,
+      "P3_total_relational": 0.0,
+      "P4_P1_and_B_positive": 0.0,
+      "P5_initiating_mean": 0.0,
+      "P6_initiating_pure": 0.0
+    },
+    "accepted": {
+      "P1_initiating_B1": false,
+      "P2_complete_B1": false,
+      "P3_total_relational": false,
+      "P4_P1_and_B_positive": false,
+      "P5_initiating_mean": false,
+      "P6_initiating_pure": false
+    }
+  },
+  {
+    "graph": "coupled_regions",
+    "initial": "partial",
+    "memory": "none",
+    "codes": [
+      0,
+      0,
+      2,
+      2
+    ],
+    "bits": [
+      0,
+      0,
+      0
+    ],
+    "action": [
+      "mode",
+      0,
+      0
+    ],
+    "B": 0.0,
+    "R": 0.0,
+    "score_differences": {
+      "P1_initiating_B1": 0.0,
+      "P2_complete_B1": 0.0,
+      "P3_total_relational": 0.0,
+      "P4_P1_and_B_positive": 0.0,
+      "P5_initiating_mean": 0.0,
+      "P6_initiating_pure": 0.0
+    },
+    "accepted": {
+      "P1_initiating_B1": false,
+      "P2_complete_B1": false,
+      "P3_total_relational": false,
+      "P4_P1_and_B_positive": false,
+      "P5_initiating_mean": false,
+      "P6_initiating_pure": false
+    }
+  },
+  {
+    "graph": "coupled_regions",
+    "initial": "partial",
+    "memory": "fixed",
+    "codes": [
+      0,
+      0,
+      2,
+      2
+    ],
+    "bits": [
+      0,
+      0,
+      0
+    ],
+    "action": [
+      "mode",
+      0,
+      0
+    ],
+    "B": 0.0,
+    "R": 0.0,
+    "score_differences": {
+      "P1_initiating_B1": 0.0,
+      "P2_complete_B1": 0.0,
+      "P3_total_relational": 0.0,
+      "P4_P1_and_B_positive": 0.0,
+      "P5_initiating_mean": 0.0,
+      "P6_initiating_pure": 0.0
+    },
+    "accepted": {
+      "P1_initiating_B1": false,
+      "P2_complete_B1": false,
+      "P3_total_relational": false,
+      "P4_P1_and_B_positive": false,
+      "P5_initiating_mean": false,
+      "P6_initiating_pure": false
+    }
+  },
+  {
+    "graph": "coupled_regions",
+    "initial": "partial",
+    "memory": "EMA025",
+    "codes": [
+      0,
+      0,
+      2,
+      2
+    ],
+    "bits": [
+      0,
+      0,
+      0
+    ],
+    "action": [
+      "mode",
+      0,
+      0
+    ],
+    "B": 0.0,
+    "R": 0.0,
+    "score_differences": {
+      "P1_initiating_B1": 0.0,
+      "P2_complete_B1": 0.0,
+      "P3_total_relational": 0.0,
+      "P4_P1_and_B_positive": 0.0,
+      "P5_initiating_mean": 0.0,
+      "P6_initiating_pure": 0.0
+    },
+    "accepted": {
+      "P1_initiating_B1": false,
+      "P2_complete_B1": false,
+      "P3_total_relational": false,
+      "P4_P1_and_B_positive": false,
+      "P5_initiating_mean": false,
+      "P6_initiating_pure": false
+    }
+  },
+  {
+    "graph": "coupled_regions",
+    "initial": "alternating",
+    "memory": "none",
+    "codes": [
+      0,
+      2,
+      0,
+      2
+    ],
+    "bits": [
+      0,
+      0,
+      0
+    ],
+    "action": [
+      "mode",
+      0,
+      0
+    ],
+    "B": 0.0,
+    "R": 0.0,
+    "score_differences": {
+      "P1_initiating_B1": 0.0,
+      "P2_complete_B1": 0.0,
+      "P3_total_relational": 0.0,
+      "P4_P1_and_B_positive": 0.0,
+      "P5_initiating_mean": 0.0,
+      "P6_initiating_pure": 0.0
+    },
+    "accepted": {
+      "P1_initiating_B1": false,
+      "P2_complete_B1": false,
+      "P3_total_relational": false,
+      "P4_P1_and_B_positive": false,
+      "P5_initiating_mean": false,
+      "P6_initiating_pure": false
+    }
+  },
+  {
+    "graph": "coupled_regions",
+    "initial": "alternating",
+    "memory": "fixed",
+    "codes": [
+      0,
+      2,
+      0,
+      2
+    ],
+    "bits": [
+      0,
+      0,
+      0
+    ],
+    "action": [
+      "mode",
+      0,
+      0
+    ],
+    "B": 0.0,
+    "R": 0.0,
+    "score_differences": {
+      "P1_initiating_B1": 0.0,
+      "P2_complete_B1": 0.0,
+      "P3_total_relational": 0.0,
+      "P4_P1_and_B_positive": 0.0,
+      "P5_initiating_mean": 0.0,
+      "P6_initiating_pure": 0.0
+    },
+    "accepted": {
+      "P1_initiating_B1": false,
+      "P2_complete_B1": false,
+      "P3_total_relational": false,
+      "P4_P1_and_B_positive": false,
+      "P5_initiating_mean": false,
+      "P6_initiating_pure": false
+    }
+  },
+  {
+    "graph": "coupled_regions",
+    "initial": "alternating",
+    "memory": "EMA025",
+    "codes": [
+      0,
+      2,
+      0,
+      2
+    ],
+    "bits": [
+      0,
+      0,
+      0
+    ],
+    "action": [
+      "mode",
+      0,
+      0
+    ],
+    "B": 0.0,
+    "R": 0.0,
+    "score_differences": {
+      "P1_initiating_B1": 0.0,
+      "P2_complete_B1": 0.0,
+      "P3_total_relational": 0.0,
+      "P4_P1_and_B_positive": 0.0,
+      "P5_initiating_mean": 0.0,
+      "P6_initiating_pure": 0.0
+    },
+    "accepted": {
+      "P1_initiating_B1": false,
+      "P2_complete_B1": false,
+      "P3_total_relational": false,
+      "P4_P1_and_B_positive": false,
+      "P5_initiating_mean": false,
+      "P6_initiating_pure": false
+    }
+  },
+  {
+    "graph": "clamped_pair",
+    "initial": "coherent",
+    "memory": "none",
+    "codes": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bits": [
+      0,
+      0,
+      0
+    ],
+    "action": [
+      "mode",
+      1,
+      0
+    ],
+    "B": 0.0,
+    "R": 0.0,
+    "score_differences": {
+      "P1_initiating_B1": 0.0,
+      "P2_complete_B1": 0.0,
+      "P3_total_relational": 0.0,
+      "P4_P1_and_B_positive": 0.0,
+      "P5_initiating_mean": 0.0,
+      "P6_initiating_pure": 0.0
+    },
+    "accepted": {
+      "P1_initiating_B1": false,
+      "P2_complete_B1": false,
+      "P3_total_relational": false,
+      "P4_P1_and_B_positive": false,
+      "P5_initiating_mean": false,
+      "P6_initiating_pure": false
+    }
+  },
+  {
+    "graph": "clamped_pair",
+    "initial": "coherent",
+    "memory": "fixed",
+    "codes": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bits": [
+      0,
+      0,
+      0
+    ],
+    "action": [
+      "mode",
+      1,
+      0
+    ],
+    "B": 0.0,
+    "R": 0.0,
+    "score_differences": {
+      "P1_initiating_B1": 0.0,
+      "P2_complete_B1": 0.0,
+      "P3_total_relational": 0.0,
+      "P4_P1_and_B_positive": 0.0,
+      "P5_initiating_mean": 0.0,
+      "P6_initiating_pure": 0.0
+    },
+    "accepted": {
+      "P1_initiating_B1": false,
+      "P2_complete_B1": false,
+      "P3_total_relational": false,
+      "P4_P1_and_B_positive": false,
+      "P5_initiating_mean": false,
+      "P6_initiating_pure": false
+    }
+  },
+  {
+    "graph": "clamped_pair",
+    "initial": "coherent",
+    "memory": "EMA025",
+    "codes": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bits": [
+      0,
+      0,
+      0
+    ],
+    "action": [
+      "mode",
+      1,
+      0
+    ],
+    "B": 0.0,
+    "R": 0.0,
+    "score_differences": {
+      "P1_initiating_B1": 0.0,
+      "P2_complete_B1": 0.0,
+      "P3_total_relational": 0.0,
+      "P4_P1_and_B_positive": 0.0,
+      "P5_initiating_mean": 0.0,
+      "P6_initiating_pure": 0.0
+    },
+    "accepted": {
+      "P1_initiating_B1": false,
+      "P2_complete_B1": false,
+      "P3_total_relational": false,
+      "P4_P1_and_B_positive": false,
+      "P5_initiating_mean": false,
+      "P6_initiating_pure": false
+    }
+  },
+  {
+    "graph": "clamped_pair",
+    "initial": "partial",
+    "memory": "none",
+    "codes": [
+      0,
+      1,
+      2,
+      0
+    ],
+    "bits": [
+      0,
+      0,
+      0
+    ],
+    "action": [
+      "mode",
+      1,
+      0
+    ],
+    "B": 1.0,
+    "R": 1.0,
+    "score_differences": {
+      "P1_initiating_B1": 0.6666666666666667,
+      "P2_complete_B1": 0.47222222222222254,
+      "P3_total_relational": 0.0,
+      "P4_P1_and_B_positive": 0.6666666666666667,
+      "P5_initiating_mean": 0.0,
+      "P6_initiating_pure": 1.0
+    },
+    "accepted": {
+      "P1_initiating_B1": false,
+      "P2_complete_B1": false,
+      "P3_total_relational": false,
+      "P4_P1_and_B_positive": false,
+      "P5_initiating_mean": false,
+      "P6_initiating_pure": false
+    }
+  },
+  {
+    "graph": "clamped_pair",
+    "initial": "partial",
+    "memory": "fixed",
+    "codes": [
+      0,
+      1,
+      2,
+      0
+    ],
+    "bits": [
+      0,
+      0,
+      0
+    ],
+    "action": [
+      "mode",
+      1,
+      0
+    ],
+    "B": 1.0,
+    "R": 1.0,
+    "score_differences": {
+      "P1_initiating_B1": 0.6666666666666667,
+      "P2_complete_B1": 0.47222222222222254,
+      "P3_total_relational": 0.0,
+      "P4_P1_and_B_positive": 0.6666666666666667,
+      "P5_initiating_mean": 0.16666666666666674,
+      "P6_initiating_pure": 1.0
+    },
+    "accepted": {
+      "P1_initiating_B1": false,
+      "P2_complete_B1": false,
+      "P3_total_relational": false,
+      "P4_P1_and_B_positive": false,
+      "P5_initiating_mean": false,
+      "P6_initiating_pure": false
+    }
+  },
+  {
+    "graph": "clamped_pair",
+    "initial": "partial",
+    "memory": "EMA025",
+    "codes": [
+      0,
+      1,
+      2,
+      0
+    ],
+    "bits": [
+      0,
+      0,
+      0
+    ],
+    "action": [
+      "mode",
+      1,
+      0
+    ],
+    "B": 1.0,
+    "R": 1.0,
+    "score_differences": {
+      "P1_initiating_B1": 0.6666666666666667,
+      "P2_complete_B1": 0.47222222222222254,
+      "P3_total_relational": 0.0,
+      "P4_P1_and_B_positive": 0.6666666666666667,
+      "P5_initiating_mean": 0.16666666666666674,
+      "P6_initiating_pure": 1.0
+    },
+    "accepted": {
+      "P1_initiating_B1": false,
+      "P2_complete_B1": false,
+      "P3_total_relational": false,
+      "P4_P1_and_B_positive": false,
+      "P5_initiating_mean": false,
+      "P6_initiating_pure": false
+    }
+  },
+  {
+    "graph": "clamped_pair",
+    "initial": "alternating",
+    "memory": "none",
+    "codes": [
+      0,
+      2,
+      0,
+      2
+    ],
+    "bits": [
+      0,
+      0,
+      0
+    ],
+    "action": [
+      "mode",
+      1,
+      0
+    ],
+    "B": 4.0,
+    "R": 0.0,
+    "score_differences": {
+      "P1_initiating_B1": -2.2222222222222223,
+      "P2_complete_B1": -4.888888888888889,
+      "P3_total_relational": -4.0,
+      "P4_P1_and_B_positive": -2.2222222222222223,
+      "P5_initiating_mean": -1.3333333333333333,
+      "P6_initiating_pure": -2.0
+    },
+    "accepted": {
+      "P1_initiating_B1": true,
+      "P2_complete_B1": true,
+      "P3_total_relational": true,
+      "P4_P1_and_B_positive": true,
+      "P5_initiating_mean": true,
+      "P6_initiating_pure": true
+    }
+  },
+  {
+    "graph": "clamped_pair",
+    "initial": "alternating",
+    "memory": "fixed",
+    "codes": [
+      0,
+      2,
+      0,
+      2
+    ],
+    "bits": [
+      0,
+      0,
+      0
+    ],
+    "action": [
+      "mode",
+      1,
+      0
+    ],
+    "B": 4.0,
+    "R": 0.0,
+    "score_differences": {
+      "P1_initiating_B1": -1.6666666666666667,
+      "P2_complete_B1": -4.333333333333334,
+      "P3_total_relational": -4.0,
+      "P4_P1_and_B_positive": -1.6666666666666667,
+      "P5_initiating_mean": -1.0,
+      "P6_initiating_pure": -2.0
+    },
+    "accepted": {
+      "P1_initiating_B1": true,
+      "P2_complete_B1": true,
+      "P3_total_relational": true,
+      "P4_P1_and_B_positive": true,
+      "P5_initiating_mean": true,
+      "P6_initiating_pure": true
+    }
+  },
+  {
+    "graph": "clamped_pair",
+    "initial": "alternating",
+    "memory": "EMA025",
+    "codes": [
+      0,
+      2,
+      0,
+      2
+    ],
+    "bits": [
+      0,
+      0,
+      0
+    ],
+    "action": [
+      "mode",
+      1,
+      0
+    ],
+    "B": 4.0,
+    "R": 0.0,
+    "score_differences": {
+      "P1_initiating_B1": -1.6666666666666667,
+      "P2_complete_B1": -4.333333333333334,
+      "P3_total_relational": -4.0,
+      "P4_P1_and_B_positive": -1.6666666666666667,
+      "P5_initiating_mean": -1.0,
+      "P6_initiating_pure": -2.0
+    },
+    "accepted": {
+      "P1_initiating_B1": true,
+      "P2_complete_B1": true,
+      "P3_total_relational": true,
+      "P4_P1_and_B_positive": true,
+      "P5_initiating_mean": true,
+      "P6_initiating_pure": true
+    }
+  }
+]

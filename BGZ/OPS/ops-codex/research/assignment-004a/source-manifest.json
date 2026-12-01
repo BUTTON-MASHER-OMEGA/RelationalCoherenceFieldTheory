@@ -1,0 +1,63 @@
+{
+  "date": "2026-10-27",
+  "commits": {
+    "rcf": "57af06b5ac7c73b66839f70ebba3293399a1c880",
+    "rcmt": "666ed97aaa1d11f82d0a9881e99bb0c9cae2d225"
+  },
+  "inputs_sha256": {
+    "projects/Operational_Phase_Space/SIM15.5.py": "7ab307ee512a21ebd0df14e360ef67f8f0a45a40a6b9741d06c8dfa94b74e104",
+    "projects/Operational_Phase_Space/recorded_output/SIM15.5.txt": "6d454408e317e28f74ba40c7e6a7abe110680ddc92f217c4796e8388e65e1db0",
+    "projects/lisi-smg-test/PHASE3A_VALIDITY_PREDICATE.md": "4f042c0c2f709f316c43b68ff880e0d5da9d7980cb80607d37f297e33692d775",
+    "projects/lisi-smg-test/artifacts/inscribed_24cells.json": "4e74a3853d13ac7dd8b6b84f07b78c06c9be1cb1e88ca964a85ca34c48104d64",
+    "projects/lisi-smg-test/artifacts/24cell_overlap_graph.json": "79af5d3fd5877595f35318c57eb59f5b065a73c0c0ef7236b270d1788cb4a9e2",
+    "projects/lisi-smg-test/artifacts/24cell_incidence.json": "f7a4ee9b7b311040e7da64d172fd234b0918cbbaf567ca5fda257d12093d887b",
+    "projects/lisi-smg-test/REPORT_PHASE6B.md": "d57ba27e97273122bc714212148da7fab7f0de8270345a0dc89c5ce9ad58d2a1",
+    "projects/lisi-smg-test/REPORT_PHASE6D.md": "d1f62c60b3b4a442506513e9aeecdd918f1565abd6308277190be9c63a83ad2c",
+    "rcmt/smg_v2.1/smg_contract.md": "80b5900af44a04df44990ab4c047e793caed407c14926039e377055b7dedc6d4",
+    "rcmt/smg_v2.1/REFACTOR_STATUS.md": "598fe86bb5719179a1d4560c8c211ff2f2523320f241beb9b93fcac649551de8",
+    "rcmt/smg_v2.1/translations/24-cell-tranlsation.md": "cd22ff08595483ae6cea34882aba102e41a3db8788ccc7d5f6259fd9770dff5d",
+    "rcmt/local/constraints/projection.md": "bfaadb3d05c2bbae38503732e767966f05ae0e94f83fbb16d66387abd72e05f2",
+    "rcf/modules/geometry/projection/interface.md": "ecd9adaa018e3fbc0466a0f4174de585123eb9f1d5dcf9f96165aa13c2ec1706",
+    "rcf/modules/geometry/discrete/600-cell/survival-stats.md": "75b5fa3cb3e2ad195a2d2c39c16cbe0a68866da2a9665532bacde3b809ce4382"
+  },
+  "code_sha256": {
+    "compare.py": "7a8114c4c145177fc67b9e219d1b65cb2636ddc09c024f78db3f74eaaa5355bc",
+    "geometry.py": "356ca6397c0a8c6aaac06c57d750887e0547b10bf335296ab5c5fafcb4463479",
+    "links.py": "aefcd21fad2e21c085b8ba2896fba90823fdfba49818bd719ae3f3a263cc434e",
+    "read_only_verify.py": "656e152d6b3b107089360dc42069f3b78e69874921d457f0b7d43dab7acdfe54",
+    "run_all.py": "f87473fcddf2f6a202c1afa729bc790e94e728b7789e59f767dc28e3005c40dd"
+  },
+  "outputs_sha256": {
+    "comparison-results.json": "d4faea13fb5df6899c454fec27c5639340062ebbf96a091fbb9acfc1965f21c5",
+    "geometry-summary.json": "196d2d4ae252d79444c7c93169802967752877de963fdcc5ccd27cc5425ccab7",
+    "geometry.json": "31a2dceae2553ed93d8dad683d99bdf8cf180711eeef9ecac0449139788c7e21",
+    "link-recipes.json": "ecf6d41c0298a7621bafa0a53b510c18bb60698e3d502f4b29cc8bb8ab2faf70",
+    "link-results.json": "6df46e95953affb0dcab1c529b0ea2fffcd4ed0553cf602aa82f4f8438a907b5"
+  },
+  "non_repository_inputs": "Copied OPS and lisi-smg-test research records",
+  "references": [
+    "https://www.qhull.org/html/qdelaun.htm",
+    "https://docs.scipy.org/doc/scipy/reference/generated/scipy.spatial.Delaunay.html",
+    "https://nilesjohnson.net/hopf-production.html"
+  ],
+  "runs": [
+    {
+      "script": "geometry.py",
+      "returncode": 0,
+      "seconds": 2.056
+    },
+    {
+      "script": "links.py",
+      "returncode": 0,
+      "seconds": 0.662
+    },
+    {
+      "script": "compare.py",
+      "returncode": 0,
+      "seconds": 3.661
+    }
+  ],
+  "recorded_sources_unchanged": true,
+  "python": "3.12.4",
+  "seconds": 6.456
+}

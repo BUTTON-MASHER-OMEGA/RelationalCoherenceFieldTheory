@@ -1,0 +1,11 @@
+{
+  "audit.py": "517d177937a845cea4647a0f3f1b621868df61537c3412cc711e31a1aa4d4d45",
+  "audit.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "audit.stdout.txt": "9ae1c6a4c5315c0a162f934ae29e480d7cbbade4f3fe12bf38e415f54b713bc9",
+  "manifest.json": "fc475787de2b007e66396ab8e89820f589463e99d85cece37c88f348ce4402e5",
+  "README.md": "b02a75e9def5291f88352b7340c5cf4558f0b1e655efc122f6c1dbd52b086d68",
+  "REPORT.md": "1abf1620a4420bd1501f36c2216bc450d34d5909e44069dd44aedb2d63d149b9",
+  "results.json": "0c93ca3a9c99b2a81cafdaa14e236fc3271dac94acc159965ed7664e85fa2aa4",
+  "subject-certificates.stdout.txt": "15c2695461aca2878aedf2693ca8049973a83b608d1db8582c75bc58e7cbd1b8",
+  "summary.json": "428458bab112b09b8a0602f1c01afcf0d828f391c9abf6fa176804d7e3c123e9"
+}

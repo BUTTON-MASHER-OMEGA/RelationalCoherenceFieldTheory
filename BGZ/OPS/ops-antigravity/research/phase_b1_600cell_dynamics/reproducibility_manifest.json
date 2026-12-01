@@ -1,0 +1,79 @@
+{
+  "assignment": "OPS Research Assignment \u2014 Phase B1: Complete 600-Cell Baseline Relational Dynamics",
+  "generated_at_local": "2026-11-28T21:39:16-0700",
+  "execution_time_seconds": 85.082,
+  "seeds": {
+    "seed_modes": 2026112901,
+    "seed_schedule": 2026112902,
+    "seed_covariance_control": 2026112903,
+    "seed_stage_b10_disposable": 99991
+  },
+  "environment": {
+    "os": "Windows-11-10.0.26200-SP0",
+    "python_version": "3.12.4",
+    "python_executable": "C:\\Users\\blaur\\anaconda3\\envs\\glyphnet\\python.exe",
+    "numpy_version": "1.26.4",
+    "scipy_version": "1.16.3",
+    "networkx_version": "3.5",
+    "matplotlib_version": "3.10.7"
+  },
+  "upstream_repositories": {
+    "active_workspace_onedrive": {
+      "rcf_path": "C:\\Users\\blaur\\OneDrive\\Desktop\\theory\\rcf",
+      "rcf_git_head": "c419353214ee83d83376747064912544aee257b9",
+      "rcf_working_tree_clean": true,
+      "rcmt_path": "C:\\Users\\blaur\\OneDrive\\Desktop\\theory\\rcmt",
+      "rcmt_git_head": "842669de01485ab018bbc910939cdb988ae3f6df",
+      "rcmt_working_tree_clean": true
+    },
+    "sibling_projects_checkout": {
+      "rcf_git_head": "57af06b5ac7c73b66839f70ebba3293399a1c880",
+      "rcmt_git_head": "666ed97aaa1d11f82d0a9881e99bb0c9cae2d225"
+    }
+  },
+  "input_checksums_sha256": {
+    "rcf/src/python/rcf_core/geometry/polytopes/regular_4d.py": "d343456dfd4c542d6b6a2a0693a77ee5af896caca3a4ebe3d13d23fa9f3e0780",
+    "phase_a_600cell_ensemble/data/parent_simplex_incidence.npz": "31baf40bddab915d53ccdf2ece05c73f542a278d296b56276fe85b17a537817f",
+    "phase_a_600cell_ensemble/data/coboundary_and_loop_matrices.npz": "b9376b59f720e2debebeb4c8af1976ca8e373e3ee1c5f96c81e525006d4d4d9b",
+    "phase_a_600cell_ensemble/data/primal_to_dual_incidence.npz": "694477c0c3f32b0bf9f4770450d1621ccea74d07b4fab2848854e9ca068a1756",
+    "phase_a_600cell_ensemble/data/automorphism_group_summary.npz": "f3a558014f8a8349007d79cc990fb1c2193cb18bad03aa5a439d2f32142abf90"
+  },
+  "execution_instructions": {
+    "run_experiment": "\"C:\\Users\\blaur\\anaconda3\\envs\\glyphnet\\python.exe\" -B \"C:\\Users\\blaur\\OneDrive\\Desktop\\theory\\projects\\OPS\\ops-antigrav\\research\\phase_b1_600cell_dynamics\\run_phase_b1.py\"",
+    "run_replay_verifier": "\"C:\\Users\\blaur\\anaconda3\\envs\\glyphnet\\python.exe\" -B \"C:\\Users\\blaur\\OneDrive\\Desktop\\theory\\projects\\OPS\\ops-antigrav\\research\\phase_b1_600cell_dynamics\\replay_phase_b1.py\" --verify-all",
+    "expected_exit_code": 0
+  },
+  "deliverable_checksums_sha256": {
+    "checkpoints/B1_C_adaptive_checkpoints.npz": "f8633ddafe7e60d66c39ce991f5e560c0cec1e9714b90ea56d0732291d462ab6",
+    "checkpoints/B1_C_fixed_checkpoints.npz": "eb120e0af63c44a09bb1567128e95e95f1b73900baa54250bffc415ec35a4931",
+    "checkpoints/B1_W_adaptive_checkpoints.npz": "d945a5a9db39dd16f2ce24f297d2119477069004b3faa5e7feb28b52f767ef2c",
+    "checkpoints/B1_W_fixed_checkpoints.npz": "eed29fea7e5d7dab96e021fe292add886cc7eade9ad22752fdeb7ee2f4d1371a",
+    "configs/matched_adaptive_memory.json": "3e0433046b71d7dd5963f48e6b84a75ce397e97799693a49ff427a6e70d2e51f",
+    "configs/matched_fixed_memory.json": "a2d24f85564ff2037426b227fc6ad39188b2b63f2a6bbf5b86e8d14d554ec124",
+    "diagnostics/B1_C_adaptive_diagnostics.jsonl.gz": "298fb66d68808f288742baf1547bae5e5def6a6462a0822c05e97e5519d4e16e",
+    "diagnostics/B1_C_fixed_diagnostics.jsonl.gz": "4d0dfb2c76757673f26249a4e9fdf5d7d5d54beb8b8e2cf47ed186d326b5ad40",
+    "diagnostics/B1_W_adaptive_diagnostics.jsonl.gz": "9f1295be00f6b455b0843cac17bf775a17cc8561946a498b5b5503a342e1a822",
+    "diagnostics/B1_W_fixed_diagnostics.jsonl.gz": "4ed08a0b5dd842dd24cef9a5188971abc03191d024e874dc1436c0dfcb2eda97",
+    "diagnostics/diagnostic_bases_metadata.npz": "7236df36537434b8e1549bccaa79387585e1b1e9ffcc51191ca7e92521eb8db2",
+    "diagnostics/first_transport_event_examination.json": "4ba84cf905a8bb30fc37a5216ac140a8dcf0087200bd7c9d9a1c9933d5f4f9b7",
+    "diagnostics/replay_verification_results.json": "b9e7d92c02b22d01d8a83b5aff1cbe71a5d132659090952881a27c1fe97700ba",
+    "diagnostics/runs_comparative_summary.json": "dfa7d2b79adb5d3e32fb7bbbd1dfed010a86c6c1a7a70e61b4e50a3a5fd40abe",
+    "figures/fig1_score_and_event_counts.png": "55f08a0b33917c4d1c0845a6990543a87d6a072eb27bec3b5000155e7ce19515",
+    "figures/fig2_curvature_and_witness_retention.png": "2f8b30f36ec27552ad6f2b5922cbd9028fda164abe5db1ef47102f7b0c02b2d0",
+    "figures/fig3_dual_components_pentagons_and_diagnostics.png": "507f9f103192654484ec4dc73da26177d5565d5f4979822c55ee2aa9b5d3265a",
+    "ledgers/B1_C_adaptive_events.jsonl.gz": "ec0b47c2bab181992c38e970297ae502413f5d6a51963b2ffc4b0ac132ebf264",
+    "ledgers/B1_C_fixed_events.jsonl.gz": "a718ad69e3a0a9d44164b9e6e6a9c33c637a1363719aafdf120f485f362f74cd",
+    "ledgers/B1_W_adaptive_events.jsonl.gz": "f6afd27ca45f0c37fbeb1b332cda7ceb899df153ea4e9f3be0d9bb54b4ff4582",
+    "ledgers/B1_W_fixed_events.jsonl.gz": "761d9eb6e8e36e0508aab806d2fe341d94be75bb72a2bd8a1a5517f1b628979b",
+    "OPERATIONAL_CONTRACT_AND_ASSUMPTIONS.md": "748e39224714d7afc02bb89d2d7b272a79edbba9f751646906be3250f32482d2",
+    "OPS_Phase_B1_Baseline_Relational_Dynamics_Report.md": "2bb1bd963e4bf1d11111e4faed0860fdf8481238159ea163133ff78a5c469d93",
+    "phase_b1_engine.py": "e6f318f2c1e9babc89d1c7019480dbd7fb4d130772ae297440ffc528319f5396",
+    "replay_phase_b1.py": "051ae3884835e08021ed2a4850a7501c11959a787477edf361cd9e03937ecfe7",
+    "run_phase_b1.py": "f65b87089347c79c5b5629630e31af7111353340aba79c0a68f4506aec90cbaf",
+    "states/B1_C_adaptive_initial_final.npz": "aabd80209987a62ab81d79a2df7bd64480611bfa953f088889feca1544db9a45",
+    "states/B1_C_fixed_initial_final.npz": "9d6198b40e150a343885cc4744c6e7d09ba1d249efe21bb2a46c6761b67bbf05",
+    "states/B1_W_adaptive_initial_final.npz": "2f47efed01306f8968d910012292da0f8806bd467bdbe623a5d53ad4fc2ed9e3",
+    "states/B1_W_fixed_initial_final.npz": "4a0849f3d5422a81377b52ec5f32d7387e8d980cfd28eb8a3d06450952bfb73a",
+    "states/state_hashes_summary.json": "a19fd077bbd4a17d75b85796b6bf6789e61fe9539c3cc5bc8170cd17414a0344"
+  }
+}

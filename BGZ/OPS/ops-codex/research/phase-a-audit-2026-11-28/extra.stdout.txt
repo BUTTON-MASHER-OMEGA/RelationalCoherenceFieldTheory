@@ -1,0 +1,314 @@
+{
+  "full_parent_order5_element_count": 624,
+  "order5_cyclic_subgroups": 156,
+  "full_parent_C5_invariant_span_rank": 601,
+  "native_coaxial_pentagons_rank": 508,
+  "coaxial_vertex_orbits": [
+    {
+      "vertices": [
+        0,
+        9,
+        31,
+        32,
+        10
+      ],
+      "native_edge_count": 5
+    },
+    {
+      "vertices": [
+        1,
+        21,
+        70,
+        71,
+        22
+      ],
+      "native_edge_count": 0
+    },
+    {
+      "vertices": [
+        2,
+        23,
+        72,
+        73,
+        24
+      ],
+      "native_edge_count": 0
+    },
+    {
+      "vertices": [
+        3,
+        41,
+        74,
+        42,
+        4
+      ],
+      "native_edge_count": 0
+    },
+    {
+      "vertices": [
+        5,
+        27,
+        43,
+        28,
+        6
+      ],
+      "native_edge_count": 5
+    },
+    {
+      "vertices": [
+        7,
+        29,
+        44,
+        30,
+        8
+      ],
+      "native_edge_count": 5
+    },
+    {
+      "vertices": [
+        15,
+        62,
+        85,
+        63,
+        16
+      ],
+      "native_edge_count": 0
+    },
+    {
+      "vertices": [
+        19,
+        37,
+        66,
+        67,
+        38
+      ],
+      "native_edge_count": 5
+    }
+  ],
+  "transport_minimum_bounds": [
+    5,
+    12
+  ],
+  "curvature_minimum_bounds": [
+    6,
+    60
+  ],
+  "basis_pair_search_size": 4371,
+  "smallest_found_edges": [
+    [
+      3,
+      17
+    ],
+    [
+      8,
+      20
+    ],
+    [
+      14,
+      34
+    ],
+    [
+      29,
+      39
+    ],
+    [
+      46,
+      48
+    ],
+    [
+      53,
+      57
+    ],
+    [
+      56,
+      59
+    ],
+    [
+      61,
+      69
+    ],
+    [
+      76,
+      88
+    ],
+    [
+      81,
+      103
+    ],
+    [
+      91,
+      109
+    ],
+    [
+      94,
+      114
+    ]
+  ],
+  "dual_all_5cycles_are_faces": true,
+  "superposition_controls": [
+    {
+      "edits": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "curvature": [
+        1,
+        2,
+        3,
+        4,
+        30,
+        31,
+        32,
+        33
+      ],
+      "degree_hist": {
+        "2": 8
+      },
+      "components": 1,
+      "cycle_rank": 1,
+      "simple_cycle_basis": [
+        [
+          20,
+          0,
+          2,
+          4,
+          3,
+          1,
+          21,
+          22
+        ]
+      ],
+      "Euler_circuit_edges": [
+        [
+          0,
+          20
+        ],
+        [
+          20,
+          22
+        ],
+        [
+          22,
+          21
+        ],
+        [
+          21,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "edits": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "curvature": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        30,
+        55,
+        56,
+        57
+      ],
+      "degree_hist": {
+        "4": 1,
+        "2": 8
+      },
+      "components": 1,
+      "cycle_rank": 2,
+      "simple_cycle_basis": [
+        [
+          20,
+          0,
+          5,
+          35,
+          36
+        ],
+        [
+          1,
+          3,
+          4,
+          2,
+          0
+        ]
+      ],
+      "Euler_circuit_edges": [
+        [
+          0,
+          20
+        ],
+        [
+          20,
+          36
+        ],
+        [
+          36,
+          35
+        ],
+        [
+          35,
+          5
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    }
+  ],
+  "reported_junction_edge_2_11_exists": false,
+  "runtime": 7.364677699981257
+}
+EXTRA COMPLETE

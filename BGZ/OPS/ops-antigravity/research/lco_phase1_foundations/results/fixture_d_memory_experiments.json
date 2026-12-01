@@ -1,0 +1,127 @@
+{
+  "D1_structural_memory": {
+    "clique_scaling": [
+      {
+        "topology": "K_2",
+        "degree_k": 1,
+        "perturbation_cost_delta_L": 0.5,
+        "restore_v0_to_cluster": {
+          "B": 0.5,
+          "R": 0.0,
+          "delta_L": -0.5
+        },
+        "neighbor_v1_conforms_to_perturbed_v0": {
+          "B": 0.4999999999999999,
+          "R": 0.0,
+          "delta_L": -0.4999999999999999
+        },
+        "collective_rigid_rotation_delta_L": 1.1102230246251565e-16
+      },
+      {
+        "topology": "K_4",
+        "degree_k": 3,
+        "perturbation_cost_delta_L": 1.5,
+        "restore_v0_to_cluster": {
+          "B": 1.5,
+          "R": 0.0,
+          "delta_L": -1.5
+        },
+        "neighbor_v1_conforms_to_perturbed_v0": {
+          "B": 0.4999999999999999,
+          "R": 1.0,
+          "delta_L": 0.5000000000000001
+        },
+        "collective_rigid_rotation_delta_L": 6.661338147750939e-16
+      },
+      {
+        "topology": "K_7",
+        "degree_k": 6,
+        "perturbation_cost_delta_L": 3.0,
+        "restore_v0_to_cluster": {
+          "B": 3.0,
+          "R": 0.0,
+          "delta_L": -3.0
+        },
+        "neighbor_v1_conforms_to_perturbed_v0": {
+          "B": 0.4999999999999999,
+          "R": 2.5,
+          "delta_L": 2.0
+        },
+        "collective_rigid_rotation_delta_L": 2.3314683517128287e-15
+      },
+      {
+        "topology": "K_13",
+        "degree_k": 12,
+        "perturbation_cost_delta_L": 6.0,
+        "restore_v0_to_cluster": {
+          "B": 6.0,
+          "R": 0.0,
+          "delta_L": -6.0
+        },
+        "neighbor_v1_conforms_to_perturbed_v0": {
+          "B": 0.4999999999999999,
+          "R": 5.5,
+          "delta_L": 5.0
+        },
+        "collective_rigid_rotation_delta_L": 8.659739592076221e-15
+      }
+    ],
+    "star_hub_perturbed_leaf_conforms": {
+      "B": 0.4999999999999999,
+      "R": 0.0,
+      "delta_L": -0.4999999999999999
+    }
+  },
+  "D2_historical_memory": {
+    "modes_and_transports_bit_identical": true,
+    "history_independent_evaluator_bit_identical": true,
+    "retained_anchor_B": [
+      0.5811872325090208,
+      0.8137698696612606,
+      0.0,
+      0.0
+    ],
+    "history_A_plus45_vs_minus45_delta_total_with_mem": [
+      1.5376893987706257,
+      1.5376893987706257
+    ],
+    "history_B_plus45_vs_minus45_delta_total_with_mem": [
+      1.3631669955922825,
+      1.6508780921736677
+    ],
+    "collective_rotation_to_e1_net_delta_with_mem": {
+      "pure_relational_delta_L": 0.0,
+      "history_A_delta_mem": 1.5,
+      "history_B_delta_mem": -0.34887395572835966
+    }
+  },
+  "D3_hidden_relational_structure": [
+    {
+      "hidden_node_count": 0,
+      "coarse_apparent_delta_L": 2.0,
+      "full_frozen_delta_L_hidden_clique": 2.0,
+      "full_frozen_delta_L_hidden_leaves": 2.0,
+      "full_relaxed_delta_L_floating_hidden_clique": 2.0,
+      "full_relaxed_delta_L_hidden_leaves": 2.0,
+      "full_relaxed_delta_L_bridged_hidden_clique": 2.0
+    },
+    {
+      "hidden_node_count": 4,
+      "coarse_apparent_delta_L": 2.0,
+      "full_frozen_delta_L_hidden_clique": 6.0,
+      "full_frozen_delta_L_hidden_leaves": 6.0,
+      "full_relaxed_delta_L_floating_hidden_clique": 2.0,
+      "full_relaxed_delta_L_hidden_leaves": 2.0,
+      "full_relaxed_delta_L_bridged_hidden_clique": 4.34314575050762
+    },
+    {
+      "hidden_node_count": 12,
+      "coarse_apparent_delta_L": 2.0,
+      "full_frozen_delta_L_hidden_clique": 14.0,
+      "full_frozen_delta_L_hidden_leaves": 14.0,
+      "full_relaxed_delta_L_floating_hidden_clique": 2.0,
+      "full_relaxed_delta_L_hidden_leaves": 2.0,
+      "full_relaxed_delta_L_bridged_hidden_clique": 9.02943725152286
+    }
+  ]
+}

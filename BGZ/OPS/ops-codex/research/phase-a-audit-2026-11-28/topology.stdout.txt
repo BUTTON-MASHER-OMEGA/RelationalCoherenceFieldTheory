@@ -1,0 +1,111 @@
+{
+  "ball_B2": {
+    "counts": [
+      45,
+      204,
+      290,
+      130
+    ],
+    "betti": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "all_vertex_links_sphere_or_disk": true,
+    "boundary": {
+      "V": 32,
+      "E": 90,
+      "F": 60,
+      "connected": true,
+      "chi": 2,
+      "surface_manifold": true,
+      "boundary_components": 0,
+      "boundary_edges": 0
+    },
+    "graph_spine": true,
+    "graph_spine_rank": 0
+  },
+  "X40": {
+    "counts": [
+      40,
+      160,
+      200,
+      80
+    ],
+    "betti": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "all_vertex_links_sphere_or_disk": true,
+    "boundary": {
+      "V": 40,
+      "E": 120,
+      "F": 80,
+      "connected": true,
+      "chi": 0,
+      "surface_manifold": true,
+      "boundary_components": 0,
+      "boundary_edges": 0
+    },
+    "graph_spine": true,
+    "graph_spine_rank": 1
+  },
+  "maximum_overlap": {
+    "counts": [
+      36,
+      130,
+      148,
+      56
+    ],
+    "betti": [
+      1,
+      3,
+      0,
+      0
+    ],
+    "all_vertex_links_sphere_or_disk": false,
+    "boundary": {
+      "V": 36,
+      "E": 108,
+      "F": 72,
+      "connected": true,
+      "chi": 0,
+      "surface_manifold": true,
+      "boundary_components": 0,
+      "boundary_edges": 0
+    },
+    "graph_spine": true,
+    "graph_spine_rank": 3
+  },
+  "maximum_overlap_tetrahedral_part": {
+    "counts": [
+      36,
+      128,
+      148,
+      56
+    ],
+    "betti": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "all_vertex_links_sphere_or_disk": true,
+    "boundary": {
+      "V": 36,
+      "E": 108,
+      "F": 72,
+      "connected": true,
+      "chi": 0,
+      "surface_manifold": true,
+      "boundary_components": 0,
+      "boundary_edges": 0
+    },
+    "graph_spine": true,
+    "graph_spine_rank": 1
+  }
+}
+{'[1, 1, 0, 0]': 720}

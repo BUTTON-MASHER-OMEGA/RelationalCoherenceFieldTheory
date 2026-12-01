@@ -1,0 +1,12 @@
+{
+  "visible_chain": 2.0,
+  "frozen_twelve_neighbors": 14.0,
+  "relaxed_floating_hidden": 2.0,
+  "relaxed_bridged_hidden": 9.029437251522857,
+  "hidden_internal_cost_at_uniform_mode": 0.0,
+  "hidden_mode_bridged": [
+    0.7071067811865475,
+    0.7071067811865475
+  ],
+  "event_scope": "collective endpoint evaluation; not proof of a locally accepted initiation path"
+}

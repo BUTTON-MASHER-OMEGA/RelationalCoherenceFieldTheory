@@ -1,0 +1,21 @@
+{
+ "date":"2026-11-29",
+ "gamma":0.25,
+ "descent_tolerance":1e-9,
+ "norm_tolerance":1e-12,
+ "alphas_in_tie_preference_order":[1.0,0.5],
+ "pair_mode_policy":"one synchronous resultant proposal on all three participating vertices; common alpha; compare flipped branch against min(current,best matched keep); no extra relaxation sweeps",
+ "pair_anchor_policy":"E2 freezes anchors; E3 changes them only after passing the identical precommit gate, using native eta",
+ "continuation_sweeps":8,
+ "native_scheduler_seed":2026112904,
+ "pair_scheduler_seed":2026112905,
+ "merge_scheduler_seed":2026112906,
+ "native_opportunities_per_sweep":{"MODE_VERTEX":120,"TRANSPORT_EDGE":720,"JOINT_EDGE":720},
+ "expanded_opportunities_per_sweep":{"MODE_VERTEX":120,"TRANSPORT_EDGE":720,"JOINT_EDGE":720,"PAIR_TRANSPORT":3960,"PAIR_JOINT_NATIVE_COMMIT":3960},
+ "pair_family_assignment":"alternate by parity of sweep index plus pair site; four opportunities of each kind per pair over eight sweeps",
+ "schedule_match":"native permutation shared by both arms; expanded schedule inserts shuffled pair opportunities while preserving native relative order",
+ "periodic_native_audits":[0,4,8],
+ "stop":"exhaustive elementary and (expanded arm) pair acceptance counts are zero, otherwise eight-sweep budget",
+ "diagnostics":"read-only, performed after candidate gate; no curvature selection",
+ "sensitivity":"complete affected-region scores recorded separately; never substituted into trajectory acceptance"
+}

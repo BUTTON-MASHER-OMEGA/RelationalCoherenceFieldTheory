@@ -1,0 +1,38 @@
+{
+  "root": [
+    [
+      0,
+      0,
+      0,
+      2
+    ],
+    [
+      0,
+      0,
+      0
+    ]
+  ],
+  "graph": "star4",
+  "memory": "none",
+  "proposal_opportunities": 3,
+  "actions_per_node": 19,
+  "path_count_by_depth": [
+    1,
+    19,
+    361,
+    6859
+  ],
+  "distinct_states_by_depth": [
+    1,
+    7,
+    13,
+    19
+  ],
+  "endpoint_totals": [
+    0.0,
+    1.0,
+    2.0,
+    3.0
+  ],
+  "compression": "Identical states at a common depth merged; prefix multiplicity retains every opportunity sequence. Diagnostic analysis only."
+}

@@ -1,0 +1,6466 @@
+{
+  "schema": "intrinsic-transport.bridge-graph.v1",
+  "bridges": [
+    {
+      "bridge_id": "B000",
+      "edge": [
+        1,
+        304
+      ],
+      "endpoint_vertex_orbits": [
+        "V00",
+        "V03"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N000",
+        "N001",
+        "N002"
+      ]
+    },
+    {
+      "bridge_id": "B001",
+      "edge": [
+        4,
+        301
+      ],
+      "endpoint_vertex_orbits": [
+        "V03",
+        "V00"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N015",
+        "N016",
+        "N017"
+      ]
+    },
+    {
+      "bridge_id": "B002",
+      "edge": [
+        8,
+        71
+      ],
+      "endpoint_vertex_orbits": [
+        "V03",
+        "V00"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N025",
+        "N029",
+        "N030"
+      ]
+    },
+    {
+      "bridge_id": "B003",
+      "edge": [
+        10,
+        17
+      ],
+      "endpoint_vertex_orbits": [
+        "V03",
+        "V00"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N003",
+        "N004",
+        "N005"
+      ]
+    },
+    {
+      "bridge_id": "B004",
+      "edge": [
+        14,
+        75
+      ],
+      "endpoint_vertex_orbits": [
+        "V00",
+        "V03"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N025",
+        "N042",
+        "N059"
+      ]
+    },
+    {
+      "bridge_id": "B005",
+      "edge": [
+        15,
+        21
+      ],
+      "endpoint_vertex_orbits": [
+        "V00",
+        "V03"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N033",
+        "N034",
+        "N035"
+      ]
+    },
+    {
+      "bridge_id": "B006",
+      "edge": [
+        16,
+        88
+      ],
+      "endpoint_vertex_orbits": [
+        "V00",
+        "V03"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N012",
+        "N027",
+        "N029"
+      ]
+    },
+    {
+      "bridge_id": "B007",
+      "edge": [
+        25,
+        97
+      ],
+      "endpoint_vertex_orbits": [
+        "V03",
+        "V00"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N006",
+        "N057",
+        "N059"
+      ]
+    },
+    {
+      "bridge_id": "B008",
+      "edge": [
+        27,
+        102
+      ],
+      "endpoint_vertex_orbits": [
+        "V03",
+        "V00"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N027",
+        "N036",
+        "N061"
+      ]
+    },
+    {
+      "bridge_id": "B009",
+      "edge": [
+        30,
+        109
+      ],
+      "endpoint_vertex_orbits": [
+        "V00",
+        "V03"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N051",
+        "N057",
+        "N061"
+      ]
+    },
+    {
+      "bridge_id": "B010",
+      "edge": [
+        31,
+        56
+      ],
+      "endpoint_vertex_orbits": [
+        "V00",
+        "V03"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N004",
+        "N009",
+        "N010"
+      ]
+    },
+    {
+      "bridge_id": "B011",
+      "edge": [
+        34,
+        68
+      ],
+      "endpoint_vertex_orbits": [
+        "V00",
+        "V03"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N000",
+        "N042",
+        "N043"
+      ]
+    },
+    {
+      "bridge_id": "B012",
+      "edge": [
+        35,
+        352
+      ],
+      "endpoint_vertex_orbits": [
+        "V03",
+        "V00"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N004",
+        "N054",
+        "N055"
+      ]
+    },
+    {
+      "bridge_id": "B013",
+      "edge": [
+        40,
+        83
+      ],
+      "endpoint_vertex_orbits": [
+        "V03",
+        "V00"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N000",
+        "N006",
+        "N007"
+      ]
+    },
+    {
+      "bridge_id": "B014",
+      "edge": [
+        44,
+        100
+      ],
+      "endpoint_vertex_orbits": [
+        "V03",
+        "V00"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N033",
+        "N036",
+        "N037"
+      ]
+    },
+    {
+      "bridge_id": "B015",
+      "edge": [
+        47,
+        108
+      ],
+      "endpoint_vertex_orbits": [
+        "V00",
+        "V03"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N033",
+        "N051",
+        "N052"
+      ]
+    },
+    {
+      "bridge_id": "B016",
+      "edge": [
+        52,
+        335
+      ],
+      "endpoint_vertex_orbits": [
+        "V00",
+        "V03"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N014",
+        "N030",
+        "N032"
+      ]
+    },
+    {
+      "bridge_id": "B017",
+      "edge": [
+        58,
+        130
+      ],
+      "endpoint_vertex_orbits": [
+        "V03",
+        "V00"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N001",
+        "N009",
+        "N011"
+      ]
+    },
+    {
+      "bridge_id": "B018",
+      "edge": [
+        63,
+        113
+      ],
+      "endpoint_vertex_orbits": [
+        "V03",
+        "V00"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N042",
+        "N044",
+        "N045"
+      ]
+    },
+    {
+      "bridge_id": "B019",
+      "edge": [
+        70,
+        420
+      ],
+      "endpoint_vertex_orbits": [
+        "V00",
+        "V03"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N035",
+        "N055",
+        "N056"
+      ]
+    },
+    {
+      "bridge_id": "B020",
+      "edge": [
+        77,
+        150
+      ],
+      "endpoint_vertex_orbits": [
+        "V00",
+        "V03"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N003",
+        "N006",
+        "N008"
+      ]
+    },
+    {
+      "bridge_id": "B021",
+      "edge": [
+        82,
+        146
+      ],
+      "endpoint_vertex_orbits": [
+        "V00",
+        "V03"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N015",
+        "N036",
+        "N038"
+      ]
+    },
+    {
+      "bridge_id": "B022",
+      "edge": [
+        93,
+        159
+      ],
+      "endpoint_vertex_orbits": [
+        "V03",
+        "V00"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N003",
+        "N051",
+        "N053"
+      ]
+    },
+    {
+      "bridge_id": "B023",
+      "edge": [
+        115,
+        171
+      ],
+      "endpoint_vertex_orbits": [
+        "V03",
+        "V00"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N002",
+        "N008",
+        "N010"
+      ]
+    },
+    {
+      "bridge_id": "B024",
+      "edge": [
+        120,
+        370
+      ],
+      "endpoint_vertex_orbits": [
+        "V03",
+        "V00"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N030",
+        "N045",
+        "N067"
+      ]
+    },
+    {
+      "bridge_id": "B025",
+      "edge": [
+        128,
+        496
+      ],
+      "endpoint_vertex_orbits": [
+        "V00",
+        "V03"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N005",
+        "N007",
+        "N011"
+      ]
+    },
+    {
+      "bridge_id": "B026",
+      "edge": [
+        133,
+        184
+      ],
+      "endpoint_vertex_orbits": [
+        "V00",
+        "V03"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N002",
+        "N044",
+        "N048"
+      ]
+    },
+    {
+      "bridge_id": "B027",
+      "edge": [
+        137,
+        193
+      ],
+      "endpoint_vertex_orbits": [
+        "V03",
+        "V00"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N034",
+        "N038",
+        "N039"
+      ]
+    },
+    {
+      "bridge_id": "B028",
+      "edge": [
+        140,
+        204
+      ],
+      "endpoint_vertex_orbits": [
+        "V00",
+        "V03"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N034",
+        "N053",
+        "N054"
+      ]
+    },
+    {
+      "bridge_id": "B029",
+      "edge": [
+        141,
+        148
+      ],
+      "endpoint_vertex_orbits": [
+        "V00",
+        "V03"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N024",
+        "N025",
+        "N026"
+      ]
+    },
+    {
+      "bridge_id": "B030",
+      "edge": [
+        144,
+        208
+      ],
+      "endpoint_vertex_orbits": [
+        "V03",
+        "V00"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N005",
+        "N052",
+        "N056"
+      ]
+    },
+    {
+      "bridge_id": "B031",
+      "edge": [
+        154,
+        164
+      ],
+      "endpoint_vertex_orbits": [
+        "V03",
+        "V00"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N024",
+        "N027",
+        "N028"
+      ]
+    },
+    {
+      "bridge_id": "B032",
+      "edge": [
+        166,
+        170
+      ],
+      "endpoint_vertex_orbits": [
+        "V00",
+        "V03"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N024",
+        "N057",
+        "N058"
+      ]
+    },
+    {
+      "bridge_id": "B033",
+      "edge": [
+        182,
+        532
+      ],
+      "endpoint_vertex_orbits": [
+        "V03",
+        "V00"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N026",
+        "N031",
+        "N032"
+      ]
+    },
+    {
+      "bridge_id": "B034",
+      "edge": [
+        189,
+        242
+      ],
+      "endpoint_vertex_orbits": [
+        "V00",
+        "V03"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N010",
+        "N076",
+        "N077"
+      ]
+    },
+    {
+      "bridge_id": "B035",
+      "edge": [
+        194,
+        536
+      ],
+      "endpoint_vertex_orbits": [
+        "V00",
+        "V03"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N026",
+        "N043",
+        "N060"
+      ]
+    },
+    {
+      "bridge_id": "B036",
+      "edge": [
+        196,
+        428
+      ],
+      "endpoint_vertex_orbits": [
+        "V03",
+        "V00"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N018",
+        "N019",
+        "N022"
+      ]
+    },
+    {
+      "bridge_id": "B037",
+      "edge": [
+        199,
+        205
+      ],
+      "endpoint_vertex_orbits": [
+        "V03",
+        "V00"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N029",
+        "N063",
+        "N064"
+      ]
+    },
+    {
+      "bridge_id": "B038",
+      "edge": [
+        209,
+        219
+      ],
+      "endpoint_vertex_orbits": [
+        "V00",
+        "V03"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N059",
+        "N063",
+        "N065"
+      ]
+    },
+    {
+      "bridge_id": "B039",
+      "edge": [
+        216,
+        551
+      ],
+      "endpoint_vertex_orbits": [
+        "V03",
+        "V00"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N007",
+        "N058",
+        "N060"
+      ]
+    },
+    {
+      "bridge_id": "B040",
+      "edge": [
+        222,
+        552
+      ],
+      "endpoint_vertex_orbits": [
+        "V03",
+        "V00"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N028",
+        "N037",
+        "N062"
+      ]
+    },
+    {
+      "bridge_id": "B041",
+      "edge": [
+        225,
+        227
+      ],
+      "endpoint_vertex_orbits": [
+        "V03",
+        "V00"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N061",
+        "N063",
+        "N068"
+      ]
+    },
+    {
+      "bridge_id": "B042",
+      "edge": [
+        230,
+        258
+      ],
+      "endpoint_vertex_orbits": [
+        "V00",
+        "V03"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N052",
+        "N058",
+        "N062"
+      ]
+    },
+    {
+      "bridge_id": "B043",
+      "edge": [
+        231,
+        268
+      ],
+      "endpoint_vertex_orbits": [
+        "V00",
+        "V03"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N064",
+        "N066",
+        "N067"
+      ]
+    },
+    {
+      "bridge_id": "B044",
+      "edge": [
+        232,
+        482
+      ],
+      "endpoint_vertex_orbits": [
+        "V00",
+        "V03"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N054",
+        "N073",
+        "N076"
+      ]
+    },
+    {
+      "bridge_id": "B045",
+      "edge": [
+        235,
+        263
+      ],
+      "endpoint_vertex_orbits": [
+        "V03",
+        "V00"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N044",
+        "N065",
+        "N066"
+      ]
+    },
+    {
+      "bridge_id": "B046",
+      "edge": [
+        236,
+        494
+      ],
+      "endpoint_vertex_orbits": [
+        "V03",
+        "V00"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N039",
+        "N073",
+        "N083"
+      ]
+    },
+    {
+      "bridge_id": "B047",
+      "edge": [
+        241,
+        262
+      ],
+      "endpoint_vertex_orbits": [
+        "V03",
+        "V00"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N018",
+        "N064",
+        "N069"
+      ]
+    },
+    {
+      "bridge_id": "B048",
+      "edge": [
+        249,
+        269
+      ],
+      "endpoint_vertex_orbits": [
+        "V00",
+        "V03"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N008",
+        "N065",
+        "N070"
+      ]
+    },
+    {
+      "bridge_id": "B049",
+      "edge": [
+        250,
+        273
+      ],
+      "endpoint_vertex_orbits": [
+        "V00",
+        "V03"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N038",
+        "N068",
+        "N069"
+      ]
+    },
+    {
+      "bridge_id": "B050",
+      "edge": [
+        251,
+        516
+      ],
+      "endpoint_vertex_orbits": [
+        "V00",
+        "V03"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N019",
+        "N083",
+        "N084"
+      ]
+    },
+    {
+      "bridge_id": "B051",
+      "edge": [
+        252,
+        522
+      ],
+      "endpoint_vertex_orbits": [
+        "V00",
+        "V03"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N048",
+        "N077",
+        "N088"
+      ]
+    },
+    {
+      "bridge_id": "B052",
+      "edge": [
+        257,
+        275
+      ],
+      "endpoint_vertex_orbits": [
+        "V03",
+        "V00"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N053",
+        "N068",
+        "N070"
+      ]
+    },
+    {
+      "bridge_id": "B053",
+      "edge": [
+        281,
+        285
+      ],
+      "endpoint_vertex_orbits": [
+        "V00",
+        "V03"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N070",
+        "N076",
+        "N087"
+      ]
+    },
+    {
+      "bridge_id": "B054",
+      "edge": [
+        284,
+        290
+      ],
+      "endpoint_vertex_orbits": [
+        "V00",
+        "V03"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N069",
+        "N083",
+        "N087"
+      ]
+    },
+    {
+      "bridge_id": "B055",
+      "edge": [
+        294,
+        297
+      ],
+      "endpoint_vertex_orbits": [
+        "V03",
+        "V00"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N066",
+        "N087",
+        "N088"
+      ]
+    },
+    {
+      "bridge_id": "B056",
+      "edge": [
+        308,
+        371
+      ],
+      "endpoint_vertex_orbits": [
+        "V03",
+        "V00"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N055",
+        "N072",
+        "N075"
+      ]
+    },
+    {
+      "bridge_id": "B057",
+      "edge": [
+        310,
+        317
+      ],
+      "endpoint_vertex_orbits": [
+        "V03",
+        "V00"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N014",
+        "N022",
+        "N023"
+      ]
+    },
+    {
+      "bridge_id": "B058",
+      "edge": [
+        314,
+        375
+      ],
+      "endpoint_vertex_orbits": [
+        "V00",
+        "V03"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N040",
+        "N075",
+        "N086"
+      ]
+    },
+    {
+      "bridge_id": "B059",
+      "edge": [
+        315,
+        321
+      ],
+      "endpoint_vertex_orbits": [
+        "V00",
+        "V03"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N045",
+        "N049",
+        "N050"
+      ]
+    },
+    {
+      "bridge_id": "B060",
+      "edge": [
+        316,
+        388
+      ],
+      "endpoint_vertex_orbits": [
+        "V00",
+        "V03"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N009",
+        "N071",
+        "N072"
+      ]
+    },
+    {
+      "bridge_id": "B061",
+      "edge": [
+        325,
+        397
+      ],
+      "endpoint_vertex_orbits": [
+        "V03",
+        "V00"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N020",
+        "N085",
+        "N086"
+      ]
+    },
+    {
+      "bridge_id": "B062",
+      "edge": [
+        327,
+        402
+      ],
+      "endpoint_vertex_orbits": [
+        "V03",
+        "V00"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N046",
+        "N071",
+        "N080"
+      ]
+    },
+    {
+      "bridge_id": "B063",
+      "edge": [
+        330,
+        409
+      ],
+      "endpoint_vertex_orbits": [
+        "V00",
+        "V03"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N080",
+        "N085",
+        "N094"
+      ]
+    },
+    {
+      "bridge_id": "B064",
+      "edge": [
+        331,
+        356
+      ],
+      "endpoint_vertex_orbits": [
+        "V00",
+        "V03"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N012",
+        "N013",
+        "N014"
+      ]
+    },
+    {
+      "bridge_id": "B065",
+      "edge": [
+        334,
+        368
+      ],
+      "endpoint_vertex_orbits": [
+        "V00",
+        "V03"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N016",
+        "N039",
+        "N040"
+      ]
+    },
+    {
+      "bridge_id": "B066",
+      "edge": [
+        340,
+        383
+      ],
+      "endpoint_vertex_orbits": [
+        "V03",
+        "V00"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N016",
+        "N019",
+        "N020"
+      ]
+    },
+    {
+      "bridge_id": "B067",
+      "edge": [
+        344,
+        400
+      ],
+      "endpoint_vertex_orbits": [
+        "V03",
+        "V00"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N046",
+        "N048",
+        "N049"
+      ]
+    },
+    {
+      "bridge_id": "B068",
+      "edge": [
+        347,
+        408
+      ],
+      "endpoint_vertex_orbits": [
+        "V00",
+        "V03"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N049",
+        "N093",
+        "N094"
+      ]
+    },
+    {
+      "bridge_id": "B069",
+      "edge": [
+        358,
+        430
+      ],
+      "endpoint_vertex_orbits": [
+        "V03",
+        "V00"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N012",
+        "N015",
+        "N018"
+      ]
+    },
+    {
+      "bridge_id": "B070",
+      "edge": [
+        363,
+        413
+      ],
+      "endpoint_vertex_orbits": [
+        "V03",
+        "V00"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N035",
+        "N040",
+        "N041"
+      ]
+    },
+    {
+      "bridge_id": "B071",
+      "edge": [
+        377,
+        450
+      ],
+      "endpoint_vertex_orbits": [
+        "V00",
+        "V03"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N020",
+        "N021",
+        "N023"
+      ]
+    },
+    {
+      "bridge_id": "B072",
+      "edge": [
+        382,
+        446
+      ],
+      "endpoint_vertex_orbits": [
+        "V00",
+        "V03"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N001",
+        "N046",
+        "N047"
+      ]
+    },
+    {
+      "bridge_id": "B073",
+      "edge": [
+        393,
+        459
+      ],
+      "endpoint_vertex_orbits": [
+        "V03",
+        "V00"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N023",
+        "N094",
+        "N095"
+      ]
+    },
+    {
+      "bridge_id": "B074",
+      "edge": [
+        415,
+        471
+      ],
+      "endpoint_vertex_orbits": [
+        "V03",
+        "V00"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N013",
+        "N017",
+        "N021"
+      ]
+    },
+    {
+      "bridge_id": "B075",
+      "edge": [
+        433,
+        484
+      ],
+      "endpoint_vertex_orbits": [
+        "V00",
+        "V03"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N017",
+        "N037",
+        "N041"
+      ]
+    },
+    {
+      "bridge_id": "B076",
+      "edge": [
+        437,
+        493
+      ],
+      "endpoint_vertex_orbits": [
+        "V03",
+        "V00"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N043",
+        "N047",
+        "N050"
+      ]
+    },
+    {
+      "bridge_id": "B077",
+      "edge": [
+        440,
+        504
+      ],
+      "endpoint_vertex_orbits": [
+        "V00",
+        "V03"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N032",
+        "N050",
+        "N095"
+      ]
+    },
+    {
+      "bridge_id": "B078",
+      "edge": [
+        441,
+        448
+      ],
+      "endpoint_vertex_orbits": [
+        "V00",
+        "V03"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N073",
+        "N074",
+        "N075"
+      ]
+    },
+    {
+      "bridge_id": "B079",
+      "edge": [
+        444,
+        508
+      ],
+      "endpoint_vertex_orbits": [
+        "V03",
+        "V00"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N022",
+        "N067",
+        "N093"
+      ]
+    },
+    {
+      "bridge_id": "B080",
+      "edge": [
+        454,
+        464
+      ],
+      "endpoint_vertex_orbits": [
+        "V03",
+        "V00"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N071",
+        "N074",
+        "N077"
+      ]
+    },
+    {
+      "bridge_id": "B081",
+      "edge": [
+        466,
+        470
+      ],
+      "endpoint_vertex_orbits": [
+        "V00",
+        "V03"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N074",
+        "N084",
+        "N085"
+      ]
+    },
+    {
+      "bridge_id": "B082",
+      "edge": [
+        489,
+        542
+      ],
+      "endpoint_vertex_orbits": [
+        "V00",
+        "V03"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N013",
+        "N028",
+        "N031"
+      ]
+    },
+    {
+      "bridge_id": "B083",
+      "edge": [
+        499,
+        505
+      ],
+      "endpoint_vertex_orbits": [
+        "V03",
+        "V00"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N072",
+        "N078",
+        "N081"
+      ]
+    },
+    {
+      "bridge_id": "B084",
+      "edge": [
+        509,
+        519
+      ],
+      "endpoint_vertex_orbits": [
+        "V00",
+        "V03"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N081",
+        "N086",
+        "N091"
+      ]
+    },
+    {
+      "bridge_id": "B085",
+      "edge": [
+        525,
+        527
+      ],
+      "endpoint_vertex_orbits": [
+        "V03",
+        "V00"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N080",
+        "N081",
+        "N082"
+      ]
+    },
+    {
+      "bridge_id": "B086",
+      "edge": [
+        530,
+        558
+      ],
+      "endpoint_vertex_orbits": [
+        "V00",
+        "V03"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N084",
+        "N088",
+        "N093"
+      ]
+    },
+    {
+      "bridge_id": "B087",
+      "edge": [
+        531,
+        568
+      ],
+      "endpoint_vertex_orbits": [
+        "V00",
+        "V03"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N056",
+        "N078",
+        "N089"
+      ]
+    },
+    {
+      "bridge_id": "B088",
+      "edge": [
+        535,
+        563
+      ],
+      "endpoint_vertex_orbits": [
+        "V03",
+        "V00"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N041",
+        "N089",
+        "N091"
+      ]
+    },
+    {
+      "bridge_id": "B089",
+      "edge": [
+        541,
+        562
+      ],
+      "endpoint_vertex_orbits": [
+        "V03",
+        "V00"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N011",
+        "N078",
+        "N079"
+      ]
+    },
+    {
+      "bridge_id": "B090",
+      "edge": [
+        549,
+        569
+      ],
+      "endpoint_vertex_orbits": [
+        "V00",
+        "V03"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N021",
+        "N091",
+        "N092"
+      ]
+    },
+    {
+      "bridge_id": "B091",
+      "edge": [
+        550,
+        573
+      ],
+      "endpoint_vertex_orbits": [
+        "V00",
+        "V03"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N047",
+        "N079",
+        "N082"
+      ]
+    },
+    {
+      "bridge_id": "B092",
+      "edge": [
+        557,
+        575
+      ],
+      "endpoint_vertex_orbits": [
+        "V03",
+        "V00"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N082",
+        "N092",
+        "N095"
+      ]
+    },
+    {
+      "bridge_id": "B093",
+      "edge": [
+        581,
+        585
+      ],
+      "endpoint_vertex_orbits": [
+        "V00",
+        "V03"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N031",
+        "N090",
+        "N092"
+      ]
+    },
+    {
+      "bridge_id": "B094",
+      "edge": [
+        584,
+        590
+      ],
+      "endpoint_vertex_orbits": [
+        "V00",
+        "V03"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N060",
+        "N079",
+        "N090"
+      ]
+    },
+    {
+      "bridge_id": "B095",
+      "edge": [
+        594,
+        597
+      ],
+      "endpoint_vertex_orbits": [
+        "V03",
+        "V00"
+      ],
+      "shortest_cycle_length": 9,
+      "shortest_cycle_ids": [
+        "N062",
+        "N089",
+        "N090"
+      ]
+    }
+  ],
+  "bridge_only_graph": {
+    "vertices": 192,
+    "edges": 96,
+    "components": 96,
+    "component_type": "K2",
+    "is_perfect_matching_between_two_verified_vertex_orbits": true,
+    "endpoint_orbit_pair_counts": {
+      "(0, 3)": 96
+    }
+  },
+  "verified_action": {
+    "bridge_orbit_sizes": [
+      96
+    ],
+    "regular_on_bridges": true
+  },
+  "lifted_triangle_cycles": [
+    {
+      "cycle_id": "N000",
+      "quotient_fibers": [
+        "F00",
+        "F04",
+        "F06"
+      ],
+      "bridge_edges": [
+        [
+          1,
+          304
+        ],
+        [
+          34,
+          68
+        ],
+        [
+          40,
+          83
+        ]
+      ],
+      "internal_paths": [
+        [
+          1,
+          62,
+          40
+        ],
+        [
+          34,
+          359,
+          304
+        ],
+        [
+          68,
+          134,
+          83
+        ]
+      ],
+      "cycle_vertices": [
+        1,
+        34,
+        40,
+        62,
+        68,
+        83,
+        134,
+        304,
+        359
+      ]
+    },
+    {
+      "cycle_id": "N001",
+      "quotient_fibers": [
+        "F00",
+        "F04",
+        "F12"
+      ],
+      "bridge_edges": [
+        [
+          1,
+          304
+        ],
+        [
+          58,
+          130
+        ],
+        [
+          382,
+          446
+        ]
+      ],
+      "internal_paths": [
+        [
+          1,
+          302,
+          58
+        ],
+        [
+          304,
+          312,
+          382
+        ],
+        [
+          130,
+          378,
+          446
+        ]
+      ],
+      "cycle_vertices": [
+        1,
+        58,
+        130,
+        302,
+        304,
+        312,
+        378,
+        382,
+        446
+      ]
+    },
+    {
+      "cycle_id": "N002",
+      "quotient_fibers": [
+        "F00",
+        "F04",
+        "F14"
+      ],
+      "bridge_edges": [
+        [
+          1,
+          304
+        ],
+        [
+          115,
+          171
+        ],
+        [
+          133,
+          184
+        ]
+      ],
+      "internal_paths": [
+        [
+          1,
+          61,
+          115
+        ],
+        [
+          133,
+          60,
+          304
+        ],
+        [
+          171,
+          173,
+          184
+        ]
+      ],
+      "cycle_vertices": [
+        1,
+        60,
+        61,
+        115,
+        133,
+        171,
+        173,
+        184,
+        304
+      ]
+    },
+    {
+      "cycle_id": "N003",
+      "quotient_fibers": [
+        "F00",
+        "F05",
+        "F10"
+      ],
+      "bridge_edges": [
+        [
+          10,
+          17
+        ],
+        [
+          77,
+          150
+        ],
+        [
+          93,
+          159
+        ]
+      ],
+      "internal_paths": [
+        [
+          10,
+          18,
+          77
+        ],
+        [
+          17,
+          22,
+          93
+        ],
+        [
+          150,
+          101,
+          159
+        ]
+      ],
+      "cycle_vertices": [
+        10,
+        17,
+        18,
+        22,
+        77,
+        93,
+        101,
+        150,
+        159
+      ]
+    },
+    {
+      "cycle_id": "N004",
+      "quotient_fibers": [
+        "F00",
+        "F05",
+        "F11"
+      ],
+      "bridge_edges": [
+        [
+          10,
+          17
+        ],
+        [
+          31,
+          56
+        ],
+        [
+          35,
+          352
+        ]
+      ],
+      "internal_paths": [
+        [
+          10,
+          65,
+          31
+        ],
+        [
+          17,
+          73,
+          35
+        ],
+        [
+          56,
+          112,
+          352
+        ]
+      ],
+      "cycle_vertices": [
+        10,
+        17,
+        31,
+        35,
+        56,
+        65,
+        73,
+        112,
+        352
+      ]
+    },
+    {
+      "cycle_id": "N005",
+      "quotient_fibers": [
+        "F00",
+        "F05",
+        "F17"
+      ],
+      "bridge_edges": [
+        [
+          10,
+          17
+        ],
+        [
+          128,
+          496
+        ],
+        [
+          144,
+          208
+        ]
+      ],
+      "internal_paths": [
+        [
+          10,
+          66,
+          128
+        ],
+        [
+          17,
+          74,
+          144
+        ],
+        [
+          208,
+          190,
+          496
+        ]
+      ],
+      "cycle_vertices": [
+        10,
+        17,
+        66,
+        74,
+        128,
+        144,
+        190,
+        208,
+        496
+      ]
+    },
+    {
+      "cycle_id": "N006",
+      "quotient_fibers": [
+        "F00",
+        "F06",
+        "F10"
+      ],
+      "bridge_edges": [
+        [
+          25,
+          97
+        ],
+        [
+          40,
+          83
+        ],
+        [
+          77,
+          150
+        ]
+      ],
+      "internal_paths": [
+        [
+          40,
+          39,
+          77
+        ],
+        [
+          25,
+          20,
+          83
+        ],
+        [
+          97,
+          151,
+          150
+        ]
+      ],
+      "cycle_vertices": [
+        20,
+        25,
+        39,
+        40,
+        77,
+        83,
+        97,
+        150,
+        151
+      ]
+    },
+    {
+      "cycle_id": "N007",
+      "quotient_fibers": [
+        "F00",
+        "F06",
+        "F17"
+      ],
+      "bridge_edges": [
+        [
+          40,
+          83
+        ],
+        [
+          128,
+          496
+        ],
+        [
+          216,
+          551
+        ]
+      ],
+      "internal_paths": [
+        [
+          40,
+          79,
+          128
+        ],
+        [
+          83,
+          452,
+          216
+        ],
+        [
+          496,
+          214,
+          551
+        ]
+      ],
+      "cycle_vertices": [
+        40,
+        79,
+        83,
+        128,
+        214,
+        216,
+        452,
+        496,
+        551
+      ]
+    },
+    {
+      "cycle_id": "N008",
+      "quotient_fibers": [
+        "F00",
+        "F10",
+        "F14"
+      ],
+      "bridge_edges": [
+        [
+          77,
+          150
+        ],
+        [
+          115,
+          171
+        ],
+        [
+          249,
+          269
+        ]
+      ],
+      "internal_paths": [
+        [
+          77,
+          127,
+          115
+        ],
+        [
+          150,
+          213,
+          249
+        ],
+        [
+          171,
+          237,
+          269
+        ]
+      ],
+      "cycle_vertices": [
+        77,
+        115,
+        127,
+        150,
+        171,
+        213,
+        237,
+        249,
+        269
+      ]
+    },
+    {
+      "cycle_id": "N009",
+      "quotient_fibers": [
+        "F00",
+        "F11",
+        "F12"
+      ],
+      "bridge_edges": [
+        [
+          31,
+          56
+        ],
+        [
+          58,
+          130
+        ],
+        [
+          316,
+          388
+        ]
+      ],
+      "internal_paths": [
+        [
+          31,
+          32,
+          58
+        ],
+        [
+          56,
+          306,
+          316
+        ],
+        [
+          130,
+          435,
+          388
+        ]
+      ],
+      "cycle_vertices": [
+        31,
+        32,
+        56,
+        58,
+        130,
+        306,
+        316,
+        388,
+        435
+      ]
+    },
+    {
+      "cycle_id": "N010",
+      "quotient_fibers": [
+        "F00",
+        "F11",
+        "F14"
+      ],
+      "bridge_edges": [
+        [
+          31,
+          56
+        ],
+        [
+          115,
+          171
+        ],
+        [
+          189,
+          242
+        ]
+      ],
+      "internal_paths": [
+        [
+          31,
+          57,
+          115
+        ],
+        [
+          56,
+          136,
+          189
+        ],
+        [
+          171,
+          486,
+          242
+        ]
+      ],
+      "cycle_vertices": [
+        31,
+        56,
+        57,
+        115,
+        136,
+        171,
+        189,
+        242,
+        486
+      ]
+    },
+    {
+      "cycle_id": "N011",
+      "quotient_fibers": [
+        "F00",
+        "F12",
+        "F17"
+      ],
+      "bridge_edges": [
+        [
+          58,
+          130
+        ],
+        [
+          128,
+          496
+        ],
+        [
+          541,
+          562
+        ]
+      ],
+      "internal_paths": [
+        [
+          58,
+          116,
+          128
+        ],
+        [
+          130,
+          485,
+          541
+        ],
+        [
+          496,
+          538,
+          562
+        ]
+      ],
+      "cycle_vertices": [
+        58,
+        116,
+        128,
+        130,
+        485,
+        496,
+        538,
+        541,
+        562
+      ]
+    },
+    {
+      "cycle_id": "N012",
+      "quotient_fibers": [
+        "F01",
+        "F02",
+        "F09"
+      ],
+      "bridge_edges": [
+        [
+          16,
+          88
+        ],
+        [
+          331,
+          356
+        ],
+        [
+          358,
+          430
+        ]
+      ],
+      "internal_paths": [
+        [
+          331,
+          332,
+          358
+        ],
+        [
+          16,
+          6,
+          356
+        ],
+        [
+          88,
+          135,
+          430
+        ]
+      ],
+      "cycle_vertices": [
+        6,
+        16,
+        88,
+        135,
+        331,
+        332,
+        356,
+        358,
+        430
+      ]
+    },
+    {
+      "cycle_id": "N013",
+      "quotient_fibers": [
+        "F01",
+        "F02",
+        "F16"
+      ],
+      "bridge_edges": [
+        [
+          331,
+          356
+        ],
+        [
+          415,
+          471
+        ],
+        [
+          489,
+          542
+        ]
+      ],
+      "internal_paths": [
+        [
+          331,
+          357,
+          415
+        ],
+        [
+          356,
+          436,
+          489
+        ],
+        [
+          471,
+          186,
+          542
+        ]
+      ],
+      "cycle_vertices": [
+        186,
+        331,
+        356,
+        357,
+        415,
+        436,
+        471,
+        489,
+        542
+      ]
+    },
+    {
+      "cycle_id": "N014",
+      "quotient_fibers": [
+        "F01",
+        "F02",
+        "F20"
+      ],
+      "bridge_edges": [
+        [
+          52,
+          335
+        ],
+        [
+          310,
+          317
+        ],
+        [
+          331,
+          356
+        ]
+      ],
+      "internal_paths": [
+        [
+          310,
+          365,
+          331
+        ],
+        [
+          52,
+          412,
+          356
+        ],
+        [
+          317,
+          373,
+          335
+        ]
+      ],
+      "cycle_vertices": [
+        52,
+        310,
+        317,
+        331,
+        335,
+        356,
+        365,
+        373,
+        412
+      ]
+    },
+    {
+      "cycle_id": "N015",
+      "quotient_fibers": [
+        "F01",
+        "F03",
+        "F09"
+      ],
+      "bridge_edges": [
+        [
+          4,
+          301
+        ],
+        [
+          82,
+          146
+        ],
+        [
+          358,
+          430
+        ]
+      ],
+      "internal_paths": [
+        [
+          301,
+          2,
+          358
+        ],
+        [
+          4,
+          12,
+          82
+        ],
+        [
+          146,
+          78,
+          430
+        ]
+      ],
+      "cycle_vertices": [
+        2,
+        4,
+        12,
+        78,
+        82,
+        146,
+        301,
+        358,
+        430
+      ]
+    },
+    {
+      "cycle_id": "N016",
+      "quotient_fibers": [
+        "F01",
+        "F03",
+        "F13"
+      ],
+      "bridge_edges": [
+        [
+          4,
+          301
+        ],
+        [
+          334,
+          368
+        ],
+        [
+          340,
+          383
+        ]
+      ],
+      "internal_paths": [
+        [
+          301,
+          362,
+          340
+        ],
+        [
+          4,
+          59,
+          334
+        ],
+        [
+          368,
+          434,
+          383
+        ]
+      ],
+      "cycle_vertices": [
+        4,
+        59,
+        301,
+        334,
+        340,
+        362,
+        368,
+        383,
+        434
+      ]
+    },
+    {
+      "cycle_id": "N017",
+      "quotient_fibers": [
+        "F01",
+        "F03",
+        "F16"
+      ],
+      "bridge_edges": [
+        [
+          4,
+          301
+        ],
+        [
+          415,
+          471
+        ],
+        [
+          433,
+          484
+        ]
+      ],
+      "internal_paths": [
+        [
+          301,
+          361,
+          415
+        ],
+        [
+          4,
+          360,
+          433
+        ],
+        [
+          471,
+          473,
+          484
+        ]
+      ],
+      "cycle_vertices": [
+        4,
+        301,
+        360,
+        361,
+        415,
+        433,
+        471,
+        473,
+        484
+      ]
+    },
+    {
+      "cycle_id": "N018",
+      "quotient_fibers": [
+        "F01",
+        "F09",
+        "F18"
+      ],
+      "bridge_edges": [
+        [
+          196,
+          428
+        ],
+        [
+          241,
+          262
+        ],
+        [
+          358,
+          430
+        ]
+      ],
+      "internal_paths": [
+        [
+          358,
+          416,
+          428
+        ],
+        [
+          241,
+          185,
+          430
+        ],
+        [
+          196,
+          238,
+          262
+        ]
+      ],
+      "cycle_vertices": [
+        185,
+        196,
+        238,
+        241,
+        262,
+        358,
+        416,
+        428,
+        430
+      ]
+    },
+    {
+      "cycle_id": "N019",
+      "quotient_fibers": [
+        "F01",
+        "F13",
+        "F18"
+      ],
+      "bridge_edges": [
+        [
+          196,
+          428
+        ],
+        [
+          251,
+          516
+        ],
+        [
+          340,
+          383
+        ]
+      ],
+      "internal_paths": [
+        [
+          340,
+          379,
+          428
+        ],
+        [
+          383,
+          152,
+          516
+        ],
+        [
+          196,
+          514,
+          251
+        ]
+      ],
+      "cycle_vertices": [
+        152,
+        196,
+        251,
+        340,
+        379,
+        383,
+        428,
+        514,
+        516
+      ]
+    },
+    {
+      "cycle_id": "N020",
+      "quotient_fibers": [
+        "F01",
+        "F13",
+        "F22"
+      ],
+      "bridge_edges": [
+        [
+          325,
+          397
+        ],
+        [
+          340,
+          383
+        ],
+        [
+          377,
+          450
+        ]
+      ],
+      "internal_paths": [
+        [
+          340,
+          339,
+          377
+        ],
+        [
+          325,
+          320,
+          383
+        ],
+        [
+          397,
+          451,
+          450
+        ]
+      ],
+      "cycle_vertices": [
+        320,
+        325,
+        339,
+        340,
+        377,
+        383,
+        397,
+        450,
+        451
+      ]
+    },
+    {
+      "cycle_id": "N021",
+      "quotient_fibers": [
+        "F01",
+        "F16",
+        "F22"
+      ],
+      "bridge_edges": [
+        [
+          377,
+          450
+        ],
+        [
+          415,
+          471
+        ],
+        [
+          549,
+          569
+        ]
+      ],
+      "internal_paths": [
+        [
+          377,
+          427,
+          415
+        ],
+        [
+          471,
+          537,
+          569
+        ],
+        [
+          450,
+          513,
+          549
+        ]
+      ],
+      "cycle_vertices": [
+        377,
+        415,
+        427,
+        450,
+        471,
+        513,
+        537,
+        549,
+        569
+      ]
+    },
+    {
+      "cycle_id": "N022",
+      "quotient_fibers": [
+        "F01",
+        "F18",
+        "F20"
+      ],
+      "bridge_edges": [
+        [
+          196,
+          428
+        ],
+        [
+          310,
+          317
+        ],
+        [
+          444,
+          508
+        ]
+      ],
+      "internal_paths": [
+        [
+          310,
+          366,
+          428
+        ],
+        [
+          196,
+          490,
+          508
+        ],
+        [
+          317,
+          374,
+          444
+        ]
+      ],
+      "cycle_vertices": [
+        196,
+        310,
+        317,
+        366,
+        374,
+        428,
+        444,
+        490,
+        508
+      ]
+    },
+    {
+      "cycle_id": "N023",
+      "quotient_fibers": [
+        "F01",
+        "F20",
+        "F22"
+      ],
+      "bridge_edges": [
+        [
+          310,
+          317
+        ],
+        [
+          377,
+          450
+        ],
+        [
+          393,
+          459
+        ]
+      ],
+      "internal_paths": [
+        [
+          310,
+          318,
+          377
+        ],
+        [
+          317,
+          322,
+          393
+        ],
+        [
+          450,
+          401,
+          459
+        ]
+      ],
+      "cycle_vertices": [
+        310,
+        317,
+        318,
+        322,
+        377,
+        393,
+        401,
+        450,
+        459
+      ]
+    },
+    {
+      "cycle_id": "N024",
+      "quotient_fibers": [
+        "F02",
+        "F06",
+        "F07"
+      ],
+      "bridge_edges": [
+        [
+          141,
+          148
+        ],
+        [
+          154,
+          164
+        ],
+        [
+          166,
+          170
+        ]
+      ],
+      "internal_paths": [
+        [
+          141,
+          92,
+          154
+        ],
+        [
+          148,
+          96,
+          166
+        ],
+        [
+          164,
+          106,
+          170
+        ]
+      ],
+      "cycle_vertices": [
+        92,
+        96,
+        106,
+        141,
+        148,
+        154,
+        164,
+        166,
+        170
+      ]
+    },
+    {
+      "cycle_id": "N025",
+      "quotient_fibers": [
+        "F02",
+        "F06",
+        "F08"
+      ],
+      "bridge_edges": [
+        [
+          8,
+          71
+        ],
+        [
+          14,
+          75
+        ],
+        [
+          141,
+          148
+        ]
+      ],
+      "internal_paths": [
+        [
+          8,
+          369,
+          141
+        ],
+        [
+          14,
+          76,
+          148
+        ],
+        [
+          71,
+          37,
+          75
+        ]
+      ],
+      "cycle_vertices": [
+        8,
+        14,
+        37,
+        71,
+        75,
+        76,
+        141,
+        148,
+        369
+      ]
+    },
+    {
+      "cycle_id": "N026",
+      "quotient_fibers": [
+        "F02",
+        "F06",
+        "F23"
+      ],
+      "bridge_edges": [
+        [
+          141,
+          148
+        ],
+        [
+          182,
+          532
+        ],
+        [
+          194,
+          536
+        ]
+      ],
+      "internal_paths": [
+        [
+          141,
+          200,
+          182
+        ],
+        [
+          148,
+          211,
+          194
+        ],
+        [
+          532,
+          566,
+          536
+        ]
+      ],
+      "cycle_vertices": [
+        141,
+        148,
+        182,
+        194,
+        200,
+        211,
+        532,
+        536,
+        566
+      ]
+    },
+    {
+      "cycle_id": "N027",
+      "quotient_fibers": [
+        "F02",
+        "F07",
+        "F09"
+      ],
+      "bridge_edges": [
+        [
+          16,
+          88
+        ],
+        [
+          27,
+          102
+        ],
+        [
+          154,
+          164
+        ]
+      ],
+      "internal_paths": [
+        [
+          16,
+          87,
+          154
+        ],
+        [
+          27,
+          104,
+          164
+        ],
+        [
+          88,
+          41,
+          102
+        ]
+      ],
+      "cycle_vertices": [
+        16,
+        27,
+        41,
+        87,
+        88,
+        102,
+        104,
+        154,
+        164
+      ]
+    },
+    {
+      "cycle_id": "N028",
+      "quotient_fibers": [
+        "F02",
+        "F07",
+        "F16"
+      ],
+      "bridge_edges": [
+        [
+          154,
+          164
+        ],
+        [
+          222,
+          552
+        ],
+        [
+          489,
+          542
+        ]
+      ],
+      "internal_paths": [
+        [
+          154,
+          207,
+          489
+        ],
+        [
+          164,
+          226,
+          222
+        ],
+        [
+          542,
+          572,
+          552
+        ]
+      ],
+      "cycle_vertices": [
+        154,
+        164,
+        207,
+        222,
+        226,
+        489,
+        542,
+        552,
+        572
+      ]
+    },
+    {
+      "cycle_id": "N029",
+      "quotient_fibers": [
+        "F02",
+        "F08",
+        "F09"
+      ],
+      "bridge_edges": [
+        [
+          8,
+          71
+        ],
+        [
+          16,
+          88
+        ],
+        [
+          199,
+          205
+        ]
+      ],
+      "internal_paths": [
+        [
+          8,
+          19,
+          16
+        ],
+        [
+          71,
+          139,
+          199
+        ],
+        [
+          88,
+          149,
+          205
+        ]
+      ],
+      "cycle_vertices": [
+        8,
+        16,
+        19,
+        71,
+        88,
+        139,
+        149,
+        199,
+        205
+      ]
+    },
+    {
+      "cycle_id": "N030",
+      "quotient_fibers": [
+        "F02",
+        "F08",
+        "F20"
+      ],
+      "bridge_edges": [
+        [
+          8,
+          71
+        ],
+        [
+          52,
+          335
+        ],
+        [
+          120,
+          370
+        ]
+      ],
+      "internal_paths": [
+        [
+          8,
+          3,
+          52
+        ],
+        [
+          71,
+          121,
+          120
+        ],
+        [
+          335,
+          336,
+          370
+        ]
+      ],
+      "cycle_vertices": [
+        3,
+        8,
+        52,
+        71,
+        120,
+        121,
+        335,
+        336,
+        370
+      ]
+    },
+    {
+      "cycle_id": "N031",
+      "quotient_fibers": [
+        "F02",
+        "F16",
+        "F23"
+      ],
+      "bridge_edges": [
+        [
+          182,
+          532
+        ],
+        [
+          489,
+          542
+        ],
+        [
+          581,
+          585
+        ]
+      ],
+      "internal_paths": [
+        [
+          182,
+          476,
+          489
+        ],
+        [
+          542,
+          561,
+          581
+        ],
+        [
+          532,
+          567,
+          585
+        ]
+      ],
+      "cycle_vertices": [
+        182,
+        476,
+        489,
+        532,
+        542,
+        561,
+        567,
+        581,
+        585
+      ]
+    },
+    {
+      "cycle_id": "N032",
+      "quotient_fibers": [
+        "F02",
+        "F20",
+        "F23"
+      ],
+      "bridge_edges": [
+        [
+          52,
+          335
+        ],
+        [
+          182,
+          532
+        ],
+        [
+          440,
+          504
+        ]
+      ],
+      "internal_paths": [
+        [
+          52,
+          422,
+          182
+        ],
+        [
+          335,
+          372,
+          440
+        ],
+        [
+          504,
+          479,
+          532
+        ]
+      ],
+      "cycle_vertices": [
+        52,
+        182,
+        335,
+        372,
+        422,
+        440,
+        479,
+        504,
+        532
+      ]
+    },
+    {
+      "cycle_id": "N033",
+      "quotient_fibers": [
+        "F03",
+        "F05",
+        "F07"
+      ],
+      "bridge_edges": [
+        [
+          15,
+          21
+        ],
+        [
+          44,
+          100
+        ],
+        [
+          47,
+          108
+        ]
+      ],
+      "internal_paths": [
+        [
+          15,
+          86,
+          44
+        ],
+        [
+          21,
+          90,
+          47
+        ],
+        [
+          100,
+          165,
+          108
+        ]
+      ],
+      "cycle_vertices": [
+        15,
+        21,
+        44,
+        47,
+        86,
+        90,
+        100,
+        108,
+        165
+      ]
+    },
+    {
+      "cycle_id": "N034",
+      "quotient_fibers": [
+        "F03",
+        "F05",
+        "F15"
+      ],
+      "bridge_edges": [
+        [
+          15,
+          21
+        ],
+        [
+          137,
+          193
+        ],
+        [
+          140,
+          204
+        ]
+      ],
+      "internal_paths": [
+        [
+          15,
+          85,
+          137
+        ],
+        [
+          21,
+          89,
+          140
+        ],
+        [
+          193,
+          210,
+          204
+        ]
+      ],
+      "cycle_vertices": [
+        15,
+        21,
+        85,
+        89,
+        137,
+        140,
+        193,
+        204,
+        210
+      ]
+    },
+    {
+      "cycle_id": "N035",
+      "quotient_fibers": [
+        "F03",
+        "F05",
+        "F21"
+      ],
+      "bridge_edges": [
+        [
+          15,
+          21
+        ],
+        [
+          70,
+          420
+        ],
+        [
+          363,
+          413
+        ]
+      ],
+      "internal_paths": [
+        [
+          15,
+          307,
+          363
+        ],
+        [
+          21,
+          9,
+          70
+        ],
+        [
+          413,
+          353,
+          420
+        ]
+      ],
+      "cycle_vertices": [
+        9,
+        15,
+        21,
+        70,
+        307,
+        353,
+        363,
+        413,
+        420
+      ]
+    },
+    {
+      "cycle_id": "N036",
+      "quotient_fibers": [
+        "F03",
+        "F07",
+        "F09"
+      ],
+      "bridge_edges": [
+        [
+          27,
+          102
+        ],
+        [
+          44,
+          100
+        ],
+        [
+          82,
+          146
+        ]
+      ],
+      "internal_paths": [
+        [
+          44,
+          43,
+          82
+        ],
+        [
+          27,
+          26,
+          100
+        ],
+        [
+          102,
+          157,
+          146
+        ]
+      ],
+      "cycle_vertices": [
+        26,
+        27,
+        43,
+        44,
+        82,
+        100,
+        102,
+        146,
+        157
+      ]
+    },
+    {
+      "cycle_id": "N037",
+      "quotient_fibers": [
+        "F03",
+        "F07",
+        "F16"
+      ],
+      "bridge_edges": [
+        [
+          44,
+          100
+        ],
+        [
+          222,
+          552
+        ],
+        [
+          433,
+          484
+        ]
+      ],
+      "internal_paths": [
+        [
+          44,
+          84,
+          433
+        ],
+        [
+          100,
+          158,
+          222
+        ],
+        [
+          484,
+          202,
+          552
+        ]
+      ],
+      "cycle_vertices": [
+        44,
+        84,
+        100,
+        158,
+        202,
+        222,
+        433,
+        484,
+        552
+      ]
+    },
+    {
+      "cycle_id": "N038",
+      "quotient_fibers": [
+        "F03",
+        "F09",
+        "F15"
+      ],
+      "bridge_edges": [
+        [
+          82,
+          146
+        ],
+        [
+          137,
+          193
+        ],
+        [
+          250,
+          273
+        ]
+      ],
+      "internal_paths": [
+        [
+          82,
+          132,
+          137
+        ],
+        [
+          146,
+          201,
+          250
+        ],
+        [
+          193,
+          243,
+          273
+        ]
+      ],
+      "cycle_vertices": [
+        82,
+        132,
+        137,
+        146,
+        193,
+        201,
+        243,
+        250,
+        273
+      ]
+    },
+    {
+      "cycle_id": "N039",
+      "quotient_fibers": [
+        "F03",
+        "F13",
+        "F15"
+      ],
+      "bridge_edges": [
+        [
+          137,
+          193
+        ],
+        [
+          236,
+          494
+        ],
+        [
+          334,
+          368
+        ]
+      ],
+      "internal_paths": [
+        [
+          137,
+          364,
+          334
+        ],
+        [
+          368,
+          426,
+          494
+        ],
+        [
+          193,
+          177,
+          236
+        ]
+      ],
+      "cycle_vertices": [
+        137,
+        177,
+        193,
+        236,
+        334,
+        364,
+        368,
+        426,
+        494
+      ]
+    },
+    {
+      "cycle_id": "N040",
+      "quotient_fibers": [
+        "F03",
+        "F13",
+        "F21"
+      ],
+      "bridge_edges": [
+        [
+          314,
+          375
+        ],
+        [
+          334,
+          368
+        ],
+        [
+          363,
+          413
+        ]
+      ],
+      "internal_paths": [
+        [
+          334,
+          333,
+          363
+        ],
+        [
+          314,
+          313,
+          368
+        ],
+        [
+          375,
+          425,
+          413
+        ]
+      ],
+      "cycle_vertices": [
+        313,
+        314,
+        333,
+        334,
+        363,
+        368,
+        375,
+        413,
+        425
+      ]
+    },
+    {
+      "cycle_id": "N041",
+      "quotient_fibers": [
+        "F03",
+        "F16",
+        "F21"
+      ],
+      "bridge_edges": [
+        [
+          363,
+          413
+        ],
+        [
+          433,
+          484
+        ],
+        [
+          535,
+          563
+        ]
+      ],
+      "internal_paths": [
+        [
+          363,
+          138,
+          433
+        ],
+        [
+          484,
+          544,
+          563
+        ],
+        [
+          413,
+          478,
+          535
+        ]
+      ],
+      "cycle_vertices": [
+        138,
+        363,
+        413,
+        433,
+        478,
+        484,
+        535,
+        544,
+        563
+      ]
+    },
+    {
+      "cycle_id": "N042",
+      "quotient_fibers": [
+        "F04",
+        "F06",
+        "F08"
+      ],
+      "bridge_edges": [
+        [
+          14,
+          75
+        ],
+        [
+          34,
+          68
+        ],
+        [
+          63,
+          113
+        ]
+      ],
+      "internal_paths": [
+        [
+          34,
+          33,
+          63
+        ],
+        [
+          14,
+          13,
+          68
+        ],
+        [
+          75,
+          125,
+          113
+        ]
+      ],
+      "cycle_vertices": [
+        13,
+        14,
+        33,
+        34,
+        63,
+        68,
+        75,
+        113,
+        125
+      ]
+    },
+    {
+      "cycle_id": "N043",
+      "quotient_fibers": [
+        "F04",
+        "F06",
+        "F23"
+      ],
+      "bridge_edges": [
+        [
+          34,
+          68
+        ],
+        [
+          194,
+          536
+        ],
+        [
+          437,
+          493
+        ]
+      ],
+      "internal_paths": [
+        [
+          34,
+          64,
+          437
+        ],
+        [
+          68,
+          126,
+          194
+        ],
+        [
+          493,
+          477,
+          536
+        ]
+      ],
+      "cycle_vertices": [
+        34,
+        64,
+        68,
+        126,
+        194,
+        437,
+        477,
+        493,
+        536
+      ]
+    },
+    {
+      "cycle_id": "N044",
+      "quotient_fibers": [
+        "F04",
+        "F08",
+        "F14"
+      ],
+      "bridge_edges": [
+        [
+          63,
+          113
+        ],
+        [
+          133,
+          184
+        ],
+        [
+          235,
+          263
+        ]
+      ],
+      "internal_paths": [
+        [
+          63,
+          438,
+          133
+        ],
+        [
+          113,
+          178,
+          235
+        ],
+        [
+          184,
+          244,
+          263
+        ]
+      ],
+      "cycle_vertices": [
+        63,
+        113,
+        133,
+        178,
+        184,
+        235,
+        244,
+        263,
+        438
+      ]
+    },
+    {
+      "cycle_id": "N045",
+      "quotient_fibers": [
+        "F04",
+        "F08",
+        "F20"
+      ],
+      "bridge_edges": [
+        [
+          63,
+          113
+        ],
+        [
+          120,
+          370
+        ],
+        [
+          315,
+          321
+        ]
+      ],
+      "internal_paths": [
+        [
+          63,
+          7,
+          315
+        ],
+        [
+          113,
+          53,
+          120
+        ],
+        [
+          321,
+          309,
+          370
+        ]
+      ],
+      "cycle_vertices": [
+        7,
+        53,
+        63,
+        113,
+        120,
+        309,
+        315,
+        321,
+        370
+      ]
+    },
+    {
+      "cycle_id": "N046",
+      "quotient_fibers": [
+        "F04",
+        "F12",
+        "F19"
+      ],
+      "bridge_edges": [
+        [
+          327,
+          402
+        ],
+        [
+          344,
+          400
+        ],
+        [
+          382,
+          446
+        ]
+      ],
+      "internal_paths": [
+        [
+          344,
+          343,
+          382
+        ],
+        [
+          402,
+          457,
+          446
+        ],
+        [
+          327,
+          326,
+          400
+        ]
+      ],
+      "cycle_vertices": [
+        326,
+        327,
+        343,
+        344,
+        382,
+        400,
+        402,
+        446,
+        457
+      ]
+    },
+    {
+      "cycle_id": "N047",
+      "quotient_fibers": [
+        "F04",
+        "F12",
+        "F23"
+      ],
+      "bridge_edges": [
+        [
+          382,
+          446
+        ],
+        [
+          437,
+          493
+        ],
+        [
+          550,
+          573
+        ]
+      ],
+      "internal_paths": [
+        [
+          382,
+          432,
+          437
+        ],
+        [
+          446,
+          501,
+          550
+        ],
+        [
+          493,
+          543,
+          573
+        ]
+      ],
+      "cycle_vertices": [
+        382,
+        432,
+        437,
+        446,
+        493,
+        501,
+        543,
+        550,
+        573
+      ]
+    },
+    {
+      "cycle_id": "N048",
+      "quotient_fibers": [
+        "F04",
+        "F14",
+        "F19"
+      ],
+      "bridge_edges": [
+        [
+          133,
+          184
+        ],
+        [
+          252,
+          522
+        ],
+        [
+          344,
+          400
+        ]
+      ],
+      "internal_paths": [
+        [
+          133,
+          384,
+          344
+        ],
+        [
+          184,
+          502,
+          252
+        ],
+        [
+          400,
+          458,
+          522
+        ]
+      ],
+      "cycle_vertices": [
+        133,
+        184,
+        252,
+        344,
+        384,
+        400,
+        458,
+        502,
+        522
+      ]
+    },
+    {
+      "cycle_id": "N049",
+      "quotient_fibers": [
+        "F04",
+        "F19",
+        "F20"
+      ],
+      "bridge_edges": [
+        [
+          315,
+          321
+        ],
+        [
+          344,
+          400
+        ],
+        [
+          347,
+          408
+        ]
+      ],
+      "internal_paths": [
+        [
+          315,
+          386,
+          344
+        ],
+        [
+          400,
+          465,
+          408
+        ],
+        [
+          321,
+          390,
+          347
+        ]
+      ],
+      "cycle_vertices": [
+        315,
+        321,
+        344,
+        347,
+        386,
+        390,
+        400,
+        408,
+        465
+      ]
+    },
+    {
+      "cycle_id": "N050",
+      "quotient_fibers": [
+        "F04",
+        "F20",
+        "F23"
+      ],
+      "bridge_edges": [
+        [
+          315,
+          321
+        ],
+        [
+          437,
+          493
+        ],
+        [
+          440,
+          504
+        ]
+      ],
+      "internal_paths": [
+        [
+          315,
+          385,
+          437
+        ],
+        [
+          321,
+          389,
+          440
+        ],
+        [
+          493,
+          510,
+          504
+        ]
+      ],
+      "cycle_vertices": [
+        315,
+        321,
+        385,
+        389,
+        437,
+        440,
+        493,
+        504,
+        510
+      ]
+    },
+    {
+      "cycle_id": "N051",
+      "quotient_fibers": [
+        "F05",
+        "F07",
+        "F10"
+      ],
+      "bridge_edges": [
+        [
+          30,
+          109
+        ],
+        [
+          47,
+          108
+        ],
+        [
+          93,
+          159
+        ]
+      ],
+      "internal_paths": [
+        [
+          47,
+          46,
+          93
+        ],
+        [
+          30,
+          29,
+          108
+        ],
+        [
+          109,
+          167,
+          159
+        ]
+      ],
+      "cycle_vertices": [
+        29,
+        30,
+        46,
+        47,
+        93,
+        108,
+        109,
+        159,
+        167
+      ]
+    },
+    {
+      "cycle_id": "N052",
+      "quotient_fibers": [
+        "F05",
+        "F07",
+        "F17"
+      ],
+      "bridge_edges": [
+        [
+          47,
+          108
+        ],
+        [
+          144,
+          208
+        ],
+        [
+          230,
+          258
+        ]
+      ],
+      "internal_paths": [
+        [
+          47,
+          94,
+          144
+        ],
+        [
+          108,
+          168,
+          230
+        ],
+        [
+          208,
+          218,
+          258
+        ]
+      ],
+      "cycle_vertices": [
+        47,
+        94,
+        108,
+        144,
+        168,
+        208,
+        218,
+        230,
+        258
+      ]
+    },
+    {
+      "cycle_id": "N053",
+      "quotient_fibers": [
+        "F05",
+        "F10",
+        "F15"
+      ],
+      "bridge_edges": [
+        [
+          93,
+          159
+        ],
+        [
+          140,
+          204
+        ],
+        [
+          257,
+          275
+        ]
+      ],
+      "internal_paths": [
+        [
+          93,
+          143,
+          140
+        ],
+        [
+          159,
+          217,
+          257
+        ],
+        [
+          204,
+          245,
+          275
+        ]
+      ],
+      "cycle_vertices": [
+        93,
+        140,
+        143,
+        159,
+        204,
+        217,
+        245,
+        257,
+        275
+      ]
+    },
+    {
+      "cycle_id": "N054",
+      "quotient_fibers": [
+        "F05",
+        "F11",
+        "F15"
+      ],
+      "bridge_edges": [
+        [
+          35,
+          352
+        ],
+        [
+          140,
+          204
+        ],
+        [
+          232,
+          482
+        ]
+      ],
+      "internal_paths": [
+        [
+          35,
+          72,
+          140
+        ],
+        [
+          352,
+          122,
+          482
+        ],
+        [
+          204,
+          179,
+          232
+        ]
+      ],
+      "cycle_vertices": [
+        35,
+        72,
+        122,
+        140,
+        179,
+        204,
+        232,
+        352,
+        482
+      ]
+    },
+    {
+      "cycle_id": "N055",
+      "quotient_fibers": [
+        "F05",
+        "F11",
+        "F21"
+      ],
+      "bridge_edges": [
+        [
+          35,
+          352
+        ],
+        [
+          70,
+          420
+        ],
+        [
+          308,
+          371
+        ]
+      ],
+      "internal_paths": [
+        [
+          35,
+          36,
+          70
+        ],
+        [
+          308,
+          303,
+          352
+        ],
+        [
+          371,
+          421,
+          420
+        ]
+      ],
+      "cycle_vertices": [
+        35,
+        36,
+        70,
+        303,
+        308,
+        352,
+        371,
+        420,
+        421
+      ]
+    },
+    {
+      "cycle_id": "N056",
+      "quotient_fibers": [
+        "F05",
+        "F17",
+        "F21"
+      ],
+      "bridge_edges": [
+        [
+          70,
+          420
+        ],
+        [
+          144,
+          208
+        ],
+        [
+          531,
+          568
+        ]
+      ],
+      "internal_paths": [
+        [
+          70,
+          142,
+          144
+        ],
+        [
+          208,
+          246,
+          568
+        ],
+        [
+          420,
+          480,
+          531
+        ]
+      ],
+      "cycle_vertices": [
+        70,
+        142,
+        144,
+        208,
+        246,
+        420,
+        480,
+        531,
+        568
+      ]
+    },
+    {
+      "cycle_id": "N057",
+      "quotient_fibers": [
+        "F06",
+        "F07",
+        "F10"
+      ],
+      "bridge_edges": [
+        [
+          25,
+          97
+        ],
+        [
+          30,
+          109
+        ],
+        [
+          166,
+          170
+        ]
+      ],
+      "internal_paths": [
+        [
+          25,
+          99,
+          166
+        ],
+        [
+          30,
+          110,
+          170
+        ],
+        [
+          97,
+          49,
+          109
+        ]
+      ],
+      "cycle_vertices": [
+        25,
+        30,
+        49,
+        97,
+        99,
+        109,
+        110,
+        166,
+        170
+      ]
+    },
+    {
+      "cycle_id": "N058",
+      "quotient_fibers": [
+        "F06",
+        "F07",
+        "F17"
+      ],
+      "bridge_edges": [
+        [
+          166,
+          170
+        ],
+        [
+          216,
+          551
+        ],
+        [
+          230,
+          258
+        ]
+      ],
+      "internal_paths": [
+        [
+          166,
+          220,
+          216
+        ],
+        [
+          170,
+          529,
+          230
+        ],
+        [
+          258,
+          580,
+          551
+        ]
+      ],
+      "cycle_vertices": [
+        166,
+        170,
+        216,
+        220,
+        230,
+        258,
+        529,
+        551,
+        580
+      ]
+    },
+    {
+      "cycle_id": "N059",
+      "quotient_fibers": [
+        "F06",
+        "F08",
+        "F10"
+      ],
+      "bridge_edges": [
+        [
+          14,
+          75
+        ],
+        [
+          25,
+          97
+        ],
+        [
+          209,
+          219
+        ]
+      ],
+      "internal_paths": [
+        [
+          14,
+          23,
+          25
+        ],
+        [
+          75,
+          147,
+          209
+        ],
+        [
+          97,
+          161,
+          219
+        ]
+      ],
+      "cycle_vertices": [
+        14,
+        23,
+        25,
+        75,
+        97,
+        147,
+        161,
+        209,
+        219
+      ]
+    },
+    {
+      "cycle_id": "N060",
+      "quotient_fibers": [
+        "F06",
+        "F17",
+        "F23"
+      ],
+      "bridge_edges": [
+        [
+          194,
+          536
+        ],
+        [
+          216,
+          551
+        ],
+        [
+          584,
+          590
+        ]
+      ],
+      "internal_paths": [
+        [
+          194,
+          498,
+          216
+        ],
+        [
+          551,
+          570,
+          590
+        ],
+        [
+          536,
+          564,
+          584
+        ]
+      ],
+      "cycle_vertices": [
+        194,
+        216,
+        498,
+        536,
+        551,
+        564,
+        570,
+        584,
+        590
+      ]
+    },
+    {
+      "cycle_id": "N061",
+      "quotient_fibers": [
+        "F07",
+        "F09",
+        "F10"
+      ],
+      "bridge_edges": [
+        [
+          27,
+          102
+        ],
+        [
+          30,
+          109
+        ],
+        [
+          225,
+          227
+        ]
+      ],
+      "internal_paths": [
+        [
+          27,
+          28,
+          30
+        ],
+        [
+          102,
+          163,
+          225
+        ],
+        [
+          109,
+          169,
+          227
+        ]
+      ],
+      "cycle_vertices": [
+        27,
+        28,
+        30,
+        102,
+        109,
+        163,
+        169,
+        225,
+        227
+      ]
+    },
+    {
+      "cycle_id": "N062",
+      "quotient_fibers": [
+        "F07",
+        "F16",
+        "F17"
+      ],
+      "bridge_edges": [
+        [
+          222,
+          552
+        ],
+        [
+          230,
+          258
+        ],
+        [
+          594,
+          597
+        ]
+      ],
+      "internal_paths": [
+        [
+          222,
+          224,
+          230
+        ],
+        [
+          552,
+          274,
+          594
+        ],
+        [
+          258,
+          278,
+          597
+        ]
+      ],
+      "cycle_vertices": [
+        222,
+        224,
+        230,
+        258,
+        274,
+        278,
+        552,
+        594,
+        597
+      ]
+    },
+    {
+      "cycle_id": "N063",
+      "quotient_fibers": [
+        "F08",
+        "F09",
+        "F10"
+      ],
+      "bridge_edges": [
+        [
+          199,
+          205
+        ],
+        [
+          209,
+          219
+        ],
+        [
+          225,
+          227
+        ]
+      ],
+      "internal_paths": [
+        [
+          199,
+          247,
+          209
+        ],
+        [
+          205,
+          253,
+          225
+        ],
+        [
+          219,
+          259,
+          227
+        ]
+      ],
+      "cycle_vertices": [
+        199,
+        205,
+        209,
+        219,
+        225,
+        227,
+        247,
+        253,
+        259
+      ]
+    },
+    {
+      "cycle_id": "N064",
+      "quotient_fibers": [
+        "F08",
+        "F09",
+        "F18"
+      ],
+      "bridge_edges": [
+        [
+          199,
+          205
+        ],
+        [
+          231,
+          268
+        ],
+        [
+          241,
+          262
+        ]
+      ],
+      "internal_paths": [
+        [
+          199,
+          181,
+          231
+        ],
+        [
+          205,
+          188,
+          241
+        ],
+        [
+          262,
+          234,
+          268
+        ]
+      ],
+      "cycle_vertices": [
+        181,
+        188,
+        199,
+        205,
+        231,
+        234,
+        241,
+        262,
+        268
+      ]
+    },
+    {
+      "cycle_id": "N065",
+      "quotient_fibers": [
+        "F08",
+        "F10",
+        "F14"
+      ],
+      "bridge_edges": [
+        [
+          209,
+          219
+        ],
+        [
+          235,
+          263
+        ],
+        [
+          249,
+          269
+        ]
+      ],
+      "internal_paths": [
+        [
+          209,
+          191,
+          235
+        ],
+        [
+          219,
+          215,
+          249
+        ],
+        [
+          263,
+          239,
+          269
+        ]
+      ],
+      "cycle_vertices": [
+        191,
+        209,
+        215,
+        219,
+        235,
+        239,
+        249,
+        263,
+        269
+      ]
+    },
+    {
+      "cycle_id": "N066",
+      "quotient_fibers": [
+        "F08",
+        "F14",
+        "F18"
+      ],
+      "bridge_edges": [
+        [
+          231,
+          268
+        ],
+        [
+          235,
+          263
+        ],
+        [
+          294,
+          297
+        ]
+      ],
+      "internal_paths": [
+        [
+          231,
+          265,
+          235
+        ],
+        [
+          263,
+          283,
+          294
+        ],
+        [
+          268,
+          286,
+          297
+        ]
+      ],
+      "cycle_vertices": [
+        231,
+        235,
+        263,
+        265,
+        268,
+        283,
+        286,
+        294,
+        297
+      ]
+    },
+    {
+      "cycle_id": "N067",
+      "quotient_fibers": [
+        "F08",
+        "F18",
+        "F20"
+      ],
+      "bridge_edges": [
+        [
+          120,
+          370
+        ],
+        [
+          231,
+          268
+        ],
+        [
+          444,
+          508
+        ]
+      ],
+      "internal_paths": [
+        [
+          120,
+          180,
+          231
+        ],
+        [
+          268,
+          546,
+          508
+        ],
+        [
+          370,
+          442,
+          444
+        ]
+      ],
+      "cycle_vertices": [
+        120,
+        180,
+        231,
+        268,
+        370,
+        442,
+        444,
+        508,
+        546
+      ]
+    },
+    {
+      "cycle_id": "N068",
+      "quotient_fibers": [
+        "F09",
+        "F10",
+        "F15"
+      ],
+      "bridge_edges": [
+        [
+          225,
+          227
+        ],
+        [
+          250,
+          273
+        ],
+        [
+          257,
+          275
+        ]
+      ],
+      "internal_paths": [
+        [
+          225,
+          221,
+          250
+        ],
+        [
+          227,
+          228,
+          257
+        ],
+        [
+          273,
+          255,
+          275
+        ]
+      ],
+      "cycle_vertices": [
+        221,
+        225,
+        227,
+        228,
+        250,
+        255,
+        257,
+        273,
+        275
+      ]
+    },
+    {
+      "cycle_id": "N069",
+      "quotient_fibers": [
+        "F09",
+        "F15",
+        "F18"
+      ],
+      "bridge_edges": [
+        [
+          241,
+          262
+        ],
+        [
+          250,
+          273
+        ],
+        [
+          284,
+          290
+        ]
+      ],
+      "internal_paths": [
+        [
+          241,
+          271,
+          250
+        ],
+        [
+          273,
+          293,
+          284
+        ],
+        [
+          262,
+          282,
+          290
+        ]
+      ],
+      "cycle_vertices": [
+        241,
+        250,
+        262,
+        271,
+        273,
+        282,
+        284,
+        290,
+        293
+      ]
+    },
+    {
+      "cycle_id": "N070",
+      "quotient_fibers": [
+        "F10",
+        "F14",
+        "F15"
+      ],
+      "bridge_edges": [
+        [
+          249,
+          269
+        ],
+        [
+          257,
+          275
+        ],
+        [
+          281,
+          285
+        ]
+      ],
+      "internal_paths": [
+        [
+          249,
+          279,
+          257
+        ],
+        [
+          269,
+          289,
+          281
+        ],
+        [
+          275,
+          296,
+          285
+        ]
+      ],
+      "cycle_vertices": [
+        249,
+        257,
+        269,
+        275,
+        279,
+        281,
+        285,
+        289,
+        296
+      ]
+    },
+    {
+      "cycle_id": "N071",
+      "quotient_fibers": [
+        "F11",
+        "F12",
+        "F19"
+      ],
+      "bridge_edges": [
+        [
+          316,
+          388
+        ],
+        [
+          327,
+          402
+        ],
+        [
+          454,
+          464
+        ]
+      ],
+      "internal_paths": [
+        [
+          316,
+          387,
+          454
+        ],
+        [
+          388,
+          341,
+          402
+        ],
+        [
+          327,
+          404,
+          464
+        ]
+      ],
+      "cycle_vertices": [
+        316,
+        327,
+        341,
+        387,
+        388,
+        402,
+        404,
+        454,
+        464
+      ]
+    },
+    {
+      "cycle_id": "N072",
+      "quotient_fibers": [
+        "F11",
+        "F12",
+        "F21"
+      ],
+      "bridge_edges": [
+        [
+          308,
+          371
+        ],
+        [
+          316,
+          388
+        ],
+        [
+          499,
+          505
+        ]
+      ],
+      "internal_paths": [
+        [
+          308,
+          319,
+          316
+        ],
+        [
+          388,
+          449,
+          505
+        ],
+        [
+          371,
+          439,
+          499
+        ]
+      ],
+      "cycle_vertices": [
+        308,
+        316,
+        319,
+        371,
+        388,
+        439,
+        449,
+        499,
+        505
+      ]
+    },
+    {
+      "cycle_id": "N073",
+      "quotient_fibers": [
+        "F11",
+        "F13",
+        "F15"
+      ],
+      "bridge_edges": [
+        [
+          232,
+          482
+        ],
+        [
+          236,
+          494
+        ],
+        [
+          441,
+          448
+        ]
+      ],
+      "internal_paths": [
+        [
+          441,
+          500,
+          482
+        ],
+        [
+          448,
+          511,
+          494
+        ],
+        [
+          232,
+          266,
+          236
+        ]
+      ],
+      "cycle_vertices": [
+        232,
+        236,
+        266,
+        441,
+        448,
+        482,
+        494,
+        500,
+        511
+      ]
+    },
+    {
+      "cycle_id": "N074",
+      "quotient_fibers": [
+        "F11",
+        "F13",
+        "F19"
+      ],
+      "bridge_edges": [
+        [
+          441,
+          448
+        ],
+        [
+          454,
+          464
+        ],
+        [
+          466,
+          470
+        ]
+      ],
+      "internal_paths": [
+        [
+          441,
+          392,
+          454
+        ],
+        [
+          448,
+          396,
+          466
+        ],
+        [
+          464,
+          406,
+          470
+        ]
+      ],
+      "cycle_vertices": [
+        392,
+        396,
+        406,
+        441,
+        448,
+        454,
+        464,
+        466,
+        470
+      ]
+    },
+    {
+      "cycle_id": "N075",
+      "quotient_fibers": [
+        "F11",
+        "F13",
+        "F21"
+      ],
+      "bridge_edges": [
+        [
+          308,
+          371
+        ],
+        [
+          314,
+          375
+        ],
+        [
+          441,
+          448
+        ]
+      ],
+      "internal_paths": [
+        [
+          308,
+          69,
+          441
+        ],
+        [
+          314,
+          376,
+          448
+        ],
+        [
+          371,
+          337,
+          375
+        ]
+      ],
+      "cycle_vertices": [
+        69,
+        308,
+        314,
+        337,
+        371,
+        375,
+        376,
+        441,
+        448
+      ]
+    },
+    {
+      "cycle_id": "N076",
+      "quotient_fibers": [
+        "F11",
+        "F14",
+        "F15"
+      ],
+      "bridge_edges": [
+        [
+          189,
+          242
+        ],
+        [
+          232,
+          482
+        ],
+        [
+          281,
+          285
+        ]
+      ],
+      "internal_paths": [
+        [
+          189,
+          176,
+          482
+        ],
+        [
+          242,
+          261,
+          281
+        ],
+        [
+          232,
+          267,
+          285
+        ]
+      ],
+      "cycle_vertices": [
+        176,
+        189,
+        232,
+        242,
+        261,
+        267,
+        281,
+        285,
+        482
+      ]
+    },
+    {
+      "cycle_id": "N077",
+      "quotient_fibers": [
+        "F11",
+        "F14",
+        "F19"
+      ],
+      "bridge_edges": [
+        [
+          189,
+          242
+        ],
+        [
+          252,
+          522
+        ],
+        [
+          454,
+          464
+        ]
+      ],
+      "internal_paths": [
+        [
+          189,
+          507,
+          454
+        ],
+        [
+          242,
+          272,
+          252
+        ],
+        [
+          464,
+          526,
+          522
+        ]
+      ],
+      "cycle_vertices": [
+        189,
+        242,
+        252,
+        272,
+        454,
+        464,
+        507,
+        522,
+        526
+      ]
+    },
+    {
+      "cycle_id": "N078",
+      "quotient_fibers": [
+        "F12",
+        "F17",
+        "F21"
+      ],
+      "bridge_edges": [
+        [
+          499,
+          505
+        ],
+        [
+          531,
+          568
+        ],
+        [
+          541,
+          562
+        ]
+      ],
+      "internal_paths": [
+        [
+          505,
+          488,
+          541
+        ],
+        [
+          562,
+          534,
+          568
+        ],
+        [
+          499,
+          481,
+          531
+        ]
+      ],
+      "cycle_vertices": [
+        481,
+        488,
+        499,
+        505,
+        531,
+        534,
+        541,
+        562,
+        568
+      ]
+    },
+    {
+      "cycle_id": "N079",
+      "quotient_fibers": [
+        "F12",
+        "F17",
+        "F23"
+      ],
+      "bridge_edges": [
+        [
+          541,
+          562
+        ],
+        [
+          550,
+          573
+        ],
+        [
+          584,
+          590
+        ]
+      ],
+      "internal_paths": [
+        [
+          541,
+          571,
+          550
+        ],
+        [
+          562,
+          582,
+          590
+        ],
+        [
+          573,
+          593,
+          584
+        ]
+      ],
+      "cycle_vertices": [
+        541,
+        550,
+        562,
+        571,
+        573,
+        582,
+        584,
+        590,
+        593
+      ]
+    },
+    {
+      "cycle_id": "N080",
+      "quotient_fibers": [
+        "F12",
+        "F19",
+        "F22"
+      ],
+      "bridge_edges": [
+        [
+          327,
+          402
+        ],
+        [
+          330,
+          409
+        ],
+        [
+          525,
+          527
+        ]
+      ],
+      "internal_paths": [
+        [
+          402,
+          463,
+          525
+        ],
+        [
+          327,
+          328,
+          330
+        ],
+        [
+          409,
+          469,
+          527
+        ]
+      ],
+      "cycle_vertices": [
+        327,
+        328,
+        330,
+        402,
+        409,
+        463,
+        469,
+        525,
+        527
+      ]
+    },
+    {
+      "cycle_id": "N081",
+      "quotient_fibers": [
+        "F12",
+        "F21",
+        "F22"
+      ],
+      "bridge_edges": [
+        [
+          499,
+          505
+        ],
+        [
+          509,
+          519
+        ],
+        [
+          525,
+          527
+        ]
+      ],
+      "internal_paths": [
+        [
+          505,
+          553,
+          525
+        ],
+        [
+          499,
+          547,
+          509
+        ],
+        [
+          519,
+          559,
+          527
+        ]
+      ],
+      "cycle_vertices": [
+        499,
+        505,
+        509,
+        519,
+        525,
+        527,
+        547,
+        553,
+        559
+      ]
+    },
+    {
+      "cycle_id": "N082",
+      "quotient_fibers": [
+        "F12",
+        "F22",
+        "F23"
+      ],
+      "bridge_edges": [
+        [
+          525,
+          527
+        ],
+        [
+          550,
+          573
+        ],
+        [
+          557,
+          575
+        ]
+      ],
+      "internal_paths": [
+        [
+          525,
+          521,
+          550
+        ],
+        [
+          527,
+          528,
+          557
+        ],
+        [
+          573,
+          555,
+          575
+        ]
+      ],
+      "cycle_vertices": [
+        521,
+        525,
+        527,
+        528,
+        550,
+        555,
+        557,
+        573,
+        575
+      ]
+    },
+    {
+      "cycle_id": "N083",
+      "quotient_fibers": [
+        "F13",
+        "F15",
+        "F18"
+      ],
+      "bridge_edges": [
+        [
+          236,
+          494
+        ],
+        [
+          251,
+          516
+        ],
+        [
+          284,
+          290
+        ]
+      ],
+      "internal_paths": [
+        [
+          494,
+          198,
+          516
+        ],
+        [
+          236,
+          264,
+          284
+        ],
+        [
+          251,
+          270,
+          290
+        ]
+      ],
+      "cycle_vertices": [
+        198,
+        236,
+        251,
+        264,
+        270,
+        284,
+        290,
+        494,
+        516
+      ]
+    },
+    {
+      "cycle_id": "N084",
+      "quotient_fibers": [
+        "F13",
+        "F18",
+        "F19"
+      ],
+      "bridge_edges": [
+        [
+          251,
+          516
+        ],
+        [
+          466,
+          470
+        ],
+        [
+          530,
+          558
+        ]
+      ],
+      "internal_paths": [
+        [
+          466,
+          520,
+          516
+        ],
+        [
+          251,
+          280,
+          558
+        ],
+        [
+          470,
+          229,
+          530
+        ]
+      ],
+      "cycle_vertices": [
+        229,
+        251,
+        280,
+        466,
+        470,
+        516,
+        520,
+        530,
+        558
+      ]
+    },
+    {
+      "cycle_id": "N085",
+      "quotient_fibers": [
+        "F13",
+        "F19",
+        "F22"
+      ],
+      "bridge_edges": [
+        [
+          325,
+          397
+        ],
+        [
+          330,
+          409
+        ],
+        [
+          466,
+          470
+        ]
+      ],
+      "internal_paths": [
+        [
+          325,
+          399,
+          466
+        ],
+        [
+          330,
+          410,
+          470
+        ],
+        [
+          397,
+          349,
+          409
+        ]
+      ],
+      "cycle_vertices": [
+        325,
+        330,
+        349,
+        397,
+        399,
+        409,
+        410,
+        466,
+        470
+      ]
+    },
+    {
+      "cycle_id": "N086",
+      "quotient_fibers": [
+        "F13",
+        "F21",
+        "F22"
+      ],
+      "bridge_edges": [
+        [
+          314,
+          375
+        ],
+        [
+          325,
+          397
+        ],
+        [
+          509,
+          519
+        ]
+      ],
+      "internal_paths": [
+        [
+          314,
+          323,
+          325
+        ],
+        [
+          375,
+          447,
+          509
+        ],
+        [
+          397,
+          461,
+          519
+        ]
+      ],
+      "cycle_vertices": [
+        314,
+        323,
+        325,
+        375,
+        397,
+        447,
+        461,
+        509,
+        519
+      ]
+    },
+    {
+      "cycle_id": "N087",
+      "quotient_fibers": [
+        "F14",
+        "F15",
+        "F18"
+      ],
+      "bridge_edges": [
+        [
+          281,
+          285
+        ],
+        [
+          284,
+          290
+        ],
+        [
+          294,
+          297
+        ]
+      ],
+      "internal_paths": [
+        [
+          281,
+          292,
+          294
+        ],
+        [
+          284,
+          288,
+          285
+        ],
+        [
+          290,
+          300,
+          297
+        ]
+      ],
+      "cycle_vertices": [
+        281,
+        284,
+        285,
+        288,
+        290,
+        292,
+        294,
+        297,
+        300
+      ]
+    },
+    {
+      "cycle_id": "N088",
+      "quotient_fibers": [
+        "F14",
+        "F18",
+        "F19"
+      ],
+      "bridge_edges": [
+        [
+          252,
+          522
+        ],
+        [
+          294,
+          297
+        ],
+        [
+          530,
+          558
+        ]
+      ],
+      "internal_paths": [
+        [
+          252,
+          574,
+          294
+        ],
+        [
+          297,
+          578,
+          558
+        ],
+        [
+          522,
+          524,
+          530
+        ]
+      ],
+      "cycle_vertices": [
+        252,
+        294,
+        297,
+        522,
+        524,
+        530,
+        558,
+        574,
+        578
+      ]
+    },
+    {
+      "cycle_id": "N089",
+      "quotient_fibers": [
+        "F16",
+        "F17",
+        "F21"
+      ],
+      "bridge_edges": [
+        [
+          531,
+          568
+        ],
+        [
+          535,
+          563
+        ],
+        [
+          594,
+          597
+        ]
+      ],
+      "internal_paths": [
+        [
+          563,
+          583,
+          594
+        ],
+        [
+          568,
+          586,
+          597
+        ],
+        [
+          531,
+          565,
+          535
+        ]
+      ],
+      "cycle_vertices": [
+        531,
+        535,
+        563,
+        565,
+        568,
+        583,
+        586,
+        594,
+        597
+      ]
+    },
+    {
+      "cycle_id": "N090",
+      "quotient_fibers": [
+        "F16",
+        "F17",
+        "F23"
+      ],
+      "bridge_edges": [
+        [
+          581,
+          585
+        ],
+        [
+          584,
+          590
+        ],
+        [
+          594,
+          597
+        ]
+      ],
+      "internal_paths": [
+        [
+          581,
+          592,
+          594
+        ],
+        [
+          590,
+          600,
+          597
+        ],
+        [
+          584,
+          588,
+          585
+        ]
+      ],
+      "cycle_vertices": [
+        581,
+        584,
+        585,
+        588,
+        590,
+        592,
+        594,
+        597,
+        600
+      ]
+    },
+    {
+      "cycle_id": "N091",
+      "quotient_fibers": [
+        "F16",
+        "F21",
+        "F22"
+      ],
+      "bridge_edges": [
+        [
+          509,
+          519
+        ],
+        [
+          535,
+          563
+        ],
+        [
+          549,
+          569
+        ]
+      ],
+      "internal_paths": [
+        [
+          563,
+          539,
+          569
+        ],
+        [
+          509,
+          491,
+          535
+        ],
+        [
+          519,
+          515,
+          549
+        ]
+      ],
+      "cycle_vertices": [
+        491,
+        509,
+        515,
+        519,
+        535,
+        539,
+        549,
+        563,
+        569
+      ]
+    },
+    {
+      "cycle_id": "N092",
+      "quotient_fibers": [
+        "F16",
+        "F22",
+        "F23"
+      ],
+      "bridge_edges": [
+        [
+          549,
+          569
+        ],
+        [
+          557,
+          575
+        ],
+        [
+          581,
+          585
+        ]
+      ],
+      "internal_paths": [
+        [
+          569,
+          589,
+          581
+        ],
+        [
+          549,
+          579,
+          557
+        ],
+        [
+          575,
+          596,
+          585
+        ]
+      ],
+      "cycle_vertices": [
+        549,
+        557,
+        569,
+        575,
+        579,
+        581,
+        585,
+        589,
+        596
+      ]
+    },
+    {
+      "cycle_id": "N093",
+      "quotient_fibers": [
+        "F18",
+        "F19",
+        "F20"
+      ],
+      "bridge_edges": [
+        [
+          347,
+          408
+        ],
+        [
+          444,
+          508
+        ],
+        [
+          530,
+          558
+        ]
+      ],
+      "internal_paths": [
+        [
+          508,
+          518,
+          558
+        ],
+        [
+          408,
+          468,
+          530
+        ],
+        [
+          347,
+          394,
+          444
+        ]
+      ],
+      "cycle_vertices": [
+        347,
+        394,
+        408,
+        444,
+        468,
+        508,
+        518,
+        530,
+        558
+      ]
+    },
+    {
+      "cycle_id": "N094",
+      "quotient_fibers": [
+        "F19",
+        "F20",
+        "F22"
+      ],
+      "bridge_edges": [
+        [
+          330,
+          409
+        ],
+        [
+          347,
+          408
+        ],
+        [
+          393,
+          459
+        ]
+      ],
+      "internal_paths": [
+        [
+          330,
+          329,
+          408
+        ],
+        [
+          347,
+          346,
+          393
+        ],
+        [
+          409,
+          467,
+          459
+        ]
+      ],
+      "cycle_vertices": [
+        329,
+        330,
+        346,
+        347,
+        393,
+        408,
+        409,
+        459,
+        467
+      ]
+    },
+    {
+      "cycle_id": "N095",
+      "quotient_fibers": [
+        "F20",
+        "F22",
+        "F23"
+      ],
+      "bridge_edges": [
+        [
+          393,
+          459
+        ],
+        [
+          440,
+          504
+        ],
+        [
+          557,
+          575
+        ]
+      ],
+      "internal_paths": [
+        [
+          393,
+          443,
+          440
+        ],
+        [
+          459,
+          517,
+          557
+        ],
+        [
+          504,
+          545,
+          575
+        ]
+      ],
+      "cycle_vertices": [
+        393,
+        440,
+        443,
+        459,
+        504,
+        517,
+        545,
+        557,
+        575
+      ]
+    }
+  ],
+  "cycle_orbit_sizes": [
+    32,
+    32,
+    32
+  ],
+  "larger_object_incidence": {
+    "cycles_per_bridge": 3,
+    "octahedral_facets_per_bridge": 3,
+    "bridges_per_lifted_cycle": 3,
+    "bridges_per_octahedral_facet": 12
+  }
+}

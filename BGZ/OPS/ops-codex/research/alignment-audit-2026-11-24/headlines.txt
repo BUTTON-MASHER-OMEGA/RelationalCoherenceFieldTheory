@@ -1,0 +1,86 @@
+========================================================================================
+RCMT RESEARCH EXPERIMENT: TWIST ALIGNMENT VS. TWIST ANNIHILATION (COMPLETE AUDIT SUITE)
+========================================================================================
+
+[SECTION 2] X_40 Baseline Reproduction & Decagonal Hopf / Tetrahedral Ring Analysis:
+  Carrier X_40^N (North Pole v0=119): |V|=40, |E|=160, |T|=200, |Tet|=80
+  Single-Star Unwinding Patches : 0 / 40 (Certified by 40 Farkas dual 2-chains)
+  Two-Star Unwinding Patches    : 10 / 160
+  Explicit 14-Edge Reset Witness: [(76, 87), (76, 91), (81, 94), (81, 100), (87, 88), (87, 108), (91, 94), (91, 108), (94, 113), (100, 103), (100, 113), (108, 109), (108, 113), (113, 114)]
+  Exact Structural Identity     : The 10 unwinding two-star edges == the 10 cross-belt U<->L Hopf rungs: True
+
+[SECTION 3] Two-Carrier Interaction Topologies & Twist Distinguishability:
+  Antipodal Carrier Pair: X_40^N (North Pole v0=119) (40 verts) + X_40^S (South Pole v0=0 = sigma_0(119)) (40 verts)
+  Vertex Overlap |V_A cap V_B| = 0
+
+[SECTIONS 4-7] Matched Comparison Table Across Competing Resolutions & Controls (gamma = 0.25):
+  Scenario                                      | Resolution Mode                            | (W_A,W_B) | M_int(A,B)    | M_iface(0->F)  | LCO(0->F)     | Bar(Tr/Jt)      | MemSum | Aff(V,E)
+  ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Ctrl-1A: Untwisted (+1,+1) Compatible         | D : Persistent Interface Mismatch          | (+1,+1)   | (0.000,0.000) | 0.000->0.000   | 0.00->0.00    |  +0.0/+0.000    |  0.000 | ( 0, 0) 
+  Ctrl-1A: Untwisted (+1,+1) Compatible         | C : Independent 1-Hop Mode Refinement      | (+1,+1)   | (0.000,0.000) | 0.000->0.000   | 0.00->0.00    |  +0.0/+0.000    |  0.000 | ( 0, 0) 
+  Ctrl-1A: Untwisted (+1,+1) Compatible         | A1: Twist-Preserving Bridge Transport Align | (+1,+1)   | (0.000,0.000) | 0.000->0.000   | 0.00->0.00    |  +0.0/+0.000    |  0.000 | ( 0, 0) 
+  Ctrl-1A: Untwisted (+1,+1) Compatible         | A2: Non-Gauge Helical Mode+Seam Alignment  | (+1,+1)   | (0.000,0.000) | 0.000->0.000   | 0.00->0.00    |  +0.0/+0.000    |  0.000 | ( 0, 0) 
+  Ctrl-1A: Untwisted (+1,+1) Compatible         | B1: Strict-LCO 2-Star Annihilation         | (+1,+1)   | (0.000,0.000) | 0.000->0.000   | 0.00->0.00    |  +0.0/+0.000    |  0.000 | ( 0, 0) 
+  Ctrl-1A: Untwisted (+1,+1) Compatible         | B2: Forced 2-Star Annihilation (-> +1,+1)  | (+1,+1)   | (0.000,0.000) | 0.000->0.000   | 0.00->0.00    |  +0.0/+0.000    |  0.000 | ( 0, 0) 
+  ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Ctrl-1B: Untwisted (+1,+1) Incompatible 180   | D : Persistent Interface Mismatch          | (+1,+1)   | (0.000,0.000) | 2.000->2.000   | 13.75->13.75  |  +0.0/+0.000    |  0.000 | ( 0, 0) 
+  Ctrl-1B: Untwisted (+1,+1) Incompatible 180   | C : Independent 1-Hop Mode Refinement      | (+1,+1)   | (0.000,0.000) | 2.000->2.000   | 13.75->13.75  |  +0.0/+0.000    |  0.000 | ( 0, 0) 
+  Ctrl-1B: Untwisted (+1,+1) Incompatible 180   | A1: Twist-Preserving Bridge Transport Align | (+1,+1)   | (0.000,0.000) | 2.000->0.000   | 13.75->0.00   |  +0.0/+0.000    |  0.000 | ( 0,10) 
+  Ctrl-1B: Untwisted (+1,+1) Incompatible 180   | A2: Non-Gauge Helical Mode+Seam Alignment  | (+1,+1)   | (0.000,0.000) | 2.000->2.000   | 13.75->13.75  |  +0.0/+0.000    |  0.000 | ( 0, 0) 
+  Ctrl-1B: Untwisted (+1,+1) Incompatible 180   | B1: Strict-LCO 2-Star Annihilation         | (+1,+1)   | (0.000,0.000) | 2.000->2.000   | 13.75->13.75  |  +0.0/+0.000    |  0.000 | ( 0, 0) 
+  Ctrl-1B: Untwisted (+1,+1) Incompatible 180   | B2: Forced 2-Star Annihilation (-> +1,+1)  | (+1,+1)   | (0.000,0.000) | 2.000->2.000   | 13.75->13.75  |  +0.0/+0.000    |  0.000 | ( 0, 0) 
+  ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Ctrl-2 : Mixed Twisted/Untwisted (-1,+1)      | D : Persistent Interface Mismatch          | (-1,+1)   | (0.054,0.000) | 0.369->0.369   | 3.40->3.40    |  +0.0/+0.000    |  0.000 | ( 0, 0) 
+  Ctrl-2 : Mixed Twisted/Untwisted (-1,+1)      | C : Independent 1-Hop Mode Refinement      | (-1,+1)   | (0.056,0.002) | 0.369->0.198   | 3.40->2.79    |  +0.0/+0.000    |  0.068 | (80, 0) 
+  Ctrl-2 : Mixed Twisted/Untwisted (-1,+1)      | A1: Twist-Preserving Bridge Transport Align | (-1,+1)   | (0.055,0.000) | 0.369->0.021   | 3.40->2.05    |  +0.0/+0.000    |  0.006 | (80, 7) 
+  Ctrl-2 : Mixed Twisted/Untwisted (-1,+1)      | A2: Non-Gauge Helical Mode+Seam Alignment  | (-1,+1)   | (0.057,0.003) | 0.369->0.184   | 3.40->2.76    |  +0.0/+0.000    |  0.001 | (80, 0) 
+  Ctrl-2 : Mixed Twisted/Untwisted (-1,+1)      | B1: Strict-LCO 2-Star Annihilation         | (+1,+1)   | (0.056,0.000) | 0.369->0.203   | 3.40->2.96    | +12.6/+0.000    |  1.603 | (16,14) 
+  Ctrl-2 : Mixed Twisted/Untwisted (-1,+1)      | B2: Forced 2-Star Annihilation (-> +1,+1)  | (+1,+1)   | (0.002,0.000) | 0.369->0.005   | 3.40->0.46    | +12.6/+0.000    |  3.028 | (80,14) 
+  ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Ctrl-3 : Twisted (-1,-1) Compatible (Q=I)     | D : Persistent Interface Mismatch          | (-1,-1)   | (0.054,0.054) | 0.000->0.000   | 3.96->3.96    |  +0.0/+0.000    |  0.000 | ( 0, 0) 
+  Ctrl-3 : Twisted (-1,-1) Compatible (Q=I)     | C : Independent 1-Hop Mode Refinement      | (-1,-1)   | (0.054,0.054) | 0.000->0.000   | 3.96->3.96    |  +0.0/+0.000    |  0.000 | ( 0, 0) 
+  Ctrl-3 : Twisted (-1,-1) Compatible (Q=I)     | A1: Twist-Preserving Bridge Transport Align | (-1,-1)   | (0.054,0.054) | 0.000->0.000   | 3.96->3.96    |  +0.0/+0.000    |  0.000 | ( 0, 0) 
+  Ctrl-3 : Twisted (-1,-1) Compatible (Q=I)     | A2: Non-Gauge Helical Mode+Seam Alignment  | (-1,-1)   | (0.054,0.054) | 0.000->0.000   | 3.96->3.96    |  +0.0/+0.000    |  0.000 | ( 0, 0) 
+  Ctrl-3 : Twisted (-1,-1) Compatible (Q=I)     | B1: Strict-LCO 2-Star Annihilation         | (-1,-1)   | (0.054,0.054) | 0.000->0.000   | 3.96->3.96    | +12.8/+0.481    |  0.000 | ( 0, 0) 
+  Ctrl-3 : Twisted (-1,-1) Compatible (Q=I)     | B2: Forced 2-Star Annihilation (-> +1,+1)  | (+1,+1)   | (0.002,0.002) | 0.000->0.000   | 3.96->0.89    | +12.8/+0.481    |  5.876 | (80,28) 
+  ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Exp-4A : Twisted (-1,-1) Incompatible (Q_180) | D : Persistent Interface Mismatch          | (-1,-1)   | (0.054,0.054) | 2.000->2.000   | 17.46->17.46  |  +0.0/+0.000    |  0.000 | ( 0, 0) 
+  Exp-4A : Twisted (-1,-1) Incompatible (Q_180) | C : Independent 1-Hop Mode Refinement      | (-1,-1)   | (0.054,0.054) | 2.000->2.000   | 17.46->17.46  |  +0.0/+0.000    |  0.000 | ( 0, 0) 
+  Exp-4A : Twisted (-1,-1) Incompatible (Q_180) | A1: Twist-Preserving Bridge Transport Align | (-1,-1)   | (0.054,0.054) | 2.000->0.000   | 17.46->3.96   |  +0.0/+0.000    |  0.000 | ( 0,10) 
+  Exp-4A : Twisted (-1,-1) Incompatible (Q_180) | A2: Non-Gauge Helical Mode+Seam Alignment  | (-1,-1)   | (0.054,0.054) | 2.000->2.000   | 17.46->17.46  |  +0.0/+0.000    |  0.000 | ( 0, 0) 
+  Exp-4A : Twisted (-1,-1) Incompatible (Q_180) | B1: Strict-LCO 2-Star Annihilation         | (+1,-1)   | (0.057,0.054) | 2.000->1.824   | 17.46->16.05  | +12.6/+1.095    |  1.708 | (16,14) 
+  Exp-4A : Twisted (-1,-1) Incompatible (Q_180) | B2: Forced 2-Star Annihilation (-> +1,+1)  | (+1,+1)   | (0.018,0.007) | 2.000->1.912   | 17.46->14.12  | +12.6/+1.095    |  5.324 | (80,28) 
+  ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Exp-4B : Twisted (-1,-1) Incompatible (Q_orth) | D : Persistent Interface Mismatch          | (-1,-1)   | (0.054,0.054) | 1.000->1.000   | 8.52->8.52    |  +0.0/+0.000    | -0.000 | ( 0, 0) 
+  Exp-4B : Twisted (-1,-1) Incompatible (Q_orth) | C : Independent 1-Hop Mode Refinement      | (-1,-1)   | (0.056,0.056) | 1.000->0.322   | 8.52->5.17    |  +0.0/+0.000    |  0.893 | (80, 0) 
+  Exp-4B : Twisted (-1,-1) Incompatible (Q_orth) | A1: Twist-Preserving Bridge Transport Align | (-1,-1)   | (0.054,0.054) | 1.000->-0.000  | 8.52->3.96    |  +0.0/+0.000    | -0.000 | ( 0,10) 
+  Exp-4B : Twisted (-1,-1) Incompatible (Q_orth) | A2: Non-Gauge Helical Mode+Seam Alignment  | (-1,-1)   | (0.055,0.055) | 1.000->0.109   | 8.52->4.30    |  +0.0/+0.000    |  0.008 | (80, 0) 
+  Exp-4B : Twisted (-1,-1) Incompatible (Q_orth) | B1: Strict-LCO 2-Star Annihilation         | (-1,-1)   | (0.054,0.054) | 1.000->1.000   | 8.52->8.52    | +12.6/+0.321    | -0.000 | ( 0, 0) 
+  Exp-4B : Twisted (-1,-1) Incompatible (Q_orth) | B2: Forced 2-Star Annihilation (-> +1,+1)  | (+1,+1)   | (0.003,0.004) | 1.000->0.242   | 8.52->1.81    | +12.6/+0.321    |  6.897 | (80,28) 
+  ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Exp-4C : Twisted (-1,-1) Sector-Offset (dk=2) | D : Persistent Interface Mismatch          | (-1,-1)   | (0.054,0.054) | 0.782->0.782   | 7.34->7.34    |  +0.0/+0.000    |  0.000 | ( 0, 0) 
+  Exp-4C : Twisted (-1,-1) Sector-Offset (dk=2) | C : Independent 1-Hop Mode Refinement      | (-1,-1)   | (0.058,0.058) | 0.782->0.408   | 7.34->5.82    |  +0.0/+0.000    |  0.263 | (80, 0) 
+  Exp-4C : Twisted (-1,-1) Sector-Offset (dk=2) | A1: Twist-Preserving Bridge Transport Align | (-1,-1)   | (0.055,0.055) | 0.782->0.021   | 7.34->4.02    |  +0.0/+0.000    |  0.020 | (80,10) 
+  Exp-4C : Twisted (-1,-1) Sector-Offset (dk=2) | A2: Non-Gauge Helical Mode+Seam Alignment  | (-1,-1)   | (0.059,0.059) | 0.782->0.340   | 7.34->5.64    |  +0.0/+0.000    |  0.002 | (80, 0) 
+  Exp-4C : Twisted (-1,-1) Sector-Offset (dk=2) | B1: Strict-LCO 2-Star Annihilation         | (+1,+1)   | (0.056,0.056) | 0.782->0.426   | 7.34->6.13    | +12.6/+0.000    |  3.239 | (32,28) 
+  Exp-4C : Twisted (-1,-1) Sector-Offset (dk=2) | B2: Forced 2-Star Annihilation (-> +1,+1)  | (+1,+1)   | (0.002,0.002) | 0.782->0.043   | 7.34->1.03    | +12.6/+0.000    |  6.217 | (80,28) 
+  ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Exp-4D : Twisted (-1,-1) Constructive (Q_144) | D : Persistent Interface Mismatch          | (-1,-1)   | (0.054,0.054) | 0.691->0.691   | 6.65->6.65    |  +0.0/+0.000    | -0.000 | ( 0, 0) 
+  Exp-4D : Twisted (-1,-1) Constructive (Q_144) | C : Independent 1-Hop Mode Refinement      | (-1,-1)   | (0.056,0.056) | 0.691->0.197   | 6.65->4.67    |  +0.0/+0.000    |  0.624 | (80, 0) 
+  Exp-4D : Twisted (-1,-1) Constructive (Q_144) | A1: Twist-Preserving Bridge Transport Align | (-1,-1)   | (0.054,0.054) | 0.691->-0.000  | 6.65->3.96    |  +0.0/+0.000    | -0.000 | ( 0,10) 
+  Exp-4D : Twisted (-1,-1) Constructive (Q_144) | A2: Non-Gauge Helical Mode+Seam Alignment  | (-1,-1)   | (0.055,0.055) | 0.691->0.064   | 6.65->4.16    |  +0.0/+0.000    |  0.005 | (80, 0) 
+  Exp-4D : Twisted (-1,-1) Constructive (Q_144) | B1: Strict-LCO 2-Star Annihilation         | (-1,-1)   | (0.054,0.054) | 0.691->0.691   | 6.65->6.65    | +12.7/+0.490    | -0.000 | ( 0, 0) 
+  Exp-4D : Twisted (-1,-1) Constructive (Q_144) | B2: Forced 2-Star Annihilation (-> +1,+1)  | (+1,+1)   | (0.003,0.003) | 0.691->0.146   | 6.65->1.44    | +12.7/+0.490    |  6.614 | (80,28) 
+  ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+[SECTION 7B] Twist Creation Barrier Audit & Gauge/Relabeling Invariance:
+  Twist Creation inside Untwisted X_40^N Patch P_(108,113) (W_A: +1 -> -1): flat_tris=True, Patch_LCO: 0.3729 -> 14.6222 (Barrier Delta=+14.2492)
+  Gauge Invariance Verified (100 random 2I frame transforms): |Delta LCO| = 1.25e-11, |Delta M_iface| = 2.12e-13
+
+[SECTION 8] Projected 120-Cell Dual-Incidence Routing Records (Surviving Non-Gauge Aligned State A2):
+  Dual 120-Cell Record A: Dual120CellRoutingRecord(carrier_id='X_40^N (North Pole v0=119)', dual_vertex_count=80, dual_internal_edge_count=120, routing_adjacency_preserved=True, routing_dual_pair_antipode='z(X_40^N) = X_40^S', routing_hopf_decagon_id='D_10 = <q_107> (5 Left + 5 Right C_1 Hopf fibers)', routing_mode_holonomy_sign=-1.0, mean_dual_vertex_spinor_norm=3.9347061936129015, mean_orientation_plane_bivector=(-0.4947, 0.1242, 0.175, 0.1747, -0.1245, 0.0931), routing_coherence_band='MARGINAL_INTERFACE_TENSION', routing_container_state='CONTAINED_TWIST_SURVIVOR')
+  Dual 120-Cell Record B: Dual120CellRoutingRecord(carrier_id='X_40^S (South Pole v0=0 = sigma_0(119))', dual_vertex_count=80, dual_internal_edge_count=120, routing_adjacency_preserved=True, routing_dual_pair_antipode='z(X_40^S) = X_40^N', routing_hopf_decagon_id='D_10 = <q_107> (5 Left + 5 Right C_1 Hopf fibers)', routing_mode_holonomy_sign=-1.0, mean_dual_vertex_spinor_norm=3.9342565613827376, mean_orientation_plane_bivector=(-0.2361, 0.2624, 0.1187, 0.1185, -0.2628, 0.3517), routing_coherence_band='MARGINAL_INTERFACE_TENSION', routing_container_state='CONTAINED_TWIST_SURVIVOR')
+
+========================================================================================
+ALL EXPERIMENT GATES & CONTROLS PASSED
+========================================================================================

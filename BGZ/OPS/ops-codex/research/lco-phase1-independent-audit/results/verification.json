@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "subject_files_unchanged": 33,
+  "fixture_evaluations_independently_checked": 16658,
+  "matched_proposal_records_checked": 15859,
+  "regional_statistic_records_checked": 65596,
+  "fixture_replays_without_differences": 8,
+  "finite_transition_states": 2560,
+  "source_pytest": "59 passed; previously executed in this audit",
+  "notes": "Checks audit artifact consistency, not correctness of all theoretical interpretations."
+}

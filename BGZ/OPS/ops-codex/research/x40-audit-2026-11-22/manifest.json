@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-22",
+  "source_sha256": {
+    "projects\\ops-antigravity\\research\\rcmt_finite_relational_twist_audit.py": "e2c5e0057893de74bd6588ca5d50f2bbfa82d038b0fe03300191170bb2c47d03",
+    "projects\\ops-antigravity\\research\\RCMT_Finite_Relational_Twist_Codex_Audit_Package.md": "3a67c7839470c3b1647655292a940bd511f60eca82b1a230b374c2449753e281",
+    "projects\\Operational_Phase_Space\\SIM15.0.py": "a17a7cf80fea9303c97ab4e30f91ff23e5c037d078f6e102f01203c15b83a316",
+    "projects\\Operational_Phase_Space\\SIM15.1.py": "e5abac0ecb0bddbc5afa101277ece4b54f0f9ff31841b714f76a62a82c9ae1dc",
+    "projects\\Operational_Phase_Space\\SIM15.2.py": "dc0e1b712d7e28e84d268f6414a340cb136e3b8f172e9a809e0a90f14b61e9e6",
+    "rcf\\src\\python\\rcf_core\\geometry\\polytopes\\regular_4d.py": "d343456dfd4c542d6b6a2a0693a77ee5af896caca3a4ebe3d13d23fa9f3e0780"
+  },
+  "commits": {
+    "rcf": "57af06b5ac7c73b66839f70ebba3293399a1c880",
+    "rcmt": "666ed97aaa1d11f82d0a9881e99bb0c9cae2d225"
+  },
+  "audit_sha256": "517d177937a845cea4647a0f3f1b621868df61537c3412cc711e31a1aa4d4d45",
+  "python": "3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, 15:03:56) [MSC v.1929 64 bit (AMD64)]",
+  "numpy": "1.26.4",
+  "seconds": 3.469351799998549,
+  "sources_unchanged": true
+}

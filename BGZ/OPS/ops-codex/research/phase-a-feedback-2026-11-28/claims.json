@@ -1,0 +1,26 @@
+[
+  {
+    "claim": "Axial full-parent span equals collar span, rank585",
+    "status": "VERIFIED"
+  },
+  {
+    "claim": "Isoclinic span529; double-angle span601",
+    "status": "VERIFIED"
+  },
+  {
+    "claim": "Axial plus isoclinic span593",
+    "status": "VERIFIED"
+  },
+  {
+    "claim": "Isoclinic subgroups form two proper conjugacy classes of six",
+    "status": "VERIFIED"
+  },
+  {
+    "claim": "Three-edge witness admits three simple-cycle partitions",
+    "status": "VERIFIED"
+  },
+  {
+    "claim": "Jordan counts computed from measured ranks",
+    "status": "VERIFIED"
+  }
+]

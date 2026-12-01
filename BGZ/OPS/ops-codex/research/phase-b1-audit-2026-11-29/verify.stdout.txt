@@ -1,0 +1,1 @@
+VERIFIED: 12,480 derived native decisions, all eight replayable continuations, repeat hashes, original source checksums and final comparative records.

@@ -1,0 +1,34 @@
+[
+  {
+    "label": "B1_C_adaptive-expanded",
+    "hash": "62449a131bc3197f3e702244d3435379583d8af4ffe5de9110e3c0825cbd67c5"
+  },
+  {
+    "label": "B1_C_adaptive-native",
+    "hash": "bf624bbc0dd9b0933fd30a33cddb39ecbb3f8aac997047b5eb25a16687f72ec3"
+  },
+  {
+    "label": "B1_C_fixed-expanded",
+    "hash": "91ef8b0e2086eb9bafad6b00982be3589bdbb90b8730760abb9ac1e58c6e7bc9"
+  },
+  {
+    "label": "B1_C_fixed-native",
+    "hash": "3c9e9dcd9902923b2e67d781cfcc707fca3eac3c430f9e48597a62965ef63ae6"
+  },
+  {
+    "label": "B1_W_adaptive-expanded",
+    "hash": "87407df55e8a867fa21ec9176ba9915d9dc1046d3579aa4c8be67d03f73a932d"
+  },
+  {
+    "label": "B1_W_adaptive-native",
+    "hash": "6fcb3acd610ac62ca8cfcc27984bfc21a8a9b992ef4252fb3e8d57e2fd06d98b"
+  },
+  {
+    "label": "B1_W_fixed-expanded",
+    "hash": "c03cec11bd33167882f8bfc2e8acee0a5cc05c2bf9775660aeacd4367490dd5e"
+  },
+  {
+    "label": "B1_W_fixed-native",
+    "hash": "9a9380d374282eaa195283f912ce5e772821386075be896b53fe22a151eae585"
+  }
+]

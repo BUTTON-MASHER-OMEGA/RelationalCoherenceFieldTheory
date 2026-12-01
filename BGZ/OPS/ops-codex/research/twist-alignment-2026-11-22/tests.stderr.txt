@@ -1,0 +1,17 @@
+test_adjacency_unit_norm_history_and_local_acceptance (__main__.Tests.test_adjacency_unit_norm_history_and_local_acceptance) ... ok
+test_commuting_causal_events_do_not_depend_on_implementation_order (__main__.Tests.test_commuting_causal_events_do_not_depend_on_implementation_order) ... ok
+test_documented_score_equals_explicit_population_variance (__main__.Tests.test_documented_score_equals_explicit_population_variance) ... ok
+test_genuine_transport_closure_not_mode_tag (__main__.Tests.test_genuine_transport_closure_not_mode_tag) ... ok
+test_h4_antipodal_symmetry (__main__.Tests.test_h4_antipodal_symmetry) ... ok
+test_local_edge_lco_destroys_closure_without_mode_change (__main__.Tests.test_local_edge_lco_destroys_closure_without_mode_change) ... ok
+test_local_frame_covariance_with_edge_adversary (__main__.Tests.test_local_frame_covariance_with_edge_adversary) ... ok
+test_mode_label_permutation (__main__.Tests.test_mode_label_permutation) ... ok
+test_ordinary_connection_change_can_unwind_continuously (__main__.Tests.test_ordinary_connection_change_can_unwind_continuously) ... ok
+test_pruning_is_irreversible_and_not_a_centroid_invariant (__main__.Tests.test_pruning_is_irreversible_and_not_a_centroid_invariant) ... ok
+test_repository_geometry (__main__.Tests.test_repository_geometry) ... ok
+test_vertex_relabeling (__main__.Tests.test_vertex_relabeling) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 3.331s
+
+OK

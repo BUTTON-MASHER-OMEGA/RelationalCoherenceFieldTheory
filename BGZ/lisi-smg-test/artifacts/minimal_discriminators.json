@@ -1,0 +1,83 @@
+{
+  "schema": "phase6b.minimal-discriminators.v1",
+  "three_plus_one_classification": {
+    "intrinsic": {
+      "status": "RULED_OUT",
+      "reason": "each generation stabilizer is transitive on its four pair carriers"
+    },
+    "induced": {
+      "status": "ADMISSIBLE",
+      "minimum_form": "a marked section selecting one pair in each generation"
+    },
+    "boundary_defined": {
+      "status": "ADMISSIBLE_CONDITIONAL",
+      "minimum_form": "a boundary predicate whose restriction selects one local pair"
+    },
+    "operator_defined": {
+      "status": "ADMISSIBLE_CONDITIONAL",
+      "minimum_form": "an explicit operator plus a selection rule; an invariant scalar alone cannot split a transitive orbit"
+    },
+    "projection_defined": {
+      "status": "ADMISSIBLE_CONDITIONAL",
+      "minimum_form": "an explicit projection with one distinguished local fiber"
+    },
+    "implementation_defined": {
+      "status": "ADMISSIBLE_NONCANONICAL",
+      "minimum_form": "three recorded pair IDs or an equivalent six-bit section index"
+    }
+  },
+  "minimum_partition_level_payload": {
+    "carrier_declaration": "within each fixed generation, use its eight fibers and four containing antipodal pair carriers as distinct records",
+    "new_choice": "one antipodal pair per generation",
+    "choice_count": 64,
+    "minimum_binary_information_bits": 6,
+    "effect": "selected pairs form three singleton roles; the other nine pairs form three local triplets; fibers supply three local octets",
+    "symmetry_requirement": "record the section stabilizer; do not claim full order-96 invariance after selection"
+  },
+  "additional_payload_for_labeled_map": {
+    "generation_labels": "a bijection from the three blocks to three labels; 6 choices",
+    "within_octet_labels": "a bijection from each generation's eight fibers to eight slots",
+    "within_triplet_labels": "a bijection from each generation's three unselected pairs to three slots",
+    "incidence_contract": "an explicit list of relations the map must preserve",
+    "carrier_rank_contract": "a declaration that fibers and pair carriers are heterogeneous and pairs contain already-used fibers"
+  },
+  "candidate_discriminator_locations": [
+    {
+      "location": "existing automorphism invariants",
+      "result": "INSUFFICIENT",
+      "reason": "constant on the four-pair local orbit"
+    },
+    {
+      "location": "existing incidence signatures",
+      "result": "INSUFFICIENT_FOR_3_PLUS_1",
+      "reason": "verified stabilizer transitivity preserves all existing incidence"
+    },
+    {
+      "location": "new marked boundary data",
+      "result": "POSSIBLE_CONDITIONAL",
+      "required_record": "boundary subset and covariance rule"
+    },
+    {
+      "location": "new projection data",
+      "result": "POSSIBLE_CONDITIONAL",
+      "required_record": "projection, fibers, and preserved relations"
+    },
+    {
+      "location": "new operator data",
+      "result": "POSSIBLE_CONDITIONAL",
+      "required_record": "operator, domain, covariance, and selection rule"
+    },
+    {
+      "location": "implementation choice",
+      "result": "POSSIBLE_NONCANONICAL",
+      "required_record": "stable selected IDs and declared symmetry loss"
+    }
+  ],
+  "negative_results": [
+    "no intrinsic generation ordering",
+    "no invariant one-of-four pair discriminator",
+    "no existing bridge, star, facet, cycle, or incidence interpretation is forced",
+    "no coherent labeled carrier map is determined without a codomain and preservation contract",
+    "no new operator is recoverable from the verified artifacts alone"
+  ]
+}

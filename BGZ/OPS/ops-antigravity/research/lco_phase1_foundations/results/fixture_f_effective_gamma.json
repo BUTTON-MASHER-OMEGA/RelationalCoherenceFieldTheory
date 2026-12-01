@@ -1,0 +1,185 @@
+{
+  "F1_aligned_fixed_resolution_sweep": [
+    {
+      "k_full": 24,
+      "k_retained": 0,
+      "k_omitted": 24,
+      "calibrated_gamma_eff_total": 23.999999999999993,
+      "average_drag_per_omitted_constraint": 0.9999999999999997,
+      "exceeds_upstream_unit_interval": true,
+      "heldout_max_abs_error_total_delta_L": 2.842170943040401e-14,
+      "double_counting_heldout_mean_overprediction": 6.017408793468349e-15,
+      "upstream_k_ret_plus_1_mean_mismatch_discrepancy": 22.38045179569945
+    },
+    {
+      "k_full": 24,
+      "k_retained": 2,
+      "k_omitted": 22,
+      "calibrated_gamma_eff_total": 21.999999999999996,
+      "average_drag_per_omitted_constraint": 0.9999999999999999,
+      "exceeds_upstream_unit_interval": true,
+      "heldout_max_abs_error_total_delta_L": 2.842170943040401e-14,
+      "double_counting_heldout_mean_overprediction": 1.9461262431043012,
+      "upstream_k_ret_plus_1_mean_mismatch_discrepancy": 6.811441850865052
+    },
+    {
+      "k_full": 24,
+      "k_retained": 4,
+      "k_omitted": 20,
+      "calibrated_gamma_eff_total": 19.999999999999993,
+      "average_drag_per_omitted_constraint": 0.9999999999999997,
+      "exceeds_upstream_unit_interval": true,
+      "heldout_max_abs_error_total_delta_L": 3.552713678800501e-14,
+      "double_counting_heldout_mean_overprediction": 3.8922524862086023,
+      "upstream_k_ret_plus_1_mean_mismatch_discrepancy": 3.6976398618981703
+    },
+    {
+      "k_full": 24,
+      "k_retained": 6,
+      "k_omitted": 18,
+      "calibrated_gamma_eff_total": 17.999999999999996,
+      "average_drag_per_omitted_constraint": 0.9999999999999998,
+      "exceeds_upstream_unit_interval": true,
+      "heldout_max_abs_error_total_delta_L": 2.842170943040401e-14,
+      "double_counting_heldout_mean_overprediction": 5.838378729312903,
+      "upstream_k_ret_plus_1_mean_mismatch_discrepancy": 2.363153295198079
+    },
+    {
+      "k_full": 24,
+      "k_retained": 12,
+      "k_omitted": 12,
+      "calibrated_gamma_eff_total": 11.999999999999993,
+      "average_drag_per_omitted_constraint": 0.9999999999999994,
+      "exceeds_upstream_unit_interval": true,
+      "heldout_max_abs_error_total_delta_L": 2.842170943040401e-14,
+      "double_counting_heldout_mean_overprediction": 11.676757458625804,
+      "upstream_k_ret_plus_1_mean_mismatch_discrepancy": 0.8233611028518191
+    },
+    {
+      "k_full": 24,
+      "k_retained": 18,
+      "k_omitted": 6,
+      "calibrated_gamma_eff_total": 5.9999999999999964,
+      "average_drag_per_omitted_constraint": 0.9999999999999994,
+      "exceeds_upstream_unit_interval": true,
+      "heldout_max_abs_error_total_delta_L": 2.842170943040401e-14,
+      "double_counting_heldout_mean_overprediction": 17.515136187938708,
+      "upstream_k_ret_plus_1_mean_mismatch_discrepancy": 0.25606924251372354
+    },
+    {
+      "k_full": 24,
+      "k_retained": 22,
+      "k_omitted": 2,
+      "calibrated_gamma_eff_total": 1.9999999999999987,
+      "average_drag_per_omitted_constraint": 0.9999999999999993,
+      "exceeds_upstream_unit_interval": true,
+      "heldout_max_abs_error_total_delta_L": 7.105427357601002e-15,
+      "double_counting_heldout_mean_overprediction": 21.40738867414731,
+      "upstream_k_ret_plus_1_mean_mismatch_discrepancy": 0.04230709224139776
+    },
+    {
+      "k_full": 24,
+      "k_retained": 24,
+      "k_omitted": 0,
+      "calibrated_gamma_eff_total": 0.0,
+      "average_drag_per_omitted_constraint": 0.0,
+      "exceeds_upstream_unit_interval": false,
+      "heldout_max_abs_error_total_delta_L": 0.0,
+      "double_counting_heldout_mean_overprediction": 23.35351491725161,
+      "upstream_k_ret_plus_1_mean_mismatch_discrepancy": 0.03892252486208603
+    }
+  ],
+  "F2_general_fixed_omitted_regimes": {
+    "tilted_dispersed_12": {
+      "k_omitted": 12,
+      "r_omit_norm": 9.178106247413863,
+      "average_drag_per_omitted": 0.7648421872844886,
+      "naive_calibrated_gamma": 2.9052745180966717,
+      "heldout_rmse_delta_L_naive_anchor": 6.090248849814799,
+      "heldout_max_err_delta_L_resultant_anchor": 7.105427357601002e-15,
+      "heldout_rmse_collateral_R_single_scalar_anchor": 0.4470629401781727,
+      "heldout_rmse_sum_sq_single_scalar_term": 127.02347046409291,
+      "heldout_max_err_sum_sq_second_moment_tensor": 7.105427357601002e-15
+    },
+    "bipolar_zero_resultant_12": {
+      "k_omitted": 12,
+      "r_omit_norm": 0.0,
+      "average_drag_per_omitted": 0.0,
+      "naive_calibrated_gamma": 4.1584531852283927e-16,
+      "heldout_rmse_delta_L_naive_anchor": 1.701476830357424e-15,
+      "heldout_max_err_delta_L_resultant_anchor": 3.552713678800501e-15,
+      "heldout_rmse_collateral_R_single_scalar_anchor": 2.71604252692208,
+      "heldout_rmse_sum_sq_single_scalar_term": 14.692477292772882,
+      "heldout_max_err_sum_sq_second_moment_tensor": 7.105427357601002e-15
+    }
+  },
+  "F3_compliant_omitted_substructure": {
+    "k_omitted": 6,
+    "frozen_gamma_eff": 6.0,
+    "small_angle_asymptotic_gamma_eff": 3.0,
+    "calibrated_gamma_compliant": 3.111711472990141,
+    "angle_sweep_comparison": [
+      {
+        "theta_deg": 10,
+        "frozen_omitted_delta_L": 0.09115348192675188,
+        "true_relaxed_omitted_delta_L": 0.04566362289905346,
+        "scalar_gamma_pred_delta_L": 0.047273889252412216,
+        "abs_error_scalar_gamma": 0.001610266353358758
+      },
+      {
+        "theta_deg": 30,
+        "frozen_omitted_delta_L": 0.8038475772933678,
+        "true_relaxed_omitted_delta_L": 0.40889008453118025,
+        "scalar_gamma_pred_delta_L": 0.4168902881331836,
+        "abs_error_scalar_gamma": 0.00800020360200332
+      },
+      {
+        "theta_deg": 60,
+        "frozen_omitted_delta_L": 2.999999999999999,
+        "true_relaxed_omitted_delta_L": 1.6076951545867355,
+        "scalar_gamma_pred_delta_L": 1.55585573649507,
+        "abs_error_scalar_gamma": 0.05183941809166548
+      },
+      {
+        "theta_deg": 90,
+        "frozen_omitted_delta_L": 5.999999999999999,
+        "true_relaxed_omitted_delta_L": 3.514718625761429,
+        "scalar_gamma_pred_delta_L": 3.1117114729901405,
+        "abs_error_scalar_gamma": 0.4030071527712886
+      },
+      {
+        "theta_deg": 120,
+        "frozen_omitted_delta_L": 8.999999999999998,
+        "true_relaxed_omitted_delta_L": 5.999999999999998,
+        "scalar_gamma_pred_delta_L": 4.6675672094852105,
+        "abs_error_scalar_gamma": 1.3324327905147877
+      },
+      {
+        "theta_deg": 150,
+        "frozen_omitted_delta_L": 11.196152422706632,
+        "true_relaxed_omitted_delta_L": 8.894171458769751,
+        "scalar_gamma_pred_delta_L": 5.806532657847098,
+        "abs_error_scalar_gamma": 3.0876388009226527
+      },
+      {
+        "theta_deg": 180,
+        "frozen_omitted_delta_L": 12.0,
+        "true_relaxed_omitted_delta_L": 11.999999999999998,
+        "scalar_gamma_pred_delta_L": 6.223422945980282,
+        "abs_error_scalar_gamma": 5.776577054019716
+      }
+    ],
+    "anisotropic_compliant_branches_at_60deg": {
+      "net_omitted_resultant_direction": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scalar_gamma_isotropic_prediction_difference": 0.0,
+      "true_relaxed_delta_L_toward_stiff_e1": 0.936802735514112,
+      "true_relaxed_delta_L_toward_compliant_e2": 1.016629897230997,
+      "directional_anisotropy_gap": 0.07982716171688509
+    }
+  }
+}

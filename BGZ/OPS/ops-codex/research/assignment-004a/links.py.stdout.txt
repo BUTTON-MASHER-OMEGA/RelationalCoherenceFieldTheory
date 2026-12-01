@@ -1,0 +1,74 @@
+{
+  "classification": "exact computationally verified",
+  "shared24": {
+    "shared_vertices": 24,
+    "shared_native_edges": 0,
+    "union_vertices": 216,
+    "map": "swap imaginary coordinates 1 and 2",
+    "gluing_map_double_cosets": 2,
+    "shared_vertex_link_component_sizes": [
+      12,
+      12
+    ],
+    "dual_patch_vertices": 480,
+    "dual_interpretation": "24 separate dodecahedral-cell correspondences; internal star maps not fixed"
+  },
+  "facet_glue": {
+    "shared_facet": [
+      0,
+      33,
+      34,
+      41
+    ],
+    "shared_vertices": 4,
+    "boundary_f_vector": [
+      236,
+      1434,
+      2396,
+      1198
+    ],
+    "sewn_dual_vertices": 1198,
+    "sewn_dual_edges": 2396,
+    "cross_enclosure_dual_edges": 4
+  },
+  "broken_facet_glue": {
+    "retaining_one_shared_tetrahedron_gives_triangle_degree_3": 4
+  },
+  "pair_overlap": {
+    "shared_vertices": [
+      0,
+      119
+    ],
+    "rotation_quaternion": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "coordinate_fixing_freedom": "O(3) after fixing oriented antipodal pair"
+  },
+  "symmetry_control": {
+    "full_overlap": 120,
+    "distinct_uncolored_configuration": false
+  },
+  "dual_cells_checked_dodecahedral": 120,
+  "24cell_octahedral_facets": 24,
+  "broken_pair_offset": {
+    "moved_pair": [
+      0,
+      119
+    ],
+    "edge_counterexample": [
+      0,
+      1
+    ],
+    "preserves_Hopf_labels": true,
+    "preserves_24cell_incidence": false
+  },
+  "projection": {
+    "incidence_pushout_valid": true,
+    "OPS_B_to_600cell_map": "not supplied"
+  },
+  "seconds": 0.253
+}
+Hopf: {"coordinate_i_fibers": 30, "points_per_i_fiber": 4, "decagon_axis_root_id": 75, "decagon_axis_raw": [[0, 0], [-1, 0], [-1, 1], [0, 0]], "fiber_count": 12, "points_per_fiber": 10, "continuous_fiber_pair_linking_signs_from_oriented_disks": {"-1": 66}, "local_decoration_disagreement_on_shared24": [[0, 45, true, false]], "global_antipode_changes_Hopf_base": false, "single_fiber_shift_broken_edge": [24, 106], "shared_global_Hopf_labels": "agree tautologically on coincident points"}

@@ -1,0 +1,37 @@
+[
+  {
+    "label": "W1_unanimous_restore",
+    "frame_error": 0.0,
+    "relabel_error": 0.0,
+    "deterministic": true,
+    "nonmutation": true
+  },
+  {
+    "label": "W2_mode_disp_vs_total",
+    "frame_error": 5.329070518200751e-15,
+    "relabel_error": 0.0,
+    "deterministic": true,
+    "nonmutation": true
+  },
+  {
+    "label": "W3_transport_worsens_edge_accepted_by_B1",
+    "frame_error": 1.2212453270876722e-15,
+    "relabel_error": 0.0,
+    "deterministic": true,
+    "nonmutation": true
+  },
+  {
+    "label": "W4_degree_asymmetry_init_accepts_affected_rejects",
+    "frame_error": 2.6645352591003757e-15,
+    "relabel_error": 0.0,
+    "deterministic": true,
+    "nonmutation": true
+  },
+  {
+    "label": "W5_memory_vs_relation_compromise",
+    "frame_error": 1.3322676295501878e-15,
+    "relabel_error": 0.0,
+    "deterministic": true,
+    "nonmutation": true
+  }
+]

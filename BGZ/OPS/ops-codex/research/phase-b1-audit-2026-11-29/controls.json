@@ -1,0 +1,416 @@
+{
+  "covariance": [
+    {
+      "run": "B1_C_fixed",
+      "family": "MODE_VERTEX",
+      "transformation": "sign",
+      "sites": 120,
+      "score_error": 0.0,
+      "decision_disagreements": 0,
+      "candidate_mode_error": 0.0,
+      "commit_anchor_error": 0.0
+    },
+    {
+      "run": "B1_C_fixed",
+      "family": "MODE_VERTEX",
+      "transformation": "O4",
+      "sites": 120,
+      "score_error": 3.5041414214731503e-16,
+      "decision_disagreements": 0,
+      "candidate_mode_error": 3.3306690738754696e-16,
+      "commit_anchor_error": 1.1102230246251565e-16
+    },
+    {
+      "run": "B1_C_fixed",
+      "family": "TRANSPORT_EDGE",
+      "transformation": "sign",
+      "sites": 720,
+      "score_error": 0.0,
+      "decision_disagreements": 0,
+      "candidate_mode_error": 0.0,
+      "commit_anchor_error": 0.0
+    },
+    {
+      "run": "B1_C_fixed",
+      "family": "TRANSPORT_EDGE",
+      "transformation": "O4",
+      "sites": 720,
+      "score_error": 5.551115123125783e-16,
+      "decision_disagreements": 0,
+      "candidate_mode_error": 2.220446049250313e-16,
+      "commit_anchor_error": 2.220446049250313e-16
+    },
+    {
+      "run": "B1_C_fixed",
+      "family": "JOINT_EDGE",
+      "transformation": "sign",
+      "sites": 720,
+      "score_error": 0.0,
+      "decision_disagreements": 0,
+      "candidate_mode_error": 0.0,
+      "commit_anchor_error": 0.0
+    },
+    {
+      "run": "B1_C_fixed",
+      "family": "JOINT_EDGE",
+      "transformation": "O4",
+      "sites": 720,
+      "score_error": 9.159339953157541e-16,
+      "decision_disagreements": 0,
+      "candidate_mode_error": 4.440892098500626e-16,
+      "commit_anchor_error": 2.220446049250313e-16
+    },
+    {
+      "run": "B1_C_fixed",
+      "family": "PAIR_E1",
+      "transformation": "sign",
+      "sites": 7920,
+      "score_error": 0.0,
+      "decision_disagreements": 0,
+      "candidate_mode_error": 0.0,
+      "commit_anchor_error": 0.0
+    },
+    {
+      "run": "B1_C_fixed",
+      "family": "PAIR_E1",
+      "transformation": "O4",
+      "sites": 7920,
+      "score_error": 2.858824288409778e-15,
+      "decision_disagreements": 0,
+      "candidate_mode_error": 0.0,
+      "commit_anchor_error": 0.0
+    },
+    {
+      "run": "B1_C_fixed",
+      "family": "PAIR_E3",
+      "transformation": "sign",
+      "sites": 7920,
+      "score_error": 0.0,
+      "decision_disagreements": 0,
+      "candidate_mode_error": 0.0,
+      "commit_anchor_error": 0.0
+    },
+    {
+      "run": "B1_C_fixed",
+      "family": "PAIR_E3",
+      "transformation": "O4",
+      "sites": 7920,
+      "score_error": 8.881784197001252e-16,
+      "decision_disagreements": 0,
+      "candidate_mode_error": 3.885780586188048e-16,
+      "commit_anchor_error": 0.0
+    },
+    {
+      "run": "B1_W_fixed",
+      "family": "MODE_VERTEX",
+      "transformation": "sign",
+      "sites": 120,
+      "score_error": 0.0,
+      "decision_disagreements": 0,
+      "candidate_mode_error": 0.0,
+      "commit_anchor_error": 0.0
+    },
+    {
+      "run": "B1_W_fixed",
+      "family": "MODE_VERTEX",
+      "transformation": "O4",
+      "sites": 120,
+      "score_error": 2.7755575615628914e-16,
+      "decision_disagreements": 0,
+      "candidate_mode_error": 3.3306690738754696e-16,
+      "commit_anchor_error": 1.1102230246251565e-16
+    },
+    {
+      "run": "B1_W_fixed",
+      "family": "TRANSPORT_EDGE",
+      "transformation": "sign",
+      "sites": 720,
+      "score_error": 0.0,
+      "decision_disagreements": 0,
+      "candidate_mode_error": 0.0,
+      "commit_anchor_error": 0.0
+    },
+    {
+      "run": "B1_W_fixed",
+      "family": "TRANSPORT_EDGE",
+      "transformation": "O4",
+      "sites": 720,
+      "score_error": 5.273559366969494e-16,
+      "decision_disagreements": 0,
+      "candidate_mode_error": 2.220446049250313e-16,
+      "commit_anchor_error": 2.220446049250313e-16
+    },
+    {
+      "run": "B1_W_fixed",
+      "family": "JOINT_EDGE",
+      "transformation": "sign",
+      "sites": 720,
+      "score_error": 0.0,
+      "decision_disagreements": 0,
+      "candidate_mode_error": 0.0,
+      "commit_anchor_error": 0.0
+    },
+    {
+      "run": "B1_W_fixed",
+      "family": "JOINT_EDGE",
+      "transformation": "O4",
+      "sites": 720,
+      "score_error": 4.718447854656915e-16,
+      "decision_disagreements": 0,
+      "candidate_mode_error": 4.440892098500626e-16,
+      "commit_anchor_error": 2.220446049250313e-16
+    },
+    {
+      "run": "B1_W_fixed",
+      "family": "PAIR_E1",
+      "transformation": "sign",
+      "sites": 7920,
+      "score_error": 0.0,
+      "decision_disagreements": 0,
+      "candidate_mode_error": 0.0,
+      "commit_anchor_error": 0.0
+    },
+    {
+      "run": "B1_W_fixed",
+      "family": "PAIR_E1",
+      "transformation": "O4",
+      "sites": 7920,
+      "score_error": 1.2490009027033011e-15,
+      "decision_disagreements": 0,
+      "candidate_mode_error": 0.0,
+      "commit_anchor_error": 0.0
+    },
+    {
+      "run": "B1_W_fixed",
+      "family": "PAIR_E3",
+      "transformation": "sign",
+      "sites": 7920,
+      "score_error": 0.0,
+      "decision_disagreements": 0,
+      "candidate_mode_error": 0.0,
+      "commit_anchor_error": 0.0
+    },
+    {
+      "run": "B1_W_fixed",
+      "family": "PAIR_E3",
+      "transformation": "O4",
+      "sites": 7920,
+      "score_error": 1.1102230246251565e-15,
+      "decision_disagreements": 0,
+      "candidate_mode_error": 3.3306690738754696e-16,
+      "commit_anchor_error": 0.0
+    },
+    {
+      "run": "B1_C_adaptive",
+      "family": "MODE_VERTEX",
+      "transformation": "sign",
+      "sites": 120,
+      "score_error": 0.0,
+      "decision_disagreements": 0,
+      "candidate_mode_error": 0.0,
+      "commit_anchor_error": 0.0
+    },
+    {
+      "run": "B1_C_adaptive",
+      "family": "MODE_VERTEX",
+      "transformation": "O4",
+      "sites": 120,
+      "score_error": 2.5673907444456745e-16,
+      "decision_disagreements": 0,
+      "candidate_mode_error": 3.3306690738754696e-16,
+      "commit_anchor_error": 2.220446049250313e-16
+    },
+    {
+      "run": "B1_C_adaptive",
+      "family": "TRANSPORT_EDGE",
+      "transformation": "sign",
+      "sites": 720,
+      "score_error": 0.0,
+      "decision_disagreements": 0,
+      "candidate_mode_error": 0.0,
+      "commit_anchor_error": 0.0
+    },
+    {
+      "run": "B1_C_adaptive",
+      "family": "TRANSPORT_EDGE",
+      "transformation": "O4",
+      "sites": 720,
+      "score_error": 6.938893903907228e-16,
+      "decision_disagreements": 0,
+      "candidate_mode_error": 2.220446049250313e-16,
+      "commit_anchor_error": 2.220446049250313e-16
+    },
+    {
+      "run": "B1_C_adaptive",
+      "family": "JOINT_EDGE",
+      "transformation": "sign",
+      "sites": 720,
+      "score_error": 0.0,
+      "decision_disagreements": 0,
+      "candidate_mode_error": 0.0,
+      "commit_anchor_error": 0.0
+    },
+    {
+      "run": "B1_C_adaptive",
+      "family": "JOINT_EDGE",
+      "transformation": "O4",
+      "sites": 720,
+      "score_error": 6.661338147750939e-16,
+      "decision_disagreements": 0,
+      "candidate_mode_error": 3.3306690738754696e-16,
+      "commit_anchor_error": 3.3306690738754696e-16
+    },
+    {
+      "run": "B1_C_adaptive",
+      "family": "PAIR_E1",
+      "transformation": "sign",
+      "sites": 7920,
+      "score_error": 0.0,
+      "decision_disagreements": 0,
+      "candidate_mode_error": 0.0,
+      "commit_anchor_error": 0.0
+    },
+    {
+      "run": "B1_C_adaptive",
+      "family": "PAIR_E1",
+      "transformation": "O4",
+      "sites": 7920,
+      "score_error": 9.43689570931383e-16,
+      "decision_disagreements": 0,
+      "candidate_mode_error": 0.0,
+      "commit_anchor_error": 0.0
+    },
+    {
+      "run": "B1_C_adaptive",
+      "family": "PAIR_E3",
+      "transformation": "sign",
+      "sites": 7920,
+      "score_error": 0.0,
+      "decision_disagreements": 0,
+      "candidate_mode_error": 0.0,
+      "commit_anchor_error": 0.0
+    },
+    {
+      "run": "B1_C_adaptive",
+      "family": "PAIR_E3",
+      "transformation": "O4",
+      "sites": 7920,
+      "score_error": 1.1102230246251565e-15,
+      "decision_disagreements": 0,
+      "candidate_mode_error": 4.440892098500626e-16,
+      "commit_anchor_error": 3.3306690738754696e-16
+    },
+    {
+      "run": "B1_W_adaptive",
+      "family": "MODE_VERTEX",
+      "transformation": "sign",
+      "sites": 120,
+      "score_error": 0.0,
+      "decision_disagreements": 0,
+      "candidate_mode_error": 0.0,
+      "commit_anchor_error": 0.0
+    },
+    {
+      "run": "B1_W_adaptive",
+      "family": "MODE_VERTEX",
+      "transformation": "O4",
+      "sites": 120,
+      "score_error": 2.1120258320017626e-16,
+      "decision_disagreements": 0,
+      "candidate_mode_error": 2.220446049250313e-16,
+      "commit_anchor_error": 2.220446049250313e-16
+    },
+    {
+      "run": "B1_W_adaptive",
+      "family": "TRANSPORT_EDGE",
+      "transformation": "sign",
+      "sites": 720,
+      "score_error": 0.0,
+      "decision_disagreements": 0,
+      "candidate_mode_error": 0.0,
+      "commit_anchor_error": 0.0
+    },
+    {
+      "run": "B1_W_adaptive",
+      "family": "TRANSPORT_EDGE",
+      "transformation": "O4",
+      "sites": 720,
+      "score_error": 4.440892098500626e-16,
+      "decision_disagreements": 0,
+      "candidate_mode_error": 2.220446049250313e-16,
+      "commit_anchor_error": 2.220446049250313e-16
+    },
+    {
+      "run": "B1_W_adaptive",
+      "family": "JOINT_EDGE",
+      "transformation": "sign",
+      "sites": 720,
+      "score_error": 0.0,
+      "decision_disagreements": 0,
+      "candidate_mode_error": 0.0,
+      "commit_anchor_error": 0.0
+    },
+    {
+      "run": "B1_W_adaptive",
+      "family": "JOINT_EDGE",
+      "transformation": "O4",
+      "sites": 720,
+      "score_error": 4.614364446098307e-16,
+      "decision_disagreements": 0,
+      "candidate_mode_error": 3.3306690738754696e-16,
+      "commit_anchor_error": 3.3306690738754696e-16
+    },
+    {
+      "run": "B1_W_adaptive",
+      "family": "PAIR_E1",
+      "transformation": "sign",
+      "sites": 7920,
+      "score_error": 0.0,
+      "decision_disagreements": 0,
+      "candidate_mode_error": 0.0,
+      "commit_anchor_error": 0.0
+    },
+    {
+      "run": "B1_W_adaptive",
+      "family": "PAIR_E1",
+      "transformation": "O4",
+      "sites": 7920,
+      "score_error": 8.881784197001252e-16,
+      "decision_disagreements": 0,
+      "candidate_mode_error": 0.0,
+      "commit_anchor_error": 0.0
+    },
+    {
+      "run": "B1_W_adaptive",
+      "family": "PAIR_E3",
+      "transformation": "sign",
+      "sites": 7920,
+      "score_error": 0.0,
+      "decision_disagreements": 0,
+      "candidate_mode_error": 0.0,
+      "commit_anchor_error": 0.0
+    },
+    {
+      "run": "B1_W_adaptive",
+      "family": "PAIR_E3",
+      "transformation": "O4",
+      "sites": 7920,
+      "score_error": 1.1102230246251565e-15,
+      "decision_disagreements": 0,
+      "candidate_mode_error": 4.440892098500626e-16,
+      "commit_anchor_error": 3.3306690738754696e-16
+    }
+  ],
+  "endpoint_diagnostic_comparisons": true,
+  "pair_geometry_counts": {
+    "(True, 8, ((2, 8),), 1)": 3600,
+    "(False, 10, ((2, 10),), 2)": 4320
+  },
+  "score_document_witness": {
+    "run": "B1_C_fixed",
+    "vertex": 0,
+    "executable_mean": 0.037630915155160205,
+    "report_weighted_mean": 0.08188487442001964
+  },
+  "diagnostic_blindness": "operations.py receives only adjacency, vertex/edge fields, family, gamma/eta constants; no diagnostic arrays. Diagnostics are invoked only after scoring. Stop predicates use numeric candidate counts, never curvature."
+}

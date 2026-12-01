@@ -1,0 +1,5122 @@
+[
+  {
+    "run": "star4/none/forward/P1_initiating_B1",
+    "graph": "star4",
+    "memory": "none",
+    "profile": "P1_initiating_B1",
+    "order": "forward",
+    "initial_total": 2.792893218813452,
+    "final_total": 0.0,
+    "final_modes": [
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ],
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ],
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ],
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      0
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ],
+      [
+        -1.0,
+        1.2246467991473532e-16
+      ]
+    ],
+    "cumulative_B": 3.7588190451025207,
+    "cumulative_R": 0.9659258262890683,
+    "accepted_count": 6,
+    "accepted_categories": {
+      "net_resolution": 1,
+      "generation_with_benefit": 1,
+      "pure_resolution": 4
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 12,
+      "period": 15,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 27,
+    "reason_counts": {
+      "no_strict_descent": 21,
+      "accepted": 6
+    },
+    "last_accepted_step": 11,
+    "schedule_period": 15,
+    "budget": 1024
+  },
+  {
+    "run": "star4/none/forward/P2_complete_B1",
+    "graph": "star4",
+    "memory": "none",
+    "profile": "P2_complete_B1",
+    "order": "forward",
+    "initial_total": 2.792893218813452,
+    "final_total": 0.0,
+    "final_modes": [
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ],
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ],
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ],
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      0
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ],
+      [
+        -1.0,
+        1.2246467991473532e-16
+      ]
+    ],
+    "cumulative_B": 3.7588190451025207,
+    "cumulative_R": 0.9659258262890683,
+    "accepted_count": 6,
+    "accepted_categories": {
+      "net_resolution": 1,
+      "generation_with_benefit": 1,
+      "pure_resolution": 4
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 12,
+      "period": 15,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 27,
+    "reason_counts": {
+      "no_strict_descent": 21,
+      "accepted": 6
+    },
+    "last_accepted_step": 11,
+    "schedule_period": 15,
+    "budget": 1024
+  },
+  {
+    "run": "star4/none/forward/P3_total_relational",
+    "graph": "star4",
+    "memory": "none",
+    "profile": "P3_total_relational",
+    "order": "forward",
+    "initial_total": 2.792893218813452,
+    "final_total": 0.0,
+    "final_modes": [
+      [
+        0.8660254037844387,
+        -0.5
+      ],
+      [
+        0.8660254037844387,
+        -0.5
+      ],
+      [
+        0.8660254037844387,
+        -0.5
+      ],
+      [
+        0.8660254037844387,
+        -0.5
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      0
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ],
+      [
+        -1.0,
+        1.2246467991473532e-16
+      ]
+    ],
+    "cumulative_B": 3.2411809548974793,
+    "cumulative_R": 0.44828773608402683,
+    "accepted_count": 7,
+    "accepted_categories": {
+      "net_resolution": 1,
+      "pure_resolution": 6
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 12,
+      "period": 15,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 27,
+    "reason_counts": {
+      "no_strict_descent": 20,
+      "accepted": 7
+    },
+    "last_accepted_step": 11,
+    "schedule_period": 15,
+    "budget": 1024
+  },
+  {
+    "run": "star4/none/forward/P4_P1_and_B_positive",
+    "graph": "star4",
+    "memory": "none",
+    "profile": "P4_P1_and_B_positive",
+    "order": "forward",
+    "initial_total": 2.792893218813452,
+    "final_total": 0.0,
+    "final_modes": [
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ],
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ],
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ],
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      0
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ],
+      [
+        -1.0,
+        1.2246467991473532e-16
+      ]
+    ],
+    "cumulative_B": 3.7588190451025207,
+    "cumulative_R": 0.9659258262890683,
+    "accepted_count": 6,
+    "accepted_categories": {
+      "net_resolution": 1,
+      "generation_with_benefit": 1,
+      "pure_resolution": 4
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 12,
+      "period": 15,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 27,
+    "reason_counts": {
+      "no_strict_descent": 21,
+      "accepted": 6
+    },
+    "last_accepted_step": 11,
+    "schedule_period": 15,
+    "budget": 1024
+  },
+  {
+    "run": "star4/none/forward/P5_initiating_mean",
+    "graph": "star4",
+    "memory": "none",
+    "profile": "P5_initiating_mean",
+    "order": "forward",
+    "initial_total": 2.792893218813452,
+    "final_total": 0.0,
+    "final_modes": [
+      [
+        0.8660254037844387,
+        -0.5
+      ],
+      [
+        0.8660254037844387,
+        -0.5
+      ],
+      [
+        0.8660254037844387,
+        -0.5
+      ],
+      [
+        0.8660254037844387,
+        -0.5
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      0
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ],
+      [
+        -1.0,
+        1.2246467991473532e-16
+      ]
+    ],
+    "cumulative_B": 3.2411809548974793,
+    "cumulative_R": 0.44828773608402683,
+    "accepted_count": 7,
+    "accepted_categories": {
+      "net_resolution": 1,
+      "pure_resolution": 6
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 12,
+      "period": 15,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 27,
+    "reason_counts": {
+      "no_strict_descent": 20,
+      "accepted": 7
+    },
+    "last_accepted_step": 11,
+    "schedule_period": 15,
+    "budget": 1024
+  },
+  {
+    "run": "star4/none/forward/P6_initiating_pure",
+    "graph": "star4",
+    "memory": "none",
+    "profile": "P6_initiating_pure",
+    "order": "forward",
+    "initial_total": 2.792893218813452,
+    "final_total": 0.0,
+    "final_modes": [
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ],
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ],
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ],
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      0
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ],
+      [
+        -1.0,
+        1.2246467991473532e-16
+      ]
+    ],
+    "cumulative_B": 3.7588190451025207,
+    "cumulative_R": 0.9659258262890683,
+    "accepted_count": 6,
+    "accepted_categories": {
+      "net_resolution": 1,
+      "generation_with_benefit": 1,
+      "pure_resolution": 4
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 12,
+      "period": 15,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 27,
+    "reason_counts": {
+      "no_strict_descent": 21,
+      "accepted": 6
+    },
+    "last_accepted_step": 11,
+    "schedule_period": 15,
+    "budget": 1024
+  },
+  {
+    "run": "star4/none/reverse/P1_initiating_B1",
+    "graph": "star4",
+    "memory": "none",
+    "profile": "P1_initiating_B1",
+    "order": "reverse",
+    "initial_total": 2.792893218813452,
+    "final_total": 0.0,
+    "final_modes": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        -1.0,
+        1.2246467991473532e-16
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      1
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ],
+      [
+        -1.0,
+        1.2246467991473532e-16
+      ]
+    ],
+    "cumulative_B": 2.7928932188134525,
+    "cumulative_R": 0.0,
+    "accepted_count": 3,
+    "accepted_categories": {
+      "pure_resolution": 3
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 8,
+      "period": 15,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 23,
+    "reason_counts": {
+      "accepted": 3,
+      "no_strict_descent": 20
+    },
+    "last_accepted_step": 7,
+    "schedule_period": 15,
+    "budget": 1024
+  },
+  {
+    "run": "star4/none/reverse/P2_complete_B1",
+    "graph": "star4",
+    "memory": "none",
+    "profile": "P2_complete_B1",
+    "order": "reverse",
+    "initial_total": 2.792893218813452,
+    "final_total": 0.0,
+    "final_modes": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        -1.0,
+        1.2246467991473532e-16
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      1
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ],
+      [
+        -1.0,
+        1.2246467991473532e-16
+      ]
+    ],
+    "cumulative_B": 2.7928932188134525,
+    "cumulative_R": 0.0,
+    "accepted_count": 3,
+    "accepted_categories": {
+      "pure_resolution": 3
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 8,
+      "period": 15,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 23,
+    "reason_counts": {
+      "accepted": 3,
+      "no_strict_descent": 20
+    },
+    "last_accepted_step": 7,
+    "schedule_period": 15,
+    "budget": 1024
+  },
+  {
+    "run": "star4/none/reverse/P3_total_relational",
+    "graph": "star4",
+    "memory": "none",
+    "profile": "P3_total_relational",
+    "order": "reverse",
+    "initial_total": 2.792893218813452,
+    "final_total": 0.0,
+    "final_modes": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        -1.0,
+        1.2246467991473532e-16
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      1
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ],
+      [
+        -1.0,
+        1.2246467991473532e-16
+      ]
+    ],
+    "cumulative_B": 2.7928932188134525,
+    "cumulative_R": 0.0,
+    "accepted_count": 3,
+    "accepted_categories": {
+      "pure_resolution": 3
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 8,
+      "period": 15,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 23,
+    "reason_counts": {
+      "accepted": 3,
+      "no_strict_descent": 20
+    },
+    "last_accepted_step": 7,
+    "schedule_period": 15,
+    "budget": 1024
+  },
+  {
+    "run": "star4/none/reverse/P4_P1_and_B_positive",
+    "graph": "star4",
+    "memory": "none",
+    "profile": "P4_P1_and_B_positive",
+    "order": "reverse",
+    "initial_total": 2.792893218813452,
+    "final_total": 0.0,
+    "final_modes": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        -1.0,
+        1.2246467991473532e-16
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      1
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ],
+      [
+        -1.0,
+        1.2246467991473532e-16
+      ]
+    ],
+    "cumulative_B": 2.7928932188134525,
+    "cumulative_R": 0.0,
+    "accepted_count": 3,
+    "accepted_categories": {
+      "pure_resolution": 3
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 8,
+      "period": 15,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 23,
+    "reason_counts": {
+      "accepted": 3,
+      "no_strict_descent": 20
+    },
+    "last_accepted_step": 7,
+    "schedule_period": 15,
+    "budget": 1024
+  },
+  {
+    "run": "star4/none/reverse/P5_initiating_mean",
+    "graph": "star4",
+    "memory": "none",
+    "profile": "P5_initiating_mean",
+    "order": "reverse",
+    "initial_total": 2.792893218813452,
+    "final_total": 0.0,
+    "final_modes": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        -1.0,
+        1.2246467991473532e-16
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      1
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ],
+      [
+        -1.0,
+        1.2246467991473532e-16
+      ]
+    ],
+    "cumulative_B": 2.7928932188134525,
+    "cumulative_R": 0.0,
+    "accepted_count": 3,
+    "accepted_categories": {
+      "pure_resolution": 3
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 8,
+      "period": 15,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 23,
+    "reason_counts": {
+      "accepted": 3,
+      "no_strict_descent": 20
+    },
+    "last_accepted_step": 7,
+    "schedule_period": 15,
+    "budget": 1024
+  },
+  {
+    "run": "star4/none/reverse/P6_initiating_pure",
+    "graph": "star4",
+    "memory": "none",
+    "profile": "P6_initiating_pure",
+    "order": "reverse",
+    "initial_total": 2.792893218813452,
+    "final_total": 0.0,
+    "final_modes": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        -1.0,
+        1.2246467991473532e-16
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      1
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ],
+      [
+        -1.0,
+        1.2246467991473532e-16
+      ]
+    ],
+    "cumulative_B": 2.7928932188134525,
+    "cumulative_R": 0.0,
+    "accepted_count": 3,
+    "accepted_categories": {
+      "pure_resolution": 3
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 8,
+      "period": 15,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 23,
+    "reason_counts": {
+      "accepted": 3,
+      "no_strict_descent": 20
+    },
+    "last_accepted_step": 7,
+    "schedule_period": 15,
+    "budget": 1024
+  },
+  {
+    "run": "star4/fixed/forward/P1_initiating_B1",
+    "graph": "star4",
+    "memory": "fixed",
+    "profile": "P1_initiating_B1",
+    "order": "forward",
+    "initial_total": 2.792893218813452,
+    "final_total": 0.23710185468287293,
+    "final_modes": [
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ],
+      [
+        0.8314696123025453,
+        -0.5555702330196022
+      ],
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ],
+      [
+        6.409875621278547e-17,
+        -1.0
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      0
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ],
+      [
+        -1.0,
+        1.2246467991473532e-16
+      ]
+    ],
+    "cumulative_B": 3.521717190419648,
+    "cumulative_R": 0.9659258262890683,
+    "accepted_count": 6,
+    "accepted_categories": {
+      "net_resolution": 1,
+      "generation_with_benefit": 1,
+      "pure_resolution": 4
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 26,
+      "period": 15,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 41,
+    "reason_counts": {
+      "no_strict_descent": 35,
+      "accepted": 6
+    },
+    "last_accepted_step": 25,
+    "schedule_period": 15,
+    "budget": 1024
+  },
+  {
+    "run": "star4/fixed/forward/P2_complete_B1",
+    "graph": "star4",
+    "memory": "fixed",
+    "profile": "P2_complete_B1",
+    "order": "forward",
+    "initial_total": 2.792893218813452,
+    "final_total": 0.21280673791517857,
+    "final_modes": [
+      [
+        0.8314696123025453,
+        -0.5555702330196022
+      ],
+      [
+        0.9914448613738105,
+        -0.13052619222005152
+      ],
+      [
+        0.7625272039063882,
+        -0.6469561525348573
+      ],
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      0
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ],
+      [
+        -1.0,
+        1.2246467991473532e-16
+      ]
+    ],
+    "cumulative_B": 3.752266824121965,
+    "cumulative_R": 1.1721803432236912,
+    "accepted_count": 8,
+    "accepted_categories": {
+      "net_resolution": 2,
+      "generation_with_benefit": 1,
+      "pure_resolution": 5
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 39,
+      "period": 15,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 54,
+    "reason_counts": {
+      "no_strict_descent": 46,
+      "accepted": 8
+    },
+    "last_accepted_step": 38,
+    "schedule_period": 15,
+    "budget": 1024
+  },
+  {
+    "run": "star4/fixed/forward/P3_total_relational",
+    "graph": "star4",
+    "memory": "fixed",
+    "profile": "P3_total_relational",
+    "order": "forward",
+    "initial_total": 2.792893218813452,
+    "final_total": 0.0,
+    "final_modes": [
+      [
+        0.8660254037844387,
+        -0.5
+      ],
+      [
+        0.8660254037844387,
+        -0.5
+      ],
+      [
+        0.8660254037844387,
+        -0.5
+      ],
+      [
+        0.8660254037844387,
+        -0.5
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      0
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ],
+      [
+        -1.0,
+        1.2246467991473532e-16
+      ]
+    ],
+    "cumulative_B": 3.2411809548974793,
+    "cumulative_R": 0.44828773608402683,
+    "accepted_count": 7,
+    "accepted_categories": {
+      "net_resolution": 1,
+      "pure_resolution": 6
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 12,
+      "period": 15,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 27,
+    "reason_counts": {
+      "no_strict_descent": 20,
+      "accepted": 7
+    },
+    "last_accepted_step": 11,
+    "schedule_period": 15,
+    "budget": 1024
+  },
+  {
+    "run": "star4/fixed/forward/P4_P1_and_B_positive",
+    "graph": "star4",
+    "memory": "fixed",
+    "profile": "P4_P1_and_B_positive",
+    "order": "forward",
+    "initial_total": 2.792893218813452,
+    "final_total": 0.23710185468287293,
+    "final_modes": [
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ],
+      [
+        0.8314696123025453,
+        -0.5555702330196022
+      ],
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ],
+      [
+        6.409875621278547e-17,
+        -1.0
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      0
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ],
+      [
+        -1.0,
+        1.2246467991473532e-16
+      ]
+    ],
+    "cumulative_B": 3.521717190419648,
+    "cumulative_R": 0.9659258262890683,
+    "accepted_count": 6,
+    "accepted_categories": {
+      "net_resolution": 1,
+      "generation_with_benefit": 1,
+      "pure_resolution": 4
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 26,
+      "period": 15,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 41,
+    "reason_counts": {
+      "no_strict_descent": 35,
+      "accepted": 6
+    },
+    "last_accepted_step": 25,
+    "schedule_period": 15,
+    "budget": 1024
+  },
+  {
+    "run": "star4/fixed/forward/P5_initiating_mean",
+    "graph": "star4",
+    "memory": "fixed",
+    "profile": "P5_initiating_mean",
+    "order": "forward",
+    "initial_total": 2.792893218813452,
+    "final_total": 0.05328889330770137,
+    "final_modes": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.9807852804032304,
+        0.19509032201612828
+      ],
+      [
+        0.9659258262890682,
+        -0.25881904510252074
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      0
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ],
+      [
+        -1.0,
+        1.2246467991473532e-16
+      ]
+    ],
+    "cumulative_B": 2.739604325505751,
+    "cumulative_R": 0.0,
+    "accepted_count": 5,
+    "accepted_categories": {
+      "pure_resolution": 5
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 24,
+      "period": 15,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 39,
+    "reason_counts": {
+      "no_strict_descent": 32,
+      "undefined_zero_resultant": 2,
+      "accepted": 5
+    },
+    "last_accepted_step": 23,
+    "schedule_period": 15,
+    "budget": 1024
+  },
+  {
+    "run": "star4/fixed/forward/P6_initiating_pure",
+    "graph": "star4",
+    "memory": "fixed",
+    "profile": "P6_initiating_pure",
+    "order": "forward",
+    "initial_total": 2.792893218813452,
+    "final_total": 0.0,
+    "final_modes": [
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ],
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ],
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ],
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      0
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ],
+      [
+        -1.0,
+        1.2246467991473532e-16
+      ]
+    ],
+    "cumulative_B": 3.7588190451025207,
+    "cumulative_R": 0.9659258262890683,
+    "accepted_count": 6,
+    "accepted_categories": {
+      "net_resolution": 1,
+      "generation_with_benefit": 1,
+      "pure_resolution": 4
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 12,
+      "period": 15,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 27,
+    "reason_counts": {
+      "no_strict_descent": 21,
+      "accepted": 6
+    },
+    "last_accepted_step": 11,
+    "schedule_period": 15,
+    "budget": 1024
+  },
+  {
+    "run": "star4/fixed/reverse/P1_initiating_B1",
+    "graph": "star4",
+    "memory": "fixed",
+    "profile": "P1_initiating_B1",
+    "order": "reverse",
+    "initial_total": 2.792893218813452,
+    "final_total": 0.0,
+    "final_modes": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        -1.0,
+        1.2246467991473532e-16
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      1
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ],
+      [
+        -1.0,
+        1.2246467991473532e-16
+      ]
+    ],
+    "cumulative_B": 2.7928932188134525,
+    "cumulative_R": 0.0,
+    "accepted_count": 3,
+    "accepted_categories": {
+      "pure_resolution": 3
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 8,
+      "period": 15,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 23,
+    "reason_counts": {
+      "accepted": 3,
+      "no_strict_descent": 20
+    },
+    "last_accepted_step": 7,
+    "schedule_period": 15,
+    "budget": 1024
+  },
+  {
+    "run": "star4/fixed/reverse/P2_complete_B1",
+    "graph": "star4",
+    "memory": "fixed",
+    "profile": "P2_complete_B1",
+    "order": "reverse",
+    "initial_total": 2.792893218813452,
+    "final_total": 0.0,
+    "final_modes": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        -1.0,
+        1.2246467991473532e-16
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      1
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ],
+      [
+        -1.0,
+        1.2246467991473532e-16
+      ]
+    ],
+    "cumulative_B": 2.7928932188134525,
+    "cumulative_R": 0.0,
+    "accepted_count": 3,
+    "accepted_categories": {
+      "pure_resolution": 3
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 8,
+      "period": 15,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 23,
+    "reason_counts": {
+      "accepted": 3,
+      "no_strict_descent": 20
+    },
+    "last_accepted_step": 7,
+    "schedule_period": 15,
+    "budget": 1024
+  },
+  {
+    "run": "star4/fixed/reverse/P3_total_relational",
+    "graph": "star4",
+    "memory": "fixed",
+    "profile": "P3_total_relational",
+    "order": "reverse",
+    "initial_total": 2.792893218813452,
+    "final_total": 0.0,
+    "final_modes": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        -1.0,
+        1.2246467991473532e-16
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      1
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ],
+      [
+        -1.0,
+        1.2246467991473532e-16
+      ]
+    ],
+    "cumulative_B": 2.7928932188134525,
+    "cumulative_R": 0.0,
+    "accepted_count": 3,
+    "accepted_categories": {
+      "pure_resolution": 3
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 8,
+      "period": 15,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 23,
+    "reason_counts": {
+      "accepted": 3,
+      "no_strict_descent": 20
+    },
+    "last_accepted_step": 7,
+    "schedule_period": 15,
+    "budget": 1024
+  },
+  {
+    "run": "star4/fixed/reverse/P4_P1_and_B_positive",
+    "graph": "star4",
+    "memory": "fixed",
+    "profile": "P4_P1_and_B_positive",
+    "order": "reverse",
+    "initial_total": 2.792893218813452,
+    "final_total": 0.0,
+    "final_modes": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        -1.0,
+        1.2246467991473532e-16
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      1
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ],
+      [
+        -1.0,
+        1.2246467991473532e-16
+      ]
+    ],
+    "cumulative_B": 2.7928932188134525,
+    "cumulative_R": 0.0,
+    "accepted_count": 3,
+    "accepted_categories": {
+      "pure_resolution": 3
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 8,
+      "period": 15,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 23,
+    "reason_counts": {
+      "accepted": 3,
+      "no_strict_descent": 20
+    },
+    "last_accepted_step": 7,
+    "schedule_period": 15,
+    "budget": 1024
+  },
+  {
+    "run": "star4/fixed/reverse/P5_initiating_mean",
+    "graph": "star4",
+    "memory": "fixed",
+    "profile": "P5_initiating_mean",
+    "order": "reverse",
+    "initial_total": 2.792893218813452,
+    "final_total": 0.0,
+    "final_modes": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        -1.0,
+        1.2246467991473532e-16
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      1
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ],
+      [
+        -1.0,
+        1.2246467991473532e-16
+      ]
+    ],
+    "cumulative_B": 2.7928932188134525,
+    "cumulative_R": 0.0,
+    "accepted_count": 3,
+    "accepted_categories": {
+      "pure_resolution": 3
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 8,
+      "period": 15,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 23,
+    "reason_counts": {
+      "accepted": 3,
+      "no_strict_descent": 20
+    },
+    "last_accepted_step": 7,
+    "schedule_period": 15,
+    "budget": 1024
+  },
+  {
+    "run": "star4/fixed/reverse/P6_initiating_pure",
+    "graph": "star4",
+    "memory": "fixed",
+    "profile": "P6_initiating_pure",
+    "order": "reverse",
+    "initial_total": 2.792893218813452,
+    "final_total": 0.0,
+    "final_modes": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        -1.0,
+        1.2246467991473532e-16
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      1
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ],
+      [
+        -1.0,
+        1.2246467991473532e-16
+      ]
+    ],
+    "cumulative_B": 2.7928932188134525,
+    "cumulative_R": 0.0,
+    "accepted_count": 3,
+    "accepted_categories": {
+      "pure_resolution": 3
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 8,
+      "period": 15,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 23,
+    "reason_counts": {
+      "accepted": 3,
+      "no_strict_descent": 20
+    },
+    "last_accepted_step": 7,
+    "schedule_period": 15,
+    "budget": 1024
+  },
+  {
+    "run": "star4/EMA025/forward/P1_initiating_B1",
+    "graph": "star4",
+    "memory": "EMA025",
+    "profile": "P1_initiating_B1",
+    "order": "forward",
+    "initial_total": 2.792893218813452,
+    "final_total": 0.23710185468287293,
+    "final_modes": [
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ],
+      [
+        0.8314696123025453,
+        -0.5555702330196022
+      ],
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ],
+      [
+        6.409875621278547e-17,
+        -1.0
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      0
+    ],
+    "final_anchors": [
+      [
+        0.9409101325237466,
+        -0.3386563486990103
+      ],
+      [
+        0.9535722557241231,
+        0.3011643290849824
+      ],
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ],
+      [
+        -0.8609594929707503,
+        -0.5086735214885367
+      ]
+    ],
+    "cumulative_B": 3.521717190419648,
+    "cumulative_R": 0.9659258262890683,
+    "accepted_count": 6,
+    "accepted_categories": {
+      "net_resolution": 1,
+      "generation_with_benefit": 1,
+      "pure_resolution": 4
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 26,
+      "period": 15,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 41,
+    "reason_counts": {
+      "no_strict_descent": 35,
+      "accepted": 6
+    },
+    "last_accepted_step": 25,
+    "schedule_period": 15,
+    "budget": 1024
+  },
+  {
+    "run": "star4/EMA025/forward/P2_complete_B1",
+    "graph": "star4",
+    "memory": "EMA025",
+    "profile": "P2_complete_B1",
+    "order": "forward",
+    "initial_total": 2.792893218813452,
+    "final_total": 0.12925027918997778,
+    "final_modes": [
+      [
+        0.8314696123025453,
+        -0.5555702330196022
+      ],
+      [
+        0.9359059267573258,
+        -0.35225004792123343
+      ],
+      [
+        0.8314696123025453,
+        -0.5555702330196022
+      ],
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      0
+    ],
+    "final_anchors": [
+      [
+        0.9186479042934241,
+        -0.39507724300103597
+      ],
+      [
+        0.9393777747294696,
+        0.34288394005014283
+      ],
+      [
+        0.6287369537888656,
+        -0.7776180572365188
+      ],
+      [
+        -0.8354736646811608,
+        -0.549530486528483
+      ]
+    ],
+    "cumulative_B": 3.835823282847166,
+    "cumulative_R": 1.1721803432236912,
+    "accepted_count": 9,
+    "accepted_categories": {
+      "net_resolution": 2,
+      "generation_with_benefit": 1,
+      "pure_resolution": 6
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 25,
+      "period": 15,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 40,
+    "reason_counts": {
+      "no_strict_descent": 31,
+      "accepted": 9
+    },
+    "last_accepted_step": 24,
+    "schedule_period": 15,
+    "budget": 1024
+  },
+  {
+    "run": "star4/EMA025/forward/P3_total_relational",
+    "graph": "star4",
+    "memory": "EMA025",
+    "profile": "P3_total_relational",
+    "order": "forward",
+    "initial_total": 2.792893218813452,
+    "final_total": 0.0,
+    "final_modes": [
+      [
+        0.8660254037844387,
+        -0.5
+      ],
+      [
+        0.8660254037844387,
+        -0.5
+      ],
+      [
+        0.8660254037844387,
+        -0.5
+      ],
+      [
+        0.8660254037844387,
+        -0.5
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      0
+    ],
+    "final_anchors": [
+      [
+        0.9917401207983118,
+        -0.1282635287170515
+      ],
+      [
+        0.9342506382163932,
+        0.3566170845490468
+      ],
+      [
+        0.6456310473185628,
+        -0.763649494688719
+      ],
+      [
+        -0.8296885829804702,
+        -0.5582265268435919
+      ]
+    ],
+    "cumulative_B": 3.2411809548974793,
+    "cumulative_R": 0.44828773608402683,
+    "accepted_count": 7,
+    "accepted_categories": {
+      "net_resolution": 1,
+      "pure_resolution": 6
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 12,
+      "period": 15,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 27,
+    "reason_counts": {
+      "no_strict_descent": 20,
+      "accepted": 7
+    },
+    "last_accepted_step": 11,
+    "schedule_period": 15,
+    "budget": 1024
+  },
+  {
+    "run": "star4/EMA025/forward/P4_P1_and_B_positive",
+    "graph": "star4",
+    "memory": "EMA025",
+    "profile": "P4_P1_and_B_positive",
+    "order": "forward",
+    "initial_total": 2.792893218813452,
+    "final_total": 0.23710185468287293,
+    "final_modes": [
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ],
+      [
+        0.8314696123025453,
+        -0.5555702330196022
+      ],
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ],
+      [
+        6.409875621278547e-17,
+        -1.0
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      0
+    ],
+    "final_anchors": [
+      [
+        0.9409101325237466,
+        -0.3386563486990103
+      ],
+      [
+        0.9535722557241231,
+        0.3011643290849824
+      ],
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ],
+      [
+        -0.8609594929707503,
+        -0.5086735214885367
+      ]
+    ],
+    "cumulative_B": 3.521717190419648,
+    "cumulative_R": 0.9659258262890683,
+    "accepted_count": 6,
+    "accepted_categories": {
+      "net_resolution": 1,
+      "generation_with_benefit": 1,
+      "pure_resolution": 4
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 26,
+      "period": 15,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 41,
+    "reason_counts": {
+      "no_strict_descent": 35,
+      "accepted": 6
+    },
+    "last_accepted_step": 25,
+    "schedule_period": 15,
+    "budget": 1024
+  },
+  {
+    "run": "star4/EMA025/forward/P5_initiating_mean",
+    "graph": "star4",
+    "memory": "EMA025",
+    "profile": "P5_initiating_mean",
+    "order": "forward",
+    "initial_total": 2.792893218813452,
+    "final_total": 0.05328889330770137,
+    "final_modes": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.9807852804032304,
+        0.19509032201612828
+      ],
+      [
+        0.9659258262890682,
+        -0.25881904510252074
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      0
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.8434576153933926,
+        0.5371957287943492
+      ],
+      [
+        0.7255706484191434,
+        -0.6881476833882563
+      ],
+      [
+        -1.0,
+        1.8369701987210297e-16
+      ]
+    ],
+    "cumulative_B": 2.739604325505751,
+    "cumulative_R": 0.0,
+    "accepted_count": 5,
+    "accepted_categories": {
+      "pure_resolution": 5
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 24,
+      "period": 15,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 39,
+    "reason_counts": {
+      "no_strict_descent": 32,
+      "undefined_zero_resultant": 2,
+      "accepted": 5
+    },
+    "last_accepted_step": 23,
+    "schedule_period": 15,
+    "budget": 1024
+  },
+  {
+    "run": "star4/EMA025/forward/P6_initiating_pure",
+    "graph": "star4",
+    "memory": "EMA025",
+    "profile": "P6_initiating_pure",
+    "order": "forward",
+    "initial_total": 2.792893218813452,
+    "final_total": 0.0,
+    "final_modes": [
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ],
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ],
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ],
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      0
+    ],
+    "final_anchors": [
+      [
+        0.9409101325237466,
+        -0.3386563486990103
+      ],
+      [
+        0.9706299105015347,
+        0.2405775900614658
+      ],
+      [
+        0.5000000000000001,
+        -0.8660254037844386
+      ],
+      [
+        -0.8354736646811608,
+        -0.549530486528483
+      ]
+    ],
+    "cumulative_B": 3.7588190451025207,
+    "cumulative_R": 0.9659258262890683,
+    "accepted_count": 6,
+    "accepted_categories": {
+      "net_resolution": 1,
+      "generation_with_benefit": 1,
+      "pure_resolution": 4
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 12,
+      "period": 15,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 27,
+    "reason_counts": {
+      "no_strict_descent": 21,
+      "accepted": 6
+    },
+    "last_accepted_step": 11,
+    "schedule_period": 15,
+    "budget": 1024
+  },
+  {
+    "run": "star4/EMA025/reverse/P1_initiating_B1",
+    "graph": "star4",
+    "memory": "EMA025",
+    "profile": "P1_initiating_B1",
+    "order": "reverse",
+    "initial_total": 2.792893218813452,
+    "final_total": 0.0,
+    "final_modes": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        -1.0,
+        1.2246467991473532e-16
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      1
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.8270715536040013,
+        0.5620966511366738
+      ],
+      [
+        0.6933752452815365,
+        -0.7205766921228921
+      ],
+      [
+        -1.0,
+        1.2246467991473532e-16
+      ]
+    ],
+    "cumulative_B": 2.7928932188134525,
+    "cumulative_R": 0.0,
+    "accepted_count": 3,
+    "accepted_categories": {
+      "pure_resolution": 3
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 8,
+      "period": 15,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 23,
+    "reason_counts": {
+      "accepted": 3,
+      "no_strict_descent": 20
+    },
+    "last_accepted_step": 7,
+    "schedule_period": 15,
+    "budget": 1024
+  },
+  {
+    "run": "star4/EMA025/reverse/P2_complete_B1",
+    "graph": "star4",
+    "memory": "EMA025",
+    "profile": "P2_complete_B1",
+    "order": "reverse",
+    "initial_total": 2.792893218813452,
+    "final_total": 0.0,
+    "final_modes": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        -1.0,
+        1.2246467991473532e-16
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      1
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.8270715536040013,
+        0.5620966511366738
+      ],
+      [
+        0.6933752452815365,
+        -0.7205766921228921
+      ],
+      [
+        -1.0,
+        1.2246467991473532e-16
+      ]
+    ],
+    "cumulative_B": 2.7928932188134525,
+    "cumulative_R": 0.0,
+    "accepted_count": 3,
+    "accepted_categories": {
+      "pure_resolution": 3
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 8,
+      "period": 15,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 23,
+    "reason_counts": {
+      "accepted": 3,
+      "no_strict_descent": 20
+    },
+    "last_accepted_step": 7,
+    "schedule_period": 15,
+    "budget": 1024
+  },
+  {
+    "run": "star4/EMA025/reverse/P3_total_relational",
+    "graph": "star4",
+    "memory": "EMA025",
+    "profile": "P3_total_relational",
+    "order": "reverse",
+    "initial_total": 2.792893218813452,
+    "final_total": 0.0,
+    "final_modes": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        -1.0,
+        1.2246467991473532e-16
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      1
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.8270715536040013,
+        0.5620966511366738
+      ],
+      [
+        0.6933752452815365,
+        -0.7205766921228921
+      ],
+      [
+        -1.0,
+        1.2246467991473532e-16
+      ]
+    ],
+    "cumulative_B": 2.7928932188134525,
+    "cumulative_R": 0.0,
+    "accepted_count": 3,
+    "accepted_categories": {
+      "pure_resolution": 3
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 8,
+      "period": 15,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 23,
+    "reason_counts": {
+      "accepted": 3,
+      "no_strict_descent": 20
+    },
+    "last_accepted_step": 7,
+    "schedule_period": 15,
+    "budget": 1024
+  },
+  {
+    "run": "star4/EMA025/reverse/P4_P1_and_B_positive",
+    "graph": "star4",
+    "memory": "EMA025",
+    "profile": "P4_P1_and_B_positive",
+    "order": "reverse",
+    "initial_total": 2.792893218813452,
+    "final_total": 0.0,
+    "final_modes": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        -1.0,
+        1.2246467991473532e-16
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      1
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.8270715536040013,
+        0.5620966511366738
+      ],
+      [
+        0.6933752452815365,
+        -0.7205766921228921
+      ],
+      [
+        -1.0,
+        1.2246467991473532e-16
+      ]
+    ],
+    "cumulative_B": 2.7928932188134525,
+    "cumulative_R": 0.0,
+    "accepted_count": 3,
+    "accepted_categories": {
+      "pure_resolution": 3
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 8,
+      "period": 15,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 23,
+    "reason_counts": {
+      "accepted": 3,
+      "no_strict_descent": 20
+    },
+    "last_accepted_step": 7,
+    "schedule_period": 15,
+    "budget": 1024
+  },
+  {
+    "run": "star4/EMA025/reverse/P5_initiating_mean",
+    "graph": "star4",
+    "memory": "EMA025",
+    "profile": "P5_initiating_mean",
+    "order": "reverse",
+    "initial_total": 2.792893218813452,
+    "final_total": 0.0,
+    "final_modes": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        -1.0,
+        1.2246467991473532e-16
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      1
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.8270715536040013,
+        0.5620966511366738
+      ],
+      [
+        0.6933752452815365,
+        -0.7205766921228921
+      ],
+      [
+        -1.0,
+        1.2246467991473532e-16
+      ]
+    ],
+    "cumulative_B": 2.7928932188134525,
+    "cumulative_R": 0.0,
+    "accepted_count": 3,
+    "accepted_categories": {
+      "pure_resolution": 3
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 8,
+      "period": 15,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 23,
+    "reason_counts": {
+      "accepted": 3,
+      "no_strict_descent": 20
+    },
+    "last_accepted_step": 7,
+    "schedule_period": 15,
+    "budget": 1024
+  },
+  {
+    "run": "star4/EMA025/reverse/P6_initiating_pure",
+    "graph": "star4",
+    "memory": "EMA025",
+    "profile": "P6_initiating_pure",
+    "order": "reverse",
+    "initial_total": 2.792893218813452,
+    "final_total": 0.0,
+    "final_modes": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        -1.0,
+        1.2246467991473532e-16
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      1
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.8270715536040013,
+        0.5620966511366738
+      ],
+      [
+        0.6933752452815365,
+        -0.7205766921228921
+      ],
+      [
+        -1.0,
+        1.2246467991473532e-16
+      ]
+    ],
+    "cumulative_B": 2.7928932188134525,
+    "cumulative_R": 0.0,
+    "accepted_count": 3,
+    "accepted_categories": {
+      "pure_resolution": 3
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 8,
+      "period": 15,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 23,
+    "reason_counts": {
+      "accepted": 3,
+      "no_strict_descent": 20
+    },
+    "last_accepted_step": 7,
+    "schedule_period": 15,
+    "budget": 1024
+  },
+  {
+    "run": "clamped_pair/none/forward/P1_initiating_B1",
+    "graph": "clamped_pair",
+    "memory": "none",
+    "profile": "P1_initiating_B1",
+    "order": "forward",
+    "initial_total": 2.5340741737109314,
+    "final_total": 5.744862363599168e-10,
+    "final_modes": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.9999999997127568,
+        2.3968449808418223e-05
+      ],
+      [
+        0.9999999997127568,
+        2.3968449808418223e-05
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      0
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      [
+        -0.4999999999999998,
+        0.8660254037844387
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "cumulative_B": 2.63583075635241,
+    "cumulative_R": 0.10175658321596548,
+    "accepted_count": 32,
+    "accepted_categories": {
+      "pure_resolution": 17,
+      "net_resolution": 15
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 136,
+      "period": 9,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 145,
+    "reason_counts": {
+      "no_strict_descent": 113,
+      "accepted": 32
+    },
+    "last_accepted_step": 135,
+    "schedule_period": 9,
+    "budget": 1024
+  },
+  {
+    "run": "clamped_pair/none/forward/P2_complete_B1",
+    "graph": "clamped_pair",
+    "memory": "none",
+    "profile": "P2_complete_B1",
+    "order": "forward",
+    "initial_total": 2.5340741737109314,
+    "final_total": 1.436215590899792e-10,
+    "final_modes": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.9999999999281892,
+        1.1984224905069709e-05
+      ],
+      [
+        0.9999999999281892,
+        1.1984224905069709e-05
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      0
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      [
+        -0.4999999999999998,
+        0.8660254037844387
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "cumulative_B": 2.7170877583712714,
+    "cumulative_R": 0.18301358480396046,
+    "accepted_count": 48,
+    "accepted_categories": {
+      "pure_resolution": 26,
+      "net_resolution": 15,
+      "balanced_redistribution": 7
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 82,
+      "period": 9,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 91,
+    "reason_counts": {
+      "no_strict_descent": 43,
+      "accepted": 48
+    },
+    "last_accepted_step": 81,
+    "schedule_period": 9,
+    "budget": 1024
+  },
+  {
+    "run": "clamped_pair/none/forward/P3_total_relational",
+    "graph": "clamped_pair",
+    "memory": "none",
+    "profile": "P3_total_relational",
+    "order": "forward",
+    "initial_total": 2.5340741737109314,
+    "final_total": 1.436215590899792e-10,
+    "final_modes": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.9999999999281892,
+        1.1984224905069709e-05
+      ],
+      [
+        0.9999999999281892,
+        1.1984224905069709e-05
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      0
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      [
+        -0.4999999999999998,
+        0.8660254037844387
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "cumulative_B": 2.6358307568550856,
+    "cumulative_R": 0.10175658328777637,
+    "accepted_count": 34,
+    "accepted_categories": {
+      "pure_resolution": 19,
+      "net_resolution": 15
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 145,
+      "period": 9,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 154,
+    "reason_counts": {
+      "no_strict_descent": 120,
+      "accepted": 34
+    },
+    "last_accepted_step": 144,
+    "schedule_period": 9,
+    "budget": 1024
+  },
+  {
+    "run": "clamped_pair/none/forward/P4_P1_and_B_positive",
+    "graph": "clamped_pair",
+    "memory": "none",
+    "profile": "P4_P1_and_B_positive",
+    "order": "forward",
+    "initial_total": 2.5340741737109314,
+    "final_total": 5.744862363599168e-10,
+    "final_modes": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.9999999997127568,
+        2.3968449808418223e-05
+      ],
+      [
+        0.9999999997127568,
+        2.3968449808418223e-05
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      0
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      [
+        -0.4999999999999998,
+        0.8660254037844387
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "cumulative_B": 2.63583075635241,
+    "cumulative_R": 0.10175658321596548,
+    "accepted_count": 32,
+    "accepted_categories": {
+      "pure_resolution": 17,
+      "net_resolution": 15
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 136,
+      "period": 9,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 145,
+    "reason_counts": {
+      "no_strict_descent": 113,
+      "accepted": 32
+    },
+    "last_accepted_step": 135,
+    "schedule_period": 9,
+    "budget": 1024
+  },
+  {
+    "run": "clamped_pair/none/forward/P5_initiating_mean",
+    "graph": "clamped_pair",
+    "memory": "none",
+    "profile": "P5_initiating_mean",
+    "order": "forward",
+    "initial_total": 2.5340741737109314,
+    "final_total": 5.744862363599168e-10,
+    "final_modes": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.9999999997127568,
+        2.3968449808418223e-05
+      ],
+      [
+        0.9999999997127568,
+        2.3968449808418223e-05
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      0
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      [
+        -0.4999999999999998,
+        0.8660254037844387
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "cumulative_B": 2.63583075635241,
+    "cumulative_R": 0.10175658321596548,
+    "accepted_count": 32,
+    "accepted_categories": {
+      "pure_resolution": 17,
+      "net_resolution": 15
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 136,
+      "period": 9,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 145,
+    "reason_counts": {
+      "no_strict_descent": 113,
+      "accepted": 32
+    },
+    "last_accepted_step": 135,
+    "schedule_period": 9,
+    "budget": 1024
+  },
+  {
+    "run": "clamped_pair/none/forward/P6_initiating_pure",
+    "graph": "clamped_pair",
+    "memory": "none",
+    "profile": "P6_initiating_pure",
+    "order": "forward",
+    "initial_total": 2.5340741737109314,
+    "final_total": 5.744862363599168e-10,
+    "final_modes": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.9999999997127568,
+        2.3968449808418223e-05
+      ],
+      [
+        0.9999999997127568,
+        2.3968449808418223e-05
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      0
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      [
+        -0.4999999999999998,
+        0.8660254037844387
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "cumulative_B": 2.63583075635241,
+    "cumulative_R": 0.10175658321596548,
+    "accepted_count": 32,
+    "accepted_categories": {
+      "pure_resolution": 17,
+      "net_resolution": 15
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 136,
+      "period": 9,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 145,
+    "reason_counts": {
+      "no_strict_descent": 113,
+      "accepted": 32
+    },
+    "last_accepted_step": 135,
+    "schedule_period": 9,
+    "budget": 1024
+  },
+  {
+    "run": "clamped_pair/none/reverse/P1_initiating_B1",
+    "graph": "clamped_pair",
+    "memory": "none",
+    "profile": "P1_initiating_B1",
+    "order": "reverse",
+    "initial_total": 2.5340741737109314,
+    "final_total": 5.744862363599168e-10,
+    "final_modes": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.9999999997127568,
+        2.3968449808418226e-05
+      ],
+      [
+        0.9999999997127568,
+        2.3968449808418226e-05
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      0
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      [
+        -0.4999999999999998,
+        0.8660254037844387
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "cumulative_B": 2.63583075635241,
+    "cumulative_R": 0.10175658321596581,
+    "accepted_count": 31,
+    "accepted_categories": {
+      "pure_resolution": 16,
+      "net_resolution": 15
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 69,
+      "period": 9,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 78,
+    "reason_counts": {
+      "no_strict_descent": 47,
+      "accepted": 31
+    },
+    "last_accepted_step": 68,
+    "schedule_period": 9,
+    "budget": 1024
+  },
+  {
+    "run": "clamped_pair/none/reverse/P2_complete_B1",
+    "graph": "clamped_pair",
+    "memory": "none",
+    "profile": "P2_complete_B1",
+    "order": "reverse",
+    "initial_total": 2.5340741737109314,
+    "final_total": 0.0,
+    "final_modes": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      0
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      [
+        -0.4999999999999998,
+        0.8660254037844387
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "cumulative_B": 2.686315108688358,
+    "cumulative_R": 0.15224093497742652,
+    "accepted_count": 5,
+    "accepted_categories": {
+      "pure_resolution": 3,
+      "net_resolution": 1,
+      "balanced_redistribution": 1
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 11,
+      "period": 9,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 20,
+    "reason_counts": {
+      "no_strict_descent": 15,
+      "accepted": 5
+    },
+    "last_accepted_step": 10,
+    "schedule_period": 9,
+    "budget": 1024
+  },
+  {
+    "run": "clamped_pair/none/reverse/P3_total_relational",
+    "graph": "clamped_pair",
+    "memory": "none",
+    "profile": "P3_total_relational",
+    "order": "reverse",
+    "initial_total": 2.5340741737109314,
+    "final_total": 0.0,
+    "final_modes": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      0
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      [
+        -0.4999999999999998,
+        0.8660254037844387
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "cumulative_B": 2.635830756998707,
+    "cumulative_R": 0.10175658328777681,
+    "accepted_count": 34,
+    "accepted_categories": {
+      "pure_resolution": 19,
+      "net_resolution": 15
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 78,
+      "period": 9,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 87,
+    "reason_counts": {
+      "no_strict_descent": 53,
+      "accepted": 34
+    },
+    "last_accepted_step": 77,
+    "schedule_period": 9,
+    "budget": 1024
+  },
+  {
+    "run": "clamped_pair/none/reverse/P4_P1_and_B_positive",
+    "graph": "clamped_pair",
+    "memory": "none",
+    "profile": "P4_P1_and_B_positive",
+    "order": "reverse",
+    "initial_total": 2.5340741737109314,
+    "final_total": 5.744862363599168e-10,
+    "final_modes": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.9999999997127568,
+        2.3968449808418226e-05
+      ],
+      [
+        0.9999999997127568,
+        2.3968449808418226e-05
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      0
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      [
+        -0.4999999999999998,
+        0.8660254037844387
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "cumulative_B": 2.63583075635241,
+    "cumulative_R": 0.10175658321596581,
+    "accepted_count": 31,
+    "accepted_categories": {
+      "pure_resolution": 16,
+      "net_resolution": 15
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 69,
+      "period": 9,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 78,
+    "reason_counts": {
+      "no_strict_descent": 47,
+      "accepted": 31
+    },
+    "last_accepted_step": 68,
+    "schedule_period": 9,
+    "budget": 1024
+  },
+  {
+    "run": "clamped_pair/none/reverse/P5_initiating_mean",
+    "graph": "clamped_pair",
+    "memory": "none",
+    "profile": "P5_initiating_mean",
+    "order": "reverse",
+    "initial_total": 2.5340741737109314,
+    "final_total": 5.744862363599168e-10,
+    "final_modes": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.9999999997127568,
+        2.3968449808418226e-05
+      ],
+      [
+        0.9999999997127568,
+        2.3968449808418226e-05
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      0
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      [
+        -0.4999999999999998,
+        0.8660254037844387
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "cumulative_B": 2.63583075635241,
+    "cumulative_R": 0.10175658321596581,
+    "accepted_count": 31,
+    "accepted_categories": {
+      "pure_resolution": 16,
+      "net_resolution": 15
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 69,
+      "period": 9,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 78,
+    "reason_counts": {
+      "no_strict_descent": 47,
+      "accepted": 31
+    },
+    "last_accepted_step": 68,
+    "schedule_period": 9,
+    "budget": 1024
+  },
+  {
+    "run": "clamped_pair/none/reverse/P6_initiating_pure",
+    "graph": "clamped_pair",
+    "memory": "none",
+    "profile": "P6_initiating_pure",
+    "order": "reverse",
+    "initial_total": 2.5340741737109314,
+    "final_total": 5.744862363599168e-10,
+    "final_modes": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.9999999997127568,
+        2.3968449808418226e-05
+      ],
+      [
+        0.9999999997127568,
+        2.3968449808418226e-05
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      0
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      [
+        -0.4999999999999998,
+        0.8660254037844387
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "cumulative_B": 2.63583075635241,
+    "cumulative_R": 0.10175658321596581,
+    "accepted_count": 31,
+    "accepted_categories": {
+      "pure_resolution": 16,
+      "net_resolution": 15
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 69,
+      "period": 9,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 78,
+    "reason_counts": {
+      "no_strict_descent": 47,
+      "accepted": 31
+    },
+    "last_accepted_step": 68,
+    "schedule_period": 9,
+    "budget": 1024
+  },
+  {
+    "run": "clamped_pair/fixed/forward/P1_initiating_B1",
+    "graph": "clamped_pair",
+    "memory": "fixed",
+    "profile": "P1_initiating_B1",
+    "order": "forward",
+    "initial_total": 2.5340741737109314,
+    "final_total": 0.2638655747829376,
+    "final_modes": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.9238795325112867,
+        0.3826834323650898
+      ],
+      [
+        0.8314696123025452,
+        0.5555702330196022
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      0
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      [
+        -0.4999999999999998,
+        0.8660254037844387
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "cumulative_B": 2.346329066416707,
+    "cumulative_R": 0.07612046748871348,
+    "accepted_count": 4,
+    "accepted_categories": {
+      "pure_resolution": 3,
+      "net_resolution": 1
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 14,
+      "period": 9,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 23,
+    "reason_counts": {
+      "no_strict_descent": 19,
+      "accepted": 4
+    },
+    "last_accepted_step": 13,
+    "schedule_period": 9,
+    "budget": 1024
+  },
+  {
+    "run": "clamped_pair/fixed/forward/P2_complete_B1",
+    "graph": "clamped_pair",
+    "memory": "fixed",
+    "profile": "P2_complete_B1",
+    "order": "forward",
+    "initial_total": 2.5340741737109314,
+    "final_total": 0.06708965719236393,
+    "final_modes": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.9807852804032304,
+        0.19509032201612828
+      ],
+      [
+        0.9569403357322088,
+        0.29028467725446233
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      0
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      [
+        -0.4999999999999998,
+        0.8660254037844387
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "cumulative_B": 2.56231970360405,
+    "cumulative_R": 0.09533518708548305,
+    "accepted_count": 6,
+    "accepted_categories": {
+      "pure_resolution": 4,
+      "net_resolution": 2
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 23,
+      "period": 9,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 32,
+    "reason_counts": {
+      "no_strict_descent": 26,
+      "accepted": 6
+    },
+    "last_accepted_step": 22,
+    "schedule_period": 9,
+    "budget": 1024
+  },
+  {
+    "run": "clamped_pair/fixed/forward/P3_total_relational",
+    "graph": "clamped_pair",
+    "memory": "fixed",
+    "profile": "P3_total_relational",
+    "order": "forward",
+    "initial_total": 2.5340741737109314,
+    "final_total": 1.436215590899792e-10,
+    "final_modes": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.9999999999281892,
+        1.1984224905069709e-05
+      ],
+      [
+        0.9999999999281892,
+        1.1984224905069709e-05
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      0
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      [
+        -0.4999999999999998,
+        0.8660254037844387
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "cumulative_B": 2.6358307568550856,
+    "cumulative_R": 0.10175658328777637,
+    "accepted_count": 34,
+    "accepted_categories": {
+      "pure_resolution": 19,
+      "net_resolution": 15
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 145,
+      "period": 9,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 154,
+    "reason_counts": {
+      "no_strict_descent": 120,
+      "accepted": 34
+    },
+    "last_accepted_step": 144,
+    "schedule_period": 9,
+    "budget": 1024
+  },
+  {
+    "run": "clamped_pair/fixed/forward/P4_P1_and_B_positive",
+    "graph": "clamped_pair",
+    "memory": "fixed",
+    "profile": "P4_P1_and_B_positive",
+    "order": "forward",
+    "initial_total": 2.5340741737109314,
+    "final_total": 0.2638655747829376,
+    "final_modes": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.9238795325112867,
+        0.3826834323650898
+      ],
+      [
+        0.8314696123025452,
+        0.5555702330196022
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      0
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      [
+        -0.4999999999999998,
+        0.8660254037844387
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "cumulative_B": 2.346329066416707,
+    "cumulative_R": 0.07612046748871348,
+    "accepted_count": 4,
+    "accepted_categories": {
+      "pure_resolution": 3,
+      "net_resolution": 1
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 14,
+      "period": 9,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 23,
+    "reason_counts": {
+      "no_strict_descent": 19,
+      "accepted": 4
+    },
+    "last_accepted_step": 13,
+    "schedule_period": 9,
+    "budget": 1024
+  },
+  {
+    "run": "clamped_pair/fixed/forward/P5_initiating_mean",
+    "graph": "clamped_pair",
+    "memory": "fixed",
+    "profile": "P5_initiating_mean",
+    "order": "forward",
+    "initial_total": 2.5340741737109314,
+    "final_total": 0.15224093497742652,
+    "final_modes": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.9238795325112867,
+        0.3826834323650898
+      ],
+      [
+        0.9238795325112867,
+        0.3826834323650898
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      0
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      [
+        -0.4999999999999998,
+        0.8660254037844387
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "cumulative_B": 2.4579537062222183,
+    "cumulative_R": 0.07612046748871348,
+    "accepted_count": 5,
+    "accepted_categories": {
+      "pure_resolution": 4,
+      "net_resolution": 1
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 15,
+      "period": 9,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 24,
+    "reason_counts": {
+      "no_strict_descent": 19,
+      "accepted": 5
+    },
+    "last_accepted_step": 14,
+    "schedule_period": 9,
+    "budget": 1024
+  },
+  {
+    "run": "clamped_pair/fixed/forward/P6_initiating_pure",
+    "graph": "clamped_pair",
+    "memory": "fixed",
+    "profile": "P6_initiating_pure",
+    "order": "forward",
+    "initial_total": 2.5340741737109314,
+    "final_total": 5.744862363599168e-10,
+    "final_modes": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.9999999997127568,
+        2.3968449808418223e-05
+      ],
+      [
+        0.9999999997127568,
+        2.3968449808418223e-05
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      0
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      [
+        -0.4999999999999998,
+        0.8660254037844387
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "cumulative_B": 2.63583075635241,
+    "cumulative_R": 0.10175658321596548,
+    "accepted_count": 32,
+    "accepted_categories": {
+      "pure_resolution": 17,
+      "net_resolution": 15
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 136,
+      "period": 9,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 145,
+    "reason_counts": {
+      "no_strict_descent": 113,
+      "accepted": 32
+    },
+    "last_accepted_step": 135,
+    "schedule_period": 9,
+    "budget": 1024
+  },
+  {
+    "run": "clamped_pair/fixed/reverse/P1_initiating_B1",
+    "graph": "clamped_pair",
+    "memory": "fixed",
+    "profile": "P1_initiating_B1",
+    "order": "reverse",
+    "initial_total": 2.5340741737109314,
+    "final_total": 0.2638655747829376,
+    "final_modes": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.9238795325112867,
+        0.3826834323650898
+      ],
+      [
+        0.8314696123025452,
+        0.5555702330196022
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      0
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      [
+        -0.4999999999999998,
+        0.8660254037844387
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "cumulative_B": 2.6392222852301592,
+    "cumulative_R": 0.3690136863021659,
+    "accepted_count": 4,
+    "accepted_categories": {
+      "pure_resolution": 2,
+      "balanced_redistribution": 1,
+      "net_resolution": 1
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 14,
+      "period": 9,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 23,
+    "reason_counts": {
+      "no_strict_descent": 19,
+      "accepted": 4
+    },
+    "last_accepted_step": 13,
+    "schedule_period": 9,
+    "budget": 1024
+  },
+  {
+    "run": "clamped_pair/fixed/reverse/P2_complete_B1",
+    "graph": "clamped_pair",
+    "memory": "fixed",
+    "profile": "P2_complete_B1",
+    "order": "reverse",
+    "initial_total": 2.5340741737109314,
+    "final_total": 0.0,
+    "final_modes": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      0
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      [
+        -0.4999999999999998,
+        0.8660254037844387
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "cumulative_B": 3.1198606113378364,
+    "cumulative_R": 0.5857864376269051,
+    "accepted_count": 4,
+    "accepted_categories": {
+      "pure_resolution": 2,
+      "balanced_redistribution": 2
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 11,
+      "period": 9,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 20,
+    "reason_counts": {
+      "no_strict_descent": 16,
+      "accepted": 4
+    },
+    "last_accepted_step": 10,
+    "schedule_period": 9,
+    "budget": 1024
+  },
+  {
+    "run": "clamped_pair/fixed/reverse/P3_total_relational",
+    "graph": "clamped_pair",
+    "memory": "fixed",
+    "profile": "P3_total_relational",
+    "order": "reverse",
+    "initial_total": 2.5340741737109314,
+    "final_total": 0.0,
+    "final_modes": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      0
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      [
+        -0.4999999999999998,
+        0.8660254037844387
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "cumulative_B": 2.635830756998707,
+    "cumulative_R": 0.10175658328777681,
+    "accepted_count": 34,
+    "accepted_categories": {
+      "pure_resolution": 19,
+      "net_resolution": 15
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 78,
+      "period": 9,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 87,
+    "reason_counts": {
+      "no_strict_descent": 53,
+      "accepted": 34
+    },
+    "last_accepted_step": 77,
+    "schedule_period": 9,
+    "budget": 1024
+  },
+  {
+    "run": "clamped_pair/fixed/reverse/P4_P1_and_B_positive",
+    "graph": "clamped_pair",
+    "memory": "fixed",
+    "profile": "P4_P1_and_B_positive",
+    "order": "reverse",
+    "initial_total": 2.5340741737109314,
+    "final_total": 0.2638655747829376,
+    "final_modes": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.9238795325112867,
+        0.3826834323650898
+      ],
+      [
+        0.8314696123025452,
+        0.5555702330196022
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      0
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      [
+        -0.4999999999999998,
+        0.8660254037844387
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "cumulative_B": 2.6392222852301592,
+    "cumulative_R": 0.3690136863021659,
+    "accepted_count": 4,
+    "accepted_categories": {
+      "pure_resolution": 2,
+      "balanced_redistribution": 1,
+      "net_resolution": 1
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 14,
+      "period": 9,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 23,
+    "reason_counts": {
+      "no_strict_descent": 19,
+      "accepted": 4
+    },
+    "last_accepted_step": 13,
+    "schedule_period": 9,
+    "budget": 1024
+  },
+  {
+    "run": "clamped_pair/fixed/reverse/P5_initiating_mean",
+    "graph": "clamped_pair",
+    "memory": "fixed",
+    "profile": "P5_initiating_mean",
+    "order": "reverse",
+    "initial_total": 2.5340741737109314,
+    "final_total": 0.15224093497742652,
+    "final_modes": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.9238795325112867,
+        0.3826834323650898
+      ],
+      [
+        0.9238795325112867,
+        0.3826834323650898
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      0
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      [
+        -0.4999999999999998,
+        0.8660254037844387
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "cumulative_B": 2.7508469250356704,
+    "cumulative_R": 0.3690136863021659,
+    "accepted_count": 4,
+    "accepted_categories": {
+      "pure_resolution": 2,
+      "balanced_redistribution": 1,
+      "net_resolution": 1
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 12,
+      "period": 9,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 21,
+    "reason_counts": {
+      "no_strict_descent": 17,
+      "accepted": 4
+    },
+    "last_accepted_step": 11,
+    "schedule_period": 9,
+    "budget": 1024
+  },
+  {
+    "run": "clamped_pair/fixed/reverse/P6_initiating_pure",
+    "graph": "clamped_pair",
+    "memory": "fixed",
+    "profile": "P6_initiating_pure",
+    "order": "reverse",
+    "initial_total": 2.5340741737109314,
+    "final_total": 5.744862363599168e-10,
+    "final_modes": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.9999999997127568,
+        2.3968449808418226e-05
+      ],
+      [
+        0.9999999997127568,
+        2.3968449808418226e-05
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      0
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      [
+        -0.4999999999999998,
+        0.8660254037844387
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "cumulative_B": 2.63583075635241,
+    "cumulative_R": 0.10175658321596581,
+    "accepted_count": 31,
+    "accepted_categories": {
+      "pure_resolution": 16,
+      "net_resolution": 15
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 69,
+      "period": 9,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 78,
+    "reason_counts": {
+      "no_strict_descent": 47,
+      "accepted": 31
+    },
+    "last_accepted_step": 68,
+    "schedule_period": 9,
+    "budget": 1024
+  },
+  {
+    "run": "clamped_pair/EMA025/forward/P1_initiating_B1",
+    "graph": "clamped_pair",
+    "memory": "EMA025",
+    "profile": "P1_initiating_B1",
+    "order": "forward",
+    "initial_total": 2.5340741737109314,
+    "final_total": 0.12399540508430762,
+    "final_modes": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.9569403357322088,
+        0.29028467725446233
+      ],
+      [
+        0.9238795325112867,
+        0.3826834323650898
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      0
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.8779272104594144,
+        0.4787941239561647
+      ],
+      [
+        0.37677202760463907,
+        0.926306018125052
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "cumulative_B": 2.529258900383128,
+    "cumulative_R": 0.11918013175650466,
+    "accepted_count": 7,
+    "accepted_categories": {
+      "pure_resolution": 4,
+      "net_resolution": 2,
+      "generation_with_benefit": 1
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 21,
+      "period": 9,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 30,
+    "reason_counts": {
+      "no_strict_descent": 23,
+      "accepted": 7
+    },
+    "last_accepted_step": 20,
+    "schedule_period": 9,
+    "budget": 1024
+  },
+  {
+    "run": "clamped_pair/EMA025/forward/P2_complete_B1",
+    "graph": "clamped_pair",
+    "memory": "EMA025",
+    "profile": "P2_complete_B1",
+    "order": "forward",
+    "initial_total": 2.5340741737109314,
+    "final_total": 0.009630546655606254,
+    "final_modes": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.9951847266721968,
+        0.0980171403295606
+      ],
+      [
+        0.9951847266721969,
+        0.09801714032956062
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      0
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.8997897516545916,
+        0.43632373625253107
+      ],
+      [
+        0.8379291497077196,
+        0.545779021280681
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "cumulative_B": 2.624594087468611,
+    "cumulative_R": 0.10015046041328624,
+    "accepted_count": 10,
+    "accepted_categories": {
+      "pure_resolution": 7,
+      "net_resolution": 3
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 33,
+      "period": 9,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 42,
+    "reason_counts": {
+      "no_strict_descent": 32,
+      "accepted": 10
+    },
+    "last_accepted_step": 32,
+    "schedule_period": 9,
+    "budget": 1024
+  },
+  {
+    "run": "clamped_pair/EMA025/forward/P3_total_relational",
+    "graph": "clamped_pair",
+    "memory": "EMA025",
+    "profile": "P3_total_relational",
+    "order": "forward",
+    "initial_total": 2.5340741737109314,
+    "final_total": 1.436215590899792e-10,
+    "final_modes": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.9999999999281892,
+        1.1984224905069709e-05
+      ],
+      [
+        0.9999999999281892,
+        1.1984224905069709e-05
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      0
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.9999282324134751,
+        0.011980401598592007
+      ],
+      [
+        0.9997374664366828,
+        0.022912839255807758
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "cumulative_B": 2.6358307568550856,
+    "cumulative_R": 0.10175658328777637,
+    "accepted_count": 34,
+    "accepted_categories": {
+      "pure_resolution": 19,
+      "net_resolution": 15
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 145,
+      "period": 9,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 154,
+    "reason_counts": {
+      "no_strict_descent": 120,
+      "accepted": 34
+    },
+    "last_accepted_step": 144,
+    "schedule_period": 9,
+    "budget": 1024
+  },
+  {
+    "run": "clamped_pair/EMA025/forward/P4_P1_and_B_positive",
+    "graph": "clamped_pair",
+    "memory": "EMA025",
+    "profile": "P4_P1_and_B_positive",
+    "order": "forward",
+    "initial_total": 2.5340741737109314,
+    "final_total": 0.12399540508430762,
+    "final_modes": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.9569403357322088,
+        0.29028467725446233
+      ],
+      [
+        0.9238795325112867,
+        0.3826834323650898
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      0
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.8779272104594144,
+        0.4787941239561647
+      ],
+      [
+        0.37677202760463907,
+        0.926306018125052
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "cumulative_B": 2.529258900383128,
+    "cumulative_R": 0.11918013175650466,
+    "accepted_count": 7,
+    "accepted_categories": {
+      "pure_resolution": 4,
+      "net_resolution": 2,
+      "generation_with_benefit": 1
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 21,
+      "period": 9,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 30,
+    "reason_counts": {
+      "no_strict_descent": 23,
+      "accepted": 7
+    },
+    "last_accepted_step": 20,
+    "schedule_period": 9,
+    "budget": 1024
+  },
+  {
+    "run": "clamped_pair/EMA025/forward/P5_initiating_mean",
+    "graph": "clamped_pair",
+    "memory": "EMA025",
+    "profile": "P5_initiating_mean",
+    "order": "forward",
+    "initial_total": 2.5340741737109314,
+    "final_total": 3.885890276222881e-09,
+    "final_modes": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.9999999980570549,
+        6.233690913083076e-05
+      ],
+      [
+        0.9999999980570549,
+        6.233690913083076e-05
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      0
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.9999999878553143,
+        0.0001558504775789559
+      ],
+      [
+        0.9999999864473995,
+        0.0001646365720858838
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "cumulative_B": 2.70887373836242,
+    "cumulative_R": 0.17479956853738088,
+    "accepted_count": 120,
+    "accepted_categories": {
+      "pure_resolution": 62,
+      "net_resolution": 30,
+      "generation_with_benefit": 28
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 276,
+      "period": 9,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 285,
+    "reason_counts": {
+      "no_strict_descent": 165,
+      "accepted": 120
+    },
+    "last_accepted_step": 275,
+    "schedule_period": 9,
+    "budget": 1024
+  },
+  {
+    "run": "clamped_pair/EMA025/forward/P6_initiating_pure",
+    "graph": "clamped_pair",
+    "memory": "EMA025",
+    "profile": "P6_initiating_pure",
+    "order": "forward",
+    "initial_total": 2.5340741737109314,
+    "final_total": 5.744862363599168e-10,
+    "final_modes": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.9999999997127568,
+        2.3968449808418223e-05
+      ],
+      [
+        0.9999999997127568,
+        2.3968449808418223e-05
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      0
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.999872479520903,
+        0.015969492688290485
+      ],
+      [
+        0.9995334296949485,
+        0.03054378696647561
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "cumulative_B": 2.63583075635241,
+    "cumulative_R": 0.10175658321596548,
+    "accepted_count": 32,
+    "accepted_categories": {
+      "pure_resolution": 17,
+      "net_resolution": 15
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 136,
+      "period": 9,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 145,
+    "reason_counts": {
+      "no_strict_descent": 113,
+      "accepted": 32
+    },
+    "last_accepted_step": 135,
+    "schedule_period": 9,
+    "budget": 1024
+  },
+  {
+    "run": "clamped_pair/EMA025/reverse/P1_initiating_B1",
+    "graph": "clamped_pair",
+    "memory": "EMA025",
+    "profile": "P1_initiating_B1",
+    "order": "reverse",
+    "initial_total": 2.5340741737109314,
+    "final_total": 0.12399540508430762,
+    "final_modes": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.9569403357322088,
+        0.29028467725446233
+      ],
+      [
+        0.9238795325112867,
+        0.3826834323650898
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      0
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.8779272104594144,
+        0.4787941239561647
+      ],
+      [
+        0.29376342230366664,
+        0.9558781573592094
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "cumulative_B": 2.82215211919658,
+    "cumulative_R": 0.4120733505699571,
+    "accepted_count": 6,
+    "accepted_categories": {
+      "pure_resolution": 2,
+      "balanced_redistribution": 1,
+      "net_resolution": 2,
+      "generation_with_benefit": 1
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 25,
+      "period": 9,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 34,
+    "reason_counts": {
+      "no_strict_descent": 28,
+      "accepted": 6
+    },
+    "last_accepted_step": 24,
+    "schedule_period": 9,
+    "budget": 1024
+  },
+  {
+    "run": "clamped_pair/EMA025/reverse/P2_complete_B1",
+    "graph": "clamped_pair",
+    "memory": "EMA025",
+    "profile": "P2_complete_B1",
+    "order": "reverse",
+    "initial_total": 2.5340741737109314,
+    "final_total": 0.0,
+    "final_modes": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      0
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.8270715536040013,
+        0.5620966511366738
+      ],
+      [
+        0.34861313695901897,
+        0.9372667073675414
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "cumulative_B": 3.1198606113378364,
+    "cumulative_R": 0.5857864376269051,
+    "accepted_count": 4,
+    "accepted_categories": {
+      "pure_resolution": 2,
+      "balanced_redistribution": 2
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 11,
+      "period": 9,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 20,
+    "reason_counts": {
+      "no_strict_descent": 16,
+      "accepted": 4
+    },
+    "last_accepted_step": 10,
+    "schedule_period": 9,
+    "budget": 1024
+  },
+  {
+    "run": "clamped_pair/EMA025/reverse/P3_total_relational",
+    "graph": "clamped_pair",
+    "memory": "EMA025",
+    "profile": "P3_total_relational",
+    "order": "reverse",
+    "initial_total": 2.5340741737109314,
+    "final_total": 0.0,
+    "final_modes": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      0
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.9999596302798829,
+        0.008985422111393566
+      ],
+      [
+        0.9997358196139308,
+        0.02298458137234892
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "cumulative_B": 2.635830756998707,
+    "cumulative_R": 0.10175658328777681,
+    "accepted_count": 34,
+    "accepted_categories": {
+      "pure_resolution": 19,
+      "net_resolution": 15
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 78,
+      "period": 9,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 87,
+    "reason_counts": {
+      "no_strict_descent": 53,
+      "accepted": 34
+    },
+    "last_accepted_step": 77,
+    "schedule_period": 9,
+    "budget": 1024
+  },
+  {
+    "run": "clamped_pair/EMA025/reverse/P4_P1_and_B_positive",
+    "graph": "clamped_pair",
+    "memory": "EMA025",
+    "profile": "P4_P1_and_B_positive",
+    "order": "reverse",
+    "initial_total": 2.5340741737109314,
+    "final_total": 0.12399540508430762,
+    "final_modes": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.9569403357322088,
+        0.29028467725446233
+      ],
+      [
+        0.9238795325112867,
+        0.3826834323650898
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      0
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.8779272104594144,
+        0.4787941239561647
+      ],
+      [
+        0.29376342230366664,
+        0.9558781573592094
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "cumulative_B": 2.82215211919658,
+    "cumulative_R": 0.4120733505699571,
+    "accepted_count": 6,
+    "accepted_categories": {
+      "pure_resolution": 2,
+      "balanced_redistribution": 1,
+      "net_resolution": 2,
+      "generation_with_benefit": 1
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 25,
+      "period": 9,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 34,
+    "reason_counts": {
+      "no_strict_descent": 28,
+      "accepted": 6
+    },
+    "last_accepted_step": 24,
+    "schedule_period": 9,
+    "budget": 1024
+  },
+  {
+    "run": "clamped_pair/EMA025/reverse/P5_initiating_mean",
+    "graph": "clamped_pair",
+    "memory": "EMA025",
+    "profile": "P5_initiating_mean",
+    "order": "reverse",
+    "initial_total": 2.5340741737109314,
+    "final_total": 0.07423295486807469,
+    "final_modes": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.9700312531945441,
+        0.2429801799032639
+      ],
+      [
+        0.9569403357322088,
+        0.29028467725446233
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      0
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.8836404511950257,
+        0.46816615961841107
+      ],
+      [
+        0.5030767288298997,
+        0.8642417514271151
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "cumulative_B": 2.8588236519504777,
+    "cumulative_R": 0.3989824331076218,
+    "accepted_count": 7,
+    "accepted_categories": {
+      "pure_resolution": 3,
+      "balanced_redistribution": 1,
+      "net_resolution": 2,
+      "generation_with_benefit": 1
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 25,
+      "period": 9,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 34,
+    "reason_counts": {
+      "no_strict_descent": 27,
+      "accepted": 7
+    },
+    "last_accepted_step": 24,
+    "schedule_period": 9,
+    "budget": 1024
+  },
+  {
+    "run": "clamped_pair/EMA025/reverse/P6_initiating_pure",
+    "graph": "clamped_pair",
+    "memory": "EMA025",
+    "profile": "P6_initiating_pure",
+    "order": "reverse",
+    "initial_total": 2.5340741737109314,
+    "final_total": 5.744862363599168e-10,
+    "final_modes": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.9999999997127568,
+        2.3968449808418226e-05
+      ],
+      [
+        0.9999999997127568,
+        2.3968449808418226e-05
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "final_bits": [
+      0,
+      0,
+      0
+    ],
+    "final_anchors": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.999872479520903,
+        0.015969492688290485
+      ],
+      [
+        0.9995303804443397,
+        0.03064340987542547
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ],
+    "cumulative_B": 2.63583075635241,
+    "cumulative_R": 0.10175658321596581,
+    "accepted_count": 31,
+    "accepted_categories": {
+      "pure_resolution": 16,
+      "net_resolution": 15
+    },
+    "classification": "proposal_stationary",
+    "recurrence": {
+      "first_step": 69,
+      "period": 9,
+      "accepted_in_period": 0
+    },
+    "opportunities_recorded": 78,
+    "reason_counts": {
+      "no_strict_descent": 47,
+      "accepted": 31
+    },
+    "last_accepted_step": 68,
+    "schedule_period": 9,
+    "budget": 1024
+  }
+]

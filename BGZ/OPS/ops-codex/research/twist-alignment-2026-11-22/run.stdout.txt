@@ -1,0 +1,4 @@
+Completed primary A
+Completed primary B
+Completed primary C
+{"runs": 167, "seconds": 11.61, "status": "completed; hypotheses evaluated separately"}

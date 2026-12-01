@@ -1,0 +1,120 @@
+{
+  "classification": "numerical Delaunay diagnostics; exact coordinate shadow counts",
+  "scipy": "1.16.3",
+  "qhull_options": "Qbb Qc Qz Q12; no QJ",
+  "comparisons": {
+    "native": {
+      "points": 120,
+      "hull_facets": 600,
+      "native_tetrahedra": 600,
+      "native_tetrahedra_on_joint_hull": 600,
+      "classification": "numerically supported",
+      "delaunay_4simplices": 580,
+      "delaunay_edges": 827,
+      "edges_beyond_native_union": 107,
+      "native_edges_missing": 0,
+      "native_tetrahedra_as_Delaunay_3faces": 600,
+      "omitted_coplanar": 0
+    },
+    "shared24": {
+      "points": 216,
+      "hull_facets": 1406,
+      "native_tetrahedra": 1200,
+      "native_tetrahedra_on_joint_hull": 13,
+      "classification": "numerically supported",
+      "delaunay_4simplices": 1156,
+      "delaunay_edges": 1607,
+      "edges_beyond_native_union": 668,
+      "native_edges_missing": 501,
+      "native_tetrahedra_as_Delaunay_3faces": 54,
+      "omitted_coplanar": 0
+    },
+    "shared_pair": {
+      "points": 238,
+      "hull_facets": 1640,
+      "native_tetrahedra": 1200,
+      "native_tetrahedra_on_joint_hull": 0,
+      "classification": "numerically supported",
+      "delaunay_4simplices": 1598,
+      "delaunay_edges": 2086,
+      "edges_beyond_native_union": 1061,
+      "native_edges_missing": 415,
+      "native_tetrahedra_as_Delaunay_3faces": 0,
+      "omitted_coplanar": 0
+    },
+    "shared_facet": {
+      "points": 236,
+      "hull_facets": 922,
+      "native_tetrahedra": 1199,
+      "native_tetrahedra_on_joint_hull": 562,
+      "classification": "numerically supported",
+      "delaunay_4simplices": 2430,
+      "delaunay_edges": 2235,
+      "edges_beyond_native_union": 801,
+      "native_edges_missing": 0,
+      "native_tetrahedra_as_Delaunay_3faces": 1199,
+      "omitted_coplanar": 0
+    }
+  },
+  "perturbations": [
+    {
+      "seed": 4,
+      "sigma": 1e-07,
+      "hull_equals_native": true,
+      "Delaunay_4simplices": 938,
+      "simplices_changed_from_unperturbed": 1512
+    },
+    {
+      "seed": 17,
+      "sigma": 1e-07,
+      "hull_equals_native": true,
+      "Delaunay_4simplices": 922,
+      "simplices_changed_from_unperturbed": 1486
+    }
+  ],
+  "coordinate_forgetting_shadow": {
+    "native": {
+      "vertices_before": 120,
+      "distinct_R3_images": 75,
+      "injective_on_vertices": false,
+      "collapsed_native_edges": 12
+    },
+    "shared24": {
+      "vertices_before": 216,
+      "distinct_R3_images": 135,
+      "injective_on_vertices": false,
+      "collapsed_native_edges": 24
+    },
+    "shared_pair": {
+      "vertices_before": 238,
+      "distinct_R3_images": 149,
+      "injective_on_vertices": false,
+      "collapsed_native_edges": 24
+    },
+    "shared_facet": {
+      "vertices_before": 236,
+      "distinct_R3_images": 176,
+      "injective_on_vertices": false,
+      "collapsed_native_edges": 12
+    },
+    "native_polar_dual": {
+      "vertices_before": 600,
+      "distinct_R3_images": 330,
+      "collapsed_dual_edges": 20
+    }
+  },
+  "exact_support_gate_for_600_A_tetrahedra": {
+    "shared24": {
+      "violated_by_other_enclosure": 384,
+      "part_of_larger_flat_face": 216
+    },
+    "shared_facet": {
+      "violated_by_other_enclosure": 273,
+      "part_of_larger_flat_face": 54,
+      "strict_tetrahedral_face": 273
+    }
+  },
+  "exact_lift_degeneracy": "all centered radius-1 points satisfy squared norm=1; lifted affine rank=4, not 5",
+  "spherical_alternative": "exact supporting tetrahedra on native S3, certified in geometry.py",
+  "seconds": 2.934
+}

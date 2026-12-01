@@ -1,0 +1,1 @@
+Verified A2 makes no seam proposals among its supplied cut representatives; single-frame counterexample; all nine bridge basis signs independently affected by one bridge edit.

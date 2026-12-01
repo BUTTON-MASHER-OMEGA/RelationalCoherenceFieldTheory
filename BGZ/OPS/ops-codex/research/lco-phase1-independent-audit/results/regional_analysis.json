@@ -1,0 +1,878 @@
+{
+  "nonmonotonic_region_run_pairs": 237,
+  "examples": [
+    {
+      "run": "star4/partial/none/forward/P1_initiating_B1",
+      "region": "whole"
+    },
+    {
+      "run": "star4/partial/none/forward/P1_initiating_B1",
+      "region": "left"
+    },
+    {
+      "run": "star4/partial/none/forward/P1_initiating_B1",
+      "region": "focal"
+    },
+    {
+      "run": "star4/partial/none/forward/P2_complete_B1",
+      "region": "whole"
+    },
+    {
+      "run": "star4/partial/none/forward/P2_complete_B1",
+      "region": "left"
+    },
+    {
+      "run": "star4/partial/none/forward/P2_complete_B1",
+      "region": "focal"
+    },
+    {
+      "run": "star4/partial/none/forward/P4_P1_and_B_positive",
+      "region": "whole"
+    },
+    {
+      "run": "star4/partial/none/forward/P4_P1_and_B_positive",
+      "region": "left"
+    },
+    {
+      "run": "star4/partial/none/forward/P4_P1_and_B_positive",
+      "region": "focal"
+    },
+    {
+      "run": "star4/partial/none/forward/P6_initiating_pure",
+      "region": "whole"
+    },
+    {
+      "run": "star4/partial/none/forward/P6_initiating_pure",
+      "region": "left"
+    },
+    {
+      "run": "star4/partial/none/forward/P6_initiating_pure",
+      "region": "focal"
+    },
+    {
+      "run": "star4/partial/fixed/forward/P1_initiating_B1",
+      "region": "whole"
+    },
+    {
+      "run": "star4/partial/fixed/forward/P1_initiating_B1",
+      "region": "left"
+    },
+    {
+      "run": "star4/partial/fixed/forward/P1_initiating_B1",
+      "region": "focal"
+    },
+    {
+      "run": "star4/partial/fixed/forward/P2_complete_B1",
+      "region": "whole"
+    },
+    {
+      "run": "star4/partial/fixed/forward/P2_complete_B1",
+      "region": "left"
+    },
+    {
+      "run": "star4/partial/fixed/forward/P2_complete_B1",
+      "region": "focal"
+    },
+    {
+      "run": "star4/partial/fixed/forward/P4_P1_and_B_positive",
+      "region": "whole"
+    },
+    {
+      "run": "star4/partial/fixed/forward/P4_P1_and_B_positive",
+      "region": "left"
+    },
+    {
+      "run": "star4/partial/fixed/forward/P4_P1_and_B_positive",
+      "region": "focal"
+    },
+    {
+      "run": "star4/partial/fixed/forward/P6_initiating_pure",
+      "region": "whole"
+    },
+    {
+      "run": "star4/partial/fixed/forward/P6_initiating_pure",
+      "region": "left"
+    },
+    {
+      "run": "star4/partial/fixed/forward/P6_initiating_pure",
+      "region": "focal"
+    },
+    {
+      "run": "star4/partial/EMA025/forward/P1_initiating_B1",
+      "region": "whole"
+    }
+  ],
+  "regional_increase_during_global_descent": [
+    {
+      "run": "star4/fixed/forward/P2_complete_B1",
+      "step": 15,
+      "region": "right",
+      "before": {
+        "constraint_count": 2,
+        "total": 0.0,
+        "mean": 0.0,
+        "coherence": 1.0,
+        "variance": 0.0,
+        "maximum": 0.0,
+        "internal": 0.0,
+        "boundary": 0.0,
+        "cumulative_B": 2.5,
+        "cumulative_R": 0.0,
+        "accepted_count": 4
+      },
+      "after": {
+        "constraint_count": 2,
+        "total": 0.20625451693462304,
+        "mean": 0.10312725846731152,
+        "coherence": 0.8968727415326885,
+        "variance": 0.0,
+        "maximum": 0.10312725846731152,
+        "internal": 0.0,
+        "boundary": 0.20625451693462304,
+        "cumulative_B": 2.5,
+        "cumulative_R": 0.20625451693462304,
+        "accepted_count": 5
+      },
+      "whole_delta": -0.08185679558934467
+    },
+    {
+      "run": "star4/EMA025/forward/P2_complete_B1",
+      "step": 15,
+      "region": "right",
+      "before": {
+        "constraint_count": 2,
+        "total": 0.0,
+        "mean": 0.0,
+        "coherence": 1.0,
+        "variance": 0.0,
+        "maximum": 0.0,
+        "internal": 0.0,
+        "boundary": 0.0,
+        "cumulative_B": 2.5,
+        "cumulative_R": 0.0,
+        "accepted_count": 4
+      },
+      "after": {
+        "constraint_count": 2,
+        "total": 0.20625451693462304,
+        "mean": 0.10312725846731152,
+        "coherence": 0.8968727415326885,
+        "variance": 0.0,
+        "maximum": 0.10312725846731152,
+        "internal": 0.0,
+        "boundary": 0.20625451693462304,
+        "cumulative_B": 2.5,
+        "cumulative_R": 0.20625451693462304,
+        "accepted_count": 5
+      },
+      "whole_delta": -0.08185679558934467
+    },
+    {
+      "run": "clamped_pair/none/forward/P1_initiating_B1",
+      "step": 6,
+      "region": "left",
+      "before": {
+        "constraint_count": 2,
+        "total": 0.2928932188134522,
+        "mean": 0.1464466094067261,
+        "coherence": 0.853553390593274,
+        "variance": 0.021446609406726262,
+        "maximum": 0.2928932188134524,
+        "internal": 0.2928932188134524,
+        "boundary": -2.220446049250313e-16,
+        "cumulative_B": 0.7411809548974793,
+        "cumulative_R": 0.0,
+        "accepted_count": 2
+      },
+      "after": {
+        "constraint_count": 2,
+        "total": 0.3690136863021657,
+        "mean": 0.18450684315108284,
+        "coherence": 0.8154931568489172,
+        "variance": 0.011747606429224301,
+        "maximum": 0.2928932188134524,
+        "internal": 0.2928932188134524,
+        "boundary": 0.07612046748871326,
+        "cumulative_B": 0.7411809548974793,
+        "cumulative_R": 0.07612046748871348,
+        "accepted_count": 3
+      },
+      "whole_delta": -0.14065228383602568
+    },
+    {
+      "run": "clamped_pair/none/forward/P1_initiating_B1",
+      "step": 15,
+      "region": "left",
+      "before": {
+        "constraint_count": 2,
+        "total": 0.07612046748871326,
+        "mean": 0.03806023374435663,
+        "coherence": 0.9619397662556434,
+        "variance": 0.0014485813926750633,
+        "maximum": 0.07612046748871326,
+        "internal": 0.07612046748871326,
+        "boundary": 0.0,
+        "cumulative_B": 1.0340741737109318,
+        "cumulative_R": 0.07612046748871348,
+        "accepted_count": 4
+      },
+      "after": {
+        "constraint_count": 2,
+        "total": 0.09533518708548283,
+        "mean": 0.047667593542741415,
+        "coherence": 0.9523324064572586,
+        "variance": 0.0008095660357853634,
+        "maximum": 0.07612046748871326,
+        "internal": 0.07612046748871326,
+        "boundary": 0.01921471959676957,
+        "cumulative_B": 1.0340741737109318,
+        "cumulative_R": 0.09533518708548305,
+        "accepted_count": 5
+      },
+      "whole_delta": -0.03769102829517412
+    },
+    {
+      "run": "clamped_pair/none/forward/P1_initiating_B1",
+      "step": 24,
+      "region": "left",
+      "before": {
+        "constraint_count": 2,
+        "total": 0.01921471959676957,
+        "mean": 0.009607359798384785,
+        "coherence": 0.9903926402016152,
+        "variance": 9.230136229562014e-05,
+        "maximum": 0.01921471959676957,
+        "internal": 0.01921471959676957,
+        "boundary": 0.0,
+        "cumulative_B": 1.110194641199645,
+        "cumulative_R": 0.09533518708548305,
+        "accepted_count": 6
+      },
+      "after": {
+        "constraint_count": 2,
+        "total": 0.02402999292457275,
+        "mean": 0.012014996462286376,
+        "coherence": 0.9879850035377136,
+        "variance": 5.18360132132125e-05,
+        "maximum": 0.01921471959676957,
+        "internal": 0.01921471959676957,
+        "boundary": 0.004815273327803182,
+        "cumulative_B": 1.110194641199645,
+        "cumulative_R": 0.10015046041328624,
+        "accepted_count": 7
+      },
+      "whole_delta": -0.009584172941163205
+    },
+    {
+      "run": "clamped_pair/none/forward/P1_initiating_B1",
+      "step": 33,
+      "region": "left",
+      "before": {
+        "constraint_count": 2,
+        "total": 0.004815273327803293,
+        "mean": 0.0024076366639016467,
+        "coherence": 0.9975923633360984,
+        "variance": 5.796714305362916e-06,
+        "maximum": 0.004815273327803182,
+        "internal": 0.004815273327803182,
+        "boundary": 1.1102230246251565e-16,
+        "cumulative_B": 1.1294093607964144,
+        "cumulative_R": 0.10015046041328624,
+        "accepted_count": 8
+      },
+      "after": {
+        "constraint_count": 2,
+        "total": 0.006019817122630777,
+        "mean": 0.0030099085613153886,
+        "coherence": 0.9969900914386847,
+        "variance": 3.2593419400755257e-06,
+        "maximum": 0.004815273327803182,
+        "internal": 0.004815273327803182,
+        "boundary": 0.001204543794827595,
+        "cumulative_B": 1.1294093607964144,
+        "cumulative_R": 0.10135500420811372,
+        "accepted_count": 9
+      },
+      "whole_delta": -0.0024061857381481033
+    },
+    {
+      "run": "clamped_pair/none/forward/P1_initiating_B1",
+      "step": 42,
+      "region": "left",
+      "before": {
+        "constraint_count": 2,
+        "total": 0.001204543794827595,
+        "mean": 0.0006022718974137975,
+        "coherence": 0.9993977281025862,
+        "variance": 3.6273143841441584e-07,
+        "maximum": 0.001204543794827595,
+        "internal": 0.001204543794827595,
+        "boundary": 0.0,
+        "cumulative_B": 1.1342246341242177,
+        "cumulative_R": 0.10135500420811372,
+        "accepted_count": 10
+      },
+      "after": {
+        "constraint_count": 2,
+        "total": 0.001505725098623345,
+        "mean": 0.0007528625493116725,
+        "coherence": 0.9992471374506884,
+        "variance": 2.0401594755081503e-07,
+        "maximum": 0.001204543794827595,
+        "internal": 0.001204543794827595,
+        "boundary": 0.00030118130379575003,
+        "cumulative_B": 1.1342246341242177,
+        "cumulative_R": 0.10165618551190947,
+        "accepted_count": 11
+      },
+      "whole_delta": -0.0006021811872360949
+    },
+    {
+      "run": "clamped_pair/none/forward/P1_initiating_B1",
+      "step": 51,
+      "region": "left",
+      "before": {
+        "constraint_count": 2,
+        "total": 0.00030118130379575003,
+        "mean": 0.00015059065189787502,
+        "coherence": 0.9998494093481021,
+        "variance": 2.2677544439026967e-08,
+        "maximum": 0.00030118130379575003,
+        "internal": 0.00030118130379575003,
+        "boundary": 0.0,
+        "cumulative_B": 1.1354291779190453,
+        "cumulative_R": 0.10165618551190947,
+        "accepted_count": 12
+      },
+      "after": {
+        "constraint_count": 2,
+        "total": 0.00037647946465124704,
+        "mean": 0.00018823973232562352,
+        "coherence": 0.9998117602676744,
+        "variance": 1.2755798566141695e-08,
+        "maximum": 0.00030118130379575003,
+        "internal": 0.00030118130379575003,
+        "boundary": 7.529816085549701e-05,
+        "cumulative_B": 1.1354291779190453,
+        "cumulative_R": 0.10173148367276497,
+        "accepted_count": 13
+      },
+      "whole_delta": -0.00015058498208475601
+    },
+    {
+      "run": "clamped_pair/none/forward/P1_initiating_B1",
+      "step": 60,
+      "region": "left",
+      "before": {
+        "constraint_count": 2,
+        "total": 7.529816085549701e-05,
+        "mean": 3.7649080427748505e-05,
+        "coherence": 0.9999623509195723,
+        "variance": 1.4174532570550755e-09,
+        "maximum": 7.529816085549701e-05,
+        "internal": 7.529816085549701e-05,
+        "boundary": 0.0,
+        "cumulative_B": 1.135730359222841,
+        "cumulative_R": 0.10173148367276497,
+        "accepted_count": 14
+      },
+      "after": {
+        "constraint_count": 2,
+        "total": 9.41228782542769e-05,
+        "mean": 4.706143912713845e-05,
+        "coherence": 0.9999529385608729,
+        "variance": 7.973124539647565e-10,
+        "maximum": 7.529816085549701e-05,
+        "internal": 7.529816085549701e-05,
+        "boundary": 1.882471739877989e-05,
+        "cumulative_B": 1.135730359222841,
+        "cumulative_R": 0.10175030839016375,
+        "accepted_count": 15
+      },
+      "whole_delta": -3.764872605793723e-05
+    },
+    {
+      "run": "clamped_pair/none/forward/P1_initiating_B1",
+      "step": 69,
+      "region": "left",
+      "before": {
+        "constraint_count": 2,
+        "total": 1.8824717398557844e-05,
+        "mean": 9.412358699278922e-06,
+        "coherence": 0.9999905876413007,
+        "variance": 8.859249628807152e-11,
+        "maximum": 1.882471739877989e-05,
+        "internal": 1.882471739877989e-05,
+        "boundary": -2.220446049250313e-16,
+        "cumulative_B": 1.1358056573836968,
+        "cumulative_R": 0.10175030839016375,
+        "accepted_count": 16
+      },
+      "after": {
+        "constraint_count": 2,
+        "total": 2.353090782258871e-05,
+        "mean": 1.1765453911294355e-05,
+        "coherence": 0.9999882345460887,
+        "variance": 4.983320098574643e-11,
+        "maximum": 1.882471739877989e-05,
+        "internal": 1.882471739877989e-05,
+        "boundary": 4.70619042380882e-06,
+        "cumulative_B": 1.1358056573836968,
+        "cumulative_R": 0.10175501458058778,
+        "accepted_count": 17
+      },
+      "whole_delta": -9.412336550829181e-06
+    },
+    {
+      "run": "clamped_pair/none/forward/P1_initiating_B1",
+      "step": 78,
+      "region": "left",
+      "before": {
+        "constraint_count": 2,
+        "total": 4.706190424030865e-06,
+        "mean": 2.3530952120154325e-06,
+        "coherence": 0.999997646904788,
+        "variance": 5.537057076287461e-12,
+        "maximum": 4.706190423919843e-06,
+        "internal": 4.706190423919843e-06,
+        "boundary": 1.1102230246251565e-16,
+        "cumulative_B": 1.1358244821010954,
+        "cumulative_R": 0.10175501458058778,
+        "accepted_count": 18
+      },
+      "after": {
+        "constraint_count": 2,
+        "total": 5.8827387220405924e-06,
+        "mean": 2.9413693610202962e-06,
+        "coherence": 0.999997058630639,
+        "variance": 3.1145933840538847e-12,
+        "maximum": 4.706190423919843e-06,
+        "internal": 4.706190423919843e-06,
+        "boundary": 1.1765482981207498e-06,
+        "cumulative_B": 1.1358244821010954,
+        "cumulative_R": 0.10175619112888579,
+        "accepted_count": 19
+      },
+      "whole_delta": -2.3530938279003877e-06
+    },
+    {
+      "run": "clamped_pair/none/forward/P1_initiating_B1",
+      "step": 87,
+      "region": "left",
+      "before": {
+        "constraint_count": 2,
+        "total": 1.1765482977876829e-06,
+        "mean": 5.882741488938414e-07,
+        "coherence": 0.999999411725851,
+        "variance": 3.460664745180197e-13,
+        "maximum": 1.1765482980097275e-06,
+        "internal": 1.1765482980097275e-06,
+        "boundary": -2.220446049250313e-16,
+        "cumulative_B": 1.1358291882915197,
+        "cumulative_R": 0.10175619112888579,
+        "accepted_count": 20
+      },
+      "after": {
+        "constraint_count": 2,
+        "total": 1.4706854156720794e-06,
+        "mean": 7.353427078360397e-07,
+        "coherence": 0.9999992646572922,
+        "variance": 1.9466237280051212e-13,
+        "maximum": 1.1765482980097275e-06,
+        "internal": 1.1765482980097275e-06,
+        "boundary": 2.9413711766235195e-07,
+        "cumulative_B": 1.1358291882915197,
+        "cumulative_R": 0.10175648526600367,
+        "accepted_count": 21
+      },
+      "whole_delta": -5.882740623519567e-07
+    }
+  ],
+  "internal_increase_with_boundary_decrease": [
+    {
+      "run": "chain4/alternating/none/forward/P1_initiating_B1",
+      "step": 5,
+      "region": "left",
+      "before": {
+        "constraint_count": 2,
+        "total": 2.0,
+        "mean": 1.0,
+        "coherence": 0.0,
+        "variance": 1.0,
+        "maximum": 2.0,
+        "internal": 0.0,
+        "boundary": 2.0,
+        "cumulative_B": 2.0,
+        "cumulative_R": 0.0,
+        "accepted_count": 2
+      },
+      "after": {
+        "constraint_count": 2,
+        "total": 2.0,
+        "mean": 1.0,
+        "coherence": 0.0,
+        "variance": 0.0,
+        "maximum": 1.0,
+        "internal": 1.0,
+        "boundary": 1.0,
+        "cumulative_B": 3.0,
+        "cumulative_R": 1.0,
+        "accepted_count": 3
+      },
+      "whole_delta": 0.0
+    },
+    {
+      "run": "chain4/alternating/none/forward/P2_complete_B1",
+      "step": 5,
+      "region": "left",
+      "before": {
+        "constraint_count": 2,
+        "total": 2.0,
+        "mean": 1.0,
+        "coherence": 0.0,
+        "variance": 1.0,
+        "maximum": 2.0,
+        "internal": 0.0,
+        "boundary": 2.0,
+        "cumulative_B": 2.0,
+        "cumulative_R": 0.0,
+        "accepted_count": 2
+      },
+      "after": {
+        "constraint_count": 2,
+        "total": 2.0,
+        "mean": 1.0,
+        "coherence": 0.0,
+        "variance": 0.0,
+        "maximum": 1.0,
+        "internal": 1.0,
+        "boundary": 1.0,
+        "cumulative_B": 3.0,
+        "cumulative_R": 1.0,
+        "accepted_count": 3
+      },
+      "whole_delta": 0.0
+    },
+    {
+      "run": "chain4/alternating/none/forward/P4_P1_and_B_positive",
+      "step": 5,
+      "region": "left",
+      "before": {
+        "constraint_count": 2,
+        "total": 2.0,
+        "mean": 1.0,
+        "coherence": 0.0,
+        "variance": 1.0,
+        "maximum": 2.0,
+        "internal": 0.0,
+        "boundary": 2.0,
+        "cumulative_B": 2.0,
+        "cumulative_R": 0.0,
+        "accepted_count": 2
+      },
+      "after": {
+        "constraint_count": 2,
+        "total": 2.0,
+        "mean": 1.0,
+        "coherence": 0.0,
+        "variance": 0.0,
+        "maximum": 1.0,
+        "internal": 1.0,
+        "boundary": 1.0,
+        "cumulative_B": 3.0,
+        "cumulative_R": 1.0,
+        "accepted_count": 3
+      },
+      "whole_delta": 0.0
+    },
+    {
+      "run": "chain4/alternating/none/forward/P6_initiating_pure",
+      "step": 5,
+      "region": "left",
+      "before": {
+        "constraint_count": 2,
+        "total": 2.0,
+        "mean": 1.0,
+        "coherence": 0.0,
+        "variance": 1.0,
+        "maximum": 2.0,
+        "internal": 0.0,
+        "boundary": 2.0,
+        "cumulative_B": 2.0,
+        "cumulative_R": 0.0,
+        "accepted_count": 2
+      },
+      "after": {
+        "constraint_count": 2,
+        "total": 2.0,
+        "mean": 1.0,
+        "coherence": 0.0,
+        "variance": 0.0,
+        "maximum": 1.0,
+        "internal": 1.0,
+        "boundary": 1.0,
+        "cumulative_B": 3.0,
+        "cumulative_R": 1.0,
+        "accepted_count": 3
+      },
+      "whole_delta": 0.0
+    },
+    {
+      "run": "chain4/alternating/fixed/forward/P1_initiating_B1",
+      "step": 5,
+      "region": "left",
+      "before": {
+        "constraint_count": 2,
+        "total": 2.0,
+        "mean": 1.0,
+        "coherence": 0.0,
+        "variance": 1.0,
+        "maximum": 2.0,
+        "internal": 0.0,
+        "boundary": 2.0,
+        "cumulative_B": 2.0,
+        "cumulative_R": 0.0,
+        "accepted_count": 2
+      },
+      "after": {
+        "constraint_count": 2,
+        "total": 2.0,
+        "mean": 1.0,
+        "coherence": 0.0,
+        "variance": 0.0,
+        "maximum": 1.0,
+        "internal": 1.0,
+        "boundary": 1.0,
+        "cumulative_B": 3.0,
+        "cumulative_R": 1.0,
+        "accepted_count": 3
+      },
+      "whole_delta": 0.0
+    },
+    {
+      "run": "chain4/alternating/fixed/forward/P2_complete_B1",
+      "step": 5,
+      "region": "left",
+      "before": {
+        "constraint_count": 2,
+        "total": 2.0,
+        "mean": 1.0,
+        "coherence": 0.0,
+        "variance": 1.0,
+        "maximum": 2.0,
+        "internal": 0.0,
+        "boundary": 2.0,
+        "cumulative_B": 2.0,
+        "cumulative_R": 0.0,
+        "accepted_count": 2
+      },
+      "after": {
+        "constraint_count": 2,
+        "total": 2.0,
+        "mean": 1.0,
+        "coherence": 0.0,
+        "variance": 0.0,
+        "maximum": 1.0,
+        "internal": 1.0,
+        "boundary": 1.0,
+        "cumulative_B": 3.0,
+        "cumulative_R": 1.0,
+        "accepted_count": 3
+      },
+      "whole_delta": 0.0
+    },
+    {
+      "run": "chain4/alternating/fixed/forward/P4_P1_and_B_positive",
+      "step": 5,
+      "region": "left",
+      "before": {
+        "constraint_count": 2,
+        "total": 2.0,
+        "mean": 1.0,
+        "coherence": 0.0,
+        "variance": 1.0,
+        "maximum": 2.0,
+        "internal": 0.0,
+        "boundary": 2.0,
+        "cumulative_B": 2.0,
+        "cumulative_R": 0.0,
+        "accepted_count": 2
+      },
+      "after": {
+        "constraint_count": 2,
+        "total": 2.0,
+        "mean": 1.0,
+        "coherence": 0.0,
+        "variance": 0.0,
+        "maximum": 1.0,
+        "internal": 1.0,
+        "boundary": 1.0,
+        "cumulative_B": 3.0,
+        "cumulative_R": 1.0,
+        "accepted_count": 3
+      },
+      "whole_delta": 0.0
+    },
+    {
+      "run": "chain4/alternating/fixed/forward/P6_initiating_pure",
+      "step": 5,
+      "region": "left",
+      "before": {
+        "constraint_count": 2,
+        "total": 2.0,
+        "mean": 1.0,
+        "coherence": 0.0,
+        "variance": 1.0,
+        "maximum": 2.0,
+        "internal": 0.0,
+        "boundary": 2.0,
+        "cumulative_B": 2.0,
+        "cumulative_R": 0.0,
+        "accepted_count": 2
+      },
+      "after": {
+        "constraint_count": 2,
+        "total": 2.0,
+        "mean": 1.0,
+        "coherence": 0.0,
+        "variance": 0.0,
+        "maximum": 1.0,
+        "internal": 1.0,
+        "boundary": 1.0,
+        "cumulative_B": 3.0,
+        "cumulative_R": 1.0,
+        "accepted_count": 3
+      },
+      "whole_delta": 0.0
+    },
+    {
+      "run": "chain4/alternating/EMA025/forward/P1_initiating_B1",
+      "step": 5,
+      "region": "left",
+      "before": {
+        "constraint_count": 2,
+        "total": 2.0,
+        "mean": 1.0,
+        "coherence": 0.0,
+        "variance": 1.0,
+        "maximum": 2.0,
+        "internal": 0.0,
+        "boundary": 2.0,
+        "cumulative_B": 2.0,
+        "cumulative_R": 0.0,
+        "accepted_count": 2
+      },
+      "after": {
+        "constraint_count": 2,
+        "total": 2.0,
+        "mean": 1.0,
+        "coherence": 0.0,
+        "variance": 0.0,
+        "maximum": 1.0,
+        "internal": 1.0,
+        "boundary": 1.0,
+        "cumulative_B": 3.0,
+        "cumulative_R": 1.0,
+        "accepted_count": 3
+      },
+      "whole_delta": 0.0
+    },
+    {
+      "run": "chain4/alternating/EMA025/forward/P2_complete_B1",
+      "step": 5,
+      "region": "left",
+      "before": {
+        "constraint_count": 2,
+        "total": 2.0,
+        "mean": 1.0,
+        "coherence": 0.0,
+        "variance": 1.0,
+        "maximum": 2.0,
+        "internal": 0.0,
+        "boundary": 2.0,
+        "cumulative_B": 2.0,
+        "cumulative_R": 0.0,
+        "accepted_count": 2
+      },
+      "after": {
+        "constraint_count": 2,
+        "total": 2.0,
+        "mean": 1.0,
+        "coherence": 0.0,
+        "variance": 0.0,
+        "maximum": 1.0,
+        "internal": 1.0,
+        "boundary": 1.0,
+        "cumulative_B": 3.0,
+        "cumulative_R": 1.0,
+        "accepted_count": 3
+      },
+      "whole_delta": 0.0
+    },
+    {
+      "run": "chain4/alternating/EMA025/forward/P4_P1_and_B_positive",
+      "step": 5,
+      "region": "left",
+      "before": {
+        "constraint_count": 2,
+        "total": 2.0,
+        "mean": 1.0,
+        "coherence": 0.0,
+        "variance": 1.0,
+        "maximum": 2.0,
+        "internal": 0.0,
+        "boundary": 2.0,
+        "cumulative_B": 2.0,
+        "cumulative_R": 0.0,
+        "accepted_count": 2
+      },
+      "after": {
+        "constraint_count": 2,
+        "total": 2.0,
+        "mean": 1.0,
+        "coherence": 0.0,
+        "variance": 0.0,
+        "maximum": 1.0,
+        "internal": 1.0,
+        "boundary": 1.0,
+        "cumulative_B": 3.0,
+        "cumulative_R": 1.0,
+        "accepted_count": 3
+      },
+      "whole_delta": 0.0
+    },
+    {
+      "run": "chain4/alternating/EMA025/forward/P6_initiating_pure",
+      "step": 5,
+      "region": "left",
+      "before": {
+        "constraint_count": 2,
+        "total": 2.0,
+        "mean": 1.0,
+        "coherence": 0.0,
+        "variance": 1.0,
+        "maximum": 2.0,
+        "internal": 0.0,
+        "boundary": 2.0,
+        "cumulative_B": 2.0,
+        "cumulative_R": 0.0,
+        "accepted_count": 2
+      },
+      "after": {
+        "constraint_count": 2,
+        "total": 2.0,
+        "mean": 1.0,
+        "coherence": 0.0,
+        "variance": 0.0,
+        "maximum": 1.0,
+        "internal": 1.0,
+        "boundary": 1.0,
+        "cumulative_B": 3.0,
+        "cumulative_R": 1.0,
+        "accepted_count": 3
+      },
+      "whole_delta": 0.0
+    }
+  ],
+  "interpretation": "Finite transient increases and decreases; every default schedule reaches proposal stationarity. No conserved mismatch transport is inferred."
+}

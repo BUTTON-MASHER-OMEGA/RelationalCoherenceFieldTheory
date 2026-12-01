@@ -1,0 +1,32 @@
+[
+  {
+    "graph": "star4",
+    "comparison": "P1 vs P3_total_relational",
+    "two_event_useful_path_witness": null
+  },
+  {
+    "graph": "star4",
+    "comparison": "P1 vs P4_P1_and_B_positive",
+    "two_event_useful_path_witness": null
+  },
+  {
+    "graph": "star4",
+    "comparison": "P1 vs P5_initiating_mean",
+    "two_event_useful_path_witness": null
+  },
+  {
+    "graph": "frustrated_triangle",
+    "comparison": "P1 vs P3_total_relational",
+    "two_event_useful_path_witness": null
+  },
+  {
+    "graph": "frustrated_triangle",
+    "comparison": "P1 vs P4_P1_and_B_positive",
+    "two_event_useful_path_witness": null
+  },
+  {
+    "graph": "frustrated_triangle",
+    "comparison": "P1 vs P5_initiating_mean",
+    "two_event_useful_path_witness": null
+  }
+]

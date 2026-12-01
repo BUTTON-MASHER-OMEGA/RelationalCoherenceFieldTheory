@@ -1,0 +1,1 @@
+PASS: all elementary and pair opportunity generation, scores, decisions and commits covariant under local signs and global O4; original endpoint diagnostics verified.

@@ -1,0 +1,18 @@
+{
+  "B1_C_fixed": {
+    "initial_state_sha256": "6b7f6b90a251f84cb2bb0138d51a6f2ae43e448db33873956219366452c4b1d2",
+    "final_state_sha256": "cfe3e9592f9a2bf24c81af66b59de8ff1e38330d1dd64c22ada8cd1839f00871"
+  },
+  "B1_W_fixed": {
+    "initial_state_sha256": "c5a7dd7e81ee7deedf199228a3fd3d976bf74f74b93840565272bbe62ae9692a",
+    "final_state_sha256": "2b735dbbc3a887c1947fe69d30cf165fa83768c0628090df9393633c7509c51b"
+  },
+  "B1_C_adaptive": {
+    "initial_state_sha256": "6b7f6b90a251f84cb2bb0138d51a6f2ae43e448db33873956219366452c4b1d2",
+    "final_state_sha256": "4ddf5c2f1c53e8b824f87bcf88be49b3bb02b6a4f7f902f4aedeeb8b29ae7756"
+  },
+  "B1_W_adaptive": {
+    "initial_state_sha256": "c5a7dd7e81ee7deedf199228a3fd3d976bf74f74b93840565272bbe62ae9692a",
+    "final_state_sha256": "e5370996cb011edb27c0cab429c67b355eca1bd396c9dc87c1da360c9a6d8e39"
+  }
+}

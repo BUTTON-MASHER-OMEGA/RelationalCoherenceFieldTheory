@@ -1,0 +1,1602 @@
+[
+  {
+    "scenario": "Ctrl1A",
+    "carrier": "A",
+    "centers": [
+      108,
+      113
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl1A",
+    "carrier": "A",
+    "centers": [
+      108,
+      114
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl1A",
+    "carrier": "A",
+    "centers": [
+      109,
+      113
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl1A",
+    "carrier": "A",
+    "centers": [
+      109,
+      115
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl1A",
+    "carrier": "A",
+    "centers": [
+      110,
+      114
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl1A",
+    "carrier": "A",
+    "centers": [
+      110,
+      116
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl1A",
+    "carrier": "A",
+    "centers": [
+      111,
+      115
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl1A",
+    "carrier": "A",
+    "centers": [
+      111,
+      117
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl1A",
+    "carrier": "A",
+    "centers": [
+      112,
+      116
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl1A",
+    "carrier": "A",
+    "centers": [
+      112,
+      117
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl1A",
+    "carrier": "B",
+    "centers": [
+      2,
+      7
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl1A",
+    "carrier": "B",
+    "centers": [
+      2,
+      8
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl1A",
+    "carrier": "B",
+    "centers": [
+      3,
+      7
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl1A",
+    "carrier": "B",
+    "centers": [
+      3,
+      9
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl1A",
+    "carrier": "B",
+    "centers": [
+      4,
+      8
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl1A",
+    "carrier": "B",
+    "centers": [
+      4,
+      10
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl1A",
+    "carrier": "B",
+    "centers": [
+      5,
+      9
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl1A",
+    "carrier": "B",
+    "centers": [
+      5,
+      11
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl1A",
+    "carrier": "B",
+    "centers": [
+      6,
+      10
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl1A",
+    "carrier": "B",
+    "centers": [
+      6,
+      11
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl1B",
+    "carrier": "A",
+    "centers": [
+      108,
+      113
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl1B",
+    "carrier": "A",
+    "centers": [
+      108,
+      114
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl1B",
+    "carrier": "A",
+    "centers": [
+      109,
+      113
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl1B",
+    "carrier": "A",
+    "centers": [
+      109,
+      115
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl1B",
+    "carrier": "A",
+    "centers": [
+      110,
+      114
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl1B",
+    "carrier": "A",
+    "centers": [
+      110,
+      116
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl1B",
+    "carrier": "A",
+    "centers": [
+      111,
+      115
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl1B",
+    "carrier": "A",
+    "centers": [
+      111,
+      117
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl1B",
+    "carrier": "A",
+    "centers": [
+      112,
+      116
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl1B",
+    "carrier": "A",
+    "centers": [
+      112,
+      117
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl1B",
+    "carrier": "B",
+    "centers": [
+      2,
+      7
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl1B",
+    "carrier": "B",
+    "centers": [
+      2,
+      8
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl1B",
+    "carrier": "B",
+    "centers": [
+      3,
+      7
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl1B",
+    "carrier": "B",
+    "centers": [
+      3,
+      9
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl1B",
+    "carrier": "B",
+    "centers": [
+      4,
+      8
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl1B",
+    "carrier": "B",
+    "centers": [
+      4,
+      10
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl1B",
+    "carrier": "B",
+    "centers": [
+      5,
+      9
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl1B",
+    "carrier": "B",
+    "centers": [
+      5,
+      11
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl1B",
+    "carrier": "B",
+    "centers": [
+      6,
+      10
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl1B",
+    "carrier": "B",
+    "centers": [
+      6,
+      11
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl2",
+    "carrier": "A",
+    "centers": [
+      108,
+      113
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl2",
+    "carrier": "A",
+    "centers": [
+      108,
+      114
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl2",
+    "carrier": "A",
+    "centers": [
+      109,
+      113
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl2",
+    "carrier": "A",
+    "centers": [
+      109,
+      115
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl2",
+    "carrier": "A",
+    "centers": [
+      110,
+      114
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl2",
+    "carrier": "A",
+    "centers": [
+      110,
+      116
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl2",
+    "carrier": "A",
+    "centers": [
+      111,
+      115
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl2",
+    "carrier": "A",
+    "centers": [
+      111,
+      117
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl2",
+    "carrier": "A",
+    "centers": [
+      112,
+      116
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl2",
+    "carrier": "A",
+    "centers": [
+      112,
+      117
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl2",
+    "carrier": "B",
+    "centers": [
+      2,
+      7
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl2",
+    "carrier": "B",
+    "centers": [
+      2,
+      8
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl2",
+    "carrier": "B",
+    "centers": [
+      3,
+      7
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl2",
+    "carrier": "B",
+    "centers": [
+      3,
+      9
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl2",
+    "carrier": "B",
+    "centers": [
+      4,
+      8
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl2",
+    "carrier": "B",
+    "centers": [
+      4,
+      10
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl2",
+    "carrier": "B",
+    "centers": [
+      5,
+      9
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl2",
+    "carrier": "B",
+    "centers": [
+      5,
+      11
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl2",
+    "carrier": "B",
+    "centers": [
+      6,
+      10
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl2",
+    "carrier": "B",
+    "centers": [
+      6,
+      11
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl3",
+    "carrier": "A",
+    "centers": [
+      108,
+      113
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl3",
+    "carrier": "A",
+    "centers": [
+      108,
+      114
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl3",
+    "carrier": "A",
+    "centers": [
+      109,
+      113
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl3",
+    "carrier": "A",
+    "centers": [
+      109,
+      115
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl3",
+    "carrier": "A",
+    "centers": [
+      110,
+      114
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl3",
+    "carrier": "A",
+    "centers": [
+      110,
+      116
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl3",
+    "carrier": "A",
+    "centers": [
+      111,
+      115
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl3",
+    "carrier": "A",
+    "centers": [
+      111,
+      117
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl3",
+    "carrier": "A",
+    "centers": [
+      112,
+      116
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl3",
+    "carrier": "A",
+    "centers": [
+      112,
+      117
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl3",
+    "carrier": "B",
+    "centers": [
+      2,
+      7
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl3",
+    "carrier": "B",
+    "centers": [
+      2,
+      8
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl3",
+    "carrier": "B",
+    "centers": [
+      3,
+      7
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl3",
+    "carrier": "B",
+    "centers": [
+      3,
+      9
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl3",
+    "carrier": "B",
+    "centers": [
+      4,
+      8
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl3",
+    "carrier": "B",
+    "centers": [
+      4,
+      10
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl3",
+    "carrier": "B",
+    "centers": [
+      5,
+      9
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl3",
+    "carrier": "B",
+    "centers": [
+      5,
+      11
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl3",
+    "carrier": "B",
+    "centers": [
+      6,
+      10
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Ctrl3",
+    "carrier": "B",
+    "centers": [
+      6,
+      11
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4A",
+    "carrier": "A",
+    "centers": [
+      108,
+      113
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4A",
+    "carrier": "A",
+    "centers": [
+      108,
+      114
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4A",
+    "carrier": "A",
+    "centers": [
+      109,
+      113
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4A",
+    "carrier": "A",
+    "centers": [
+      109,
+      115
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4A",
+    "carrier": "A",
+    "centers": [
+      110,
+      114
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4A",
+    "carrier": "A",
+    "centers": [
+      110,
+      116
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4A",
+    "carrier": "A",
+    "centers": [
+      111,
+      115
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4A",
+    "carrier": "A",
+    "centers": [
+      111,
+      117
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4A",
+    "carrier": "A",
+    "centers": [
+      112,
+      116
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4A",
+    "carrier": "A",
+    "centers": [
+      112,
+      117
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4A",
+    "carrier": "B",
+    "centers": [
+      2,
+      7
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4A",
+    "carrier": "B",
+    "centers": [
+      2,
+      8
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4A",
+    "carrier": "B",
+    "centers": [
+      3,
+      7
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4A",
+    "carrier": "B",
+    "centers": [
+      3,
+      9
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4A",
+    "carrier": "B",
+    "centers": [
+      4,
+      8
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4A",
+    "carrier": "B",
+    "centers": [
+      4,
+      10
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4A",
+    "carrier": "B",
+    "centers": [
+      5,
+      9
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4A",
+    "carrier": "B",
+    "centers": [
+      5,
+      11
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4A",
+    "carrier": "B",
+    "centers": [
+      6,
+      10
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4A",
+    "carrier": "B",
+    "centers": [
+      6,
+      11
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4B",
+    "carrier": "A",
+    "centers": [
+      108,
+      113
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4B",
+    "carrier": "A",
+    "centers": [
+      108,
+      114
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4B",
+    "carrier": "A",
+    "centers": [
+      109,
+      113
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4B",
+    "carrier": "A",
+    "centers": [
+      109,
+      115
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4B",
+    "carrier": "A",
+    "centers": [
+      110,
+      114
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4B",
+    "carrier": "A",
+    "centers": [
+      110,
+      116
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4B",
+    "carrier": "A",
+    "centers": [
+      111,
+      115
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4B",
+    "carrier": "A",
+    "centers": [
+      111,
+      117
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4B",
+    "carrier": "A",
+    "centers": [
+      112,
+      116
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4B",
+    "carrier": "A",
+    "centers": [
+      112,
+      117
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4B",
+    "carrier": "B",
+    "centers": [
+      2,
+      7
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4B",
+    "carrier": "B",
+    "centers": [
+      2,
+      8
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4B",
+    "carrier": "B",
+    "centers": [
+      3,
+      7
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4B",
+    "carrier": "B",
+    "centers": [
+      3,
+      9
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4B",
+    "carrier": "B",
+    "centers": [
+      4,
+      8
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4B",
+    "carrier": "B",
+    "centers": [
+      4,
+      10
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4B",
+    "carrier": "B",
+    "centers": [
+      5,
+      9
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4B",
+    "carrier": "B",
+    "centers": [
+      5,
+      11
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4B",
+    "carrier": "B",
+    "centers": [
+      6,
+      10
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4B",
+    "carrier": "B",
+    "centers": [
+      6,
+      11
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4C",
+    "carrier": "A",
+    "centers": [
+      108,
+      113
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4C",
+    "carrier": "A",
+    "centers": [
+      108,
+      114
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4C",
+    "carrier": "A",
+    "centers": [
+      109,
+      113
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4C",
+    "carrier": "A",
+    "centers": [
+      109,
+      115
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4C",
+    "carrier": "A",
+    "centers": [
+      110,
+      114
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4C",
+    "carrier": "A",
+    "centers": [
+      110,
+      116
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4C",
+    "carrier": "A",
+    "centers": [
+      111,
+      115
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4C",
+    "carrier": "A",
+    "centers": [
+      111,
+      117
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4C",
+    "carrier": "A",
+    "centers": [
+      112,
+      116
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4C",
+    "carrier": "A",
+    "centers": [
+      112,
+      117
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4C",
+    "carrier": "B",
+    "centers": [
+      2,
+      7
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4C",
+    "carrier": "B",
+    "centers": [
+      2,
+      8
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4C",
+    "carrier": "B",
+    "centers": [
+      3,
+      7
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4C",
+    "carrier": "B",
+    "centers": [
+      3,
+      9
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4C",
+    "carrier": "B",
+    "centers": [
+      4,
+      8
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4C",
+    "carrier": "B",
+    "centers": [
+      4,
+      10
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4C",
+    "carrier": "B",
+    "centers": [
+      5,
+      9
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4C",
+    "carrier": "B",
+    "centers": [
+      5,
+      11
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4C",
+    "carrier": "B",
+    "centers": [
+      6,
+      10
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4C",
+    "carrier": "B",
+    "centers": [
+      6,
+      11
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4D",
+    "carrier": "A",
+    "centers": [
+      108,
+      113
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4D",
+    "carrier": "A",
+    "centers": [
+      108,
+      114
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4D",
+    "carrier": "A",
+    "centers": [
+      109,
+      113
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4D",
+    "carrier": "A",
+    "centers": [
+      109,
+      115
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4D",
+    "carrier": "A",
+    "centers": [
+      110,
+      114
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4D",
+    "carrier": "A",
+    "centers": [
+      110,
+      116
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4D",
+    "carrier": "A",
+    "centers": [
+      111,
+      115
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4D",
+    "carrier": "A",
+    "centers": [
+      111,
+      117
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4D",
+    "carrier": "A",
+    "centers": [
+      112,
+      116
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4D",
+    "carrier": "A",
+    "centers": [
+      112,
+      117
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4D",
+    "carrier": "B",
+    "centers": [
+      2,
+      7
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4D",
+    "carrier": "B",
+    "centers": [
+      2,
+      8
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4D",
+    "carrier": "B",
+    "centers": [
+      3,
+      7
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4D",
+    "carrier": "B",
+    "centers": [
+      3,
+      9
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4D",
+    "carrier": "B",
+    "centers": [
+      4,
+      8
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4D",
+    "carrier": "B",
+    "centers": [
+      4,
+      10
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4D",
+    "carrier": "B",
+    "centers": [
+      5,
+      9
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4D",
+    "carrier": "B",
+    "centers": [
+      5,
+      11
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4D",
+    "carrier": "B",
+    "centers": [
+      6,
+      10
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  },
+  {
+    "scenario": "Exp4D",
+    "carrier": "B",
+    "centers": [
+      6,
+      11
+    ],
+    "nullity_flat": 5,
+    "flat_edits": 32
+  }
+]

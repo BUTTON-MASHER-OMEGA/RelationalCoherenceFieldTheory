@@ -1,0 +1,306 @@
+[
+  {
+    "endpoint": "B1_C_adaptive-expanded",
+    "family": "MODE_VERTEX",
+    "site": 4,
+    "vertices": [
+      4
+    ],
+    "edges": [],
+    "delta": -0.002174349476538294,
+    "curvature_after_weight": 30
+  },
+  {
+    "endpoint": "B1_C_adaptive-expanded",
+    "family": "PAIR_E2_E3",
+    "site": 5993,
+    "vertices": [
+      88,
+      90,
+      107
+    ],
+    "edges": [
+      594,
+      606
+    ],
+    "delta": -0.002068686158608224,
+    "curvature_after_weight": 30
+  },
+  {
+    "endpoint": "B1_C_adaptive",
+    "family": "MODE_VERTEX",
+    "site": 36,
+    "vertices": [
+      36
+    ],
+    "edges": [],
+    "delta": -0.0001044766542481479,
+    "curvature_after_weight": 37
+  },
+  {
+    "endpoint": "B1_C_adaptive",
+    "family": "PAIR_E2_E3",
+    "site": 1342,
+    "vertices": [
+      8,
+      18,
+      20
+    ],
+    "edges": [
+      80,
+      155
+    ],
+    "delta": -0.07786733563748471,
+    "curvature_after_weight": 37
+  },
+  {
+    "endpoint": "B1_C_adaptive-native",
+    "family": "MODE_VERTEX",
+    "site": 21,
+    "vertices": [
+      21
+    ],
+    "edges": [],
+    "delta": -2.1523215133462115e-05,
+    "curvature_after_weight": 37
+  },
+  {
+    "endpoint": "B1_C_adaptive-native",
+    "family": "PAIR_E2_E3",
+    "site": 1342,
+    "vertices": [
+      8,
+      18,
+      20
+    ],
+    "edges": [
+      80,
+      155
+    ],
+    "delta": -0.08397203615267668,
+    "curvature_after_weight": 37
+  },
+  {
+    "endpoint": "B1_C_fixed-expanded",
+    "family": "MODE_VERTEX",
+    "site": 117,
+    "vertices": [
+      117
+    ],
+    "edges": [],
+    "delta": -1.2649468722480961e-05,
+    "curvature_after_weight": 30
+  },
+  {
+    "endpoint": "B1_C_fixed",
+    "family": "MODE_VERTEX",
+    "site": 7,
+    "vertices": [
+      7
+    ],
+    "edges": [],
+    "delta": -0.004354265939303992,
+    "curvature_after_weight": 33
+  },
+  {
+    "endpoint": "B1_C_fixed",
+    "family": "TRANSPORT_EDGE",
+    "site": 88,
+    "vertices": [
+      9,
+      23
+    ],
+    "edges": [
+      88
+    ],
+    "delta": -0.06540803997427402,
+    "curvature_after_weight": 32
+  },
+  {
+    "endpoint": "B1_C_fixed",
+    "family": "JOINT_EDGE",
+    "site": 88,
+    "vertices": [
+      9,
+      23
+    ],
+    "edges": [
+      88
+    ],
+    "delta": -0.17295065412444177,
+    "curvature_after_weight": 32
+  },
+  {
+    "endpoint": "B1_C_fixed",
+    "family": "PAIR_E2_E3",
+    "site": 653,
+    "vertices": [
+      9,
+      23,
+      41
+    ],
+    "edges": [
+      88,
+      92
+    ],
+    "delta": -0.2540494261521905,
+    "curvature_after_weight": 31
+  },
+  {
+    "endpoint": "B1_C_fixed-native",
+    "family": "MODE_VERTEX",
+    "site": 99,
+    "vertices": [
+      99
+    ],
+    "edges": [],
+    "delta": -1.2869444773133676e-05,
+    "curvature_after_weight": 30
+  },
+  {
+    "endpoint": "B1_C_fixed-native",
+    "family": "PAIR_E2_E3",
+    "site": 7738,
+    "vertices": [
+      99,
+      112,
+      117
+    ],
+    "edges": [
+      649,
+      702
+    ],
+    "delta": -0.005972127737843613,
+    "curvature_after_weight": 30
+  },
+  {
+    "endpoint": "B1_W_adaptive-expanded",
+    "family": "MODE_VERTEX",
+    "site": 90,
+    "vertices": [
+      90
+    ],
+    "edges": [],
+    "delta": -1.7086857778220427e-05,
+    "curvature_after_weight": 0
+  },
+  {
+    "endpoint": "B1_W_adaptive",
+    "family": "MODE_VERTEX",
+    "site": 113,
+    "vertices": [
+      113
+    ],
+    "edges": [],
+    "delta": -4.599436637414494e-05,
+    "curvature_after_weight": 16
+  },
+  {
+    "endpoint": "B1_W_adaptive",
+    "family": "PAIR_E2_E3",
+    "site": 2853,
+    "vertices": [
+      25,
+      43,
+      66
+    ],
+    "edges": [
+      211,
+      324
+    ],
+    "delta": -0.06696304842748013,
+    "curvature_after_weight": 16
+  },
+  {
+    "endpoint": "B1_W_adaptive-native",
+    "family": "MODE_VERTEX",
+    "site": 61,
+    "vertices": [
+      61
+    ],
+    "edges": [],
+    "delta": -4.124444398636369e-06,
+    "curvature_after_weight": 16
+  },
+  {
+    "endpoint": "B1_W_adaptive-native",
+    "family": "PAIR_E2_E3",
+    "site": 2853,
+    "vertices": [
+      25,
+      43,
+      66
+    ],
+    "edges": [
+      211,
+      324
+    ],
+    "delta": -0.06824763864598105,
+    "curvature_after_weight": 16
+  },
+  {
+    "endpoint": "B1_W_fixed-expanded",
+    "family": "MODE_VERTEX",
+    "site": 88,
+    "vertices": [
+      88
+    ],
+    "edges": [],
+    "delta": -0.0014905796622247253,
+    "curvature_after_weight": 10
+  },
+  {
+    "endpoint": "B1_W_fixed",
+    "family": "MODE_VERTEX",
+    "site": 104,
+    "vertices": [
+      104
+    ],
+    "edges": [],
+    "delta": -9.413490991287687e-05,
+    "curvature_after_weight": 40
+  },
+  {
+    "endpoint": "B1_W_fixed",
+    "family": "PAIR_E2_E3",
+    "site": 4976,
+    "vertices": [
+      46,
+      75,
+      89
+    ],
+    "edges": [
+      347,
+      518
+    ],
+    "delta": -0.11992697114546103,
+    "curvature_after_weight": 40
+  },
+  {
+    "endpoint": "B1_W_fixed-native",
+    "family": "MODE_VERTEX",
+    "site": 97,
+    "vertices": [
+      97
+    ],
+    "edges": [],
+    "delta": -1.711010971888055e-05,
+    "curvature_after_weight": 40
+  },
+  {
+    "endpoint": "B1_W_fixed-native",
+    "family": "PAIR_E2_E3",
+    "site": 4976,
+    "vertices": [
+      46,
+      75,
+      89
+    ],
+    "edges": [
+      347,
+      518
+    ],
+    "delta": -0.11961774292173843,
+    "curvature_after_weight": 40
+  }
+]

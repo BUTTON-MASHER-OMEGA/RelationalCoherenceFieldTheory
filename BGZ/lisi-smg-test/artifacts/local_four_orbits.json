@@ -1,0 +1,289 @@
+{
+  "schema": "phase6d.local-four-orbits.v1",
+  "group_order": 4,
+  "orbit_count": 7,
+  "orbit_counts_by_occupancy": {
+    "0": 1,
+    "1": 1,
+    "2": 3,
+    "3": 1,
+    "4": 1
+  },
+  "records": [
+    {
+      "orbit_id": "L0",
+      "representative_mask": "0x0",
+      "representative": [],
+      "member_masks": [
+        "0x0"
+      ],
+      "occupancy": 0,
+      "orbit_size": 1,
+      "stabilizer_order": 4,
+      "stabilizer_elements": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          0,
+          3,
+          2
+        ],
+        [
+          2,
+          3,
+          0,
+          1
+        ],
+        [
+          3,
+          2,
+          1,
+          0
+        ]
+      ],
+      "complement_orbit_id": "L6",
+      "compatible_quad_system": null
+    },
+    {
+      "orbit_id": "L1",
+      "representative_mask": "0x1",
+      "representative": [
+        "P0"
+      ],
+      "member_masks": [
+        "0x1",
+        "0x2",
+        "0x4",
+        "0x8"
+      ],
+      "occupancy": 1,
+      "orbit_size": 4,
+      "stabilizer_order": 1,
+      "stabilizer_elements": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "complement_orbit_id": "L5",
+      "compatible_quad_system": null
+    },
+    {
+      "orbit_id": "L2",
+      "representative_mask": "0x3",
+      "representative": [
+        "P0",
+        "P1"
+      ],
+      "member_masks": [
+        "0x3",
+        "0xc"
+      ],
+      "occupancy": 2,
+      "orbit_size": 2,
+      "stabilizer_order": 2,
+      "stabilizer_elements": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          0,
+          3,
+          2
+        ]
+      ],
+      "complement_orbit_id": "L2",
+      "compatible_quad_system": "Q0"
+    },
+    {
+      "orbit_id": "L3",
+      "representative_mask": "0x5",
+      "representative": [
+        "P0",
+        "P2"
+      ],
+      "member_masks": [
+        "0x5",
+        "0xa"
+      ],
+      "occupancy": 2,
+      "orbit_size": 2,
+      "stabilizer_order": 2,
+      "stabilizer_elements": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          2,
+          3,
+          0,
+          1
+        ]
+      ],
+      "complement_orbit_id": "L3",
+      "compatible_quad_system": "Q1"
+    },
+    {
+      "orbit_id": "L4",
+      "representative_mask": "0x6",
+      "representative": [
+        "P1",
+        "P2"
+      ],
+      "member_masks": [
+        "0x6",
+        "0x9"
+      ],
+      "occupancy": 2,
+      "orbit_size": 2,
+      "stabilizer_order": 2,
+      "stabilizer_elements": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          3,
+          2,
+          1,
+          0
+        ]
+      ],
+      "complement_orbit_id": "L4",
+      "compatible_quad_system": "Q2"
+    },
+    {
+      "orbit_id": "L5",
+      "representative_mask": "0x7",
+      "representative": [
+        "P0",
+        "P1",
+        "P2"
+      ],
+      "member_masks": [
+        "0x7",
+        "0xb",
+        "0xd",
+        "0xe"
+      ],
+      "occupancy": 3,
+      "orbit_size": 4,
+      "stabilizer_order": 1,
+      "stabilizer_elements": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "complement_orbit_id": "L1",
+      "compatible_quad_system": null
+    },
+    {
+      "orbit_id": "L6",
+      "representative_mask": "0xf",
+      "representative": [
+        "P0",
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "member_masks": [
+        "0xf"
+      ],
+      "occupancy": 4,
+      "orbit_size": 1,
+      "stabilizer_order": 4,
+      "stabilizer_elements": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          0,
+          3,
+          2
+        ],
+        [
+          2,
+          3,
+          0,
+          1
+        ],
+        [
+          3,
+          2,
+          1,
+          0
+        ]
+      ],
+      "complement_orbit_id": "L0",
+      "compatible_quad_system": null
+    }
+  ],
+  "orbit_stabilizer_verified": true,
+  "occupancy_is_complete": false,
+  "occupancy_split": {
+    "occupancy": 2,
+    "orbit_ids": [
+      "L2",
+      "L3",
+      "L4"
+    ],
+    "reason": "the three complementary pairings are the three recovered quad refinements"
+  },
+  "complement": {
+    "orbit_map": {
+      "L0": "L6",
+      "L1": "L5",
+      "L2": "L2",
+      "L3": "L3",
+      "L4": "L4",
+      "L5": "L1",
+      "L6": "L0"
+    },
+    "self_complementary_orbit_ids": [
+      "L2",
+      "L3",
+      "L4"
+    ],
+    "self_complementary_raw_configurations": [],
+    "adds_new_orbit_partition": false
+  },
+  "distinguished": {
+    "maximal_symmetry_orbits": [
+      "L0",
+      "L6"
+    ],
+    "minimal_symmetry_orbits": [
+      "L1",
+      "L5"
+    ],
+    "exceptional_occupancy_two_orbits": [
+      "L2",
+      "L3",
+      "L4"
+    ],
+    "canonicality_boundary": "minimum masks are deterministic representatives; no occupancy-two orbit is preferred"
+  }
+}

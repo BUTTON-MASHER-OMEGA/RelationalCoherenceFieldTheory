@@ -1,0 +1,4 @@
+  X40 supplied solver replay: |V|=40, |E|=160, |T|=200, Global_Flat_Twist_Exists=True
+    Allowed 1-Hop Vertex-Star Patches P_v = E(Star(v)) : 40
+    -> Witness Patches Found (solvable=True)           : 0/40
+    -> Certified Unsolvable Patches (solvable=False)   : 40/40

@@ -1,0 +1,15 @@
+{
+  "evaluations": 16658,
+  "max_absolute_error": 8.526512829121202e-14,
+  "errors": [],
+  "by_fixture": {
+    "fixture_a_constraint_count": 784,
+    "fixture_b_coherence_fixed_degree": 606,
+    "fixture_c_connected_dependencies": 42,
+    "fixture_d_memory_experiments": 41,
+    "fixture_e_asymmetric_alignment": 5972,
+    "fixture_f_effective_gamma": 1360,
+    "section14_phase_b1_comparisons": 5,
+    "section15_policy_experiments": 7848
+  }
+}

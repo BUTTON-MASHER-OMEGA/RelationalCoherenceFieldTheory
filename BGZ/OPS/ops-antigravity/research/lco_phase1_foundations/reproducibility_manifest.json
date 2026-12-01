@@ -1,0 +1,60 @@
+{
+  "package": "lco_phase1_foundations",
+  "phase": "LCO Implementation Research \u2014 Phase 1",
+  "python_version": "3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, 15:03:56) [MSC v.1929 64 bit (AMD64)]",
+  "numpy_version": "1.26.4",
+  "matplotlib_version": "3.10.7",
+  "upstream_revisions": {
+    "projects_theory_rcf": "57af06b5ac7c73b66839f70ebba3293399a1c880",
+    "projects_theory_rcmt": "666ed97aaa1d11f82d0a9881e99bb0c9cae2d225",
+    "workspace_rcf": "c419353214ee83d83376747064912544aee257b9",
+    "workspace_rcmt": "842669de01485ab018bbc910939cdb988ae3f6df"
+  },
+  "deterministic_seeds": {
+    "fixture_f_calibration": 20261201,
+    "fixture_f_heldout_test": 20261202,
+    "section15_testbed_init": 20261501,
+    "section15_exogenous_schedule": 20261599
+  },
+  "summary_checks": {
+    "fixture_a_max_total_err": 8.526512829121202e-14,
+    "fixture_a_max_mean_err": 4.440892098500626e-16,
+    "fixture_b_max_resultant_err": 7.105427357601002e-15,
+    "fixture_d2_history_indep_bit_exact": true,
+    "figures_generated": 5
+  },
+  "file_sha256": {
+    "figures/fig1_fixture_a_constraint_scaling.png": "71b9b49840881755b0437bcd4709711d5b7b77d03bd45c14ad7da707184fa7b2",
+    "figures/fig2_fixture_b_coherence_organization.png": "7857e9a78699cd443b3cf56cf9f4d7936b984f6f185c21a00747b78b929bd986",
+    "figures/fig3_fixture_cd_connected_and_memory.png": "afbb08cb7ba058d482a0c61600fbea589caf537b17bb14d7df6caa4699b4275f",
+    "figures/fig4_fixture_ef_alignment_and_gamma.png": "eb7eb974d5a6d5c0c229a4f2ac9c62e2193bcfdade0204782630c4e00613832a",
+    "figures/fig5_phase_b1_vs_policies.png": "8c605de8c94e43cf6b8987a94c563c2bfc452eeada9f190963c6a0232960cff2",
+    "lco_foundations/__init__.py": "66463c7515da86efb9370598cd01a916b348ed8dc65dc4a6c695447141e76e9e",
+    "lco_foundations/fixtures_ab.py": "9751968be95e2f755fef311a263bfbfd97868323bc2ce1d3be8f8f5414091c30",
+    "lco_foundations/fixtures_cd.py": "b27187321ef7833f551f34738e498ba4af50e516077289c6da9b5c3ba5361ca9",
+    "lco_foundations/fixtures_ef.py": "f89b8d1f3def30c939f189ef52264693cb1c49df83840b3f8d568915c2a47ff4",
+    "lco_foundations/mismatch.py": "daf31ec4fcfb539e867fe94081a589dee845412aedcaa695d5a9b0d7f5bc1890",
+    "lco_foundations/neighborhood.py": "eeb0a39c850296245387cdd9624bfdb89afdd768d9908b55ddd8c3f86b1d71c0",
+    "lco_foundations/phase_b1_adapter.py": "a885e3b1e1b4de079d1c9cecc2eb4741f758105827ab2155cafb00aa068c15a3",
+    "lco_foundations/policies.py": "7abb7119d7d8cfd5a56b252198895985b015407fc6d02c09debf565d5913240e",
+    "lco_foundations/policy_experiments.py": "aec1f065b4bad3ba0e2500831e55f458670e1fa04a65586988e6ef51020cb481",
+    "lco_foundations/proposal_evaluator.py": "871851a60399a485700a1cac2a0483b55cd2dd0cc1a0002d11c5cc9c6f3c9cd5",
+    "lco_foundations/state.py": "b65c930d568f9b372c33a77dc404e7382590d1f37fc1027e2b87d7db735dc77a",
+    "LCO_Phase1_Foundations_Research_Report.md": "afce4e1db2aec2433540abbd7897a73ba2e292b909a587f8baa8bd70c2e9cd4e",
+    "OPERATIONAL_ASSUMPTIONS_AND_BOUNDARIES.md": "b9742eb2abdf991813ed0d1257f3b7c05df670f91f8746c6b2cea14a2fd8b777",
+    "results/fixture_a_constraint_count.json": "77869fc16497d6a276309717e8f1565c05ba62aefc6686b46e1a5f744c460a86",
+    "results/fixture_b_coherence_fixed_degree.json": "c1ab7948501c69fe2d6f71b055c25eb02c029bc636a6fde9cb632ddca10fa42a",
+    "results/fixture_c_connected_dependencies.json": "9d191e5b0b13949133155c985cef09326943dc874a7d67348aa697dfde3584ed",
+    "results/fixture_d_memory_experiments.json": "ba82c0e3388ab8bbbb2e4e696160cab70772ea46615fd26ce8ec2bbbd694b6d3",
+    "results/fixture_e_asymmetric_alignment.json": "6b1a08afa145842700f28b6c2704dd9cc80cc3afb32251d838711a7353ab4d24",
+    "results/fixture_f_effective_gamma.json": "aeeb97c0dce105765947745899bbd9f48f38e272f1b61299d1f4fd6bdf839b35",
+    "results/reproducible_evaluations_ledger.jsonl.gz": "448e9b6f19c04934cc220d4e5c192b04f5ce89ed415a2bf989dd13e31929b29c",
+    "results/section14_phase_b1_comparisons.json": "da13b55001781babade9be74f1b46a867fae6e6174505af9286afb9e8e913eec",
+    "results/section15_policy_experiments.json": "8f1fc9fd00c4e66ad31e7b3129fc2171c093a956366a12ddb182d6a98dcc496d",
+    "run_phase1_lco_research.py": "6ebcad09c5c31931b766d58fbbb2b498b2d41dc13efe8faec7a872d7ab086e3f",
+    "tests/test_fixtures_and_policies.py": "a3ffebc72b4ed2103546665f20a8c5b4c2af0ade80d51c833ed13aa658ea9e5a",
+    "tests/test_lco_foundations_controls.py": "32c601223ed80624ce5b66d1c0f87c455a29aed9cd22f888f2dd217a27b56613",
+    "UPSTREAM_CONTRACT_INVENTORY.md": "2a365a1a5a61be19fd30d0e763133b086897581b4f70cc7d2387f51bc84d51be",
+    "verify_phase1_reproducibility.py": "b481ee959956011e63999bf5222b7d07c17ab900da16322c750a597a287c8afb"
+  }
+}

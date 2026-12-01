@@ -1,0 +1,64 @@
+{
+  "parent_order": 14400,
+  "proper_order": 7200,
+  "carrier_orbit": 720,
+  "proper_carrier_orbit": 720,
+  "fixed_vertices": {
+    "carrier": [
+      11,
+      108
+    ],
+    "edge": [],
+    "proper_carrier": [
+      11,
+      108
+    ],
+    "proper_edge": []
+  },
+  "pointwise_stabilizer": 1,
+  "intrinsic_aut_order": 20,
+  "unique_extension": true,
+  "pair_orbits": 43,
+  "intersection_isomorphism_classes": 35,
+  "cardinality_tuples": 33,
+  "disjoint_maxima": [
+    {
+      "max": 2,
+      "witness": [
+        0,
+        642
+      ]
+    },
+    {
+      "max": 2,
+      "witness": [
+        0,
+        512
+      ]
+    },
+    {
+      "max": 2,
+      "witness": [
+        0,
+        512
+      ]
+    },
+    {
+      "max": 3,
+      "witness": [
+        0,
+        512,
+        620
+      ]
+    }
+  ],
+  "C5_edge_orbits": 32,
+  "C5_invariant_cycle_dimension": 25,
+  "C5_basis_row_count": 18000,
+  "C5_cycle_rank": 585,
+  "C5_plus_belt_rank": 585,
+  "witness_transport_stabilizer_order": 120,
+  "witness_curvature_stabilizer_order": 120,
+  "runtime": 12.850581499980763
+}
+SYMMETRY COMPLETE

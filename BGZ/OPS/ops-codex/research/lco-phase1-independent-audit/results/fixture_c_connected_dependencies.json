@@ -1,0 +1,357 @@
+{
+  "matched_3regular_comparison_summary": {
+    "prism_1hop_delta_L": 1.9355048977540208,
+    "K33_1hop_delta_L": 2.291796067500632,
+    "explanation": "Both graphs are 3-regular on 6 vertices (9 edges), so Scope-1 single-vertex resistance is identical (delta_L = 3.0). Under Scope-2 (1-hop ball B_1(v0), 4 vertices), in Prism the 3 neighbors of v0 share a triangle edge (v1-v2) inside B_1(v0) leaving only 4 cut edges to V\\B_1(v0), whereas in triangle-free K_{3,3} the 3 neighbors of a0 have ZERO internal edges among themselves and 6 cut edges to {a1,a2}!"
+  },
+  "frustration_vs_transport_cure": {
+    "C3_frustrated_mode_only_floor_L": 1.5,
+    "C6_frustrated_mode_only_floor_L": 0.8038475772933681
+  },
+  "pinned_chain_length_scaling": [
+    {
+      "chain_edge_length": 1,
+      "relaxed_delta_L": 1.0,
+      "exact_harmonic_minimum": 0.9999999999999999,
+      "abs_error": 1.1102230246251565e-16
+    },
+    {
+      "chain_edge_length": 2,
+      "relaxed_delta_L": 0.5857864376269051,
+      "exact_harmonic_minimum": 0.5857864376269049,
+      "abs_error": 2.220446049250313e-16
+    },
+    {
+      "chain_edge_length": 4,
+      "relaxed_delta_L": 0.3044818699548527,
+      "exact_harmonic_minimum": 0.30448186995485305,
+      "abs_error": 3.3306690738754696e-16
+    },
+    {
+      "chain_edge_length": 8,
+      "relaxed_delta_L": 0.15371775677415678,
+      "exact_harmonic_minimum": 0.15371775677415656,
+      "abs_error": 2.220446049250313e-16
+    },
+    {
+      "chain_edge_length": 16,
+      "relaxed_delta_L": 0.07704437324484958,
+      "exact_harmonic_minimum": 0.07704437324484914,
+      "abs_error": 4.440892098500626e-16
+    }
+  ],
+  "local_frame_gauge_control_on_prism": {
+    "B": 0.0,
+    "R": 0.0,
+    "delta_L": 0.0,
+    "is_local_frame_gauge_equivalence": true
+  },
+  "graphs": {
+    "chain_P7_center_v3": {
+      "n_vertices": 7,
+      "n_constraints": 6,
+      "focal_degree": 2,
+      "initial_graph_total_L": 0.0,
+      "scope_1_focal_only": {
+        "write_count": 1,
+        "affected_constraints": 2,
+        "B": 0.0,
+        "R": 2.0,
+        "delta_L": 2.0
+      },
+      "scope_2_1hop_patch": {
+        "write_count": 3,
+        "affected_constraints": 4,
+        "B": 0.0,
+        "R": 1.1715728752538102,
+        "delta_L": 1.1715728752538102
+      },
+      "scope_3a_2hop_free_boundary": {
+        "write_count": 5,
+        "affected_constraints": 6,
+        "B": 0.0,
+        "R": 0.803847577293368,
+        "delta_L": 0.803847577293368
+      },
+      "scope_3b_full_patch_with_1_pinned_boundary": {
+        "write_count": 7,
+        "affected_constraints": 6,
+        "B": 0.0,
+        "R": 0.40192378864668366,
+        "delta_L": 0.40192378864668366
+      }
+    },
+    "tree_binary_7": {
+      "n_vertices": 7,
+      "n_constraints": 6,
+      "focal_degree": 2,
+      "initial_graph_total_L": 0.0,
+      "scope_1_focal_only": {
+        "write_count": 1,
+        "affected_constraints": 2,
+        "B": 0.0,
+        "R": 2.0,
+        "delta_L": 2.0
+      },
+      "scope_2_1hop_patch": {
+        "write_count": 3,
+        "affected_constraints": 6,
+        "B": 0.0,
+        "R": 1.5278640450004213,
+        "delta_L": 1.5278640450004213
+      },
+      "scope_3a_2hop_free_boundary": {
+        "write_count": 7,
+        "affected_constraints": 6,
+        "B": 0.0,
+        "R": 0.0,
+        "delta_L": 0.0
+      },
+      "scope_3b_full_patch_with_1_pinned_boundary": {
+        "write_count": 7,
+        "affected_constraints": 6,
+        "B": 0.0,
+        "R": 0.5857864376269049,
+        "delta_L": 0.5857864376269049
+      }
+    },
+    "triangle_C3_flat": {
+      "n_vertices": 3,
+      "n_constraints": 3,
+      "focal_degree": 2,
+      "initial_graph_total_L": 0.0,
+      "scope_1_focal_only": {
+        "write_count": 1,
+        "affected_constraints": 2,
+        "B": 0.0,
+        "R": 2.0,
+        "delta_L": 2.0
+      },
+      "scope_2_1hop_patch": {
+        "write_count": 3,
+        "affected_constraints": 3,
+        "B": 0.0,
+        "R": 0.0,
+        "delta_L": 0.0
+      },
+      "scope_3a_2hop_free_boundary": {
+        "write_count": 3,
+        "affected_constraints": 3,
+        "B": 0.0,
+        "R": 0.0,
+        "delta_L": 0.0
+      },
+      "scope_3b_full_patch_with_1_pinned_boundary": {
+        "write_count": 3,
+        "affected_constraints": 3,
+        "B": 0.0,
+        "R": 1.585786437626905,
+        "delta_L": 1.585786437626905
+      }
+    },
+    "triangle_C3_frustrated": {
+      "n_vertices": 3,
+      "n_constraints": 3,
+      "focal_degree": 2,
+      "initial_graph_total_L": 1.5,
+      "scope_1_focal_only": {
+        "write_count": 1,
+        "affected_constraints": 2,
+        "B": 0.3660254037844386,
+        "R": 1.3660254037844386,
+        "delta_L": 1.0
+      },
+      "scope_2_1hop_patch": {
+        "write_count": 3,
+        "affected_constraints": 3,
+        "B": 1.546540673302843e-13,
+        "R": 1.545430450278218e-13,
+        "delta_L": -1.1102230246251565e-16
+      },
+      "scope_3a_2hop_free_boundary": {
+        "write_count": 3,
+        "affected_constraints": 3,
+        "B": 1.546540673302843e-13,
+        "R": 1.545430450278218e-13,
+        "delta_L": -1.1102230246251565e-16
+      },
+      "scope_3b_full_patch_with_1_pinned_boundary": {
+        "write_count": 3,
+        "affected_constraints": 3,
+        "B": 0.9318516525781365,
+        "R": 1.3660254037844386,
+        "delta_L": 0.4341737512063021
+      }
+    },
+    "cycle_C6_flat": {
+      "n_vertices": 6,
+      "n_constraints": 6,
+      "focal_degree": 2,
+      "initial_graph_total_L": 0.0,
+      "scope_1_focal_only": {
+        "write_count": 1,
+        "affected_constraints": 2,
+        "B": 0.0,
+        "R": 2.0,
+        "delta_L": 2.0
+      },
+      "scope_2_1hop_patch": {
+        "write_count": 3,
+        "affected_constraints": 4,
+        "B": 0.0,
+        "R": 1.1715728752538102,
+        "delta_L": 1.1715728752538102
+      },
+      "scope_3a_2hop_free_boundary": {
+        "write_count": 5,
+        "affected_constraints": 6,
+        "B": 0.0,
+        "R": 0.803847577293368,
+        "delta_L": 0.803847577293368
+      },
+      "scope_3b_full_patch_with_1_pinned_boundary": {
+        "write_count": 6,
+        "affected_constraints": 6,
+        "B": 0.0,
+        "R": 0.8038475772933683,
+        "delta_L": 0.8038475772933683
+      }
+    },
+    "cycle_C6_frustrated": {
+      "n_vertices": 6,
+      "n_constraints": 6,
+      "focal_degree": 2,
+      "initial_graph_total_L": 0.8038475772933681,
+      "scope_1_focal_only": {
+        "write_count": 1,
+        "affected_constraints": 2,
+        "B": 0.0,
+        "R": 1.7320508075688776,
+        "delta_L": 1.7320508075688776
+      },
+      "scope_2_1hop_patch": {
+        "write_count": 3,
+        "affected_constraints": 4,
+        "B": 0.199800845009259,
+        "R": 1.214412717363836,
+        "delta_L": 1.014611872354577
+      },
+      "scope_3a_2hop_free_boundary": {
+        "write_count": 5,
+        "affected_constraints": 6,
+        "B": 0.401923788646684,
+        "R": 1.0980762113533158,
+        "delta_L": 0.6961524227066318
+      },
+      "scope_3b_full_patch_with_1_pinned_boundary": {
+        "write_count": 6,
+        "affected_constraints": 6,
+        "B": 0.401923788646684,
+        "R": 1.0980762113533156,
+        "delta_L": 0.6961524227066316
+      }
+    },
+    "clique_K5": {
+      "n_vertices": 5,
+      "n_constraints": 10,
+      "focal_degree": 4,
+      "initial_graph_total_L": 0.0,
+      "scope_1_focal_only": {
+        "write_count": 1,
+        "affected_constraints": 4,
+        "B": 0.0,
+        "R": 4.0,
+        "delta_L": 4.0
+      },
+      "scope_2_1hop_patch": {
+        "write_count": 5,
+        "affected_constraints": 10,
+        "B": 0.0,
+        "R": 0.0,
+        "delta_L": 0.0
+      },
+      "scope_3a_2hop_free_boundary": {
+        "write_count": 5,
+        "affected_constraints": 10,
+        "B": 0.0,
+        "R": 0.0,
+        "delta_L": 0.0
+      },
+      "scope_3b_full_patch_with_1_pinned_boundary": {
+        "write_count": 5,
+        "affected_constraints": 10,
+        "B": 0.0,
+        "R": 2.757359312880715,
+        "delta_L": 2.757359312880715
+      }
+    },
+    "matched_3reg_prism_clustered": {
+      "n_vertices": 6,
+      "n_constraints": 9,
+      "focal_degree": 3,
+      "initial_graph_total_L": 0.0,
+      "scope_1_focal_only": {
+        "write_count": 1,
+        "affected_constraints": 3,
+        "B": 0.0,
+        "R": 3.0,
+        "delta_L": 3.0
+      },
+      "scope_2_1hop_patch": {
+        "write_count": 4,
+        "affected_constraints": 8,
+        "B": 0.0,
+        "R": 1.9355048977540208,
+        "delta_L": 1.9355048977540208
+      },
+      "scope_3a_2hop_free_boundary": {
+        "write_count": 6,
+        "affected_constraints": 9,
+        "B": 0.0,
+        "R": 0.0,
+        "delta_L": 0.0
+      },
+      "scope_3b_full_patch_with_1_pinned_boundary": {
+        "write_count": 6,
+        "affected_constraints": 9,
+        "B": 0.0,
+        "R": 1.6062825732060642,
+        "delta_L": 1.6062825732060642
+      }
+    },
+    "matched_3reg_K33_triangle_free": {
+      "n_vertices": 6,
+      "n_constraints": 9,
+      "focal_degree": 3,
+      "initial_graph_total_L": 0.0,
+      "scope_1_focal_only": {
+        "write_count": 1,
+        "affected_constraints": 3,
+        "B": 0.0,
+        "R": 3.0,
+        "delta_L": 3.0
+      },
+      "scope_2_1hop_patch": {
+        "write_count": 4,
+        "affected_constraints": 9,
+        "B": 0.0,
+        "R": 2.291796067500632,
+        "delta_L": 2.291796067500632
+      },
+      "scope_3a_2hop_free_boundary": {
+        "write_count": 6,
+        "affected_constraints": 9,
+        "B": 0.0,
+        "R": 0.0,
+        "delta_L": 0.0
+      },
+      "scope_3b_full_patch_with_1_pinned_boundary": {
+        "write_count": 6,
+        "affected_constraints": 9,
+        "B": 0.0,
+        "R": 1.9593096278156525,
+        "delta_L": 1.9593096278156525
+      }
+    }
+  }
+}

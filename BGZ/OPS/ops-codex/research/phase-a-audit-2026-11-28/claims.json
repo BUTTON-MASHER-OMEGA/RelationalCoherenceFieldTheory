@@ -1,0 +1,147 @@
+[
+  {
+    "claim": "A: parent simplex counts;1,440 seeds; unique continuation;72 chordless isometric decagons",
+    "status": "VERIFIED",
+    "evidence": "`core.py`, `ensemble.json`, `core-results.json`"
+  },
+  {
+    "claim": "A: every edge in one decagon, every vertex in six;720 distinct pointed carriers",
+    "status": "VERIFIED",
+    "evidence": "Full seed/pointed enumeration; edge partition and degree2 of each cycle imply vertex multiplicity6"
+  },
+  {
+    "claim": "A: all720 counts(40,160,200,80), cohomology(1,1,0,0), punctured two-ball identity",
+    "status": "VERIFIED",
+    "evidence": "Independent induced incidences and all720 exact binary cohomology calculations"
+  },
+  {
+    "claim": "A: two-hop ball is a3-ball; X40 is a solid torus",
+    "status": "VERIFIED WITH QUALIFICATION",
+    "evidence": "Newly supplied manifold-link and collapse certificates, beyond Carbon's cohomology argument"
+  },
+  {
+    "claim": "B: participation(240,160,120,96),258,840 pairs, full overlap distributions",
+    "status": "VERIFIED",
+    "evidence": "Four independently constructed incidence matrices; exact comparison with all saved overlap matrices"
+  },
+  {
+    "claim": "B:43 ambient pair-orbits,35 intrinsic classes,33 cardinality tuples; connected nonempty intersections",
+    "status": "VERIFIED",
+    "evidence": "Independent parent group, stabilizer/reversal orbits, graph-isomorphism classification"
+  },
+  {
+    "claim": "B: edge-/triangle-disjointness equivalence; maxima(2,2,2,3); no three-carrier vertex partition",
+    "status": "VERIFIED",
+    "evidence": "Exact clique search on representative neighborhoods, justified by carrier transitivity"
+  },
+  {
+    "claim": "B: maximum intersection counts(36,130,148,56), cohomology(1,3,0,0)",
+    "status": "VERIFIED",
+    "evidence": "Explicit induced complex and binary ranks"
+  },
+  {
+    "claim": "B: maximum intersection is a genus-three handlebody",
+    "status": "REFUTED",
+    "evidence": "Maximal nontetrahedral edges and disconnected vertex links; explicit counterexample below"
+  },
+  {
+    "claim": "C: group orders14400/7200; both ensemble actions transitive; stabilizers20/10; pointwise kernel trivial",
+    "status": "VERIFIED",
+    "evidence": "Independent ordered-tetrahedron flag realization and adjacency tests"
+  },
+  {
+    "claim": "C: intrinsic automorphism order20 and unique parent extension",
+    "status": "VERIFIED",
+    "evidence": "Independent graph matcher; every restriction matched, pointwise kernel trivial"
+  },
+  {
+    "claim": "C: stabilizer structures and full/proper equivariant edge obstruction",
+    "status": "VERIFIED",
+    "evidence": "Dihedral generator certificates; common fixed-vertex counts2 versus0 in both groups"
+  },
+  {
+    "claim": "C2: four positive equivariant correspondences, genuinely opposite dual faces",
+    "status": "VERIFIED WITH QUALIFICATION",
+    "evidence": "Exact pointed/link/dual-incidence bijections; unoriented axes, no extra algebraic interpretation"
+  },
+  {
+    "claim": "D: full dual incidence,720 pentagonal boundaries,120 dodecahedral cells, reference graph isomorphism",
+    "status": "VERIFIED",
+    "evidence": "Constructed exclusively from primal faces; explicit independent600-vertex graph isomorphism"
+  },
+  {
+    "claim": "E: coboundary identities/ranks(119,601,599), H\u00b9=H\u00b2=0, complete curvature modulo sign gauge",
+    "status": "VERIFIED",
+    "evidence": "Exact bit-packed arithmetic and dimension argument"
+  },
+  {
+    "claim": "E: all even-degree dual chains realizable uniquely modulo vertex gauge",
+    "status": "VERIFIED",
+    "evidence": "D\u2082 equals dual boundary; ker D\u2082=im D\u2081, ker D\u2081=im D\u2080"
+  },
+  {
+    "claim": "E/I: degree-four junction and nonunique continuation",
+    "status": "VERIFIED WITH QUALIFICATION",
+    "evidence": "Valid executable witness reproduced; simple-cycle and closed-walk decompositions distinguished below"
+  },
+  {
+    "claim": "F:1440 belts,720 supports twice, intrinsic recovery, opposite-edge matrix, cone/cylinder identities",
+    "status": "VERIFIED",
+    "evidence": "Independent intrinsic rim extraction and direct incidence equalities"
+  },
+  {
+    "claim": "F: rank508,93 unresolved; coaxial508; collar-supported C5 family585",
+    "status": "VERIFIED WITH QUALIFICATION",
+    "evidence": "Independent cycle-space computation;18,000 is a basis-row count, not all individual cycle vectors"
+  },
+  {
+    "claim": "F:16-dimensional residual is necessary for all C5-symmetric diagnostics, or individual triangles uniquely required",
+    "status": "REFUTED",
+    "evidence": "Full-parent C5-invariant cycle span has rank601;601 explicit certificates"
+  },
+  {
+    "claim": "F2: power ranks508,448,400,400; Jordan and quotient structure",
+    "status": "VERIFIED",
+    "evidence": "Exact powers and gauge-quotient ranks, new characterization below"
+  },
+  {
+    "claim": "G:12-edge matching,60 curvatures, zero belts, nontrivial gauge class; dual organization",
+    "status": "VERIFIED",
+    "evidence": "Explicit support, connected components, full ambient stabilizers"
+  },
+  {
+    "claim": "G1: minimum weight12 within supplied basis",
+    "status": "VERIFIED",
+    "evidence": "Direct saved-basis weight check after independent reconstruction"
+  },
+  {
+    "claim": "G1: global transport/class/curvature minimality",
+    "status": "NOT ESTABLISHED",
+    "evidence": "Verified bounds and bounded search below; no global optimization claim"
+  },
+  {
+    "claim": "G2: independent93-dimensional unresolved curvature basis",
+    "status": "VERIFIED",
+    "evidence": "Different spanning-tree gauge, rank93 and equality of curvature spans with supplied basis"
+  },
+  {
+    "claim": "H: antipodal invariance, square/nilpotence identities, rank41/nullity52",
+    "status": "VERIFIED",
+    "evidence": "Gauge-independent curvature-space action"
+  },
+  {
+    "claim": "H: positive/negative antipodal eigenspaces of dimensions52/41",
+    "status": "REFUTED",
+    "evidence": "In characteristic2 the only eigenvalue is1; Jordan blocks replace that split"
+  },
+  {
+    "claim": "H1: full modular representation classification",
+    "status": "NOT AUDITED",
+    "evidence": "Optional task; no semisimplicity assumption made"
+  },
+  {
+    "claim": "I/J: all720 calibration responses, gauge, equivariance, cancellation and cylinder controls",
+    "status": "VERIFIED WITH QUALIFICATION",
+    "evidence": "Exact matrices and generator identities; report has one indexing typo"
+  }
+]

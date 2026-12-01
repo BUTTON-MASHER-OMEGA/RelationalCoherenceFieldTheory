@@ -1,0 +1,53 @@
+{
+  "assignment": "OPS Research Assignment \u2014 Complete 600-Cell Operational Ensemble (Phase A)",
+  "generated_at_local": "2026-11-28T10:40:39-0700",
+  "execution_time_seconds": 35.924,
+  "rng_seed": 20261128,
+  "environment": {
+    "os": "Windows-11-10.0.26200-SP0",
+    "python_version": "3.12.4",
+    "python_executable": "C:\\Users\\blaur\\anaconda3\\envs\\glyphnet\\python.exe",
+    "numpy_version": "1.26.4",
+    "scipy_version": "1.16.3",
+    "networkx_version": "3.5",
+    "matplotlib_version": "3.10.7"
+  },
+  "upstream_repositories": {
+    "rcf_path": "C:\\Users\\blaur\\OneDrive\\Desktop\\theory\\rcf",
+    "rcf_git_head": "c419353214ee83d83376747064912544aee257b9",
+    "rcf_working_tree_clean": true,
+    "rcmt_path": "C:\\Users\\blaur\\OneDrive\\Desktop\\theory\\rcmt",
+    "rcmt_git_head": "842669de01485ab018bbc910939cdb988ae3f6df",
+    "rcmt_working_tree_clean": true
+  },
+  "upstream_input_checksums_sha256": {
+    "rcf_core/geometry/polytopes/regular_4d.py": "d343456dfd4c542d6b6a2a0693a77ee5af896caca3a4ebe3d13d23fa9f3e0780",
+    "src/existing_python/600cell_adjacency.txt": "da389364a7bf1c087e58d0cef9b45bc2180eb53ae80101434de3cde2094af1ac",
+    "src/existing_python/120cell_adjacency.txt": "699318ee54bfb8ebecce242fab927ff5c196a0ef0de950e3d73cf745d3f42293",
+    "src/existing_python/120cell_vertices.txt": "c9f2c8d18df2b33ed9fc3f0b5284274a36a619a0adf6e1b8660b2ab8ea0682b8"
+  },
+  "execution_instructions": {
+    "command": "\"C:\\Users\\blaur\\anaconda3\\envs\\glyphnet\\python.exe\" \"C:\\Users\\blaur\\OneDrive\\Desktop\\theory\\projects\\OPS\\ops-antigrav\\research\\phase_a_600cell_ensemble\\ops_phase_a_600cell_ensemble.py\"",
+    "expected_exit_code": 0
+  },
+  "deliverable_checksums_sha256": {
+    "ops_phase_a_600cell_ensemble.py": "6f3c457aa1c0de970c320ec294e39dcecc4c17e78d358c916f0dfd3a219cee13",
+    "data/automorphism_group_summary.npz": "f3a558014f8a8349007d79cc990fb1c2193cb18bad03aa5a439d2f32142abf90",
+    "data/canonical_axial_cycles_and_x40_ensemble.json": "aca8b4fe572b1cdda44cde7436397ec7e29c1467b6097b7bf82d16b152e6bc67",
+    "data/coboundary_and_loop_matrices.npz": "b9376b59f720e2debebeb4c8af1976ca8e373e3ee1c5f96c81e525006d4d4d9b",
+    "data/ensemble_incidence_and_overlap.npz": "d6d1c04b4682c3f47dd9c238a4572e489ffd0e8f7af13e4ebea3101f2a21e3ef",
+    "data/ensemble_overlap_catalog.json": "061fd152a195e1c511697cfc293b83fbdd78dcd6692e648780fcf58685f941c7",
+    "data/loop_diagnostic_summary.json": "9214292bebd90901fd0eac953d40fa8770f23d8b6d23a0e7cb2d157e939bceeb",
+    "data/parent_simplex_incidence.npz": "31baf40bddab915d53ccdf2ece05c73f542a278d296b56276fe85b17a537817f",
+    "data/parent_simplex_summary.json": "87784a5532d6d7157c3a371857f4dbad6eaef9768256604c993393131a64a917",
+    "data/primal_to_dual_incidence.npz": "694477c0c3f32b0bf9f4770450d1621ccea74d07b4fab2848854e9ca068a1756",
+    "data/primal_to_dual_mapping.json": "93f952345364ca38178e5e4bc116bf5f18e39da2672b682e6aeaf097e8c64447",
+    "data/single_edge_calibration.json": "69163a277d26636d929649dbd96a907df590c036f8ca19515ea42f4e4df636b3",
+    "data/single_edge_response_matrices.npz": "df5b65f0c04044d8ec82df84123f5a3a8c66bce3c91a7630ed3392e00af434bc",
+    "data/symmetry_and_controls_verification.json": "c621ff5392c5adcd08604d38aa296720398ee67e912bc16cdbba866fa50e72bc",
+    "figures/fig1_x40_embedded_in_600cell.png": "a7fc5c31fcfc9d0e11f5b183b9d60ad5ed79d49cda919ee174794e5c8a48fee1",
+    "figures/fig2_ensemble_overlap_and_partition_obstruction.png": "b126ad822eda35f17c20413cd55a377aa20b39c6536269620b4d90fb5aba8bbe",
+    "figures/fig3_single_edge_primal_dual_calibration.png": "6b44ffc8f8bdc9a1fd77ae9f1ab294e17072848c56bdf2498c66da785042605c",
+    "OPS_Phase_A_Complete_600Cell_Ensemble_Report.md": "8b0414d8af1cee58efe85feec42d28153efdf8b4081ebdcc715344f26b90c12a"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "scheduled_runs": 540,
+  "recorded_opportunities": 11969,
+  "recurrence_classes": {
+    "proposal_stationary": 540
+  },
+  "maximum_recorded_run": 40,
+  "degraded_final_total_count": 0,
+  "scheduler_different_endpoints": 171
+}

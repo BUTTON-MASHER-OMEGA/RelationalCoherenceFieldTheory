@@ -1,0 +1,114 @@
+{
+  "label": "B1_W_adaptive-expanded",
+  "hash": "87407df55e8a867fa21ec9176ba9915d9dc1046d3579aa4c8be67d03f73a932d",
+  "diagnostics": {
+    "curvature": [],
+    "weight": 0,
+    "components": 0,
+    "simple_cycles": 0,
+    "degree4": 0,
+    "degree_hist": {},
+    "belt_readings": [],
+    "fivefold_readings": {
+      "L_isoclinic_529x720": [],
+      "L_axial_585x720": [],
+      "L_double_angle_601x720": []
+    }
+  },
+  "families": {
+    "MODE_VERTEX": {
+      "counts": {
+        "opportunities": 120,
+        "accepted": 120,
+        "unique_flip_trial_candidates": 240,
+        "unique_keep_trial_candidates": 0,
+        "same_weight": 120,
+        "curvature_changing": 0,
+        "exact_support_preserving": 120,
+        "zero_curvature": 120,
+        "affected_not_descending": 0
+      },
+      "delta_quantiles": [
+        -1.7086857778220427e-05,
+        -8.751715524462829e-06,
+        -1.705197827309677e-06,
+        -8.652798362220017e-08,
+        -5.673576124209413e-09
+      ],
+      "best_witness": {
+        "site": 90,
+        "vertices": [
+          90
+        ],
+        "edges": [],
+        "delta": -1.7086857778220427e-05,
+        "curvature_after_weight": 0
+      }
+    },
+    "TRANSPORT_EDGE": {
+      "counts": {
+        "opportunities": 720,
+        "accepted": 0,
+        "unique_flip_trial_candidates": 720,
+        "unique_keep_trial_candidates": 0
+      },
+      "delta_quantiles": [
+        0.8753751682884291,
+        0.8755940007814632,
+        0.8756694468163487,
+        0.8756990996244743,
+        0.8757157524008612
+      ],
+      "best_witness": null
+    },
+    "JOINT_EDGE": {
+      "counts": {
+        "opportunities": 720,
+        "accepted": 0,
+        "unique_flip_trial_candidates": 1440,
+        "unique_keep_trial_candidates": 1440
+      },
+      "delta_quantiles": [
+        0.8753004773469131,
+        0.8755615059705749,
+        0.875650076781382,
+        0.8756908198530771,
+        0.8757086105938382
+      ],
+      "best_witness": null
+    },
+    "PAIR_E1": {
+      "counts": {
+        "opportunities": 7920,
+        "accepted": 0,
+        "unique_flip_trial_candidates": 7920,
+        "unique_keep_trial_candidates": 0
+      },
+      "delta_quantiles": [
+        1.7034602189114263,
+        1.7038775947800968,
+        1.703995613779873,
+        1.7040509963387398,
+        1.7040896252186546
+      ],
+      "best_witness": null
+    },
+    "PAIR_E2_E3": {
+      "counts": {
+        "opportunities": 7920,
+        "accepted": 0,
+        "unique_flip_trial_candidates": 15840,
+        "unique_keep_trial_candidates": 15840
+      },
+      "delta_quantiles": [
+        1.7030759558387611,
+        1.70379353125696,
+        1.7039570825239105,
+        1.7040304838102016,
+        1.7040775684933964
+      ],
+      "best_witness": null
+    }
+  },
+  "runtime": 8.156944899936207
+}

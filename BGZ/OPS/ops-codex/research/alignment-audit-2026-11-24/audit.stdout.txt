@@ -1,0 +1,139 @@
+matched Ctrl1A
+matched Ctrl1B
+matched Ctrl2
+matched Ctrl3
+matched Exp4A
+matched Exp4B
+matched Exp4C
+matched Exp4D
+[
+  {
+    "scenario": "Ctrl1A",
+    "memory": "fixed",
+    "accepted_align_transport": 0,
+    "accepted_unwind_transport": 0,
+    "changing_minus_mode_min": 12.531672262396693,
+    "changing_minus_mode_max": 12.531672262396695
+  },
+  {
+    "scenario": "Ctrl1A",
+    "memory": "sliding",
+    "accepted_align_transport": 0,
+    "accepted_unwind_transport": 0,
+    "changing_minus_mode_min": 12.531672262396693,
+    "changing_minus_mode_max": 12.531672262396695
+  },
+  {
+    "scenario": "Ctrl1B",
+    "memory": "fixed",
+    "accepted_align_transport": 20,
+    "accepted_unwind_transport": 0,
+    "changing_minus_mode_min": 11.273859762396695,
+    "changing_minus_mode_max": 12.281672262396693
+  },
+  {
+    "scenario": "Ctrl1B",
+    "memory": "sliding",
+    "accepted_align_transport": 20,
+    "accepted_unwind_transport": 0,
+    "changing_minus_mode_min": 11.273859762396695,
+    "changing_minus_mode_max": 12.281672262396693
+  },
+  {
+    "scenario": "Ctrl2",
+    "memory": "fixed",
+    "accepted_align_transport": 0,
+    "accepted_unwind_transport": 2,
+    "changing_minus_mode_min": -0.07146089432914993,
+    "changing_minus_mode_max": 3.642949722263383
+  },
+  {
+    "scenario": "Ctrl2",
+    "memory": "sliding",
+    "accepted_align_transport": 1,
+    "accepted_unwind_transport": 4,
+    "changing_minus_mode_min": -0.2870368662759548,
+    "changing_minus_mode_max": 3.4252915981886436
+  },
+  {
+    "scenario": "Ctrl3",
+    "memory": "fixed",
+    "accepted_align_transport": 0,
+    "accepted_unwind_transport": 0,
+    "changing_minus_mode_min": 0.47604654698335025,
+    "changing_minus_mode_max": 0.48130759327285244
+  },
+  {
+    "scenario": "Ctrl3",
+    "memory": "sliding",
+    "accepted_align_transport": 0,
+    "accepted_unwind_transport": 0,
+    "changing_minus_mode_min": 0.28238072331227915,
+    "changing_minus_mode_max": 0.32729426913428183
+  },
+  {
+    "scenario": "Exp4A",
+    "memory": "fixed",
+    "accepted_align_transport": 20,
+    "accepted_unwind_transport": 0,
+    "changing_minus_mode_min": -0.828625045582144,
+    "changing_minus_mode_max": -0.8032595054586738
+  },
+  {
+    "scenario": "Exp4A",
+    "memory": "sliding",
+    "accepted_align_transport": 20,
+    "accepted_unwind_transport": 0,
+    "changing_minus_mode_min": -1.0663119321122247,
+    "changing_minus_mode_max": -1.0185561793022293
+  },
+  {
+    "scenario": "Exp4B",
+    "memory": "fixed",
+    "accepted_align_transport": 0,
+    "accepted_unwind_transport": 0,
+    "changing_minus_mode_min": 0.020609080820441106,
+    "changing_minus_mode_max": 0.0337116334795271
+  },
+  {
+    "scenario": "Exp4B",
+    "memory": "sliding",
+    "accepted_align_transport": 0,
+    "accepted_unwind_transport": 20,
+    "changing_minus_mode_min": -0.19727297948110434,
+    "changing_minus_mode_max": -0.18810823168118262
+  },
+  {
+    "scenario": "Exp4C",
+    "memory": "fixed",
+    "accepted_align_transport": 3,
+    "accepted_unwind_transport": 3,
+    "changing_minus_mode_min": -0.3187541254706501,
+    "changing_minus_mode_max": 0.09584388776551012
+  },
+  {
+    "scenario": "Exp4C",
+    "memory": "sliding",
+    "accepted_align_transport": 0,
+    "accepted_unwind_transport": 20,
+    "changing_minus_mode_min": -0.5423135359788664,
+    "changing_minus_mode_max": -0.13515971486918077
+  },
+  {
+    "scenario": "Exp4D",
+    "memory": "fixed",
+    "accepted_align_transport": 0,
+    "accepted_unwind_transport": 0,
+    "changing_minus_mode_min": 0.07672715801693575,
+    "changing_minus_mode_max": 0.09137559681168361
+  },
+  {
+    "scenario": "Exp4D",
+    "memory": "sliding",
+    "accepted_align_transport": 0,
+    "accepted_unwind_transport": 20,
+    "changing_minus_mode_min": -0.1475116179991195,
+    "changing_minus_mode_max": -0.13614409813730333
+  }
+]
+COMPLETE 22.15691209997749

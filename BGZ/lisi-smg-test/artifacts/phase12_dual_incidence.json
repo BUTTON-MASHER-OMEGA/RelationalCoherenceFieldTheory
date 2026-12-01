@@ -1,0 +1,6150 @@
+{
+  "schema": "lisi-smg-test.phase12-dual-incidence.v1",
+  "scope": {
+    "completed": [
+      "Phase 1: normalize and validate supplied geometry",
+      "Phase 2: independently verify tetrahedral-cell dualization"
+    ],
+    "excluded": [
+      "24-cell detection",
+      "Lisi embedding",
+      "SMG comparison"
+    ]
+  },
+  "inputs": {
+    "600cell_adjacency_sha256": "da389364a7bf1c087e58d0cef9b45bc2180eb53ae80101434de3cde2094af1ac",
+    "120cell_adjacency_sha256": "699318ee54bfb8ebecce242fab927ff5c196a0ef0de950e3d73cf745d3f42293",
+    "120cell_vertices_sha256": "c9f2c8d18df2b33ed9fc3f0b5284274a36a619a0adf6e1b8660b2ab8ea0682b8"
+  },
+  "normalized_geometry": {
+    "600cell": {
+      "vertices": 120,
+      "edges": 720,
+      "degree": 12
+    },
+    "120cell": {
+      "vertices": 600,
+      "edges": 1200,
+      "degree": 4
+    },
+    "source_ids": "one-based and contiguous; normalized IDs are zero-based",
+    "coordinate_audit": {
+      "coordinate_count": 600,
+      "dimension": 4,
+      "norm_min": 1.4976708593419146,
+      "norm_max": 1.4977320954036784,
+      "rounded_unique_coordinates": 597,
+      "duplicate_coordinate_groups": [
+        [
+          326,
+          327
+        ],
+        [
+          551,
+          552
+        ],
+        [
+          575,
+          578
+        ]
+      ],
+      "edge_count": 1200,
+      "edge_squared_distance_histogram": {
+        "0.000": 1,
+        "0.164": 1188,
+        "0.428": 3,
+        "1.978": 3,
+        "3.365": 1,
+        "5.179": 3,
+        "6.729": 1
+      },
+      "dominant_edge_squared_distance": 0.164,
+      "dominant_edge_count": 1188,
+      "outlier_edges": [
+        [
+          202,
+          552,
+          3.3645509823152615
+        ],
+        [
+          222,
+          552,
+          1.9782797387148738
+        ],
+        [
+          274,
+          552,
+          1.9782797563970023
+        ],
+        [
+          297,
+          578,
+          6.72910196704527
+        ],
+        [
+          326,
+          327,
+          0.0
+        ],
+        [
+          327,
+          328,
+          0.4283813832140292
+        ],
+        [
+          327,
+          402,
+          0.4283813739329622
+        ],
+        [
+          327,
+          404,
+          0.4283813739329622
+        ],
+        [
+          546,
+          578,
+          5.17920359905051
+        ],
+        [
+          552,
+          572,
+          1.9782785927164845
+        ],
+        [
+          556,
+          578,
+          5.179203599315455
+        ],
+        [
+          558,
+          578,
+          5.179203600947877
+        ]
+      ],
+      "rounded_antipode_matched_vertices": 595,
+      "rounded_antipode_missing_vertices": [
+        27,
+        231,
+        252,
+        278,
+        531
+      ],
+      "index_alignment_valid": false
+    }
+  },
+  "dualization": {
+    "tetrahedral_cells": 600,
+    "triangular_faces": 1200,
+    "face_incidence": 2,
+    "dual_vertices": 600,
+    "dual_edges": 1200,
+    "dual_degree": 4,
+    "isomorphic_to_supplied_120cell": true,
+    "mapped_edge_count": 1200,
+    "exact_mapped_edge_set_match": true,
+    "witness_equivalence": "Representative witness only; every other valid witness is obtained by postcomposition with an automorphism of the supplied 120-cell graph."
+  },
+  "incidence_map": [
+    {
+      "canonical_dual_id": 0,
+      "reference_120cell_source_id": 1,
+      "tetrahedron_600cell_source_ids": [
+        1,
+        2,
+        8,
+        29
+      ]
+    },
+    {
+      "canonical_dual_id": 1,
+      "reference_120cell_source_id": 302,
+      "tetrahedron_600cell_source_ids": [
+        1,
+        2,
+        8,
+        38
+      ]
+    },
+    {
+      "canonical_dual_id": 2,
+      "reference_120cell_source_id": 115,
+      "tetrahedron_600cell_source_ids": [
+        1,
+        2,
+        18,
+        24
+      ]
+    },
+    {
+      "canonical_dual_id": 3,
+      "reference_120cell_source_id": 61,
+      "tetrahedron_600cell_source_ids": [
+        1,
+        2,
+        18,
+        29
+      ]
+    },
+    {
+      "canonical_dual_id": 4,
+      "reference_120cell_source_id": 57,
+      "tetrahedron_600cell_source_ids": [
+        1,
+        2,
+        24,
+        38
+      ]
+    },
+    {
+      "canonical_dual_id": 5,
+      "reference_120cell_source_id": 10,
+      "tetrahedron_600cell_source_ids": [
+        1,
+        3,
+        9,
+        40
+      ]
+    },
+    {
+      "canonical_dual_id": 6,
+      "reference_120cell_source_id": 18,
+      "tetrahedron_600cell_source_ids": [
+        1,
+        3,
+        9,
+        99
+      ]
+    },
+    {
+      "canonical_dual_id": 7,
+      "reference_120cell_source_id": 128,
+      "tetrahedron_600cell_source_ids": [
+        1,
+        3,
+        17,
+        23
+      ]
+    },
+    {
+      "canonical_dual_id": 8,
+      "reference_120cell_source_id": 79,
+      "tetrahedron_600cell_source_ids": [
+        1,
+        3,
+        17,
+        99
+      ]
+    },
+    {
+      "canonical_dual_id": 9,
+      "reference_120cell_source_id": 66,
+      "tetrahedron_600cell_source_ids": [
+        1,
+        3,
+        23,
+        40
+      ]
+    },
+    {
+      "canonical_dual_id": 10,
+      "reference_120cell_source_id": 116,
+      "tetrahedron_600cell_source_ids": [
+        1,
+        8,
+        17,
+        23
+      ]
+    },
+    {
+      "canonical_dual_id": 11,
+      "reference_120cell_source_id": 62,
+      "tetrahedron_600cell_source_ids": [
+        1,
+        8,
+        17,
+        29
+      ]
+    },
+    {
+      "canonical_dual_id": 12,
+      "reference_120cell_source_id": 58,
+      "tetrahedron_600cell_source_ids": [
+        1,
+        8,
+        23,
+        38
+      ]
+    },
+    {
+      "canonical_dual_id": 13,
+      "reference_120cell_source_id": 127,
+      "tetrahedron_600cell_source_ids": [
+        1,
+        9,
+        18,
+        24
+      ]
+    },
+    {
+      "canonical_dual_id": 14,
+      "reference_120cell_source_id": 77,
+      "tetrahedron_600cell_source_ids": [
+        1,
+        9,
+        18,
+        99
+      ]
+    },
+    {
+      "canonical_dual_id": 15,
+      "reference_120cell_source_id": 65,
+      "tetrahedron_600cell_source_ids": [
+        1,
+        9,
+        24,
+        40
+      ]
+    },
+    {
+      "canonical_dual_id": 16,
+      "reference_120cell_source_id": 40,
+      "tetrahedron_600cell_source_ids": [
+        1,
+        17,
+        29,
+        99
+      ]
+    },
+    {
+      "canonical_dual_id": 17,
+      "reference_120cell_source_id": 39,
+      "tetrahedron_600cell_source_ids": [
+        1,
+        18,
+        29,
+        99
+      ]
+    },
+    {
+      "canonical_dual_id": 18,
+      "reference_120cell_source_id": 32,
+      "tetrahedron_600cell_source_ids": [
+        1,
+        23,
+        38,
+        40
+      ]
+    },
+    {
+      "canonical_dual_id": 19,
+      "reference_120cell_source_id": 31,
+      "tetrahedron_600cell_source_ids": [
+        1,
+        24,
+        38,
+        40
+      ]
+    },
+    {
+      "canonical_dual_id": 20,
+      "reference_120cell_source_id": 184,
+      "tetrahedron_600cell_source_ids": [
+        2,
+        5,
+        7,
+        28
+      ]
+    },
+    {
+      "canonical_dual_id": 21,
+      "reference_120cell_source_id": 502,
+      "tetrahedron_600cell_source_ids": [
+        2,
+        5,
+        7,
+        35
+      ]
+    },
+    {
+      "canonical_dual_id": 22,
+      "reference_120cell_source_id": 384,
+      "tetrahedron_600cell_source_ids": [
+        2,
+        5,
+        20,
+        26
+      ]
+    },
+    {
+      "canonical_dual_id": 23,
+      "reference_120cell_source_id": 133,
+      "tetrahedron_600cell_source_ids": [
+        2,
+        5,
+        20,
+        28
+      ]
+    },
+    {
+      "canonical_dual_id": 24,
+      "reference_120cell_source_id": 445,
+      "tetrahedron_600cell_source_ids": [
+        2,
+        5,
+        26,
+        35
+      ]
+    },
+    {
+      "canonical_dual_id": 25,
+      "reference_120cell_source_id": 171,
+      "tetrahedron_600cell_source_ids": [
+        2,
+        7,
+        18,
+        24
+      ]
+    },
+    {
+      "canonical_dual_id": 26,
+      "reference_120cell_source_id": 173,
+      "tetrahedron_600cell_source_ids": [
+        2,
+        7,
+        18,
+        28
+      ]
+    },
+    {
+      "canonical_dual_id": 27,
+      "reference_120cell_source_id": 486,
+      "tetrahedron_600cell_source_ids": [
+        2,
+        7,
+        24,
+        35
+      ]
+    },
+    {
+      "canonical_dual_id": 28,
+      "reference_120cell_source_id": 312,
+      "tetrahedron_600cell_source_ids": [
+        2,
+        8,
+        20,
+        26
+      ]
+    },
+    {
+      "canonical_dual_id": 29,
+      "reference_120cell_source_id": 304,
+      "tetrahedron_600cell_source_ids": [
+        2,
+        8,
+        20,
+        29
+      ]
+    },
+    {
+      "canonical_dual_id": 30,
+      "reference_120cell_source_id": 311,
+      "tetrahedron_600cell_source_ids": [
+        2,
+        8,
+        26,
+        38
+      ]
+    },
+    {
+      "canonical_dual_id": 31,
+      "reference_120cell_source_id": 117,
+      "tetrahedron_600cell_source_ids": [
+        2,
+        18,
+        28,
+        29
+      ]
+    },
+    {
+      "canonical_dual_id": 32,
+      "reference_120cell_source_id": 60,
+      "tetrahedron_600cell_source_ids": [
+        2,
+        20,
+        28,
+        29
+      ]
+    },
+    {
+      "canonical_dual_id": 33,
+      "reference_120cell_source_id": 429,
+      "tetrahedron_600cell_source_ids": [
+        2,
+        24,
+        35,
+        38
+      ]
+    },
+    {
+      "canonical_dual_id": 34,
+      "reference_120cell_source_id": 380,
+      "tetrahedron_600cell_source_ids": [
+        2,
+        26,
+        35,
+        38
+      ]
+    },
+    {
+      "canonical_dual_id": 35,
+      "reference_120cell_source_id": 496,
+      "tetrahedron_600cell_source_ids": [
+        3,
+        6,
+        17,
+        23
+      ]
+    },
+    {
+      "canonical_dual_id": 36,
+      "reference_120cell_source_id": 214,
+      "tetrahedron_600cell_source_ids": [
+        3,
+        6,
+        17,
+        96
+      ]
+    },
+    {
+      "canonical_dual_id": 37,
+      "reference_120cell_source_id": 190,
+      "tetrahedron_600cell_source_ids": [
+        3,
+        6,
+        23,
+        37
+      ]
+    },
+    {
+      "canonical_dual_id": 38,
+      "reference_120cell_source_id": 208,
+      "tetrahedron_600cell_source_ids": [
+        3,
+        6,
+        37,
+        64
+      ]
+    },
+    {
+      "canonical_dual_id": 39,
+      "reference_120cell_source_id": 218,
+      "tetrahedron_600cell_source_ids": [
+        3,
+        6,
+        64,
+        96
+      ]
+    },
+    {
+      "canonical_dual_id": 40,
+      "reference_120cell_source_id": 17,
+      "tetrahedron_600cell_source_ids": [
+        3,
+        9,
+        40,
+        79
+      ]
+    },
+    {
+      "canonical_dual_id": 41,
+      "reference_120cell_source_id": 22,
+      "tetrahedron_600cell_source_ids": [
+        3,
+        9,
+        79,
+        85
+      ]
+    },
+    {
+      "canonical_dual_id": 42,
+      "reference_120cell_source_id": 24,
+      "tetrahedron_600cell_source_ids": [
+        3,
+        9,
+        85,
+        99
+      ]
+    },
+    {
+      "canonical_dual_id": 43,
+      "reference_120cell_source_id": 453,
+      "tetrahedron_600cell_source_ids": [
+        3,
+        17,
+        96,
+        99
+      ]
+    },
+    {
+      "canonical_dual_id": 44,
+      "reference_120cell_source_id": 424,
+      "tetrahedron_600cell_source_ids": [
+        3,
+        23,
+        37,
+        40
+      ]
+    },
+    {
+      "canonical_dual_id": 45,
+      "reference_120cell_source_id": 74,
+      "tetrahedron_600cell_source_ids": [
+        3,
+        37,
+        40,
+        79
+      ]
+    },
+    {
+      "canonical_dual_id": 46,
+      "reference_120cell_source_id": 144,
+      "tetrahedron_600cell_source_ids": [
+        3,
+        37,
+        64,
+        79
+      ]
+    },
+    {
+      "canonical_dual_id": 47,
+      "reference_120cell_source_id": 94,
+      "tetrahedron_600cell_source_ids": [
+        3,
+        64,
+        79,
+        85
+      ]
+    },
+    {
+      "canonical_dual_id": 48,
+      "reference_120cell_source_id": 160,
+      "tetrahedron_600cell_source_ids": [
+        3,
+        64,
+        85,
+        96
+      ]
+    },
+    {
+      "canonical_dual_id": 49,
+      "reference_120cell_source_id": 103,
+      "tetrahedron_600cell_source_ids": [
+        3,
+        85,
+        96,
+        99
+      ]
+    },
+    {
+      "canonical_dual_id": 50,
+      "reference_120cell_source_id": 456,
+      "tetrahedron_600cell_source_ids": [
+        4,
+        5,
+        10,
+        30
+      ]
+    },
+    {
+      "canonical_dual_id": 51,
+      "reference_120cell_source_id": 465,
+      "tetrahedron_600cell_source_ids": [
+        4,
+        5,
+        10,
+        41
+      ]
+    },
+    {
+      "canonical_dual_id": 52,
+      "reference_120cell_source_id": 556,
+      "tetrahedron_600cell_source_ids": [
+        4,
+        5,
+        16,
+        22
+      ]
+    },
+    {
+      "canonical_dual_id": 53,
+      "reference_120cell_source_id": 512,
+      "tetrahedron_600cell_source_ids": [
+        4,
+        5,
+        16,
+        30
+      ]
+    },
+    {
+      "canonical_dual_id": 54,
+      "reference_120cell_source_id": 524,
+      "tetrahedron_600cell_source_ids": [
+        4,
+        5,
+        22,
+        41
+      ]
+    },
+    {
+      "canonical_dual_id": 55,
+      "reference_120cell_source_id": 347,
+      "tetrahedron_600cell_source_ids": [
+        4,
+        10,
+        19,
+        25
+      ]
+    },
+    {
+      "canonical_dual_id": 56,
+      "reference_120cell_source_id": 390,
+      "tetrahedron_600cell_source_ids": [
+        4,
+        10,
+        19,
+        30
+      ]
+    },
+    {
+      "canonical_dual_id": 57,
+      "reference_120cell_source_id": 408,
+      "tetrahedron_600cell_source_ids": [
+        4,
+        10,
+        25,
+        41
+      ]
+    },
+    {
+      "canonical_dual_id": 58,
+      "reference_120cell_source_id": 578,
+      "tetrahedron_600cell_source_ids": [
+        4,
+        16,
+        22,
+        66
+      ]
+    },
+    {
+      "canonical_dual_id": 59,
+      "reference_120cell_source_id": 203,
+      "tetrahedron_600cell_source_ids": [
+        4,
+        16,
+        30,
+        97
+      ]
+    },
+    {
+      "canonical_dual_id": 60,
+      "reference_120cell_source_id": 546,
+      "tetrahedron_600cell_source_ids": [
+        4,
+        16,
+        66,
+        97
+      ]
+    },
+    {
+      "canonical_dual_id": 61,
+      "reference_120cell_source_id": 394,
+      "tetrahedron_600cell_source_ids": [
+        4,
+        19,
+        25,
+        63
+      ]
+    },
+    {
+      "canonical_dual_id": 62,
+      "reference_120cell_source_id": 442,
+      "tetrahedron_600cell_source_ids": [
+        4,
+        19,
+        30,
+        97
+      ]
+    },
+    {
+      "canonical_dual_id": 63,
+      "reference_120cell_source_id": 444,
+      "tetrahedron_600cell_source_ids": [
+        4,
+        19,
+        63,
+        97
+      ]
+    },
+    {
+      "canonical_dual_id": 64,
+      "reference_120cell_source_id": 530,
+      "tetrahedron_600cell_source_ids": [
+        4,
+        22,
+        36,
+        41
+      ]
+    },
+    {
+      "canonical_dual_id": 65,
+      "reference_120cell_source_id": 558,
+      "tetrahedron_600cell_source_ids": [
+        4,
+        22,
+        36,
+        66
+      ]
+    },
+    {
+      "canonical_dual_id": 66,
+      "reference_120cell_source_id": 468,
+      "tetrahedron_600cell_source_ids": [
+        4,
+        25,
+        36,
+        41
+      ]
+    },
+    {
+      "canonical_dual_id": 67,
+      "reference_120cell_source_id": 460,
+      "tetrahedron_600cell_source_ids": [
+        4,
+        25,
+        36,
+        63
+      ]
+    },
+    {
+      "canonical_dual_id": 68,
+      "reference_120cell_source_id": 518,
+      "tetrahedron_600cell_source_ids": [
+        4,
+        36,
+        63,
+        66
+      ]
+    },
+    {
+      "canonical_dual_id": 69,
+      "reference_120cell_source_id": 508,
+      "tetrahedron_600cell_source_ids": [
+        4,
+        63,
+        66,
+        97
+      ]
+    },
+    {
+      "canonical_dual_id": 70,
+      "reference_120cell_source_id": 574,
+      "tetrahedron_600cell_source_ids": [
+        5,
+        7,
+        16,
+        22
+      ]
+    },
+    {
+      "canonical_dual_id": 71,
+      "reference_120cell_source_id": 244,
+      "tetrahedron_600cell_source_ids": [
+        5,
+        7,
+        16,
+        28
+      ]
+    },
+    {
+      "canonical_dual_id": 72,
+      "reference_120cell_source_id": 252,
+      "tetrahedron_600cell_source_ids": [
+        5,
+        7,
+        22,
+        35
+      ]
+    },
+    {
+      "canonical_dual_id": 73,
+      "reference_120cell_source_id": 344,
+      "tetrahedron_600cell_source_ids": [
+        5,
+        10,
+        20,
+        26
+      ]
+    },
+    {
+      "canonical_dual_id": 74,
+      "reference_120cell_source_id": 386,
+      "tetrahedron_600cell_source_ids": [
+        5,
+        10,
+        20,
+        30
+      ]
+    },
+    {
+      "canonical_dual_id": 75,
+      "reference_120cell_source_id": 400,
+      "tetrahedron_600cell_source_ids": [
+        5,
+        10,
+        26,
+        41
+      ]
+    },
+    {
+      "canonical_dual_id": 76,
+      "reference_120cell_source_id": 192,
+      "tetrahedron_600cell_source_ids": [
+        5,
+        16,
+        28,
+        30
+      ]
+    },
+    {
+      "canonical_dual_id": 77,
+      "reference_120cell_source_id": 438,
+      "tetrahedron_600cell_source_ids": [
+        5,
+        20,
+        28,
+        30
+      ]
+    },
+    {
+      "canonical_dual_id": 78,
+      "reference_120cell_source_id": 522,
+      "tetrahedron_600cell_source_ids": [
+        5,
+        22,
+        35,
+        41
+      ]
+    },
+    {
+      "canonical_dual_id": 79,
+      "reference_120cell_source_id": 458,
+      "tetrahedron_600cell_source_ids": [
+        5,
+        26,
+        35,
+        41
+      ]
+    },
+    {
+      "canonical_dual_id": 80,
+      "reference_120cell_source_id": 590,
+      "tetrahedron_600cell_source_ids": [
+        6,
+        11,
+        12,
+        31
+      ]
+    },
+    {
+      "canonical_dual_id": 81,
+      "reference_120cell_source_id": 582,
+      "tetrahedron_600cell_source_ids": [
+        6,
+        11,
+        12,
+        42
+      ]
+    },
+    {
+      "canonical_dual_id": 82,
+      "reference_120cell_source_id": 600,
+      "tetrahedron_600cell_source_ids": [
+        6,
+        11,
+        31,
+        82
+      ]
+    },
+    {
+      "canonical_dual_id": 83,
+      "reference_120cell_source_id": 586,
+      "tetrahedron_600cell_source_ids": [
+        6,
+        11,
+        42,
+        76
+      ]
+    },
+    {
+      "canonical_dual_id": 84,
+      "reference_120cell_source_id": 597,
+      "tetrahedron_600cell_source_ids": [
+        6,
+        11,
+        76,
+        82
+      ]
+    },
+    {
+      "canonical_dual_id": 85,
+      "reference_120cell_source_id": 538,
+      "tetrahedron_600cell_source_ids": [
+        6,
+        12,
+        17,
+        23
+      ]
+    },
+    {
+      "canonical_dual_id": 86,
+      "reference_120cell_source_id": 570,
+      "tetrahedron_600cell_source_ids": [
+        6,
+        12,
+        17,
+        31
+      ]
+    },
+    {
+      "canonical_dual_id": 87,
+      "reference_120cell_source_id": 562,
+      "tetrahedron_600cell_source_ids": [
+        6,
+        12,
+        23,
+        42
+      ]
+    },
+    {
+      "canonical_dual_id": 88,
+      "reference_120cell_source_id": 551,
+      "tetrahedron_600cell_source_ids": [
+        6,
+        17,
+        31,
+        96
+      ]
+    },
+    {
+      "canonical_dual_id": 89,
+      "reference_120cell_source_id": 534,
+      "tetrahedron_600cell_source_ids": [
+        6,
+        23,
+        37,
+        42
+      ]
+    },
+    {
+      "canonical_dual_id": 90,
+      "reference_120cell_source_id": 580,
+      "tetrahedron_600cell_source_ids": [
+        6,
+        31,
+        82,
+        96
+      ]
+    },
+    {
+      "canonical_dual_id": 91,
+      "reference_120cell_source_id": 568,
+      "tetrahedron_600cell_source_ids": [
+        6,
+        37,
+        42,
+        76
+      ]
+    },
+    {
+      "canonical_dual_id": 92,
+      "reference_120cell_source_id": 246,
+      "tetrahedron_600cell_source_ids": [
+        6,
+        37,
+        64,
+        76
+      ]
+    },
+    {
+      "canonical_dual_id": 93,
+      "reference_120cell_source_id": 278,
+      "tetrahedron_600cell_source_ids": [
+        6,
+        64,
+        76,
+        82
+      ]
+    },
+    {
+      "canonical_dual_id": 94,
+      "reference_120cell_source_id": 258,
+      "tetrahedron_600cell_source_ids": [
+        6,
+        64,
+        82,
+        96
+      ]
+    },
+    {
+      "canonical_dual_id": 95,
+      "reference_120cell_source_id": 294,
+      "tetrahedron_600cell_source_ids": [
+        7,
+        16,
+        22,
+        71
+      ]
+    },
+    {
+      "canonical_dual_id": 96,
+      "reference_120cell_source_id": 263,
+      "tetrahedron_600cell_source_ids": [
+        7,
+        16,
+        28,
+        103
+      ]
+    },
+    {
+      "canonical_dual_id": 97,
+      "reference_120cell_source_id": 283,
+      "tetrahedron_600cell_source_ids": [
+        7,
+        16,
+        71,
+        103
+      ]
+    },
+    {
+      "canonical_dual_id": 98,
+      "reference_120cell_source_id": 237,
+      "tetrahedron_600cell_source_ids": [
+        7,
+        18,
+        24,
+        73
+      ]
+    },
+    {
+      "canonical_dual_id": 99,
+      "reference_120cell_source_id": 239,
+      "tetrahedron_600cell_source_ids": [
+        7,
+        18,
+        28,
+        103
+      ]
+    },
+    {
+      "canonical_dual_id": 100,
+      "reference_120cell_source_id": 269,
+      "tetrahedron_600cell_source_ids": [
+        7,
+        18,
+        73,
+        103
+      ]
+    },
+    {
+      "canonical_dual_id": 101,
+      "reference_120cell_source_id": 272,
+      "tetrahedron_600cell_source_ids": [
+        7,
+        22,
+        35,
+        44
+      ]
+    },
+    {
+      "canonical_dual_id": 102,
+      "reference_120cell_source_id": 292,
+      "tetrahedron_600cell_source_ids": [
+        7,
+        22,
+        44,
+        71
+      ]
+    },
+    {
+      "canonical_dual_id": 103,
+      "reference_120cell_source_id": 242,
+      "tetrahedron_600cell_source_ids": [
+        7,
+        24,
+        35,
+        44
+      ]
+    },
+    {
+      "canonical_dual_id": 104,
+      "reference_120cell_source_id": 261,
+      "tetrahedron_600cell_source_ids": [
+        7,
+        24,
+        44,
+        73
+      ]
+    },
+    {
+      "canonical_dual_id": 105,
+      "reference_120cell_source_id": 281,
+      "tetrahedron_600cell_source_ids": [
+        7,
+        44,
+        71,
+        73
+      ]
+    },
+    {
+      "canonical_dual_id": 106,
+      "reference_120cell_source_id": 289,
+      "tetrahedron_600cell_source_ids": [
+        7,
+        71,
+        73,
+        103
+      ]
+    },
+    {
+      "canonical_dual_id": 107,
+      "reference_120cell_source_id": 483,
+      "tetrahedron_600cell_source_ids": [
+        8,
+        12,
+        15,
+        33
+      ]
+    },
+    {
+      "canonical_dual_id": 108,
+      "reference_120cell_source_id": 501,
+      "tetrahedron_600cell_source_ids": [
+        8,
+        12,
+        15,
+        46
+      ]
+    },
+    {
+      "canonical_dual_id": 109,
+      "reference_120cell_source_id": 472,
+      "tetrahedron_600cell_source_ids": [
+        8,
+        12,
+        17,
+        23
+      ]
+    },
+    {
+      "canonical_dual_id": 110,
+      "reference_120cell_source_id": 474,
+      "tetrahedron_600cell_source_ids": [
+        8,
+        12,
+        17,
+        33
+      ]
+    },
+    {
+      "canonical_dual_id": 111,
+      "reference_120cell_source_id": 485,
+      "tetrahedron_600cell_source_ids": [
+        8,
+        12,
+        23,
+        46
+      ]
+    },
+    {
+      "canonical_dual_id": 112,
+      "reference_120cell_source_id": 382,
+      "tetrahedron_600cell_source_ids": [
+        8,
+        15,
+        20,
+        26
+      ]
+    },
+    {
+      "canonical_dual_id": 113,
+      "reference_120cell_source_id": 432,
+      "tetrahedron_600cell_source_ids": [
+        8,
+        15,
+        20,
+        33
+      ]
+    },
+    {
+      "canonical_dual_id": 114,
+      "reference_120cell_source_id": 446,
+      "tetrahedron_600cell_source_ids": [
+        8,
+        15,
+        26,
+        46
+      ]
+    },
+    {
+      "canonical_dual_id": 115,
+      "reference_120cell_source_id": 118,
+      "tetrahedron_600cell_source_ids": [
+        8,
+        17,
+        29,
+        33
+      ]
+    },
+    {
+      "canonical_dual_id": 116,
+      "reference_120cell_source_id": 359,
+      "tetrahedron_600cell_source_ids": [
+        8,
+        20,
+        29,
+        33
+      ]
+    },
+    {
+      "canonical_dual_id": 117,
+      "reference_120cell_source_id": 130,
+      "tetrahedron_600cell_source_ids": [
+        8,
+        23,
+        38,
+        46
+      ]
+    },
+    {
+      "canonical_dual_id": 118,
+      "reference_120cell_source_id": 378,
+      "tetrahedron_600cell_source_ids": [
+        8,
+        26,
+        38,
+        46
+      ]
+    },
+    {
+      "canonical_dual_id": 119,
+      "reference_120cell_source_id": 195,
+      "tetrahedron_600cell_source_ids": [
+        9,
+        18,
+        24,
+        73
+      ]
+    },
+    {
+      "canonical_dual_id": 120,
+      "reference_120cell_source_id": 213,
+      "tetrahedron_600cell_source_ids": [
+        9,
+        18,
+        73,
+        105
+      ]
+    },
+    {
+      "canonical_dual_id": 121,
+      "reference_120cell_source_id": 150,
+      "tetrahedron_600cell_source_ids": [
+        9,
+        18,
+        99,
+        105
+      ]
+    },
+    {
+      "canonical_dual_id": 122,
+      "reference_120cell_source_id": 123,
+      "tetrahedron_600cell_source_ids": [
+        9,
+        24,
+        40,
+        92
+      ]
+    },
+    {
+      "canonical_dual_id": 123,
+      "reference_120cell_source_id": 187,
+      "tetrahedron_600cell_source_ids": [
+        9,
+        24,
+        73,
+        92
+      ]
+    },
+    {
+      "canonical_dual_id": 124,
+      "reference_120cell_source_id": 73,
+      "tetrahedron_600cell_source_ids": [
+        9,
+        40,
+        79,
+        92
+      ]
+    },
+    {
+      "canonical_dual_id": 125,
+      "reference_120cell_source_id": 206,
+      "tetrahedron_600cell_source_ids": [
+        9,
+        73,
+        74,
+        92
+      ]
+    },
+    {
+      "canonical_dual_id": 126,
+      "reference_120cell_source_id": 217,
+      "tetrahedron_600cell_source_ids": [
+        9,
+        73,
+        74,
+        105
+      ]
+    },
+    {
+      "canonical_dual_id": 127,
+      "reference_120cell_source_id": 93,
+      "tetrahedron_600cell_source_ids": [
+        9,
+        74,
+        79,
+        85
+      ]
+    },
+    {
+      "canonical_dual_id": 128,
+      "reference_120cell_source_id": 143,
+      "tetrahedron_600cell_source_ids": [
+        9,
+        74,
+        79,
+        92
+      ]
+    },
+    {
+      "canonical_dual_id": 129,
+      "reference_120cell_source_id": 159,
+      "tetrahedron_600cell_source_ids": [
+        9,
+        74,
+        85,
+        105
+      ]
+    },
+    {
+      "canonical_dual_id": 130,
+      "reference_120cell_source_id": 101,
+      "tetrahedron_600cell_source_ids": [
+        9,
+        85,
+        99,
+        105
+      ]
+    },
+    {
+      "canonical_dual_id": 131,
+      "reference_120cell_source_id": 455,
+      "tetrahedron_600cell_source_ids": [
+        10,
+        14,
+        15,
+        34
+      ]
+    },
+    {
+      "canonical_dual_id": 132,
+      "reference_120cell_source_id": 462,
+      "tetrahedron_600cell_source_ids": [
+        10,
+        14,
+        15,
+        47
+      ]
+    },
+    {
+      "canonical_dual_id": 133,
+      "reference_120cell_source_id": 346,
+      "tetrahedron_600cell_source_ids": [
+        10,
+        14,
+        19,
+        25
+      ]
+    },
+    {
+      "canonical_dual_id": 134,
+      "reference_120cell_source_id": 389,
+      "tetrahedron_600cell_source_ids": [
+        10,
+        14,
+        19,
+        34
+      ]
+    },
+    {
+      "canonical_dual_id": 135,
+      "reference_120cell_source_id": 407,
+      "tetrahedron_600cell_source_ids": [
+        10,
+        14,
+        25,
+        47
+      ]
+    },
+    {
+      "canonical_dual_id": 136,
+      "reference_120cell_source_id": 343,
+      "tetrahedron_600cell_source_ids": [
+        10,
+        15,
+        20,
+        26
+      ]
+    },
+    {
+      "canonical_dual_id": 137,
+      "reference_120cell_source_id": 385,
+      "tetrahedron_600cell_source_ids": [
+        10,
+        15,
+        20,
+        34
+      ]
+    },
+    {
+      "canonical_dual_id": 138,
+      "reference_120cell_source_id": 398,
+      "tetrahedron_600cell_source_ids": [
+        10,
+        15,
+        26,
+        47
+      ]
+    },
+    {
+      "canonical_dual_id": 139,
+      "reference_120cell_source_id": 321,
+      "tetrahedron_600cell_source_ids": [
+        10,
+        19,
+        30,
+        34
+      ]
+    },
+    {
+      "canonical_dual_id": 140,
+      "reference_120cell_source_id": 315,
+      "tetrahedron_600cell_source_ids": [
+        10,
+        20,
+        30,
+        34
+      ]
+    },
+    {
+      "canonical_dual_id": 141,
+      "reference_120cell_source_id": 329,
+      "tetrahedron_600cell_source_ids": [
+        10,
+        25,
+        41,
+        47
+      ]
+    },
+    {
+      "canonical_dual_id": 142,
+      "reference_120cell_source_id": 326,
+      "tetrahedron_600cell_source_ids": [
+        10,
+        26,
+        41,
+        47
+      ]
+    },
+    {
+      "canonical_dual_id": 143,
+      "reference_120cell_source_id": 593,
+      "tetrahedron_600cell_source_ids": [
+        11,
+        12,
+        21,
+        27
+      ]
+    },
+    {
+      "canonical_dual_id": 144,
+      "reference_120cell_source_id": 584,
+      "tetrahedron_600cell_source_ids": [
+        11,
+        12,
+        21,
+        31
+      ]
+    },
+    {
+      "canonical_dual_id": 145,
+      "reference_120cell_source_id": 591,
+      "tetrahedron_600cell_source_ids": [
+        11,
+        12,
+        27,
+        42
+      ]
+    },
+    {
+      "canonical_dual_id": 146,
+      "reference_120cell_source_id": 596,
+      "tetrahedron_600cell_source_ids": [
+        11,
+        13,
+        21,
+        27
+      ]
+    },
+    {
+      "canonical_dual_id": 147,
+      "reference_120cell_source_id": 585,
+      "tetrahedron_600cell_source_ids": [
+        11,
+        13,
+        21,
+        104
+      ]
+    },
+    {
+      "canonical_dual_id": 148,
+      "reference_120cell_source_id": 599,
+      "tetrahedron_600cell_source_ids": [
+        11,
+        13,
+        27,
+        43
+      ]
+    },
+    {
+      "canonical_dual_id": 149,
+      "reference_120cell_source_id": 589,
+      "tetrahedron_600cell_source_ids": [
+        11,
+        13,
+        43,
+        67
+      ]
+    },
+    {
+      "canonical_dual_id": 150,
+      "reference_120cell_source_id": 581,
+      "tetrahedron_600cell_source_ids": [
+        11,
+        13,
+        67,
+        104
+      ]
+    },
+    {
+      "canonical_dual_id": 151,
+      "reference_120cell_source_id": 588,
+      "tetrahedron_600cell_source_ids": [
+        11,
+        21,
+        31,
+        104
+      ]
+    },
+    {
+      "canonical_dual_id": 152,
+      "reference_120cell_source_id": 595,
+      "tetrahedron_600cell_source_ids": [
+        11,
+        27,
+        42,
+        43
+      ]
+    },
+    {
+      "canonical_dual_id": 153,
+      "reference_120cell_source_id": 598,
+      "tetrahedron_600cell_source_ids": [
+        11,
+        31,
+        82,
+        104
+      ]
+    },
+    {
+      "canonical_dual_id": 154,
+      "reference_120cell_source_id": 587,
+      "tetrahedron_600cell_source_ids": [
+        11,
+        42,
+        43,
+        76
+      ]
+    },
+    {
+      "canonical_dual_id": 155,
+      "reference_120cell_source_id": 583,
+      "tetrahedron_600cell_source_ids": [
+        11,
+        43,
+        67,
+        76
+      ]
+    },
+    {
+      "canonical_dual_id": 156,
+      "reference_120cell_source_id": 594,
+      "tetrahedron_600cell_source_ids": [
+        11,
+        67,
+        76,
+        82
+      ]
+    },
+    {
+      "canonical_dual_id": 157,
+      "reference_120cell_source_id": 592,
+      "tetrahedron_600cell_source_ids": [
+        11,
+        67,
+        82,
+        104
+      ]
+    },
+    {
+      "canonical_dual_id": 158,
+      "reference_120cell_source_id": 573,
+      "tetrahedron_600cell_source_ids": [
+        12,
+        15,
+        21,
+        27
+      ]
+    },
+    {
+      "canonical_dual_id": 159,
+      "reference_120cell_source_id": 543,
+      "tetrahedron_600cell_source_ids": [
+        12,
+        15,
+        21,
+        33
+      ]
+    },
+    {
+      "canonical_dual_id": 160,
+      "reference_120cell_source_id": 550,
+      "tetrahedron_600cell_source_ids": [
+        12,
+        15,
+        27,
+        46
+      ]
+    },
+    {
+      "canonical_dual_id": 161,
+      "reference_120cell_source_id": 540,
+      "tetrahedron_600cell_source_ids": [
+        12,
+        17,
+        31,
+        33
+      ]
+    },
+    {
+      "canonical_dual_id": 162,
+      "reference_120cell_source_id": 564,
+      "tetrahedron_600cell_source_ids": [
+        12,
+        21,
+        31,
+        33
+      ]
+    },
+    {
+      "canonical_dual_id": 163,
+      "reference_120cell_source_id": 541,
+      "tetrahedron_600cell_source_ids": [
+        12,
+        23,
+        42,
+        46
+      ]
+    },
+    {
+      "canonical_dual_id": 164,
+      "reference_120cell_source_id": 571,
+      "tetrahedron_600cell_source_ids": [
+        12,
+        27,
+        42,
+        46
+      ]
+    },
+    {
+      "canonical_dual_id": 165,
+      "reference_120cell_source_id": 575,
+      "tetrahedron_600cell_source_ids": [
+        13,
+        14,
+        21,
+        27
+      ]
+    },
+    {
+      "canonical_dual_id": 166,
+      "reference_120cell_source_id": 545,
+      "tetrahedron_600cell_source_ids": [
+        13,
+        14,
+        21,
+        32
+      ]
+    },
+    {
+      "canonical_dual_id": 167,
+      "reference_120cell_source_id": 557,
+      "tetrahedron_600cell_source_ids": [
+        13,
+        14,
+        27,
+        45
+      ]
+    },
+    {
+      "canonical_dual_id": 168,
+      "reference_120cell_source_id": 506,
+      "tetrahedron_600cell_source_ids": [
+        13,
+        14,
+        32,
+        69
+      ]
+    },
+    {
+      "canonical_dual_id": 169,
+      "reference_120cell_source_id": 517,
+      "tetrahedron_600cell_source_ids": [
+        13,
+        14,
+        45,
+        69
+      ]
+    },
+    {
+      "canonical_dual_id": 170,
+      "reference_120cell_source_id": 567,
+      "tetrahedron_600cell_source_ids": [
+        13,
+        21,
+        32,
+        104
+      ]
+    },
+    {
+      "canonical_dual_id": 171,
+      "reference_120cell_source_id": 579,
+      "tetrahedron_600cell_source_ids": [
+        13,
+        27,
+        43,
+        45
+      ]
+    },
+    {
+      "canonical_dual_id": 172,
+      "reference_120cell_source_id": 487,
+      "tetrahedron_600cell_source_ids": [
+        13,
+        32,
+        69,
+        84
+      ]
+    },
+    {
+      "canonical_dual_id": 173,
+      "reference_120cell_source_id": 533,
+      "tetrahedron_600cell_source_ids": [
+        13,
+        32,
+        84,
+        104
+      ]
+    },
+    {
+      "canonical_dual_id": 174,
+      "reference_120cell_source_id": 549,
+      "tetrahedron_600cell_source_ids": [
+        13,
+        43,
+        45,
+        78
+      ]
+    },
+    {
+      "canonical_dual_id": 175,
+      "reference_120cell_source_id": 569,
+      "tetrahedron_600cell_source_ids": [
+        13,
+        43,
+        67,
+        78
+      ]
+    },
+    {
+      "canonical_dual_id": 176,
+      "reference_120cell_source_id": 513,
+      "tetrahedron_600cell_source_ids": [
+        13,
+        45,
+        69,
+        78
+      ]
+    },
+    {
+      "canonical_dual_id": 177,
+      "reference_120cell_source_id": 537,
+      "tetrahedron_600cell_source_ids": [
+        13,
+        67,
+        78,
+        84
+      ]
+    },
+    {
+      "canonical_dual_id": 178,
+      "reference_120cell_source_id": 561,
+      "tetrahedron_600cell_source_ids": [
+        13,
+        67,
+        84,
+        104
+      ]
+    },
+    {
+      "canonical_dual_id": 179,
+      "reference_120cell_source_id": 495,
+      "tetrahedron_600cell_source_ids": [
+        13,
+        69,
+        78,
+        84
+      ]
+    },
+    {
+      "canonical_dual_id": 180,
+      "reference_120cell_source_id": 555,
+      "tetrahedron_600cell_source_ids": [
+        14,
+        15,
+        21,
+        27
+      ]
+    },
+    {
+      "canonical_dual_id": 181,
+      "reference_120cell_source_id": 510,
+      "tetrahedron_600cell_source_ids": [
+        14,
+        15,
+        21,
+        34
+      ]
+    },
+    {
+      "canonical_dual_id": 182,
+      "reference_120cell_source_id": 523,
+      "tetrahedron_600cell_source_ids": [
+        14,
+        15,
+        27,
+        47
+      ]
+    },
+    {
+      "canonical_dual_id": 183,
+      "reference_120cell_source_id": 393,
+      "tetrahedron_600cell_source_ids": [
+        14,
+        19,
+        25,
+        69
+      ]
+    },
+    {
+      "canonical_dual_id": 184,
+      "reference_120cell_source_id": 440,
+      "tetrahedron_600cell_source_ids": [
+        14,
+        19,
+        32,
+        34
+      ]
+    },
+    {
+      "canonical_dual_id": 185,
+      "reference_120cell_source_id": 443,
+      "tetrahedron_600cell_source_ids": [
+        14,
+        19,
+        32,
+        69
+      ]
+    },
+    {
+      "canonical_dual_id": 186,
+      "reference_120cell_source_id": 504,
+      "tetrahedron_600cell_source_ids": [
+        14,
+        21,
+        32,
+        34
+      ]
+    },
+    {
+      "canonical_dual_id": 187,
+      "reference_120cell_source_id": 467,
+      "tetrahedron_600cell_source_ids": [
+        14,
+        25,
+        45,
+        47
+      ]
+    },
+    {
+      "canonical_dual_id": 188,
+      "reference_120cell_source_id": 459,
+      "tetrahedron_600cell_source_ids": [
+        14,
+        25,
+        45,
+        69
+      ]
+    },
+    {
+      "canonical_dual_id": 189,
+      "reference_120cell_source_id": 528,
+      "tetrahedron_600cell_source_ids": [
+        14,
+        27,
+        45,
+        47
+      ]
+    },
+    {
+      "canonical_dual_id": 190,
+      "reference_120cell_source_id": 437,
+      "tetrahedron_600cell_source_ids": [
+        15,
+        20,
+        33,
+        34
+      ]
+    },
+    {
+      "canonical_dual_id": 191,
+      "reference_120cell_source_id": 493,
+      "tetrahedron_600cell_source_ids": [
+        15,
+        21,
+        33,
+        34
+      ]
+    },
+    {
+      "canonical_dual_id": 192,
+      "reference_120cell_source_id": 457,
+      "tetrahedron_600cell_source_ids": [
+        15,
+        26,
+        46,
+        47
+      ]
+    },
+    {
+      "canonical_dual_id": 193,
+      "reference_120cell_source_id": 521,
+      "tetrahedron_600cell_source_ids": [
+        15,
+        27,
+        46,
+        47
+      ]
+    },
+    {
+      "canonical_dual_id": 194,
+      "reference_120cell_source_id": 297,
+      "tetrahedron_600cell_source_ids": [
+        16,
+        22,
+        66,
+        71
+      ]
+    },
+    {
+      "canonical_dual_id": 195,
+      "reference_120cell_source_id": 178,
+      "tetrahedron_600cell_source_ids": [
+        16,
+        28,
+        30,
+        110
+      ]
+    },
+    {
+      "canonical_dual_id": 196,
+      "reference_120cell_source_id": 235,
+      "tetrahedron_600cell_source_ids": [
+        16,
+        28,
+        103,
+        110
+      ]
+    },
+    {
+      "canonical_dual_id": 197,
+      "reference_120cell_source_id": 180,
+      "tetrahedron_600cell_source_ids": [
+        16,
+        30,
+        97,
+        110
+      ]
+    },
+    {
+      "canonical_dual_id": 198,
+      "reference_120cell_source_id": 286,
+      "tetrahedron_600cell_source_ids": [
+        16,
+        66,
+        71,
+        102
+      ]
+    },
+    {
+      "canonical_dual_id": 199,
+      "reference_120cell_source_id": 268,
+      "tetrahedron_600cell_source_ids": [
+        16,
+        66,
+        97,
+        102
+      ]
+    },
+    {
+      "canonical_dual_id": 200,
+      "reference_120cell_source_id": 287,
+      "tetrahedron_600cell_source_ids": [
+        16,
+        71,
+        102,
+        103
+      ]
+    },
+    {
+      "canonical_dual_id": 201,
+      "reference_120cell_source_id": 231,
+      "tetrahedron_600cell_source_ids": [
+        16,
+        97,
+        102,
+        110
+      ]
+    },
+    {
+      "canonical_dual_id": 202,
+      "reference_120cell_source_id": 265,
+      "tetrahedron_600cell_source_ids": [
+        16,
+        102,
+        103,
+        110
+      ]
+    },
+    {
+      "canonical_dual_id": 203,
+      "reference_120cell_source_id": 134,
+      "tetrahedron_600cell_source_ids": [
+        17,
+        29,
+        33,
+        48
+      ]
+    },
+    {
+      "canonical_dual_id": 204,
+      "reference_120cell_source_id": 83,
+      "tetrahedron_600cell_source_ids": [
+        17,
+        29,
+        48,
+        99
+      ]
+    },
+    {
+      "canonical_dual_id": 205,
+      "reference_120cell_source_id": 498,
+      "tetrahedron_600cell_source_ids": [
+        17,
+        31,
+        33,
+        48
+      ]
+    },
+    {
+      "canonical_dual_id": 206,
+      "reference_120cell_source_id": 216,
+      "tetrahedron_600cell_source_ids": [
+        17,
+        31,
+        48,
+        96
+      ]
+    },
+    {
+      "canonical_dual_id": 207,
+      "reference_120cell_source_id": 452,
+      "tetrahedron_600cell_source_ids": [
+        17,
+        48,
+        96,
+        99
+      ]
+    },
+    {
+      "canonical_dual_id": 208,
+      "reference_120cell_source_id": 131,
+      "tetrahedron_600cell_source_ids": [
+        18,
+        28,
+        29,
+        112
+      ]
+    },
+    {
+      "canonical_dual_id": 209,
+      "reference_120cell_source_id": 197,
+      "tetrahedron_600cell_source_ids": [
+        18,
+        28,
+        103,
+        112
+      ]
+    },
+    {
+      "canonical_dual_id": 210,
+      "reference_120cell_source_id": 81,
+      "tetrahedron_600cell_source_ids": [
+        18,
+        29,
+        99,
+        112
+      ]
+    },
+    {
+      "canonical_dual_id": 211,
+      "reference_120cell_source_id": 249,
+      "tetrahedron_600cell_source_ids": [
+        18,
+        73,
+        103,
+        105
+      ]
+    },
+    {
+      "canonical_dual_id": 212,
+      "reference_120cell_source_id": 151,
+      "tetrahedron_600cell_source_ids": [
+        18,
+        99,
+        105,
+        112
+      ]
+    },
+    {
+      "canonical_dual_id": 213,
+      "reference_120cell_source_id": 215,
+      "tetrahedron_600cell_source_ids": [
+        18,
+        103,
+        105,
+        112
+      ]
+    },
+    {
+      "canonical_dual_id": 214,
+      "reference_120cell_source_id": 322,
+      "tetrahedron_600cell_source_ids": [
+        19,
+        25,
+        63,
+        69
+      ]
+    },
+    {
+      "canonical_dual_id": 215,
+      "reference_120cell_source_id": 309,
+      "tetrahedron_600cell_source_ids": [
+        19,
+        30,
+        34,
+        117
+      ]
+    },
+    {
+      "canonical_dual_id": 216,
+      "reference_120cell_source_id": 370,
+      "tetrahedron_600cell_source_ids": [
+        19,
+        30,
+        97,
+        117
+      ]
+    },
+    {
+      "canonical_dual_id": 217,
+      "reference_120cell_source_id": 372,
+      "tetrahedron_600cell_source_ids": [
+        19,
+        32,
+        34,
+        117
+      ]
+    },
+    {
+      "canonical_dual_id": 218,
+      "reference_120cell_source_id": 373,
+      "tetrahedron_600cell_source_ids": [
+        19,
+        32,
+        69,
+        100
+      ]
+    },
+    {
+      "canonical_dual_id": 219,
+      "reference_120cell_source_id": 335,
+      "tetrahedron_600cell_source_ids": [
+        19,
+        32,
+        100,
+        117
+      ]
+    },
+    {
+      "canonical_dual_id": 220,
+      "reference_120cell_source_id": 317,
+      "tetrahedron_600cell_source_ids": [
+        19,
+        63,
+        69,
+        100
+      ]
+    },
+    {
+      "canonical_dual_id": 221,
+      "reference_120cell_source_id": 374,
+      "tetrahedron_600cell_source_ids": [
+        19,
+        63,
+        97,
+        100
+      ]
+    },
+    {
+      "canonical_dual_id": 222,
+      "reference_120cell_source_id": 336,
+      "tetrahedron_600cell_source_ids": [
+        19,
+        97,
+        100,
+        117
+      ]
+    },
+    {
+      "canonical_dual_id": 223,
+      "reference_120cell_source_id": 33,
+      "tetrahedron_600cell_source_ids": [
+        20,
+        28,
+        29,
+        49
+      ]
+    },
+    {
+      "canonical_dual_id": 224,
+      "reference_120cell_source_id": 63,
+      "tetrahedron_600cell_source_ids": [
+        20,
+        28,
+        30,
+        49
+      ]
+    },
+    {
+      "canonical_dual_id": 225,
+      "reference_120cell_source_id": 34,
+      "tetrahedron_600cell_source_ids": [
+        20,
+        29,
+        33,
+        49
+      ]
+    },
+    {
+      "canonical_dual_id": 226,
+      "reference_120cell_source_id": 7,
+      "tetrahedron_600cell_source_ids": [
+        20,
+        30,
+        34,
+        49
+      ]
+    },
+    {
+      "canonical_dual_id": 227,
+      "reference_120cell_source_id": 64,
+      "tetrahedron_600cell_source_ids": [
+        20,
+        33,
+        34,
+        49
+      ]
+    },
+    {
+      "canonical_dual_id": 228,
+      "reference_120cell_source_id": 536,
+      "tetrahedron_600cell_source_ids": [
+        21,
+        31,
+        33,
+        119
+      ]
+    },
+    {
+      "canonical_dual_id": 229,
+      "reference_120cell_source_id": 566,
+      "tetrahedron_600cell_source_ids": [
+        21,
+        31,
+        104,
+        119
+      ]
+    },
+    {
+      "canonical_dual_id": 230,
+      "reference_120cell_source_id": 479,
+      "tetrahedron_600cell_source_ids": [
+        21,
+        32,
+        34,
+        119
+      ]
+    },
+    {
+      "canonical_dual_id": 231,
+      "reference_120cell_source_id": 532,
+      "tetrahedron_600cell_source_ids": [
+        21,
+        32,
+        104,
+        119
+      ]
+    },
+    {
+      "canonical_dual_id": 232,
+      "reference_120cell_source_id": 477,
+      "tetrahedron_600cell_source_ids": [
+        21,
+        33,
+        34,
+        119
+      ]
+    },
+    {
+      "canonical_dual_id": 233,
+      "reference_120cell_source_id": 526,
+      "tetrahedron_600cell_source_ids": [
+        22,
+        35,
+        41,
+        51
+      ]
+    },
+    {
+      "canonical_dual_id": 234,
+      "reference_120cell_source_id": 554,
+      "tetrahedron_600cell_source_ids": [
+        22,
+        35,
+        44,
+        51
+      ]
+    },
+    {
+      "canonical_dual_id": 235,
+      "reference_120cell_source_id": 229,
+      "tetrahedron_600cell_source_ids": [
+        22,
+        36,
+        41,
+        51
+      ]
+    },
+    {
+      "canonical_dual_id": 236,
+      "reference_120cell_source_id": 560,
+      "tetrahedron_600cell_source_ids": [
+        22,
+        36,
+        51,
+        91
+      ]
+    },
+    {
+      "canonical_dual_id": 237,
+      "reference_120cell_source_id": 280,
+      "tetrahedron_600cell_source_ids": [
+        22,
+        36,
+        66,
+        91
+      ]
+    },
+    {
+      "canonical_dual_id": 238,
+      "reference_120cell_source_id": 277,
+      "tetrahedron_600cell_source_ids": [
+        22,
+        44,
+        51,
+        91
+      ]
+    },
+    {
+      "canonical_dual_id": 239,
+      "reference_120cell_source_id": 298,
+      "tetrahedron_600cell_source_ids": [
+        22,
+        44,
+        71,
+        91
+      ]
+    },
+    {
+      "canonical_dual_id": 240,
+      "reference_120cell_source_id": 300,
+      "tetrahedron_600cell_source_ids": [
+        22,
+        66,
+        71,
+        91
+      ]
+    },
+    {
+      "canonical_dual_id": 241,
+      "reference_120cell_source_id": 411,
+      "tetrahedron_600cell_source_ids": [
+        23,
+        37,
+        40,
+        53
+      ]
+    },
+    {
+      "canonical_dual_id": 242,
+      "reference_120cell_source_id": 475,
+      "tetrahedron_600cell_source_ids": [
+        23,
+        37,
+        42,
+        53
+      ]
+    },
+    {
+      "canonical_dual_id": 243,
+      "reference_120cell_source_id": 355,
+      "tetrahedron_600cell_source_ids": [
+        23,
+        38,
+        40,
+        53
+      ]
+    },
+    {
+      "canonical_dual_id": 244,
+      "reference_120cell_source_id": 435,
+      "tetrahedron_600cell_source_ids": [
+        23,
+        38,
+        46,
+        53
+      ]
+    },
+    {
+      "canonical_dual_id": 245,
+      "reference_120cell_source_id": 488,
+      "tetrahedron_600cell_source_ids": [
+        23,
+        42,
+        46,
+        53
+      ]
+    },
+    {
+      "canonical_dual_id": 246,
+      "reference_120cell_source_id": 136,
+      "tetrahedron_600cell_source_ids": [
+        24,
+        35,
+        38,
+        54
+      ]
+    },
+    {
+      "canonical_dual_id": 247,
+      "reference_120cell_source_id": 189,
+      "tetrahedron_600cell_source_ids": [
+        24,
+        35,
+        44,
+        54
+      ]
+    },
+    {
+      "canonical_dual_id": 248,
+      "reference_120cell_source_id": 56,
+      "tetrahedron_600cell_source_ids": [
+        24,
+        38,
+        40,
+        54
+      ]
+    },
+    {
+      "canonical_dual_id": 249,
+      "reference_120cell_source_id": 112,
+      "tetrahedron_600cell_source_ids": [
+        24,
+        40,
+        54,
+        92
+      ]
+    },
+    {
+      "canonical_dual_id": 250,
+      "reference_120cell_source_id": 176,
+      "tetrahedron_600cell_source_ids": [
+        24,
+        44,
+        54,
+        92
+      ]
+    },
+    {
+      "canonical_dual_id": 251,
+      "reference_120cell_source_id": 233,
+      "tetrahedron_600cell_source_ids": [
+        24,
+        44,
+        73,
+        92
+      ]
+    },
+    {
+      "canonical_dual_id": 252,
+      "reference_120cell_source_id": 350,
+      "tetrahedron_600cell_source_ids": [
+        25,
+        36,
+        39,
+        55
+      ]
+    },
+    {
+      "canonical_dual_id": 253,
+      "reference_120cell_source_id": 403,
+      "tetrahedron_600cell_source_ids": [
+        25,
+        36,
+        39,
+        63
+      ]
+    },
+    {
+      "canonical_dual_id": 254,
+      "reference_120cell_source_id": 410,
+      "tetrahedron_600cell_source_ids": [
+        25,
+        36,
+        41,
+        55
+      ]
+    },
+    {
+      "canonical_dual_id": 255,
+      "reference_120cell_source_id": 349,
+      "tetrahedron_600cell_source_ids": [
+        25,
+        39,
+        45,
+        55
+      ]
+    },
+    {
+      "canonical_dual_id": 256,
+      "reference_120cell_source_id": 401,
+      "tetrahedron_600cell_source_ids": [
+        25,
+        39,
+        45,
+        69
+      ]
+    },
+    {
+      "canonical_dual_id": 257,
+      "reference_120cell_source_id": 324,
+      "tetrahedron_600cell_source_ids": [
+        25,
+        39,
+        63,
+        69
+      ]
+    },
+    {
+      "canonical_dual_id": 258,
+      "reference_120cell_source_id": 330,
+      "tetrahedron_600cell_source_ids": [
+        25,
+        41,
+        47,
+        55
+      ]
+    },
+    {
+      "canonical_dual_id": 259,
+      "reference_120cell_source_id": 409,
+      "tetrahedron_600cell_source_ids": [
+        25,
+        45,
+        47,
+        55
+      ]
+    },
+    {
+      "canonical_dual_id": 260,
+      "reference_120cell_source_id": 342,
+      "tetrahedron_600cell_source_ids": [
+        26,
+        35,
+        38,
+        56
+      ]
+    },
+    {
+      "canonical_dual_id": 261,
+      "reference_120cell_source_id": 404,
+      "tetrahedron_600cell_source_ids": [
+        26,
+        35,
+        41,
+        56
+      ]
+    },
+    {
+      "canonical_dual_id": 262,
+      "reference_120cell_source_id": 341,
+      "tetrahedron_600cell_source_ids": [
+        26,
+        38,
+        46,
+        56
+      ]
+    },
+    {
+      "canonical_dual_id": 263,
+      "reference_120cell_source_id": 327,
+      "tetrahedron_600cell_source_ids": [
+        26,
+        41,
+        47,
+        56
+      ]
+    },
+    {
+      "canonical_dual_id": 264,
+      "reference_120cell_source_id": 402,
+      "tetrahedron_600cell_source_ids": [
+        26,
+        46,
+        47,
+        56
+      ]
+    },
+    {
+      "canonical_dual_id": 265,
+      "reference_120cell_source_id": 576,
+      "tetrahedron_600cell_source_ids": [
+        27,
+        42,
+        43,
+        58
+      ]
+    },
+    {
+      "canonical_dual_id": 266,
+      "reference_120cell_source_id": 553,
+      "tetrahedron_600cell_source_ids": [
+        27,
+        42,
+        46,
+        58
+      ]
+    },
+    {
+      "canonical_dual_id": 267,
+      "reference_120cell_source_id": 559,
+      "tetrahedron_600cell_source_ids": [
+        27,
+        43,
+        45,
+        58
+      ]
+    },
+    {
+      "canonical_dual_id": 268,
+      "reference_120cell_source_id": 527,
+      "tetrahedron_600cell_source_ids": [
+        27,
+        45,
+        47,
+        58
+      ]
+    },
+    {
+      "canonical_dual_id": 269,
+      "reference_120cell_source_id": 525,
+      "tetrahedron_600cell_source_ids": [
+        27,
+        46,
+        47,
+        58
+      ]
+    },
+    {
+      "canonical_dual_id": 270,
+      "reference_120cell_source_id": 67,
+      "tetrahedron_600cell_source_ids": [
+        28,
+        29,
+        49,
+        112
+      ]
+    },
+    {
+      "canonical_dual_id": 271,
+      "reference_120cell_source_id": 113,
+      "tetrahedron_600cell_source_ids": [
+        28,
+        30,
+        49,
+        110
+      ]
+    },
+    {
+      "canonical_dual_id": 272,
+      "reference_120cell_source_id": 125,
+      "tetrahedron_600cell_source_ids": [
+        28,
+        49,
+        110,
+        112
+      ]
+    },
+    {
+      "canonical_dual_id": 273,
+      "reference_120cell_source_id": 191,
+      "tetrahedron_600cell_source_ids": [
+        28,
+        103,
+        110,
+        112
+      ]
+    },
+    {
+      "canonical_dual_id": 274,
+      "reference_120cell_source_id": 68,
+      "tetrahedron_600cell_source_ids": [
+        29,
+        33,
+        48,
+        49
+      ]
+    },
+    {
+      "canonical_dual_id": 275,
+      "reference_120cell_source_id": 13,
+      "tetrahedron_600cell_source_ids": [
+        29,
+        48,
+        49,
+        112
+      ]
+    },
+    {
+      "canonical_dual_id": 276,
+      "reference_120cell_source_id": 20,
+      "tetrahedron_600cell_source_ids": [
+        29,
+        48,
+        99,
+        112
+      ]
+    },
+    {
+      "canonical_dual_id": 277,
+      "reference_120cell_source_id": 5,
+      "tetrahedron_600cell_source_ids": [
+        30,
+        34,
+        49,
+        117
+      ]
+    },
+    {
+      "canonical_dual_id": 278,
+      "reference_120cell_source_id": 53,
+      "tetrahedron_600cell_source_ids": [
+        30,
+        49,
+        110,
+        117
+      ]
+    },
+    {
+      "canonical_dual_id": 279,
+      "reference_120cell_source_id": 120,
+      "tetrahedron_600cell_source_ids": [
+        30,
+        97,
+        110,
+        117
+      ]
+    },
+    {
+      "canonical_dual_id": 280,
+      "reference_120cell_source_id": 194,
+      "tetrahedron_600cell_source_ids": [
+        31,
+        33,
+        48,
+        119
+      ]
+    },
+    {
+      "canonical_dual_id": 281,
+      "reference_120cell_source_id": 220,
+      "tetrahedron_600cell_source_ids": [
+        31,
+        48,
+        96,
+        111
+      ]
+    },
+    {
+      "canonical_dual_id": 282,
+      "reference_120cell_source_id": 211,
+      "tetrahedron_600cell_source_ids": [
+        31,
+        48,
+        111,
+        119
+      ]
+    },
+    {
+      "canonical_dual_id": 283,
+      "reference_120cell_source_id": 260,
+      "tetrahedron_600cell_source_ids": [
+        31,
+        82,
+        96,
+        111
+      ]
+    },
+    {
+      "canonical_dual_id": 284,
+      "reference_120cell_source_id": 577,
+      "tetrahedron_600cell_source_ids": [
+        31,
+        82,
+        104,
+        111
+      ]
+    },
+    {
+      "canonical_dual_id": 285,
+      "reference_120cell_source_id": 248,
+      "tetrahedron_600cell_source_ids": [
+        31,
+        104,
+        111,
+        119
+      ]
+    },
+    {
+      "canonical_dual_id": 286,
+      "reference_120cell_source_id": 419,
+      "tetrahedron_600cell_source_ids": [
+        32,
+        34,
+        117,
+        119
+      ]
+    },
+    {
+      "canonical_dual_id": 287,
+      "reference_120cell_source_id": 423,
+      "tetrahedron_600cell_source_ids": [
+        32,
+        69,
+        84,
+        100
+      ]
+    },
+    {
+      "canonical_dual_id": 288,
+      "reference_120cell_source_id": 412,
+      "tetrahedron_600cell_source_ids": [
+        32,
+        84,
+        100,
+        114
+      ]
+    },
+    {
+      "canonical_dual_id": 289,
+      "reference_120cell_source_id": 476,
+      "tetrahedron_600cell_source_ids": [
+        32,
+        84,
+        104,
+        114
+      ]
+    },
+    {
+      "canonical_dual_id": 290,
+      "reference_120cell_source_id": 52,
+      "tetrahedron_600cell_source_ids": [
+        32,
+        100,
+        114,
+        117
+      ]
+    },
+    {
+      "canonical_dual_id": 291,
+      "reference_120cell_source_id": 182,
+      "tetrahedron_600cell_source_ids": [
+        32,
+        104,
+        114,
+        119
+      ]
+    },
+    {
+      "canonical_dual_id": 292,
+      "reference_120cell_source_id": 422,
+      "tetrahedron_600cell_source_ids": [
+        32,
+        114,
+        117,
+        119
+      ]
+    },
+    {
+      "canonical_dual_id": 293,
+      "reference_120cell_source_id": 114,
+      "tetrahedron_600cell_source_ids": [
+        33,
+        34,
+        49,
+        119
+      ]
+    },
+    {
+      "canonical_dual_id": 294,
+      "reference_120cell_source_id": 126,
+      "tetrahedron_600cell_source_ids": [
+        33,
+        48,
+        49,
+        119
+      ]
+    },
+    {
+      "canonical_dual_id": 295,
+      "reference_120cell_source_id": 354,
+      "tetrahedron_600cell_source_ids": [
+        34,
+        49,
+        117,
+        119
+      ]
+    },
+    {
+      "canonical_dual_id": 296,
+      "reference_120cell_source_id": 387,
+      "tetrahedron_600cell_source_ids": [
+        35,
+        38,
+        54,
+        56
+      ]
+    },
+    {
+      "canonical_dual_id": 297,
+      "reference_120cell_source_id": 464,
+      "tetrahedron_600cell_source_ids": [
+        35,
+        41,
+        51,
+        56
+      ]
+    },
+    {
+      "canonical_dual_id": 298,
+      "reference_120cell_source_id": 507,
+      "tetrahedron_600cell_source_ids": [
+        35,
+        44,
+        51,
+        54
+      ]
+    },
+    {
+      "canonical_dual_id": 299,
+      "reference_120cell_source_id": 454,
+      "tetrahedron_600cell_source_ids": [
+        35,
+        51,
+        54,
+        56
+      ]
+    },
+    {
+      "canonical_dual_id": 300,
+      "reference_120cell_source_id": 399,
+      "tetrahedron_600cell_source_ids": [
+        36,
+        39,
+        55,
+        108
+      ]
+    },
+    {
+      "canonical_dual_id": 301,
+      "reference_120cell_source_id": 153,
+      "tetrahedron_600cell_source_ids": [
+        36,
+        39,
+        63,
+        77
+      ]
+    },
+    {
+      "canonical_dual_id": 302,
+      "reference_120cell_source_id": 152,
+      "tetrahedron_600cell_source_ids": [
+        36,
+        39,
+        77,
+        108
+      ]
+    },
+    {
+      "canonical_dual_id": 303,
+      "reference_120cell_source_id": 470,
+      "tetrahedron_600cell_source_ids": [
+        36,
+        41,
+        51,
+        55
+      ]
+    },
+    {
+      "canonical_dual_id": 304,
+      "reference_120cell_source_id": 466,
+      "tetrahedron_600cell_source_ids": [
+        36,
+        51,
+        55,
+        108
+      ]
+    },
+    {
+      "canonical_dual_id": 305,
+      "reference_120cell_source_id": 520,
+      "tetrahedron_600cell_source_ids": [
+        36,
+        51,
+        91,
+        108
+      ]
+    },
+    {
+      "canonical_dual_id": 306,
+      "reference_120cell_source_id": 514,
+      "tetrahedron_600cell_source_ids": [
+        36,
+        63,
+        66,
+        77
+      ]
+    },
+    {
+      "canonical_dual_id": 307,
+      "reference_120cell_source_id": 251,
+      "tetrahedron_600cell_source_ids": [
+        36,
+        66,
+        77,
+        91
+      ]
+    },
+    {
+      "canonical_dual_id": 308,
+      "reference_120cell_source_id": 516,
+      "tetrahedron_600cell_source_ids": [
+        36,
+        77,
+        91,
+        108
+      ]
+    },
+    {
+      "canonical_dual_id": 309,
+      "reference_120cell_source_id": 351,
+      "tetrahedron_600cell_source_ids": [
+        37,
+        40,
+        53,
+        57
+      ]
+    },
+    {
+      "canonical_dual_id": 310,
+      "reference_120cell_source_id": 36,
+      "tetrahedron_600cell_source_ids": [
+        37,
+        40,
+        57,
+        79
+      ]
+    },
+    {
+      "canonical_dual_id": 311,
+      "reference_120cell_source_id": 481,
+      "tetrahedron_600cell_source_ids": [
+        37,
+        42,
+        50,
+        53
+      ]
+    },
+    {
+      "canonical_dual_id": 312,
+      "reference_120cell_source_id": 531,
+      "tetrahedron_600cell_source_ids": [
+        37,
+        42,
+        50,
+        76
+      ]
+    },
+    {
+      "canonical_dual_id": 313,
+      "reference_120cell_source_id": 421,
+      "tetrahedron_600cell_source_ids": [
+        37,
+        50,
+        53,
+        57
+      ]
+    },
+    {
+      "canonical_dual_id": 314,
+      "reference_120cell_source_id": 420,
+      "tetrahedron_600cell_source_ids": [
+        37,
+        50,
+        57,
+        90
+      ]
+    },
+    {
+      "canonical_dual_id": 315,
+      "reference_120cell_source_id": 480,
+      "tetrahedron_600cell_source_ids": [
+        37,
+        50,
+        76,
+        90
+      ]
+    },
+    {
+      "canonical_dual_id": 316,
+      "reference_120cell_source_id": 70,
+      "tetrahedron_600cell_source_ids": [
+        37,
+        57,
+        79,
+        90
+      ]
+    },
+    {
+      "canonical_dual_id": 317,
+      "reference_120cell_source_id": 503,
+      "tetrahedron_600cell_source_ids": [
+        37,
+        64,
+        76,
+        90
+      ]
+    },
+    {
+      "canonical_dual_id": 318,
+      "reference_120cell_source_id": 142,
+      "tetrahedron_600cell_source_ids": [
+        37,
+        64,
+        79,
+        90
+      ]
+    },
+    {
+      "canonical_dual_id": 319,
+      "reference_120cell_source_id": 306,
+      "tetrahedron_600cell_source_ids": [
+        38,
+        40,
+        53,
+        54
+      ]
+    },
+    {
+      "canonical_dual_id": 320,
+      "reference_120cell_source_id": 388,
+      "tetrahedron_600cell_source_ids": [
+        38,
+        46,
+        53,
+        56
+      ]
+    },
+    {
+      "canonical_dual_id": 321,
+      "reference_120cell_source_id": 316,
+      "tetrahedron_600cell_source_ids": [
+        38,
+        53,
+        54,
+        56
+      ]
+    },
+    {
+      "canonical_dual_id": 322,
+      "reference_120cell_source_id": 397,
+      "tetrahedron_600cell_source_ids": [
+        39,
+        45,
+        52,
+        55
+      ]
+    },
+    {
+      "canonical_dual_id": 323,
+      "reference_120cell_source_id": 451,
+      "tetrahedron_600cell_source_ids": [
+        39,
+        45,
+        52,
+        78
+      ]
+    },
+    {
+      "canonical_dual_id": 324,
+      "reference_120cell_source_id": 450,
+      "tetrahedron_600cell_source_ids": [
+        39,
+        45,
+        69,
+        78
+      ]
+    },
+    {
+      "canonical_dual_id": 325,
+      "reference_120cell_source_id": 325,
+      "tetrahedron_600cell_source_ids": [
+        39,
+        52,
+        55,
+        108
+      ]
+    },
+    {
+      "canonical_dual_id": 326,
+      "reference_120cell_source_id": 381,
+      "tetrahedron_600cell_source_ids": [
+        39,
+        52,
+        78,
+        89
+      ]
+    },
+    {
+      "canonical_dual_id": 327,
+      "reference_120cell_source_id": 320,
+      "tetrahedron_600cell_source_ids": [
+        39,
+        52,
+        89,
+        108
+      ]
+    },
+    {
+      "canonical_dual_id": 328,
+      "reference_120cell_source_id": 318,
+      "tetrahedron_600cell_source_ids": [
+        39,
+        61,
+        63,
+        69
+      ]
+    },
+    {
+      "canonical_dual_id": 329,
+      "reference_120cell_source_id": 379,
+      "tetrahedron_600cell_source_ids": [
+        39,
+        61,
+        63,
+        77
+      ]
+    },
+    {
+      "canonical_dual_id": 330,
+      "reference_120cell_source_id": 377,
+      "tetrahedron_600cell_source_ids": [
+        39,
+        61,
+        69,
+        78
+      ]
+    },
+    {
+      "canonical_dual_id": 331,
+      "reference_120cell_source_id": 340,
+      "tetrahedron_600cell_source_ids": [
+        39,
+        61,
+        77,
+        89
+      ]
+    },
+    {
+      "canonical_dual_id": 332,
+      "reference_120cell_source_id": 339,
+      "tetrahedron_600cell_source_ids": [
+        39,
+        61,
+        78,
+        89
+      ]
+    },
+    {
+      "canonical_dual_id": 333,
+      "reference_120cell_source_id": 383,
+      "tetrahedron_600cell_source_ids": [
+        39,
+        77,
+        89,
+        108
+      ]
+    },
+    {
+      "canonical_dual_id": 334,
+      "reference_120cell_source_id": 303,
+      "tetrahedron_600cell_source_ids": [
+        40,
+        53,
+        54,
+        57
+      ]
+    },
+    {
+      "canonical_dual_id": 335,
+      "reference_120cell_source_id": 352,
+      "tetrahedron_600cell_source_ids": [
+        40,
+        54,
+        57,
+        92
+      ]
+    },
+    {
+      "canonical_dual_id": 336,
+      "reference_120cell_source_id": 35,
+      "tetrahedron_600cell_source_ids": [
+        40,
+        57,
+        79,
+        92
+      ]
+    },
+    {
+      "canonical_dual_id": 337,
+      "reference_120cell_source_id": 328,
+      "tetrahedron_600cell_source_ids": [
+        41,
+        47,
+        55,
+        56
+      ]
+    },
+    {
+      "canonical_dual_id": 338,
+      "reference_120cell_source_id": 406,
+      "tetrahedron_600cell_source_ids": [
+        41,
+        51,
+        55,
+        56
+      ]
+    },
+    {
+      "canonical_dual_id": 339,
+      "reference_120cell_source_id": 547,
+      "tetrahedron_600cell_source_ids": [
+        42,
+        43,
+        50,
+        58
+      ]
+    },
+    {
+      "canonical_dual_id": 340,
+      "reference_120cell_source_id": 565,
+      "tetrahedron_600cell_source_ids": [
+        42,
+        43,
+        50,
+        76
+      ]
+    },
+    {
+      "canonical_dual_id": 341,
+      "reference_120cell_source_id": 505,
+      "tetrahedron_600cell_source_ids": [
+        42,
+        46,
+        53,
+        58
+      ]
+    },
+    {
+      "canonical_dual_id": 342,
+      "reference_120cell_source_id": 499,
+      "tetrahedron_600cell_source_ids": [
+        42,
+        50,
+        53,
+        58
+      ]
+    },
+    {
+      "canonical_dual_id": 343,
+      "reference_120cell_source_id": 519,
+      "tetrahedron_600cell_source_ids": [
+        43,
+        45,
+        52,
+        58
+      ]
+    },
+    {
+      "canonical_dual_id": 344,
+      "reference_120cell_source_id": 515,
+      "tetrahedron_600cell_source_ids": [
+        43,
+        45,
+        52,
+        78
+      ]
+    },
+    {
+      "canonical_dual_id": 345,
+      "reference_120cell_source_id": 509,
+      "tetrahedron_600cell_source_ids": [
+        43,
+        50,
+        52,
+        58
+      ]
+    },
+    {
+      "canonical_dual_id": 346,
+      "reference_120cell_source_id": 491,
+      "tetrahedron_600cell_source_ids": [
+        43,
+        50,
+        52,
+        88
+      ]
+    },
+    {
+      "canonical_dual_id": 347,
+      "reference_120cell_source_id": 535,
+      "tetrahedron_600cell_source_ids": [
+        43,
+        50,
+        76,
+        88
+      ]
+    },
+    {
+      "canonical_dual_id": 348,
+      "reference_120cell_source_id": 497,
+      "tetrahedron_600cell_source_ids": [
+        43,
+        52,
+        78,
+        88
+      ]
+    },
+    {
+      "canonical_dual_id": 349,
+      "reference_120cell_source_id": 563,
+      "tetrahedron_600cell_source_ids": [
+        43,
+        67,
+        76,
+        88
+      ]
+    },
+    {
+      "canonical_dual_id": 350,
+      "reference_120cell_source_id": 539,
+      "tetrahedron_600cell_source_ids": [
+        43,
+        67,
+        78,
+        88
+      ]
+    },
+    {
+      "canonical_dual_id": 351,
+      "reference_120cell_source_id": 500,
+      "tetrahedron_600cell_source_ids": [
+        44,
+        51,
+        54,
+        59
+      ]
+    },
+    {
+      "canonical_dual_id": 352,
+      "reference_120cell_source_id": 548,
+      "tetrahedron_600cell_source_ids": [
+        44,
+        51,
+        59,
+        91
+      ]
+    },
+    {
+      "canonical_dual_id": 353,
+      "reference_120cell_source_id": 482,
+      "tetrahedron_600cell_source_ids": [
+        44,
+        54,
+        59,
+        92
+      ]
+    },
+    {
+      "canonical_dual_id": 354,
+      "reference_120cell_source_id": 266,
+      "tetrahedron_600cell_source_ids": [
+        44,
+        59,
+        81,
+        91
+      ]
+    },
+    {
+      "canonical_dual_id": 355,
+      "reference_120cell_source_id": 232,
+      "tetrahedron_600cell_source_ids": [
+        44,
+        59,
+        81,
+        92
+      ]
+    },
+    {
+      "canonical_dual_id": 356,
+      "reference_120cell_source_id": 285,
+      "tetrahedron_600cell_source_ids": [
+        44,
+        71,
+        73,
+        81
+      ]
+    },
+    {
+      "canonical_dual_id": 357,
+      "reference_120cell_source_id": 288,
+      "tetrahedron_600cell_source_ids": [
+        44,
+        71,
+        81,
+        91
+      ]
+    },
+    {
+      "canonical_dual_id": 358,
+      "reference_120cell_source_id": 267,
+      "tetrahedron_600cell_source_ids": [
+        44,
+        73,
+        81,
+        92
+      ]
+    },
+    {
+      "canonical_dual_id": 359,
+      "reference_120cell_source_id": 469,
+      "tetrahedron_600cell_source_ids": [
+        45,
+        47,
+        55,
+        58
+      ]
+    },
+    {
+      "canonical_dual_id": 360,
+      "reference_120cell_source_id": 461,
+      "tetrahedron_600cell_source_ids": [
+        45,
+        52,
+        55,
+        58
+      ]
+    },
+    {
+      "canonical_dual_id": 361,
+      "reference_120cell_source_id": 463,
+      "tetrahedron_600cell_source_ids": [
+        46,
+        47,
+        56,
+        58
+      ]
+    },
+    {
+      "canonical_dual_id": 362,
+      "reference_120cell_source_id": 449,
+      "tetrahedron_600cell_source_ids": [
+        46,
+        53,
+        56,
+        58
+      ]
+    },
+    {
+      "canonical_dual_id": 363,
+      "reference_120cell_source_id": 405,
+      "tetrahedron_600cell_source_ids": [
+        47,
+        55,
+        56,
+        58
+      ]
+    },
+    {
+      "canonical_dual_id": 364,
+      "reference_120cell_source_id": 14,
+      "tetrahedron_600cell_source_ids": [
+        48,
+        49,
+        112,
+        120
+      ]
+    },
+    {
+      "canonical_dual_id": 365,
+      "reference_120cell_source_id": 76,
+      "tetrahedron_600cell_source_ids": [
+        48,
+        49,
+        119,
+        120
+      ]
+    },
+    {
+      "canonical_dual_id": 366,
+      "reference_120cell_source_id": 99,
+      "tetrahedron_600cell_source_ids": [
+        48,
+        96,
+        99,
+        115
+      ]
+    },
+    {
+      "canonical_dual_id": 367,
+      "reference_120cell_source_id": 166,
+      "tetrahedron_600cell_source_ids": [
+        48,
+        96,
+        111,
+        115
+      ]
+    },
+    {
+      "canonical_dual_id": 368,
+      "reference_120cell_source_id": 25,
+      "tetrahedron_600cell_source_ids": [
+        48,
+        99,
+        112,
+        115
+      ]
+    },
+    {
+      "canonical_dual_id": 369,
+      "reference_120cell_source_id": 96,
+      "tetrahedron_600cell_source_ids": [
+        48,
+        111,
+        115,
+        120
+      ]
+    },
+    {
+      "canonical_dual_id": 370,
+      "reference_120cell_source_id": 148,
+      "tetrahedron_600cell_source_ids": [
+        48,
+        111,
+        119,
+        120
+      ]
+    },
+    {
+      "canonical_dual_id": 371,
+      "reference_120cell_source_id": 23,
+      "tetrahedron_600cell_source_ids": [
+        48,
+        112,
+        115,
+        120
+      ]
+    },
+    {
+      "canonical_dual_id": 372,
+      "reference_120cell_source_id": 75,
+      "tetrahedron_600cell_source_ids": [
+        49,
+        110,
+        112,
+        120
+      ]
+    },
+    {
+      "canonical_dual_id": 373,
+      "reference_120cell_source_id": 37,
+      "tetrahedron_600cell_source_ids": [
+        49,
+        110,
+        117,
+        120
+      ]
+    },
+    {
+      "canonical_dual_id": 374,
+      "reference_120cell_source_id": 338,
+      "tetrahedron_600cell_source_ids": [
+        49,
+        117,
+        119,
+        120
+      ]
+    },
+    {
+      "canonical_dual_id": 375,
+      "reference_120cell_source_id": 447,
+      "tetrahedron_600cell_source_ids": [
+        50,
+        52,
+        58,
+        60
+      ]
+    },
+    {
+      "canonical_dual_id": 376,
+      "reference_120cell_source_id": 375,
+      "tetrahedron_600cell_source_ids": [
+        50,
+        52,
+        60,
+        109
+      ]
+    },
+    {
+      "canonical_dual_id": 377,
+      "reference_120cell_source_id": 425,
+      "tetrahedron_600cell_source_ids": [
+        50,
+        52,
+        88,
+        109
+      ]
+    },
+    {
+      "canonical_dual_id": 378,
+      "reference_120cell_source_id": 371,
+      "tetrahedron_600cell_source_ids": [
+        50,
+        53,
+        57,
+        60
+      ]
+    },
+    {
+      "canonical_dual_id": 379,
+      "reference_120cell_source_id": 439,
+      "tetrahedron_600cell_source_ids": [
+        50,
+        53,
+        58,
+        60
+      ]
+    },
+    {
+      "canonical_dual_id": 380,
+      "reference_120cell_source_id": 337,
+      "tetrahedron_600cell_source_ids": [
+        50,
+        57,
+        60,
+        109
+      ]
+    },
+    {
+      "canonical_dual_id": 381,
+      "reference_120cell_source_id": 353,
+      "tetrahedron_600cell_source_ids": [
+        50,
+        57,
+        90,
+        109
+      ]
+    },
+    {
+      "canonical_dual_id": 382,
+      "reference_120cell_source_id": 478,
+      "tetrahedron_600cell_source_ids": [
+        50,
+        76,
+        88,
+        90
+      ]
+    },
+    {
+      "canonical_dual_id": 383,
+      "reference_120cell_source_id": 413,
+      "tetrahedron_600cell_source_ids": [
+        50,
+        88,
+        90,
+        109
+      ]
+    },
+    {
+      "canonical_dual_id": 384,
+      "reference_120cell_source_id": 392,
+      "tetrahedron_600cell_source_ids": [
+        51,
+        54,
+        56,
+        60
+      ]
+    },
+    {
+      "canonical_dual_id": 385,
+      "reference_120cell_source_id": 441,
+      "tetrahedron_600cell_source_ids": [
+        51,
+        54,
+        59,
+        60
+      ]
+    },
+    {
+      "canonical_dual_id": 386,
+      "reference_120cell_source_id": 348,
+      "tetrahedron_600cell_source_ids": [
+        51,
+        55,
+        56,
+        60
+      ]
+    },
+    {
+      "canonical_dual_id": 387,
+      "reference_120cell_source_id": 396,
+      "tetrahedron_600cell_source_ids": [
+        51,
+        55,
+        60,
+        108
+      ]
+    },
+    {
+      "canonical_dual_id": 388,
+      "reference_120cell_source_id": 448,
+      "tetrahedron_600cell_source_ids": [
+        51,
+        59,
+        60,
+        108
+      ]
+    },
+    {
+      "canonical_dual_id": 389,
+      "reference_120cell_source_id": 511,
+      "tetrahedron_600cell_source_ids": [
+        51,
+        59,
+        91,
+        108
+      ]
+    },
+    {
+      "canonical_dual_id": 390,
+      "reference_120cell_source_id": 395,
+      "tetrahedron_600cell_source_ids": [
+        52,
+        55,
+        58,
+        60
+      ]
+    },
+    {
+      "canonical_dual_id": 391,
+      "reference_120cell_source_id": 323,
+      "tetrahedron_600cell_source_ids": [
+        52,
+        55,
+        60,
+        108
+      ]
+    },
+    {
+      "canonical_dual_id": 392,
+      "reference_120cell_source_id": 314,
+      "tetrahedron_600cell_source_ids": [
+        52,
+        60,
+        108,
+        109
+      ]
+    },
+    {
+      "canonical_dual_id": 393,
+      "reference_120cell_source_id": 431,
+      "tetrahedron_600cell_source_ids": [
+        52,
+        78,
+        88,
+        89
+      ]
+    },
+    {
+      "canonical_dual_id": 394,
+      "reference_120cell_source_id": 367,
+      "tetrahedron_600cell_source_ids": [
+        52,
+        88,
+        89,
+        109
+      ]
+    },
+    {
+      "canonical_dual_id": 395,
+      "reference_120cell_source_id": 313,
+      "tetrahedron_600cell_source_ids": [
+        52,
+        89,
+        108,
+        109
+      ]
+    },
+    {
+      "canonical_dual_id": 396,
+      "reference_120cell_source_id": 319,
+      "tetrahedron_600cell_source_ids": [
+        53,
+        54,
+        56,
+        60
+      ]
+    },
+    {
+      "canonical_dual_id": 397,
+      "reference_120cell_source_id": 308,
+      "tetrahedron_600cell_source_ids": [
+        53,
+        54,
+        57,
+        60
+      ]
+    },
+    {
+      "canonical_dual_id": 398,
+      "reference_120cell_source_id": 391,
+      "tetrahedron_600cell_source_ids": [
+        53,
+        56,
+        58,
+        60
+      ]
+    },
+    {
+      "canonical_dual_id": 399,
+      "reference_120cell_source_id": 69,
+      "tetrahedron_600cell_source_ids": [
+        54,
+        57,
+        59,
+        60
+      ]
+    },
+    {
+      "canonical_dual_id": 400,
+      "reference_120cell_source_id": 122,
+      "tetrahedron_600cell_source_ids": [
+        54,
+        57,
+        59,
+        92
+      ]
+    },
+    {
+      "canonical_dual_id": 401,
+      "reference_120cell_source_id": 345,
+      "tetrahedron_600cell_source_ids": [
+        55,
+        56,
+        58,
+        60
+      ]
+    },
+    {
+      "canonical_dual_id": 402,
+      "reference_120cell_source_id": 38,
+      "tetrahedron_600cell_source_ids": [
+        57,
+        59,
+        60,
+        109
+      ]
+    },
+    {
+      "canonical_dual_id": 403,
+      "reference_120cell_source_id": 119,
+      "tetrahedron_600cell_source_ids": [
+        57,
+        59,
+        92,
+        94
+      ]
+    },
+    {
+      "canonical_dual_id": 404,
+      "reference_120cell_source_id": 54,
+      "tetrahedron_600cell_source_ids": [
+        57,
+        59,
+        94,
+        109
+      ]
+    },
+    {
+      "canonical_dual_id": 405,
+      "reference_120cell_source_id": 9,
+      "tetrahedron_600cell_source_ids": [
+        57,
+        79,
+        90,
+        94
+      ]
+    },
+    {
+      "canonical_dual_id": 406,
+      "reference_120cell_source_id": 72,
+      "tetrahedron_600cell_source_ids": [
+        57,
+        79,
+        92,
+        94
+      ]
+    },
+    {
+      "canonical_dual_id": 407,
+      "reference_120cell_source_id": 305,
+      "tetrahedron_600cell_source_ids": [
+        57,
+        90,
+        94,
+        109
+      ]
+    },
+    {
+      "canonical_dual_id": 408,
+      "reference_120cell_source_id": 376,
+      "tetrahedron_600cell_source_ids": [
+        59,
+        60,
+        108,
+        109
+      ]
+    },
+    {
+      "canonical_dual_id": 409,
+      "reference_120cell_source_id": 236,
+      "tetrahedron_600cell_source_ids": [
+        59,
+        81,
+        91,
+        93
+      ]
+    },
+    {
+      "canonical_dual_id": 410,
+      "reference_120cell_source_id": 179,
+      "tetrahedron_600cell_source_ids": [
+        59,
+        81,
+        92,
+        94
+      ]
+    },
+    {
+      "canonical_dual_id": 411,
+      "reference_120cell_source_id": 177,
+      "tetrahedron_600cell_source_ids": [
+        59,
+        81,
+        93,
+        94
+      ]
+    },
+    {
+      "canonical_dual_id": 412,
+      "reference_120cell_source_id": 494,
+      "tetrahedron_600cell_source_ids": [
+        59,
+        91,
+        93,
+        108
+      ]
+    },
+    {
+      "canonical_dual_id": 413,
+      "reference_120cell_source_id": 414,
+      "tetrahedron_600cell_source_ids": [
+        59,
+        93,
+        94,
+        109
+      ]
+    },
+    {
+      "canonical_dual_id": 414,
+      "reference_120cell_source_id": 426,
+      "tetrahedron_600cell_source_ids": [
+        59,
+        93,
+        108,
+        109
+      ]
+    },
+    {
+      "canonical_dual_id": 415,
+      "reference_120cell_source_id": 301,
+      "tetrahedron_600cell_source_ids": [
+        61,
+        62,
+        68,
+        89
+      ]
+    },
+    {
+      "canonical_dual_id": 416,
+      "reference_120cell_source_id": 2,
+      "tetrahedron_600cell_source_ids": [
+        61,
+        62,
+        68,
+        98
+      ]
+    },
+    {
+      "canonical_dual_id": 417,
+      "reference_120cell_source_id": 415,
+      "tetrahedron_600cell_source_ids": [
+        61,
+        62,
+        78,
+        84
+      ]
+    },
+    {
+      "canonical_dual_id": 418,
+      "reference_120cell_source_id": 361,
+      "tetrahedron_600cell_source_ids": [
+        61,
+        62,
+        78,
+        89
+      ]
+    },
+    {
+      "canonical_dual_id": 419,
+      "reference_120cell_source_id": 357,
+      "tetrahedron_600cell_source_ids": [
+        61,
+        62,
+        84,
+        98
+      ]
+    },
+    {
+      "canonical_dual_id": 420,
+      "reference_120cell_source_id": 310,
+      "tetrahedron_600cell_source_ids": [
+        61,
+        63,
+        69,
+        100
+      ]
+    },
+    {
+      "canonical_dual_id": 421,
+      "reference_120cell_source_id": 428,
+      "tetrahedron_600cell_source_ids": [
+        61,
+        63,
+        77,
+        83
+      ]
+    },
+    {
+      "canonical_dual_id": 422,
+      "reference_120cell_source_id": 366,
+      "tetrahedron_600cell_source_ids": [
+        61,
+        63,
+        83,
+        100
+      ]
+    },
+    {
+      "canonical_dual_id": 423,
+      "reference_120cell_source_id": 416,
+      "tetrahedron_600cell_source_ids": [
+        61,
+        68,
+        77,
+        83
+      ]
+    },
+    {
+      "canonical_dual_id": 424,
+      "reference_120cell_source_id": 362,
+      "tetrahedron_600cell_source_ids": [
+        61,
+        68,
+        77,
+        89
+      ]
+    },
+    {
+      "canonical_dual_id": 425,
+      "reference_120cell_source_id": 358,
+      "tetrahedron_600cell_source_ids": [
+        61,
+        68,
+        83,
+        98
+      ]
+    },
+    {
+      "canonical_dual_id": 426,
+      "reference_120cell_source_id": 427,
+      "tetrahedron_600cell_source_ids": [
+        61,
+        69,
+        78,
+        84
+      ]
+    },
+    {
+      "canonical_dual_id": 427,
+      "reference_120cell_source_id": 365,
+      "tetrahedron_600cell_source_ids": [
+        61,
+        69,
+        84,
+        100
+      ]
+    },
+    {
+      "canonical_dual_id": 428,
+      "reference_120cell_source_id": 332,
+      "tetrahedron_600cell_source_ids": [
+        61,
+        83,
+        98,
+        100
+      ]
+    },
+    {
+      "canonical_dual_id": 429,
+      "reference_120cell_source_id": 331,
+      "tetrahedron_600cell_source_ids": [
+        61,
+        84,
+        98,
+        100
+      ]
+    },
+    {
+      "canonical_dual_id": 430,
+      "reference_120cell_source_id": 484,
+      "tetrahedron_600cell_source_ids": [
+        62,
+        65,
+        67,
+        88
+      ]
+    },
+    {
+      "canonical_dual_id": 431,
+      "reference_120cell_source_id": 202,
+      "tetrahedron_600cell_source_ids": [
+        62,
+        65,
+        67,
+        95
+      ]
+    },
+    {
+      "canonical_dual_id": 432,
+      "reference_120cell_source_id": 84,
+      "tetrahedron_600cell_source_ids": [
+        62,
+        65,
+        80,
+        86
+      ]
+    },
+    {
+      "canonical_dual_id": 433,
+      "reference_120cell_source_id": 433,
+      "tetrahedron_600cell_source_ids": [
+        62,
+        65,
+        80,
+        88
+      ]
+    },
+    {
+      "canonical_dual_id": 434,
+      "reference_120cell_source_id": 145,
+      "tetrahedron_600cell_source_ids": [
+        62,
+        65,
+        86,
+        95
+      ]
+    },
+    {
+      "canonical_dual_id": 435,
+      "reference_120cell_source_id": 471,
+      "tetrahedron_600cell_source_ids": [
+        62,
+        67,
+        78,
+        84
+      ]
+    },
+    {
+      "canonical_dual_id": 436,
+      "reference_120cell_source_id": 473,
+      "tetrahedron_600cell_source_ids": [
+        62,
+        67,
+        78,
+        88
+      ]
+    },
+    {
+      "canonical_dual_id": 437,
+      "reference_120cell_source_id": 186,
+      "tetrahedron_600cell_source_ids": [
+        62,
+        67,
+        84,
+        95
+      ]
+    },
+    {
+      "canonical_dual_id": 438,
+      "reference_120cell_source_id": 12,
+      "tetrahedron_600cell_source_ids": [
+        62,
+        68,
+        80,
+        86
+      ]
+    },
+    {
+      "canonical_dual_id": 439,
+      "reference_120cell_source_id": 4,
+      "tetrahedron_600cell_source_ids": [
+        62,
+        68,
+        80,
+        89
+      ]
+    },
+    {
+      "canonical_dual_id": 440,
+      "reference_120cell_source_id": 11,
+      "tetrahedron_600cell_source_ids": [
+        62,
+        68,
+        86,
+        98
+      ]
+    },
+    {
+      "canonical_dual_id": 441,
+      "reference_120cell_source_id": 417,
+      "tetrahedron_600cell_source_ids": [
+        62,
+        78,
+        88,
+        89
+      ]
+    },
+    {
+      "canonical_dual_id": 442,
+      "reference_120cell_source_id": 360,
+      "tetrahedron_600cell_source_ids": [
+        62,
+        80,
+        88,
+        89
+      ]
+    },
+    {
+      "canonical_dual_id": 443,
+      "reference_120cell_source_id": 129,
+      "tetrahedron_600cell_source_ids": [
+        62,
+        84,
+        95,
+        98
+      ]
+    },
+    {
+      "canonical_dual_id": 444,
+      "reference_120cell_source_id": 80,
+      "tetrahedron_600cell_source_ids": [
+        62,
+        86,
+        95,
+        98
+      ]
+    },
+    {
+      "canonical_dual_id": 445,
+      "reference_120cell_source_id": 196,
+      "tetrahedron_600cell_source_ids": [
+        63,
+        66,
+        77,
+        83
+      ]
+    },
+    {
+      "canonical_dual_id": 446,
+      "reference_120cell_source_id": 490,
+      "tetrahedron_600cell_source_ids": [
+        63,
+        66,
+        83,
+        97
+      ]
+    },
+    {
+      "canonical_dual_id": 447,
+      "reference_120cell_source_id": 124,
+      "tetrahedron_600cell_source_ids": [
+        63,
+        83,
+        97,
+        100
+      ]
+    },
+    {
+      "canonical_dual_id": 448,
+      "reference_120cell_source_id": 156,
+      "tetrahedron_600cell_source_ids": [
+        64,
+        65,
+        70,
+        90
+      ]
+    },
+    {
+      "canonical_dual_id": 449,
+      "reference_120cell_source_id": 165,
+      "tetrahedron_600cell_source_ids": [
+        64,
+        65,
+        70,
+        101
+      ]
+    },
+    {
+      "canonical_dual_id": 450,
+      "reference_120cell_source_id": 256,
+      "tetrahedron_600cell_source_ids": [
+        64,
+        65,
+        76,
+        82
+      ]
+    },
+    {
+      "canonical_dual_id": 451,
+      "reference_120cell_source_id": 212,
+      "tetrahedron_600cell_source_ids": [
+        64,
+        65,
+        76,
+        90
+      ]
+    },
+    {
+      "canonical_dual_id": 452,
+      "reference_120cell_source_id": 224,
+      "tetrahedron_600cell_source_ids": [
+        64,
+        65,
+        82,
+        101
+      ]
+    },
+    {
+      "canonical_dual_id": 453,
+      "reference_120cell_source_id": 47,
+      "tetrahedron_600cell_source_ids": [
+        64,
+        70,
+        79,
+        85
+      ]
+    },
+    {
+      "canonical_dual_id": 454,
+      "reference_120cell_source_id": 90,
+      "tetrahedron_600cell_source_ids": [
+        64,
+        70,
+        79,
+        90
+      ]
+    },
+    {
+      "canonical_dual_id": 455,
+      "reference_120cell_source_id": 108,
+      "tetrahedron_600cell_source_ids": [
+        64,
+        70,
+        85,
+        101
+      ]
+    },
+    {
+      "canonical_dual_id": 456,
+      "reference_120cell_source_id": 230,
+      "tetrahedron_600cell_source_ids": [
+        64,
+        82,
+        96,
+        101
+      ]
+    },
+    {
+      "canonical_dual_id": 457,
+      "reference_120cell_source_id": 168,
+      "tetrahedron_600cell_source_ids": [
+        64,
+        85,
+        96,
+        101
+      ]
+    },
+    {
+      "canonical_dual_id": 458,
+      "reference_120cell_source_id": 274,
+      "tetrahedron_600cell_source_ids": [
+        65,
+        67,
+        76,
+        82
+      ]
+    },
+    {
+      "canonical_dual_id": 459,
+      "reference_120cell_source_id": 544,
+      "tetrahedron_600cell_source_ids": [
+        65,
+        67,
+        76,
+        88
+      ]
+    },
+    {
+      "canonical_dual_id": 460,
+      "reference_120cell_source_id": 552,
+      "tetrahedron_600cell_source_ids": [
+        65,
+        67,
+        82,
+        95
+      ]
+    },
+    {
+      "canonical_dual_id": 461,
+      "reference_120cell_source_id": 44,
+      "tetrahedron_600cell_source_ids": [
+        65,
+        70,
+        80,
+        86
+      ]
+    },
+    {
+      "canonical_dual_id": 462,
+      "reference_120cell_source_id": 86,
+      "tetrahedron_600cell_source_ids": [
+        65,
+        70,
+        80,
+        90
+      ]
+    },
+    {
+      "canonical_dual_id": 463,
+      "reference_120cell_source_id": 100,
+      "tetrahedron_600cell_source_ids": [
+        65,
+        70,
+        86,
+        101
+      ]
+    },
+    {
+      "canonical_dual_id": 464,
+      "reference_120cell_source_id": 492,
+      "tetrahedron_600cell_source_ids": [
+        65,
+        76,
+        88,
+        90
+      ]
+    },
+    {
+      "canonical_dual_id": 465,
+      "reference_120cell_source_id": 138,
+      "tetrahedron_600cell_source_ids": [
+        65,
+        80,
+        88,
+        90
+      ]
+    },
+    {
+      "canonical_dual_id": 466,
+      "reference_120cell_source_id": 222,
+      "tetrahedron_600cell_source_ids": [
+        65,
+        82,
+        95,
+        101
+      ]
+    },
+    {
+      "canonical_dual_id": 467,
+      "reference_120cell_source_id": 158,
+      "tetrahedron_600cell_source_ids": [
+        65,
+        86,
+        95,
+        101
+      ]
+    },
+    {
+      "canonical_dual_id": 468,
+      "reference_120cell_source_id": 290,
+      "tetrahedron_600cell_source_ids": [
+        66,
+        71,
+        72,
+        91
+      ]
+    },
+    {
+      "canonical_dual_id": 469,
+      "reference_120cell_source_id": 282,
+      "tetrahedron_600cell_source_ids": [
+        66,
+        71,
+        72,
+        102
+      ]
+    },
+    {
+      "canonical_dual_id": 470,
+      "reference_120cell_source_id": 238,
+      "tetrahedron_600cell_source_ids": [
+        66,
+        72,
+        77,
+        83
+      ]
+    },
+    {
+      "canonical_dual_id": 471,
+      "reference_120cell_source_id": 270,
+      "tetrahedron_600cell_source_ids": [
+        66,
+        72,
+        77,
+        91
+      ]
+    },
+    {
+      "canonical_dual_id": 472,
+      "reference_120cell_source_id": 262,
+      "tetrahedron_600cell_source_ids": [
+        66,
+        72,
+        83,
+        102
+      ]
+    },
+    {
+      "canonical_dual_id": 473,
+      "reference_120cell_source_id": 234,
+      "tetrahedron_600cell_source_ids": [
+        66,
+        83,
+        97,
+        102
+      ]
+    },
+    {
+      "canonical_dual_id": 474,
+      "reference_120cell_source_id": 572,
+      "tetrahedron_600cell_source_ids": [
+        67,
+        82,
+        95,
+        104
+      ]
+    },
+    {
+      "canonical_dual_id": 475,
+      "reference_120cell_source_id": 542,
+      "tetrahedron_600cell_source_ids": [
+        67,
+        84,
+        95,
+        104
+      ]
+    },
+    {
+      "canonical_dual_id": 476,
+      "reference_120cell_source_id": 183,
+      "tetrahedron_600cell_source_ids": [
+        68,
+        72,
+        75,
+        93
+      ]
+    },
+    {
+      "canonical_dual_id": 477,
+      "reference_120cell_source_id": 201,
+      "tetrahedron_600cell_source_ids": [
+        68,
+        72,
+        75,
+        106
+      ]
+    },
+    {
+      "canonical_dual_id": 478,
+      "reference_120cell_source_id": 172,
+      "tetrahedron_600cell_source_ids": [
+        68,
+        72,
+        77,
+        83
+      ]
+    },
+    {
+      "canonical_dual_id": 479,
+      "reference_120cell_source_id": 174,
+      "tetrahedron_600cell_source_ids": [
+        68,
+        72,
+        77,
+        93
+      ]
+    },
+    {
+      "canonical_dual_id": 480,
+      "reference_120cell_source_id": 185,
+      "tetrahedron_600cell_source_ids": [
+        68,
+        72,
+        83,
+        106
+      ]
+    },
+    {
+      "canonical_dual_id": 481,
+      "reference_120cell_source_id": 82,
+      "tetrahedron_600cell_source_ids": [
+        68,
+        75,
+        80,
+        86
+      ]
+    },
+    {
+      "canonical_dual_id": 482,
+      "reference_120cell_source_id": 132,
+      "tetrahedron_600cell_source_ids": [
+        68,
+        75,
+        80,
+        93
+      ]
+    },
+    {
+      "canonical_dual_id": 483,
+      "reference_120cell_source_id": 146,
+      "tetrahedron_600cell_source_ids": [
+        68,
+        75,
+        86,
+        106
+      ]
+    },
+    {
+      "canonical_dual_id": 484,
+      "reference_120cell_source_id": 418,
+      "tetrahedron_600cell_source_ids": [
+        68,
+        77,
+        89,
+        93
+      ]
+    },
+    {
+      "canonical_dual_id": 485,
+      "reference_120cell_source_id": 59,
+      "tetrahedron_600cell_source_ids": [
+        68,
+        80,
+        89,
+        93
+      ]
+    },
+    {
+      "canonical_dual_id": 486,
+      "reference_120cell_source_id": 430,
+      "tetrahedron_600cell_source_ids": [
+        68,
+        83,
+        98,
+        106
+      ]
+    },
+    {
+      "canonical_dual_id": 487,
+      "reference_120cell_source_id": 78,
+      "tetrahedron_600cell_source_ids": [
+        68,
+        86,
+        98,
+        106
+      ]
+    },
+    {
+      "canonical_dual_id": 488,
+      "reference_120cell_source_id": 155,
+      "tetrahedron_600cell_source_ids": [
+        70,
+        74,
+        75,
+        94
+      ]
+    },
+    {
+      "canonical_dual_id": 489,
+      "reference_120cell_source_id": 162,
+      "tetrahedron_600cell_source_ids": [
+        70,
+        74,
+        75,
+        107
+      ]
+    },
+    {
+      "canonical_dual_id": 490,
+      "reference_120cell_source_id": 46,
+      "tetrahedron_600cell_source_ids": [
+        70,
+        74,
+        79,
+        85
+      ]
+    },
+    {
+      "canonical_dual_id": 491,
+      "reference_120cell_source_id": 89,
+      "tetrahedron_600cell_source_ids": [
+        70,
+        74,
+        79,
+        94
+      ]
+    },
+    {
+      "canonical_dual_id": 492,
+      "reference_120cell_source_id": 107,
+      "tetrahedron_600cell_source_ids": [
+        70,
+        74,
+        85,
+        107
+      ]
+    },
+    {
+      "canonical_dual_id": 493,
+      "reference_120cell_source_id": 43,
+      "tetrahedron_600cell_source_ids": [
+        70,
+        75,
+        80,
+        86
+      ]
+    },
+    {
+      "canonical_dual_id": 494,
+      "reference_120cell_source_id": 85,
+      "tetrahedron_600cell_source_ids": [
+        70,
+        75,
+        80,
+        94
+      ]
+    },
+    {
+      "canonical_dual_id": 495,
+      "reference_120cell_source_id": 98,
+      "tetrahedron_600cell_source_ids": [
+        70,
+        75,
+        86,
+        107
+      ]
+    },
+    {
+      "canonical_dual_id": 496,
+      "reference_120cell_source_id": 21,
+      "tetrahedron_600cell_source_ids": [
+        70,
+        79,
+        90,
+        94
+      ]
+    },
+    {
+      "canonical_dual_id": 497,
+      "reference_120cell_source_id": 15,
+      "tetrahedron_600cell_source_ids": [
+        70,
+        80,
+        90,
+        94
+      ]
+    },
+    {
+      "canonical_dual_id": 498,
+      "reference_120cell_source_id": 29,
+      "tetrahedron_600cell_source_ids": [
+        70,
+        85,
+        101,
+        107
+      ]
+    },
+    {
+      "canonical_dual_id": 499,
+      "reference_120cell_source_id": 26,
+      "tetrahedron_600cell_source_ids": [
+        70,
+        86,
+        101,
+        107
+      ]
+    },
+    {
+      "canonical_dual_id": 500,
+      "reference_120cell_source_id": 293,
+      "tetrahedron_600cell_source_ids": [
+        71,
+        72,
+        81,
+        87
+      ]
+    },
+    {
+      "canonical_dual_id": 501,
+      "reference_120cell_source_id": 284,
+      "tetrahedron_600cell_source_ids": [
+        71,
+        72,
+        81,
+        91
+      ]
+    },
+    {
+      "canonical_dual_id": 502,
+      "reference_120cell_source_id": 291,
+      "tetrahedron_600cell_source_ids": [
+        71,
+        72,
+        87,
+        102
+      ]
+    },
+    {
+      "canonical_dual_id": 503,
+      "reference_120cell_source_id": 296,
+      "tetrahedron_600cell_source_ids": [
+        71,
+        73,
+        81,
+        87
+      ]
+    },
+    {
+      "canonical_dual_id": 504,
+      "reference_120cell_source_id": 299,
+      "tetrahedron_600cell_source_ids": [
+        71,
+        73,
+        87,
+        103
+      ]
+    },
+    {
+      "canonical_dual_id": 505,
+      "reference_120cell_source_id": 295,
+      "tetrahedron_600cell_source_ids": [
+        71,
+        87,
+        102,
+        103
+      ]
+    },
+    {
+      "canonical_dual_id": 506,
+      "reference_120cell_source_id": 273,
+      "tetrahedron_600cell_source_ids": [
+        72,
+        75,
+        81,
+        87
+      ]
+    },
+    {
+      "canonical_dual_id": 507,
+      "reference_120cell_source_id": 243,
+      "tetrahedron_600cell_source_ids": [
+        72,
+        75,
+        81,
+        93
+      ]
+    },
+    {
+      "canonical_dual_id": 508,
+      "reference_120cell_source_id": 250,
+      "tetrahedron_600cell_source_ids": [
+        72,
+        75,
+        87,
+        106
+      ]
+    },
+    {
+      "canonical_dual_id": 509,
+      "reference_120cell_source_id": 240,
+      "tetrahedron_600cell_source_ids": [
+        72,
+        77,
+        91,
+        93
+      ]
+    },
+    {
+      "canonical_dual_id": 510,
+      "reference_120cell_source_id": 264,
+      "tetrahedron_600cell_source_ids": [
+        72,
+        81,
+        91,
+        93
+      ]
+    },
+    {
+      "canonical_dual_id": 511,
+      "reference_120cell_source_id": 241,
+      "tetrahedron_600cell_source_ids": [
+        72,
+        83,
+        102,
+        106
+      ]
+    },
+    {
+      "canonical_dual_id": 512,
+      "reference_120cell_source_id": 271,
+      "tetrahedron_600cell_source_ids": [
+        72,
+        87,
+        102,
+        106
+      ]
+    },
+    {
+      "canonical_dual_id": 513,
+      "reference_120cell_source_id": 275,
+      "tetrahedron_600cell_source_ids": [
+        73,
+        74,
+        81,
+        87
+      ]
+    },
+    {
+      "canonical_dual_id": 514,
+      "reference_120cell_source_id": 245,
+      "tetrahedron_600cell_source_ids": [
+        73,
+        74,
+        81,
+        92
+      ]
+    },
+    {
+      "canonical_dual_id": 515,
+      "reference_120cell_source_id": 257,
+      "tetrahedron_600cell_source_ids": [
+        73,
+        74,
+        87,
+        105
+      ]
+    },
+    {
+      "canonical_dual_id": 516,
+      "reference_120cell_source_id": 279,
+      "tetrahedron_600cell_source_ids": [
+        73,
+        87,
+        103,
+        105
+      ]
+    },
+    {
+      "canonical_dual_id": 517,
+      "reference_120cell_source_id": 255,
+      "tetrahedron_600cell_source_ids": [
+        74,
+        75,
+        81,
+        87
+      ]
+    },
+    {
+      "canonical_dual_id": 518,
+      "reference_120cell_source_id": 210,
+      "tetrahedron_600cell_source_ids": [
+        74,
+        75,
+        81,
+        94
+      ]
+    },
+    {
+      "canonical_dual_id": 519,
+      "reference_120cell_source_id": 223,
+      "tetrahedron_600cell_source_ids": [
+        74,
+        75,
+        87,
+        107
+      ]
+    },
+    {
+      "canonical_dual_id": 520,
+      "reference_120cell_source_id": 140,
+      "tetrahedron_600cell_source_ids": [
+        74,
+        79,
+        92,
+        94
+      ]
+    },
+    {
+      "canonical_dual_id": 521,
+      "reference_120cell_source_id": 204,
+      "tetrahedron_600cell_source_ids": [
+        74,
+        81,
+        92,
+        94
+      ]
+    },
+    {
+      "canonical_dual_id": 522,
+      "reference_120cell_source_id": 167,
+      "tetrahedron_600cell_source_ids": [
+        74,
+        85,
+        105,
+        107
+      ]
+    },
+    {
+      "canonical_dual_id": 523,
+      "reference_120cell_source_id": 228,
+      "tetrahedron_600cell_source_ids": [
+        74,
+        87,
+        105,
+        107
+      ]
+    },
+    {
+      "canonical_dual_id": 524,
+      "reference_120cell_source_id": 137,
+      "tetrahedron_600cell_source_ids": [
+        75,
+        80,
+        93,
+        94
+      ]
+    },
+    {
+      "canonical_dual_id": 525,
+      "reference_120cell_source_id": 193,
+      "tetrahedron_600cell_source_ids": [
+        75,
+        81,
+        93,
+        94
+      ]
+    },
+    {
+      "canonical_dual_id": 526,
+      "reference_120cell_source_id": 157,
+      "tetrahedron_600cell_source_ids": [
+        75,
+        86,
+        106,
+        107
+      ]
+    },
+    {
+      "canonical_dual_id": 527,
+      "reference_120cell_source_id": 221,
+      "tetrahedron_600cell_source_ids": [
+        75,
+        87,
+        106,
+        107
+      ]
+    },
+    {
+      "canonical_dual_id": 528,
+      "reference_120cell_source_id": 434,
+      "tetrahedron_600cell_source_ids": [
+        77,
+        89,
+        93,
+        108
+      ]
+    },
+    {
+      "canonical_dual_id": 529,
+      "reference_120cell_source_id": 198,
+      "tetrahedron_600cell_source_ids": [
+        77,
+        91,
+        93,
+        108
+      ]
+    },
+    {
+      "canonical_dual_id": 530,
+      "reference_120cell_source_id": 333,
+      "tetrahedron_600cell_source_ids": [
+        80,
+        88,
+        89,
+        109
+      ]
+    },
+    {
+      "canonical_dual_id": 531,
+      "reference_120cell_source_id": 363,
+      "tetrahedron_600cell_source_ids": [
+        80,
+        88,
+        90,
+        109
+      ]
+    },
+    {
+      "canonical_dual_id": 532,
+      "reference_120cell_source_id": 334,
+      "tetrahedron_600cell_source_ids": [
+        80,
+        89,
+        93,
+        109
+      ]
+    },
+    {
+      "canonical_dual_id": 533,
+      "reference_120cell_source_id": 307,
+      "tetrahedron_600cell_source_ids": [
+        80,
+        90,
+        94,
+        109
+      ]
+    },
+    {
+      "canonical_dual_id": 534,
+      "reference_120cell_source_id": 364,
+      "tetrahedron_600cell_source_ids": [
+        80,
+        93,
+        94,
+        109
+      ]
+    },
+    {
+      "canonical_dual_id": 535,
+      "reference_120cell_source_id": 226,
+      "tetrahedron_600cell_source_ids": [
+        82,
+        95,
+        101,
+        111
+      ]
+    },
+    {
+      "canonical_dual_id": 536,
+      "reference_120cell_source_id": 254,
+      "tetrahedron_600cell_source_ids": [
+        82,
+        95,
+        104,
+        111
+      ]
+    },
+    {
+      "canonical_dual_id": 537,
+      "reference_120cell_source_id": 529,
+      "tetrahedron_600cell_source_ids": [
+        82,
+        96,
+        101,
+        111
+      ]
+    },
+    {
+      "canonical_dual_id": 538,
+      "reference_120cell_source_id": 111,
+      "tetrahedron_600cell_source_ids": [
+        83,
+        97,
+        100,
+        113
+      ]
+    },
+    {
+      "canonical_dual_id": 539,
+      "reference_120cell_source_id": 175,
+      "tetrahedron_600cell_source_ids": [
+        83,
+        97,
+        102,
+        113
+      ]
+    },
+    {
+      "canonical_dual_id": 540,
+      "reference_120cell_source_id": 55,
+      "tetrahedron_600cell_source_ids": [
+        83,
+        98,
+        100,
+        113
+      ]
+    },
+    {
+      "canonical_dual_id": 541,
+      "reference_120cell_source_id": 135,
+      "tetrahedron_600cell_source_ids": [
+        83,
+        98,
+        106,
+        113
+      ]
+    },
+    {
+      "canonical_dual_id": 542,
+      "reference_120cell_source_id": 188,
+      "tetrahedron_600cell_source_ids": [
+        83,
+        102,
+        106,
+        113
+      ]
+    },
+    {
+      "canonical_dual_id": 543,
+      "reference_120cell_source_id": 436,
+      "tetrahedron_600cell_source_ids": [
+        84,
+        95,
+        98,
+        114
+      ]
+    },
+    {
+      "canonical_dual_id": 544,
+      "reference_120cell_source_id": 489,
+      "tetrahedron_600cell_source_ids": [
+        84,
+        95,
+        104,
+        114
+      ]
+    },
+    {
+      "canonical_dual_id": 545,
+      "reference_120cell_source_id": 356,
+      "tetrahedron_600cell_source_ids": [
+        84,
+        98,
+        100,
+        114
+      ]
+    },
+    {
+      "canonical_dual_id": 546,
+      "reference_120cell_source_id": 50,
+      "tetrahedron_600cell_source_ids": [
+        85,
+        96,
+        99,
+        115
+      ]
+    },
+    {
+      "canonical_dual_id": 547,
+      "reference_120cell_source_id": 110,
+      "tetrahedron_600cell_source_ids": [
+        85,
+        96,
+        101,
+        115
+      ]
+    },
+    {
+      "canonical_dual_id": 548,
+      "reference_120cell_source_id": 49,
+      "tetrahedron_600cell_source_ids": [
+        85,
+        99,
+        105,
+        115
+      ]
+    },
+    {
+      "canonical_dual_id": 549,
+      "reference_120cell_source_id": 30,
+      "tetrahedron_600cell_source_ids": [
+        85,
+        101,
+        107,
+        115
+      ]
+    },
+    {
+      "canonical_dual_id": 550,
+      "reference_120cell_source_id": 109,
+      "tetrahedron_600cell_source_ids": [
+        85,
+        105,
+        107,
+        115
+      ]
+    },
+    {
+      "canonical_dual_id": 551,
+      "reference_120cell_source_id": 42,
+      "tetrahedron_600cell_source_ids": [
+        86,
+        95,
+        98,
+        116
+      ]
+    },
+    {
+      "canonical_dual_id": 552,
+      "reference_120cell_source_id": 104,
+      "tetrahedron_600cell_source_ids": [
+        86,
+        95,
+        101,
+        116
+      ]
+    },
+    {
+      "canonical_dual_id": 553,
+      "reference_120cell_source_id": 41,
+      "tetrahedron_600cell_source_ids": [
+        86,
+        98,
+        106,
+        116
+      ]
+    },
+    {
+      "canonical_dual_id": 554,
+      "reference_120cell_source_id": 27,
+      "tetrahedron_600cell_source_ids": [
+        86,
+        101,
+        107,
+        116
+      ]
+    },
+    {
+      "canonical_dual_id": 555,
+      "reference_120cell_source_id": 102,
+      "tetrahedron_600cell_source_ids": [
+        86,
+        106,
+        107,
+        116
+      ]
+    },
+    {
+      "canonical_dual_id": 556,
+      "reference_120cell_source_id": 276,
+      "tetrahedron_600cell_source_ids": [
+        87,
+        102,
+        103,
+        118
+      ]
+    },
+    {
+      "canonical_dual_id": 557,
+      "reference_120cell_source_id": 253,
+      "tetrahedron_600cell_source_ids": [
+        87,
+        102,
+        106,
+        118
+      ]
+    },
+    {
+      "canonical_dual_id": 558,
+      "reference_120cell_source_id": 259,
+      "tetrahedron_600cell_source_ids": [
+        87,
+        103,
+        105,
+        118
+      ]
+    },
+    {
+      "canonical_dual_id": 559,
+      "reference_120cell_source_id": 227,
+      "tetrahedron_600cell_source_ids": [
+        87,
+        105,
+        107,
+        118
+      ]
+    },
+    {
+      "canonical_dual_id": 560,
+      "reference_120cell_source_id": 225,
+      "tetrahedron_600cell_source_ids": [
+        87,
+        106,
+        107,
+        118
+      ]
+    },
+    {
+      "canonical_dual_id": 561,
+      "reference_120cell_source_id": 368,
+      "tetrahedron_600cell_source_ids": [
+        89,
+        93,
+        108,
+        109
+      ]
+    },
+    {
+      "canonical_dual_id": 562,
+      "reference_120cell_source_id": 87,
+      "tetrahedron_600cell_source_ids": [
+        95,
+        98,
+        114,
+        116
+      ]
+    },
+    {
+      "canonical_dual_id": 563,
+      "reference_120cell_source_id": 164,
+      "tetrahedron_600cell_source_ids": [
+        95,
+        101,
+        111,
+        116
+      ]
+    },
+    {
+      "canonical_dual_id": 564,
+      "reference_120cell_source_id": 207,
+      "tetrahedron_600cell_source_ids": [
+        95,
+        104,
+        111,
+        114
+      ]
+    },
+    {
+      "canonical_dual_id": 565,
+      "reference_120cell_source_id": 154,
+      "tetrahedron_600cell_source_ids": [
+        95,
+        111,
+        114,
+        116
+      ]
+    },
+    {
+      "canonical_dual_id": 566,
+      "reference_120cell_source_id": 170,
+      "tetrahedron_600cell_source_ids": [
+        96,
+        101,
+        111,
+        115
+      ]
+    },
+    {
+      "canonical_dual_id": 567,
+      "reference_120cell_source_id": 51,
+      "tetrahedron_600cell_source_ids": [
+        97,
+        100,
+        113,
+        117
+      ]
+    },
+    {
+      "canonical_dual_id": 568,
+      "reference_120cell_source_id": 181,
+      "tetrahedron_600cell_source_ids": [
+        97,
+        102,
+        110,
+        113
+      ]
+    },
+    {
+      "canonical_dual_id": 569,
+      "reference_120cell_source_id": 121,
+      "tetrahedron_600cell_source_ids": [
+        97,
+        110,
+        113,
+        117
+      ]
+    },
+    {
+      "canonical_dual_id": 570,
+      "reference_120cell_source_id": 6,
+      "tetrahedron_600cell_source_ids": [
+        98,
+        100,
+        113,
+        114
+      ]
+    },
+    {
+      "canonical_dual_id": 571,
+      "reference_120cell_source_id": 88,
+      "tetrahedron_600cell_source_ids": [
+        98,
+        106,
+        113,
+        116
+      ]
+    },
+    {
+      "canonical_dual_id": 572,
+      "reference_120cell_source_id": 16,
+      "tetrahedron_600cell_source_ids": [
+        98,
+        113,
+        114,
+        116
+      ]
+    },
+    {
+      "canonical_dual_id": 573,
+      "reference_120cell_source_id": 97,
+      "tetrahedron_600cell_source_ids": [
+        99,
+        105,
+        112,
+        115
+      ]
+    },
+    {
+      "canonical_dual_id": 574,
+      "reference_120cell_source_id": 3,
+      "tetrahedron_600cell_source_ids": [
+        100,
+        113,
+        114,
+        117
+      ]
+    },
+    {
+      "canonical_dual_id": 575,
+      "reference_120cell_source_id": 28,
+      "tetrahedron_600cell_source_ids": [
+        101,
+        107,
+        115,
+        116
+      ]
+    },
+    {
+      "canonical_dual_id": 576,
+      "reference_120cell_source_id": 106,
+      "tetrahedron_600cell_source_ids": [
+        101,
+        111,
+        115,
+        116
+      ]
+    },
+    {
+      "canonical_dual_id": 577,
+      "reference_120cell_source_id": 247,
+      "tetrahedron_600cell_source_ids": [
+        102,
+        103,
+        110,
+        118
+      ]
+    },
+    {
+      "canonical_dual_id": 578,
+      "reference_120cell_source_id": 205,
+      "tetrahedron_600cell_source_ids": [
+        102,
+        106,
+        113,
+        118
+      ]
+    },
+    {
+      "canonical_dual_id": 579,
+      "reference_120cell_source_id": 199,
+      "tetrahedron_600cell_source_ids": [
+        102,
+        110,
+        113,
+        118
+      ]
+    },
+    {
+      "canonical_dual_id": 580,
+      "reference_120cell_source_id": 219,
+      "tetrahedron_600cell_source_ids": [
+        103,
+        105,
+        112,
+        118
+      ]
+    },
+    {
+      "canonical_dual_id": 581,
+      "reference_120cell_source_id": 209,
+      "tetrahedron_600cell_source_ids": [
+        103,
+        110,
+        112,
+        118
+      ]
+    },
+    {
+      "canonical_dual_id": 582,
+      "reference_120cell_source_id": 200,
+      "tetrahedron_600cell_source_ids": [
+        104,
+        111,
+        114,
+        119
+      ]
+    },
+    {
+      "canonical_dual_id": 583,
+      "reference_120cell_source_id": 169,
+      "tetrahedron_600cell_source_ids": [
+        105,
+        107,
+        115,
+        118
+      ]
+    },
+    {
+      "canonical_dual_id": 584,
+      "reference_120cell_source_id": 161,
+      "tetrahedron_600cell_source_ids": [
+        105,
+        112,
+        115,
+        118
+      ]
+    },
+    {
+      "canonical_dual_id": 585,
+      "reference_120cell_source_id": 163,
+      "tetrahedron_600cell_source_ids": [
+        106,
+        107,
+        116,
+        118
+      ]
+    },
+    {
+      "canonical_dual_id": 586,
+      "reference_120cell_source_id": 149,
+      "tetrahedron_600cell_source_ids": [
+        106,
+        113,
+        116,
+        118
+      ]
+    },
+    {
+      "canonical_dual_id": 587,
+      "reference_120cell_source_id": 105,
+      "tetrahedron_600cell_source_ids": [
+        107,
+        115,
+        116,
+        118
+      ]
+    },
+    {
+      "canonical_dual_id": 588,
+      "reference_120cell_source_id": 147,
+      "tetrahedron_600cell_source_ids": [
+        110,
+        112,
+        118,
+        120
+      ]
+    },
+    {
+      "canonical_dual_id": 589,
+      "reference_120cell_source_id": 71,
+      "tetrahedron_600cell_source_ids": [
+        110,
+        113,
+        117,
+        120
+      ]
+    },
+    {
+      "canonical_dual_id": 590,
+      "reference_120cell_source_id": 139,
+      "tetrahedron_600cell_source_ids": [
+        110,
+        113,
+        118,
+        120
+      ]
+    },
+    {
+      "canonical_dual_id": 591,
+      "reference_120cell_source_id": 92,
+      "tetrahedron_600cell_source_ids": [
+        111,
+        114,
+        116,
+        120
+      ]
+    },
+    {
+      "canonical_dual_id": 592,
+      "reference_120cell_source_id": 141,
+      "tetrahedron_600cell_source_ids": [
+        111,
+        114,
+        119,
+        120
+      ]
+    },
+    {
+      "canonical_dual_id": 593,
+      "reference_120cell_source_id": 48,
+      "tetrahedron_600cell_source_ids": [
+        111,
+        115,
+        116,
+        120
+      ]
+    },
+    {
+      "canonical_dual_id": 594,
+      "reference_120cell_source_id": 95,
+      "tetrahedron_600cell_source_ids": [
+        112,
+        115,
+        118,
+        120
+      ]
+    },
+    {
+      "canonical_dual_id": 595,
+      "reference_120cell_source_id": 19,
+      "tetrahedron_600cell_source_ids": [
+        113,
+        114,
+        116,
+        120
+      ]
+    },
+    {
+      "canonical_dual_id": 596,
+      "reference_120cell_source_id": 8,
+      "tetrahedron_600cell_source_ids": [
+        113,
+        114,
+        117,
+        120
+      ]
+    },
+    {
+      "canonical_dual_id": 597,
+      "reference_120cell_source_id": 91,
+      "tetrahedron_600cell_source_ids": [
+        113,
+        116,
+        118,
+        120
+      ]
+    },
+    {
+      "canonical_dual_id": 598,
+      "reference_120cell_source_id": 369,
+      "tetrahedron_600cell_source_ids": [
+        114,
+        117,
+        119,
+        120
+      ]
+    },
+    {
+      "canonical_dual_id": 599,
+      "reference_120cell_source_id": 45,
+      "tetrahedron_600cell_source_ids": [
+        115,
+        116,
+        118,
+        120
+      ]
+    }
+  ]
+}

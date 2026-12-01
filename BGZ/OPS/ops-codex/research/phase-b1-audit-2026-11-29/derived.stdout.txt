@@ -1,0 +1,8 @@
+B1_C_fixed-native {'MODE_VERTEX': 36, 'TRANSPORT_EDGE': 0, 'JOINT_EDGE': 0, 'PAIR_E1': 0, 'PAIR_E2_E3': 2}
+B1_C_fixed-expanded {'MODE_VERTEX': 32, 'TRANSPORT_EDGE': 0, 'JOINT_EDGE': 0, 'PAIR_E1': 0, 'PAIR_E2_E3': 0}
+B1_W_fixed-native {'MODE_VERTEX': 60, 'TRANSPORT_EDGE': 0, 'JOINT_EDGE': 0, 'PAIR_E1': 0, 'PAIR_E2_E3': 10}
+B1_W_fixed-expanded {'MODE_VERTEX': 89, 'TRANSPORT_EDGE': 0, 'JOINT_EDGE': 0, 'PAIR_E1': 0, 'PAIR_E2_E3': 0}
+B1_C_adaptive-native {'MODE_VERTEX': 87, 'TRANSPORT_EDGE': 0, 'JOINT_EDGE': 0, 'PAIR_E1': 0, 'PAIR_E2_E3': 4}
+B1_C_adaptive-expanded {'MODE_VERTEX': 86, 'TRANSPORT_EDGE': 0, 'JOINT_EDGE': 0, 'PAIR_E1': 0, 'PAIR_E2_E3': 1}
+B1_W_adaptive-native {'MODE_VERTEX': 94, 'TRANSPORT_EDGE': 0, 'JOINT_EDGE': 0, 'PAIR_E1': 0, 'PAIR_E2_E3': 8}
+B1_W_adaptive-expanded {'MODE_VERTEX': 120, 'TRANSPORT_EDGE': 0, 'JOINT_EDGE': 0, 'PAIR_E1': 0, 'PAIR_E2_E3': 0}

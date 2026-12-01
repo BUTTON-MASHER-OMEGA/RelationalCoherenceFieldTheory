@@ -1,0 +1,59 @@
+{
+  "counts": [
+    120,
+    720,
+    1200,
+    600
+  ],
+  "directed_seeds": 1440,
+  "axial_cycles": 72,
+  "axial_isometry": true,
+  "axial_edge_multiplicity": {
+    "1": 720
+  },
+  "participations": [
+    [
+      240
+    ],
+    [
+      160
+    ],
+    [
+      120
+    ],
+    [
+      96
+    ]
+  ],
+  "coboundary_ranks": [
+    119,
+    601,
+    599
+  ],
+  "belt_rank": 508,
+  "extended_coaxial_rank": 508,
+  "power_ranks": [
+    508,
+    448,
+    400,
+    400,
+    400
+  ],
+  "quotient_power_ranks": [
+    473,
+    424,
+    400,
+    400,
+    400
+  ],
+  "invisible_dimension": 93,
+  "antipodal_diff_rank": 41,
+  "antipodal_fixed_dimension": 52,
+  "antipodal_J2": 41,
+  "antipodal_J1": 11,
+  "single_edge_profiles": {
+    "[(2, 10), (3, 60), (4, 50), (5, 40)]": 720
+  },
+  "runtime": 9.405200799927115
+}
+CORE COMPLETE

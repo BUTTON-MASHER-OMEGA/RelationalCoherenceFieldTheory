@@ -1,0 +1,34 @@
+{
+  "client_date": "2026-11-29",
+  "timezone": "America/Phoenix",
+  "python": "3.12.4",
+  "numpy": "1.26.4",
+  "networkx": "3.5",
+  "matplotlib": "3.10.7",
+  "commits": {
+    "rcf": "57af06b5ac7c73b66839f70ebba3293399a1c880",
+    "rcmt": "666ed97aaa1d11f82d0a9881e99bb0c9cae2d225",
+    "ops-antigravity": "8d03a1dd5cb1d215c7060859be3e1663ee482429",
+    "ops-codex": "cae57ad3b701707a5efbf84f26ce9d206f5b108e"
+  },
+  "contract_hashes": {
+    "rcf/modules/lco/lco-core.md": "62a05e74c1d55e34ec67354312feac997488a33c37570b80255d844c84c06537",
+    "rcf/modules/lco/lco-operator.md": "17f84b63ceddbb6ca9de43cf2d79c081744ac98d66f3e33fa63171c9189f534f",
+    "rcf/modules/lco/lco-update-policy.md": "d96f545958c08b1e0bdba0582572c1d51c26d0ee080d1ef94f201c05eacc241e",
+    "rcf/modules/lco/lco-invariants.md": "cf2380cf975a1daf6cfee92c26b4ee34875abbf48e8bc38df41020f26a504244",
+    "rcf/core/rcd/rcd.md": "da37fced3896156769722fa56d7ad368d34f0f667f138bd0bed5947ec0c4dd46",
+    "rcf/core/calculus/event_axiom.md": "0461f17f4f4ccc467f439cea30fcd7efc79cde697b1e6f415eb157cbaf6d776a",
+    "rcf/modules/temporal-interface/interface.md": "c44773f33c663c10b9c500dac041c3f8bfdd8c25a19667be4ae81690991cd18d",
+    "rcf/core/relational-constraints/non-markovian-admissibility.md": "e4c69e68fc46a1c041ace3644b335937de24936eb4f3fc84ceccca96d0aee6a8",
+    "rcf/core/relational-constraints/relational-inertia.md": "60f054a9eb535a3270c5535545c7d0bf502fca63221257db494c179d09ea326d",
+    "rcf/core/relational-constraints/dominance-and-alignment.md": "40b86805614202275ad23f9682023c74b01d1eda0c610130ce7724aaa33ebe42",
+    "rcf/core/relational-constraints/constraint-accumulation.md": "41d6e1b3003446f78aedc609208d1e4b6c35da030b534abc8f9b6e2dec5b0c0d",
+    "rcf/core/relational-constraints/constraint-saturation.md": "6f486c94717376090017b2dd6fa9084021a33f93c7cb2480484a27593b669dfb",
+    "rcf/modules/temporal-interface/local-constraint-density.md": "32361397bac770a3a3aaa37b3ab6904e75ca46e3ad7a1365a82ce4f514824868",
+    "rcmt/physics_interface/local/constraints/adjacency_refinements.md": "c3888bc0833134bc96c3c75b9dbf5ce5463e6ae2d0062b57df3b5dcc65adc8da"
+  },
+  "subject_package": "projects/ops-antigravity/research/lco_phase1_foundations",
+  "subject_version": "untracked package in ops-antigravity; exact files identified by before/after SHA256 manifests",
+  "source_tests": "59 passed in 19.31s; pytest -q -p no:cacheprovider with Python -B",
+  "assignment": "User-supplied non-repository attachment 02cc02ae-66fb-4a56-9fe5-3fffdd12eb1d/Pasted text.txt"
+}

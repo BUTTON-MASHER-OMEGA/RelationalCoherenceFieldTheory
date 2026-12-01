@@ -1,0 +1,59 @@
+{
+  "pair_id": "matched_adaptive_memory",
+  "description": "Pre-registered Phase B1 matched baseline pair under Adaptive Relational Memory.",
+  "mode_dimension": 4,
+  "transport_sector": "binary_central_sign_pm_I4",
+  "memory_policy": {
+    "type": "adaptive",
+    "gamma": 0.25,
+    "eta": 0.25,
+    "transport_carries_memory": false,
+    "rejected_events_modify_memory": false,
+    "atomic_with_mode_commit": true
+  },
+  "proposal_grammar": {
+    "enabled_event_types": [
+      "MODE_VERTEX",
+      "TRANSPORT_EDGE",
+      "JOINT_EDGE"
+    ],
+    "step_alphas": [
+      0.5,
+      1.0
+    ],
+    "norm_degeneracy_eps": 1e-12,
+    "strict_descent_eps": 1e-09
+  },
+  "scheduler": {
+    "type": "exogenous_per_sweep_random_permutation",
+    "opportunities_per_sweep": 1560,
+    "num_sweeps": 12,
+    "total_proposals": 18720,
+    "seed_modes": 2026112901,
+    "seed_schedule": 2026112902,
+    "checkpoint_every_accepted_events": 100
+  },
+  "runs": {
+    "control": {
+      "run_id": "B1_C_adaptive",
+      "initial_negative_transport_edges": []
+    },
+    "witness": {
+      "run_id": "B1_W_adaptive",
+      "initial_negative_transport_edges": [
+        [3, 5],
+        [4, 6],
+        [11, 12],
+        [19, 33],
+        [27, 41],
+        [28, 42],
+        [37, 54],
+        [38, 55],
+        [43, 74],
+        [58, 93],
+        [66, 101],
+        [67, 102]
+      ]
+    }
+  }
+}
