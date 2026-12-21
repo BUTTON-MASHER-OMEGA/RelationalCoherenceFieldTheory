@@ -1,0 +1,38 @@
+{
+  "threads": [
+    {
+      "user_api": "blas",
+      "internal_api": "mkl",
+      "num_threads": 1,
+      "prefix": "mkl_rt",
+      "filepath": "C:\\Users\\blaur\\anaconda3\\envs\\glyphnet\\Library\\bin\\mkl_rt.2.dll",
+      "version": "2025.0-Product",
+      "threading_layer": "intel"
+    }
+  ],
+  "python": "3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, 15:03:56) [MSC v.1929 64 bit (AMD64)]",
+  "numpy": "1.26.4",
+  "seeds": [
+    810,
+    811,
+    812,
+    813,
+    814,
+    815,
+    816,
+    817,
+    818,
+    819,
+    820,
+    821,
+    822,
+    823,
+    824,
+    825
+  ],
+  "hashes": {
+    "model_dynamics.py": "86c2139b65c434df830e31af335a9e60860ff8041f8ff1a2fa7d3b96acee0b86",
+    "PLAN.md": "38fcc6711789cf03eb2331380fd030d86002af3df8fc0d428025594af42ff339",
+    "run.py": "bc898d0ca0ea464c728c3eb1ef7273eb78ac8833e4dc4e2bb4ac5d5e95824bc3"
+  }
+}

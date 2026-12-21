@@ -1,0 +1,11 @@
+{
+  "seed_P1_delta": "(-27 - 4 gamma + 7 gamma^2)/64",
+  "enabled_stage_P1_delta": "(-9 - 2 gamma + 7 gamma^2)/64",
+  "seed_upper_bound_on_0_1": -0.375,
+  "stage_upper_bound_on_0_1": -0.0625,
+  "initial_fixed_or_EMA_conclusion": "Every restricted-stage P1 event remains strictly admissible for all gamma in [0,1]. Each focal anchor is still its initial anchor before its first accepted write.",
+  "P5_pre_tension135_seed_and_enabled_stage": "(1 - sqrt(2) gamma)/8",
+  "P5_pre_tension135_skipped_stage": "(3 - sqrt(2) gamma)/8",
+  "P5_memory_only_threshold": 0.7071067811865475,
+  "scope": "Prepared BW3 right-angle fixture and restricted one-write-per-spine stream; no added LCO terms or derived gamma."
+}

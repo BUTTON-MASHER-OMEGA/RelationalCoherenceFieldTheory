@@ -1,0 +1,47 @@
+{
+  "elapsed_sec": 112.75,
+  "main_totals_by_policy": {
+    "total_births": {
+      "birth_only": 126,
+      "fixed": 0,
+      "no_recycle": 181,
+      "rev_local": 189,
+      "single_event": 11
+    },
+    "total_drops": {
+      "birth_only": 0,
+      "fixed": 0,
+      "no_recycle": 177,
+      "rev_local": 184,
+      "single_event": 0
+    },
+    "rebirths": {
+      "birth_only": 0,
+      "fixed": 0,
+      "no_recycle": 0,
+      "rev_local": 8,
+      "single_event": 0
+    },
+    "late_births_24k_48k": {
+      "birth_only": 49,
+      "fixed": 0,
+      "no_recycle": 83,
+      "rev_local": 88,
+      "single_event": 4
+    },
+    "late_drops_24k_48k": {
+      "birth_only": 0,
+      "fixed": 0,
+      "no_recycle": 82,
+      "rev_local": 86,
+      "single_event": 0
+    },
+    "final_q_events_36k_48k": {
+      "birth_only": 9,
+      "fixed": 0,
+      "no_recycle": 45,
+      "rev_local": 52,
+      "single_event": 2
+    }
+  }
+}

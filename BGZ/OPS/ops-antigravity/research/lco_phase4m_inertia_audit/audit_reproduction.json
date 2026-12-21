@@ -1,0 +1,228 @@
+{
+  "single_thread_info": [
+    {
+      "user_api": "blas",
+      "internal_api": "mkl",
+      "num_threads": 1,
+      "prefix": "mkl_rt",
+      "filepath": "C:\\Users\\blaur\\anaconda3\\envs\\glyphnet\\Library\\bin\\mkl_rt.2.dll",
+      "version": "2025.0-Product",
+      "threading_layer": "intel"
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 1,
+      "prefix": "libiomp",
+      "filepath": "C:\\Users\\blaur\\anaconda3\\envs\\glyphnet\\Library\\bin\\libiomp5md.dll",
+      "version": null
+    }
+  ],
+  "gradients_and_schur": {
+    "max_grad_finite_diff_err": 6.524304534127889e-12,
+    "max_isolated_gR_norm_schur_lemma": 2.60353041552843e-17,
+    "seed1700_fresh_hessian": {
+      "hess_zero_mode_res": 3.515934923305287e-12,
+      "hess_min_eig_nz": 0.010328057042638977,
+      "hess_med_eig_nz": 0.18225224174034618,
+      "hess_mean_eig_nz": 0.2016599315372747,
+      "hess_max_eig_nz": 0.3854911845795209,
+      "hess_neg_eigs_count": 0,
+      "hess_local_port_stiff": 0.14795764304203585,
+      "hess_eff_port_rel_stiff": 0.05350437708795852,
+      "hess_accommodation_ratio": 0.3616195553531326
+    },
+    "seed1700_prep32_hessian": {
+      "hess_zero_mode_res": 3.0227898957988917e-12,
+      "hess_min_eig_nz": 0.20321211322598168,
+      "hess_med_eig_nz": 0.39324730190091156,
+      "hess_mean_eig_nz": 0.3410634428612121,
+      "hess_max_eig_nz": 0.5126996003794307,
+      "hess_neg_eigs_count": 0,
+      "hess_local_port_stiff": 0.2980665187986798,
+      "hess_eff_port_rel_stiff": 0.35737995274348,
+      "hess_accommodation_ratio": 1.1989939500211417
+    }
+  },
+  "codex_reproduction": {
+    "exploratory_1600_1607_max_abs_diff_vs_codex": 6.44165609742231e-10,
+    "exploratory_1600_1607_prep32_less_drift8": "8/8",
+    "exploratory_1600_1607_prep32_higher_warp8": "8/8",
+    "validation_1700_1707_max_abs_diff_vs_codex": 0.0,
+    "validation_1700_1707_0vs32_prep32_less_drift8": "8/8",
+    "validation_1700_1707_4vs32_prep32_less_drift8": "8/8",
+    "validation_1700_1707_0vs32_prep32_higher_warp8": "6/8",
+    "validation_1700_1707_4vs32_prep32_higher_warp8": "7/8"
+  },
+  "optimizer_and_order_ablations": {
+    "baseline_armijo_reset": {
+      "0_vs_32": {
+        "prep32_less_drift8": "8/8",
+        "median_drift8_short": 0.19178,
+        "median_drift8_prep32": 0.03508,
+        "ratio_short_over_prep32": 5.467,
+        "prep32_higher_warp8": "6/8",
+        "median_warp8_short": 0.05037,
+        "median_warp8_prep32": 0.05344,
+        "median_port_drift_short": 0.21275,
+        "median_port_drift_prep32": 0.0873,
+        "median_nonport_drift_short": 0.16613,
+        "median_nonport_drift_prep32": 0.02137
+      },
+      "4_vs_32": {
+        "prep32_less_drift8": "8/8",
+        "median_drift8_short": 0.19837,
+        "median_drift8_prep32": 0.04114,
+        "ratio_short_over_prep32": 4.822,
+        "prep32_higher_warp8": "7/8",
+        "median_warp8_short": 0.04159,
+        "median_warp8_prep32": 0.05554,
+        "median_port_drift_short": 0.23995,
+        "median_port_drift_prep32": 0.09587,
+        "median_nonport_drift_short": 0.17195,
+        "median_nonport_drift_prep32": 0.0248
+      }
+    },
+    "armijo_reversed_order": {
+      "0_vs_32": {
+        "prep32_less_drift8": "8/8",
+        "median_drift8_short": 0.16531,
+        "median_drift8_prep32": 0.07226,
+        "ratio_short_over_prep32": 2.288,
+        "prep32_higher_warp8": "8/8",
+        "median_warp8_short": 0.03908,
+        "median_warp8_prep32": 0.04449,
+        "median_port_drift_short": 0.20338,
+        "median_port_drift_prep32": 0.09957,
+        "median_nonport_drift_short": 0.16238,
+        "median_nonport_drift_prep32": 0.0421
+      },
+      "4_vs_32": {
+        "prep32_less_drift8": "8/8",
+        "median_drift8_short": 0.19726,
+        "median_drift8_prep32": 0.07784,
+        "ratio_short_over_prep32": 2.534,
+        "prep32_higher_warp8": "8/8",
+        "median_warp8_short": 0.03368,
+        "median_warp8_prep32": 0.04338,
+        "median_port_drift_short": 0.21741,
+        "median_port_drift_prep32": 0.11101,
+        "median_nonport_drift_short": 0.17539,
+        "median_nonport_drift_prep32": 0.04774
+      }
+    },
+    "armijo_retained_steps_no_reset": {
+      "0_vs_32": {
+        "prep32_less_drift8": "8/8",
+        "median_drift8_short": 0.18601,
+        "median_drift8_prep32": 0.00617,
+        "ratio_short_over_prep32": 30.159,
+        "prep32_higher_warp8": "0/8",
+        "median_warp8_short": 0.04798,
+        "median_warp8_prep32": 0.00913,
+        "median_port_drift_short": 0.21871,
+        "median_port_drift_prep32": 0.00819,
+        "median_nonport_drift_short": 0.17099,
+        "median_nonport_drift_prep32": 0.00188
+      },
+      "4_vs_32": {
+        "prep32_less_drift8": "8/8",
+        "median_drift8_short": 0.17633,
+        "median_drift8_prep32": 0.00614,
+        "ratio_short_over_prep32": 28.722,
+        "prep32_higher_warp8": "0/8",
+        "median_warp8_short": 0.04792,
+        "median_warp8_prep32": 0.00862,
+        "median_port_drift_short": 0.20842,
+        "median_port_drift_prep32": 0.00875,
+        "median_nonport_drift_short": 0.16422,
+        "median_nonport_drift_prep32": 0.00199
+      }
+    },
+    "unnormalized_gradflow_lr0.8": {
+      "0_vs_32": {
+        "prep32_less_drift8": "4/8",
+        "median_drift8_short": 0.01043,
+        "median_drift8_prep32": 0.01019,
+        "ratio_short_over_prep32": 1.024,
+        "prep32_higher_warp8": "0/8",
+        "median_warp8_short": 0.02525,
+        "median_warp8_prep32": 0.02131,
+        "median_port_drift_short": 0.03535,
+        "median_port_drift_prep32": 0.03386,
+        "median_nonport_drift_short": 0.00291,
+        "median_nonport_drift_prep32": 0.00382
+      },
+      "4_vs_32": {
+        "prep32_less_drift8": "5/8",
+        "median_drift8_short": 0.01071,
+        "median_drift8_prep32": 0.01067,
+        "ratio_short_over_prep32": 1.004,
+        "prep32_higher_warp8": "4/8",
+        "median_warp8_short": 0.01874,
+        "median_warp8_prep32": 0.0189,
+        "median_port_drift_short": 0.02781,
+        "median_port_drift_prep32": 0.02625,
+        "median_nonport_drift_short": 0.00264,
+        "median_nonport_drift_prep32": 0.00285
+      }
+    },
+    "unnormalized_gradflow_lr0.4": {
+      "0_vs_32": {
+        "prep32_less_drift8": "6/8",
+        "median_drift8_short": 0.00604,
+        "median_drift8_prep32": 0.00538,
+        "ratio_short_over_prep32": 1.124,
+        "prep32_higher_warp8": "0/8",
+        "median_warp8_short": 0.0157,
+        "median_warp8_prep32": 0.01429,
+        "median_port_drift_short": 0.01879,
+        "median_port_drift_prep32": 0.01743,
+        "median_nonport_drift_short": 0.00077,
+        "median_nonport_drift_prep32": 0.00101
+      },
+      "4_vs_32": {
+        "prep32_less_drift8": "3/8",
+        "median_drift8_short": 0.00532,
+        "median_drift8_prep32": 0.00531,
+        "ratio_short_over_prep32": 1.001,
+        "prep32_higher_warp8": "3/8",
+        "median_warp8_short": 0.01166,
+        "median_warp8_prep32": 0.01163,
+        "median_port_drift_short": 0.01652,
+        "median_port_drift_prep32": 0.01682,
+        "median_nonport_drift_short": 0.00072,
+        "median_nonport_drift_prep32": 0.00088
+      }
+    },
+    "unnormalized_gradflow_lr2.0": {
+      "0_vs_32": {
+        "prep32_less_drift8": "2/8",
+        "median_drift8_short": 0.02773,
+        "median_drift8_prep32": 0.02746,
+        "ratio_short_over_prep32": 1.01,
+        "prep32_higher_warp8": "1/8",
+        "median_warp8_short": 0.03665,
+        "median_warp8_prep32": 0.03418,
+        "median_port_drift_short": 0.06828,
+        "median_port_drift_prep32": 0.06506,
+        "median_nonport_drift_short": 0.0164,
+        "median_nonport_drift_prep32": 0.01966
+      },
+      "4_vs_32": {
+        "prep32_less_drift8": "4/8",
+        "median_drift8_short": 0.02925,
+        "median_drift8_prep32": 0.02928,
+        "ratio_short_over_prep32": 0.999,
+        "prep32_higher_warp8": "5/8",
+        "median_warp8_short": 0.03273,
+        "median_warp8_prep32": 0.03313,
+        "median_port_drift_short": 0.06227,
+        "median_port_drift_prep32": 0.06424,
+        "median_nonport_drift_short": 0.01669,
+        "median_nonport_drift_prep32": 0.01662
+      }
+    }
+  },
+  "elapsed_seconds": 39.53
+}

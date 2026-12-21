@@ -1,0 +1,19 @@
+{
+  "client_date": "2026-12-01",
+  "timezone": "America/Phoenix",
+  "python": "3.12.4",
+  "numpy": "1.26.4",
+  "matplotlib": "3.10.7",
+  "revisions": {
+    "rcf": "57af06b5ac7c73b66839f70ebba3293399a1c880",
+    "rcmt": "666ed97aaa1d11f82d0a9881e99bb0c9cae2d225",
+    "ops-antigravity": "b4330aee70edbe4af8e9be5c0a9ba255bfe0fe34",
+    "ops-codex": "cf98d342f54f765a027d4d7cf617be669ceeaaeb"
+  },
+  "assignment_attachment": "6252dc03-c00d-45a1-ace6-491c3b1dfdae/Pasted text.txt",
+  "scope": "Fixed finite graphs; no installation, source edits, recruitment or production policy selection.",
+  "source_replay": "Five JSON summaries agree; 37500 independent numerical checks",
+  "source_test_log": "carbon_pytest.log",
+  "independent_test_log": "independent_pytest.log",
+  "input_versions": "Exact content hashes in input_manifest_before.json and final verification manifest; unrelated worktree modifications not assumed absent."
+}

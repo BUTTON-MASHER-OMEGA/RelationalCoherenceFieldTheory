@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "single_thread_verified": true,
+  "threadpool_info": [
+    {
+      "user_api": "blas",
+      "internal_api": "mkl",
+      "num_threads": 1,
+      "prefix": "mkl_rt",
+      "filepath": "C:\\Users\\blaur\\anaconda3\\envs\\glyphnet\\Library\\bin\\mkl_rt.2.dll",
+      "version": "2025.0-Product",
+      "threading_layer": "intel"
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 1,
+      "prefix": "libiomp",
+      "filepath": "C:\\Users\\blaur\\anaconda3\\envs\\glyphnet\\Library\\bin\\libiomp5md.dll",
+      "version": null
+    }
+  ],
+  "codex_equivalence": {
+    "max_score_diff_vs_codex_4b": 0.0,
+    "max_grad_diff_vs_codex_4b": 0.0,
+    "max_rotate_diff_vs_codex_4b": 0.0
+  },
+  "encoding_and_invariance": {
+    "max_init_score_gap_b0_vs_b1": 1.3877787807814457e-17,
+    "max_init_internal_grad_norm": 3.210996114904602e-17,
+    "max_init_chi_mirror_asymmetry": 2.220446049250313e-16,
+    "max_so4_and_relabeling_invariance_error": 2.76667577736589e-13,
+    "max_o4_reflection_equivariance_error": 0.0
+  },
+  "artifacts_and_replay": {
+    "n_trials_verified": 72,
+    "max_module_rigidity_error": 6.316641403971382e-15,
+    "max_csv_vs_npz_readout_error": 0.0,
+    "max_disconnected_exterior_leakage": 0.0,
+    "seed700_deterministic_replay_max_diff": 0.0
+  },
+  "alternative_check": {
+    "n_alternative_trials_verified": 96,
+    "disconnected_mirror_balance_residual": 3.3306690738754696e-16
+  }
+}

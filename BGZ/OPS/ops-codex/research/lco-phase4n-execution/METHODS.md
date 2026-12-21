@@ -1,0 +1,41 @@
+# Methods, limitations and reproduction
+
+## What is being modeled
+
+A module consists of the 24 unit quaternions of the binary tetrahedral group, rotated rigidly in four dimensions. Five modules give 120 points. The score is the inherited Phase 4E exclusion score. Each vertex pair across each incident link contributes exp(8(dot − 1)), with 24 zero slots per moving module. The module score is mean plus population variance, optionally plus the average of .05 times one minus corresponding-vertex dot product with the fixed starting anchor. No reference geometry enters scoring. These experiments cannot test the formation or breakup of a single 24-cell.
+
+The RCF LCO interface and update policy separate evaluation from candidate choice and mutation. The abstract operator does not specify a unique execution law. Here the module-local derivative is taken only with respect to that module. The sum of all local scores is not the objective being minimized. Execution policies and diagnostics are downstream modeling decisions. There is no claim of a complete upstream LCO, admissibility cascade or physical clock.
+
+## Execution
+
+All new policies use the same local score. For speed we evaluate 12 antipodal representatives on the moving side, keeping all 24 on every neighbor. The other half gives the same summed contribution, including the directional anchor. The first four unit vertices determine an orthonormal frame. The remaining points and their antipodes rotate with it. Padded neighbor indices are masked before scoring.
+
+- Legacy uses archived 4B, 4I and 4J states. It normalizes each tangent and adapts the next proposal after backtracking. Historical horizons differ, so endpoint comparisons do not measure speed.
+- Sequential starts from step 4 each time and scales by the actual derivative. Halve until local score gain reaches .05 times step times squared gradient norm, allowing 1e−15 rounding slack. The order is reshuffled per sweep with seed 4070 and never reuses step size. This is a local policy with different splitting from simultaneous flow. It uses fresh orders rather than recreating the legacy schedule.
+- Euler uses the negative local gradient of every module from the same snapshot and advances each by a quaternion exponential, step 2.
+- Midpoint computes a half-step prediction from the snapshot, evaluates all local gradients there, then uses those generators in a full exponential step from the original snapshot. Steps 2 and 1 test refinement. Asynchronous and synchronous policies are separate. Synchronous updates make no guarantee of per-step descent.
+- Exploratory finite candidates use the current state plus the twelve positive and negative axis directions from a random orthonormal tangent basis. The module picks the best strict improvement above 2e−15. The schedule uses 18 radii from .12 down by powers of two, 16 sweeps each, and shuffled module order. No gradient directs the proposal. A secondary cycle with 48 sweeps per radius addressed three initially unresolved cases. Geometry matches are distinct from passing the continuous-field stopping test.
+
+The primary runs compare Euler and midpoint at integration time 8192, or earlier batch convergence, and 2048 sequential sweeps. Sequential backtracking may reduce the realized step. The maximum individual gradient norm is the original stationarity measure. The early exit threshold is 1e−7 for neighborhoods and contacts and a stricter 1e−9 for five-module batches. The tables retain raw residuals. The supplementary relative residual subtracts the mean six-component gradient and reports the largest remaining norm. That diagnostic was introduced after inspecting Euler. No state is changed by it. With anchors a global rotation can change the loss, so the raw test is required. For sequential runs the relative gradient is a field diagnostic, not a sweep-fixed-point certificate.
+
+## Inputs and outcomes
+
+- Formation uses all 16 independent SO(4) starts from Phase 4B batch2081. Perturbation tests rotate each module by tangent length .04 in a random six-dimensional direction, seed 4047, starting from the archived 14 T and two R endpoints.
+- The 4I subset includes seeds 1200–1207 on the free eight-regular graph, one mixed assignment per seed with two R and three T groups. Native release uses each method's newly evolved 25-module endpoint. Saved release uses the common legacy state at sweep 128. Grouping selects exactly one module from each original group by the saved index list. Each selected quintet receives all ten connections externally. This manipulation tests ability to assemble under supplied contacts. Wider history changes orientations, not just density. The evolving 25-module graph is fixed.
+- The broader release check uses the 80 archived 4I selections at zero and 128 sweeps of legacy preparation. They share 40 distinct starts across graph conditions and eight seed families. Only the subsequent five-module evolution is replaced in this comparison. Additional direct controls use 24 fresh sets of left multipliers and either a common right multiplier, that common state with independent .08 right rotations per module, or independent right multipliers. Archive and direct checks use midpoint step 2 up to 2048 steps, checking relative residual below 1e−9 every 32 steps.
+- R denotes maximum absolute error under 1e−4 in every sorted Gram row against the regular 600-cell shell. T requires three closest angles near 32.5°, one near 25.45° and six cross angles near 23.924° with correct incidence, tolerance .05°. X requires the 909 congruence check in addition to ruling out R and T. All are numerical classifications. A full shared rotation set requires 24 right or 24 left stabilizers preserving each individual module, chord tolerance 1e−4. The ±identity pair is automatic. This measures rotations, not whether the union is a group.
+- Contact uses the 4J size inputs, seeds 1400–1407. A has six modules, B twelve, both degree four internally, with twelve matched bridges. The smaller side has twice as many contacts per module. No anchoring, static A anchoring and static B anchoring start identically. Distances use minimum RMS chord errors under optimal matching of the 24 right multipliers, divided by the original separation. Near means both sides are closer on average to the same initial reference. Close requires both average distances to it below .20. Tables use final snapshots including the historical endpoint, not late-window averages.
+- Inertia revisits the stored 4L 0 versus 32 role-swapped starts, seeds 1700–1715. It keeps the legacy preparation and uses independent paired disconnected twins with the same integration method through time 64. The drift statistic is per-module right-set RMS chord displacement from the twin, averaged across a side and both role assignments. It is not normalized by inter-side separation.
+- Stiffness uses the first side of eight equal-degree 4L seeds 1600–1607, as initialized, after archived 32-sweep preparation, and after independent relaxation. The right-sector Hessian of the summed score is measured in 24 exponential coordinates by central differences of step .0001. Remove the three common rotations and take the smallest eigenvalue. Also report the projected minimum of the symmetric part of the Jacobian of the actual local score gradients. Negative curvature at a fresh nonstationary state is a directional diagnostic. This comparison does not establish history-dependent collective inertia.
+
+## Reproduce
+
+Use Python from this directory with NumPy, SciPy, pandas, NetworkX, Matplotlib and Pillow. Keep the sibling Phase 4B, 4G, 4I, 4J, 4L and upstream 4E paths intact. Run with -B to avoid writing bytecode to input packages. Each numerical process sets BLAS threads to one through the upstream module. Replay and contact can run separately. They are the long jobs.
+
+1. Run checks.py, replay.py and contact.py.
+2. Run congruence.py before tables.py. Run relative.py, stable.py and geometry.py.
+3. Run discrete.py then extension.py. Run stiffness.py and inertia.py.
+4. Run archive.py then before.py and direct.py.
+5. Run the final consistency checks and summary as described in the report.
+
+Stiffness and inertia inputs reuse the earlier packages. Caller-level loops and diagnostics are new. All files are downstream of the previous packages.

@@ -1,0 +1,342 @@
+[
+  {
+    "axis": "guide",
+    "angle_deg": -90,
+    "skip_score": 0.078125,
+    "commit_score": 0.234375,
+    "B": 1.9999999999999996,
+    "R": 5.0,
+    "delta_L": 3.0000000000000004,
+    "enabled": false
+  },
+  {
+    "axis": "guide",
+    "angle_deg": -30,
+    "skip_score": -0.03485565802395563,
+    "commit_score": 0.1098057521197584,
+    "B": 0.2679491924311225,
+    "R": 1.0358983848622452,
+    "delta_L": 0.7679491924311227,
+    "enabled": false
+  },
+  {
+    "axis": "guide",
+    "angle_deg": 0,
+    "skip_score": 0.0,
+    "commit_score": 0.0,
+    "B": 0.0,
+    "R": 0.0,
+    "delta_L": 0.0,
+    "enabled": false
+  },
+  {
+    "axis": "guide",
+    "angle_deg": 30,
+    "skip_score": -0.03485565802395574,
+    "commit_score": -0.15888412948503272,
+    "B": 0.7679491924311226,
+    "R": 0.5358983848622452,
+    "delta_L": -0.23205080756887742,
+    "enabled": false
+  },
+  {
+    "axis": "guide",
+    "angle_deg": 60,
+    "skip_score": -0.05859375,
+    "commit_score": -0.2459434540119778,
+    "B": 1.8660254037844384,
+    "R": 1.9999999999999996,
+    "delta_L": 0.13397459621556118,
+    "enabled": false
+  },
+  {
+    "axis": "guide",
+    "angle_deg": 90,
+    "skip_score": 0.07812499999999967,
+    "commit_score": -0.14062500000000033,
+    "B": 3.0,
+    "R": 3.9999999999999996,
+    "delta_L": 0.9999999999999996,
+    "enabled": true
+  },
+  {
+    "axis": "guide",
+    "angle_deg": 120,
+    "skip_score": 0.41015624999999956,
+    "commit_score": 0.1477464275928133,
+    "B": 3.8660254037844384,
+    "R": 5.999999999999999,
+    "delta_L": 2.1339745962155607,
+    "enabled": false
+  },
+  {
+    "axis": "guide",
+    "angle_deg": 150,
+    "skip_score": 0.7770431580239561,
+    "commit_score": 0.46357162948503294,
+    "B": 4.232050807568877,
+    "R": 7.464101615137755,
+    "delta_L": 3.2320508075688785,
+    "enabled": false
+  },
+  {
+    "axis": "guide",
+    "angle_deg": 180,
+    "skip_score": 0.9375,
+    "commit_score": 0.625,
+    "B": 4.0,
+    "R": 8.0,
+    "delta_L": 4.0,
+    "enabled": false
+  },
+  {
+    "axis": "upstream",
+    "angle_deg": 0,
+    "skip_score": 0.07812499999999967,
+    "commit_score": 0.07812499999999967,
+    "B": 2.0,
+    "R": 4.999999999999999,
+    "delta_L": 2.999999999999999,
+    "enabled": false
+  },
+  {
+    "axis": "upstream",
+    "angle_deg": 0.001,
+    "skip_score": 0.07812499999999967,
+    "commit_score": 0.0781217275362105,
+    "B": 2.0,
+    "R": 4.999982546555172,
+    "delta_L": 2.999982546555172,
+    "enabled": false
+  },
+  {
+    "axis": "upstream",
+    "angle_deg": 0.1,
+    "skip_score": 0.07812499999999967,
+    "commit_score": 0.07779803650964479,
+    "B": 2.0,
+    "R": 4.998253148547389,
+    "delta_L": 2.9982531485473887,
+    "enabled": false
+  },
+  {
+    "axis": "upstream",
+    "angle_deg": 1,
+    "skip_score": 0.07812499999999967,
+    "commit_score": 0.07488122587689339,
+    "B": 2.0,
+    "R": 4.982395288719108,
+    "delta_L": 2.9823952887191076,
+    "enabled": false
+  },
+  {
+    "axis": "upstream",
+    "angle_deg": 5,
+    "skip_score": 0.07812499999999967,
+    "commit_score": 0.062493624772040235,
+    "B": 2.0,
+    "R": 4.909038955344087,
+    "delta_L": 2.909038955344087,
+    "enabled": false
+  },
+  {
+    "axis": "upstream",
+    "angle_deg": 15,
+    "skip_score": 0.07812499999999967,
+    "commit_score": 0.03573135707662134,
+    "B": 2.0,
+    "R": 4.707106781186547,
+    "delta_L": 2.707106781186547,
+    "enabled": false
+  },
+  {
+    "axis": "upstream",
+    "angle_deg": 30,
+    "skip_score": 0.07812499999999967,
+    "commit_score": 0.005568850946109372,
+    "B": 2.0,
+    "R": 4.366025403784438,
+    "delta_L": 2.3660254037844384,
+    "enabled": false
+  },
+  {
+    "axis": "upstream",
+    "angle_deg": 45,
+    "skip_score": 0.07812499999999967,
+    "commit_score": -0.018305826175840978,
+    "B": 2.0,
+    "R": 3.9999999999999996,
+    "delta_L": 1.9999999999999996,
+    "enabled": true
+  },
+  {
+    "axis": "upstream",
+    "angle_deg": 60,
+    "skip_score": 0.07812499999999967,
+    "commit_score": -0.04519226320958236,
+    "B": 2.3660254037844384,
+    "R": 3.9999999999999996,
+    "delta_L": 1.6339745962155612,
+    "enabled": true
+  },
+  {
+    "axis": "upstream",
+    "angle_deg": 90,
+    "skip_score": 0.07812499999999967,
+    "commit_score": -0.14062500000000033,
+    "B": 3.0,
+    "R": 3.9999999999999996,
+    "delta_L": 0.9999999999999996,
+    "enabled": true
+  },
+  {
+    "axis": "upstream",
+    "angle_deg": 120,
+    "skip_score": 0.07812499999999967,
+    "commit_score": -0.29519226320958236,
+    "B": 3.3660254037844384,
+    "R": 3.9999999999999996,
+    "delta_L": 0.6339745962155612,
+    "enabled": true
+  },
+  {
+    "axis": "upstream",
+    "angle_deg": 180,
+    "skip_score": 0.07812499999999967,
+    "commit_score": -0.42187500000000033,
+    "B": 3.0,
+    "R": 3.9999999999999996,
+    "delta_L": 0.9999999999999996,
+    "enabled": true
+  },
+  {
+    "axis": "frustrated",
+    "angle_deg": 90,
+    "skip_score": 0.4218749999999998,
+    "commit_score": 0.140625,
+    "B": 2.9999999999999996,
+    "R": 3.9999999999999996,
+    "delta_L": 1.0,
+    "enabled": false
+  },
+  {
+    "axis": "frustrated",
+    "angle_deg": 120,
+    "skip_score": 0.23605773679041786,
+    "commit_score": -0.02538055707784581,
+    "B": 3.3660254037844384,
+    "R": 3.9999999999999996,
+    "delta_L": 0.6339745962155612,
+    "enabled": true
+  },
+  {
+    "axis": "frustrated",
+    "angle_deg": 150,
+    "skip_score": 0.08092956131736295,
+    "commit_score": -0.15763214481437338,
+    "B": 3.366025403784439,
+    "R": 3.9999999999999996,
+    "delta_L": 0.6339745962155607,
+    "enabled": true
+  },
+  {
+    "axis": "frustrated",
+    "angle_deg": 170,
+    "skip_score": 0.056909663472676786,
+    "commit_score": -0.16774159979778358,
+    "B": 3.158455930679138,
+    "R": 3.9999999999999996,
+    "delta_L": 0.8415440693208613,
+    "enabled": true
+  },
+  {
+    "axis": "frustrated",
+    "angle_deg": 179,
+    "skip_score": 0.07496689735142315,
+    "commit_score": -0.14433324987610463,
+    "B": 3.0173001015936745,
+    "R": 3.9999999999999996,
+    "delta_L": 0.9826998984063251,
+    "enabled": true
+  },
+  {
+    "axis": "frustrated",
+    "angle_deg": 180,
+    "skip_score": 0.07812499999999967,
+    "commit_score": -0.14062500000000033,
+    "B": 3.0,
+    "R": 3.9999999999999996,
+    "delta_L": 0.9999999999999996,
+    "enabled": true
+  },
+  {
+    "axis": "downstream",
+    "angle_deg": 0,
+    "skip_score": 0.07812499999999967,
+    "commit_score": -0.14062500000000033,
+    "B": 3.0,
+    "R": 3.9999999999999996,
+    "delta_L": 0.9999999999999996,
+    "enabled": true
+  },
+  {
+    "axis": "downstream",
+    "angle_deg": 1,
+    "skip_score": 0.06509279789000777,
+    "commit_score": -0.15581971480920154,
+    "B": 3.0,
+    "R": 3.9295811548764306,
+    "delta_L": 0.9295811548764306,
+    "enabled": true
+  },
+  {
+    "axis": "downstream",
+    "angle_deg": 5,
+    "skip_score": 0.01417794099354508,
+    "commit_score": -0.21499086411138046,
+    "B": 3.0,
+    "R": 3.636155821376349,
+    "delta_L": 0.6361558213763492,
+    "enabled": true
+  },
+  {
+    "axis": "downstream",
+    "angle_deg": 15,
+    "skip_score": -0.10379199334233247,
+    "commit_score": -0.35063510226628136,
+    "B": 3.0,
+    "R": 2.8284271247461903,
+    "delta_L": -0.1715728752538097,
+    "enabled": false
+  },
+  {
+    "axis": "downstream",
+    "angle_deg": 30,
+    "skip_score": -0.2556091226347257,
+    "commit_score": -0.5201122981077806,
+    "B": 3.0,
+    "R": 1.4641016151377548,
+    "delta_L": -1.5358983848622452,
+    "enabled": false
+  },
+  {
+    "axis": "downstream",
+    "angle_deg": 60,
+    "skip_score": -0.508894052838329,
+    "commit_score": -0.7733972283113839,
+    "B": 4.4641016151377535,
+    "R": 0.0,
+    "delta_L": -4.4641016151377535,
+    "enabled": false
+  },
+  {
+    "axis": "downstream",
+    "angle_deg": 90,
+    "skip_score": -0.7968750000000001,
+    "commit_score": -1.015625,
+    "B": 6.999999999999999,
+    "R": 0.0,
+    "delta_L": -6.999999999999999,
+    "enabled": false
+  }
+]

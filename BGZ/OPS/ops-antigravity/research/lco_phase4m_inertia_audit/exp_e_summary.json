@@ -1,0 +1,331 @@
+{
+  "n_held_out_seeds": 12,
+  "regimes": {
+    "mixed_4vs32": {
+      "grad_L_rms": {
+        "expected_corr_sign": 1,
+        "arm_hits": "12/12",
+        "arm_95ci": [
+          0.735,
+          1.0
+        ],
+        "arm_spearman_rho": 0.6817,
+        "unnorm_hits": "4/12",
+        "unnorm_spearman_rho": 0.0157
+      },
+      "score_sum": {
+        "expected_corr_sign": 1,
+        "arm_hits": "11/12",
+        "arm_95ci": [
+          0.615,
+          0.998
+        ],
+        "arm_spearman_rho": 0.7035,
+        "unnorm_hits": "5/12",
+        "unnorm_spearman_rho": 0.1235
+      },
+      "K_port": {
+        "expected_corr_sign": -1,
+        "arm_hits": "9/12",
+        "arm_95ci": [
+          0.428,
+          0.945
+        ],
+        "arm_spearman_rho": -0.3896,
+        "unnorm_hits": "5/12",
+        "unnorm_spearman_rho": -0.0583
+      },
+      "hess_min_eig_nz": {
+        "expected_corr_sign": -1,
+        "arm_hits": "11/12",
+        "arm_95ci": [
+          0.615,
+          0.998
+        ],
+        "arm_spearman_rho": -0.6504,
+        "unnorm_hits": "5/12",
+        "unnorm_spearman_rho": -0.0443
+      },
+      "hess_eff_port_rel_stiff": {
+        "expected_corr_sign": -1,
+        "arm_hits": "9/12",
+        "arm_95ci": [
+          0.428,
+          0.945
+        ],
+        "arm_spearman_rho": -0.2078,
+        "unnorm_hits": "7/12",
+        "unnorm_spearman_rho": -0.7087
+      },
+      "hess_accommodation_ratio": {
+        "expected_corr_sign": -1,
+        "arm_hits": "8/12",
+        "arm_95ci": [
+          0.349,
+          0.901
+        ],
+        "arm_spearman_rho": -0.1383,
+        "unnorm_hits": "8/12",
+        "unnorm_spearman_rho": -0.7148
+      },
+      "probe_nonport_drift": {
+        "expected_corr_sign": 1,
+        "arm_hits": "8/12",
+        "arm_95ci": [
+          0.349,
+          0.901
+        ],
+        "arm_spearman_rho": -0.1722,
+        "unnorm_hits": "2/12",
+        "unnorm_spearman_rho": -0.2104
+      },
+      "probe_port_residual": {
+        "expected_corr_sign": 1,
+        "arm_hits": "8/12",
+        "arm_95ci": [
+          0.349,
+          0.901
+        ],
+        "arm_spearman_rho": -0.1583,
+        "unnorm_hits": "2/12",
+        "unnorm_spearman_rho": -0.2217
+      },
+      "probe_total_shift": {
+        "expected_corr_sign": 1,
+        "arm_hits": "8/12",
+        "arm_95ci": [
+          0.349,
+          0.901
+        ],
+        "arm_spearman_rho": -0.1722,
+        "unnorm_hits": "2/12",
+        "unnorm_spearman_rho": -0.2104
+      },
+      "prep_dur": {
+        "expected_corr_sign": -1,
+        "arm_hits": "12/12",
+        "arm_95ci": [
+          0.735,
+          1.0
+        ],
+        "arm_spearman_rho": -0.7103,
+        "unnorm_hits": "4/12",
+        "unnorm_spearman_rho": -0.0361
+      }
+    },
+    "equal_32vs32": {
+      "grad_L_rms": {
+        "expected_corr_sign": 1,
+        "arm_hits": "9/12",
+        "arm_95ci": [
+          0.428,
+          0.945
+        ],
+        "arm_spearman_rho": 0.3913,
+        "unnorm_hits": "10/12",
+        "unnorm_spearman_rho": -0.087
+      },
+      "score_sum": {
+        "expected_corr_sign": 1,
+        "arm_hits": "9/12",
+        "arm_95ci": [
+          0.428,
+          0.945
+        ],
+        "arm_spearman_rho": 0.373,
+        "unnorm_hits": "10/12",
+        "unnorm_spearman_rho": -0.0835
+      },
+      "K_port": {
+        "expected_corr_sign": -1,
+        "arm_hits": "7/12",
+        "arm_95ci": [
+          0.277,
+          0.848
+        ],
+        "arm_spearman_rho": -0.0843,
+        "unnorm_hits": "6/12",
+        "unnorm_spearman_rho": 0.093
+      },
+      "hess_min_eig_nz": {
+        "expected_corr_sign": -1,
+        "arm_hits": "7/12",
+        "arm_95ci": [
+          0.277,
+          0.848
+        ],
+        "arm_spearman_rho": -0.007,
+        "unnorm_hits": "8/12",
+        "unnorm_spearman_rho": 0.0948
+      },
+      "hess_eff_port_rel_stiff": {
+        "expected_corr_sign": -1,
+        "arm_hits": "8/12",
+        "arm_95ci": [
+          0.349,
+          0.901
+        ],
+        "arm_spearman_rho": 0.0461,
+        "unnorm_hits": "9/12",
+        "unnorm_spearman_rho": 0.2235
+      },
+      "hess_accommodation_ratio": {
+        "expected_corr_sign": -1,
+        "arm_hits": "10/12",
+        "arm_95ci": [
+          0.516,
+          0.979
+        ],
+        "arm_spearman_rho": 0.0383,
+        "unnorm_hits": "9/12",
+        "unnorm_spearman_rho": 0.06
+      },
+      "probe_nonport_drift": {
+        "expected_corr_sign": 1,
+        "arm_hits": "5/12",
+        "arm_95ci": [
+          0.152,
+          0.723
+        ],
+        "arm_spearman_rho": 0.1896,
+        "unnorm_hits": "2/12",
+        "unnorm_spearman_rho": -0.3043
+      },
+      "probe_port_residual": {
+        "expected_corr_sign": 1,
+        "arm_hits": "5/12",
+        "arm_95ci": [
+          0.152,
+          0.723
+        ],
+        "arm_spearman_rho": 0.2183,
+        "unnorm_hits": "2/12",
+        "unnorm_spearman_rho": -0.3087
+      },
+      "probe_total_shift": {
+        "expected_corr_sign": 1,
+        "arm_hits": "5/12",
+        "arm_95ci": [
+          0.152,
+          0.723
+        ],
+        "arm_spearman_rho": 0.1861,
+        "unnorm_hits": "2/12",
+        "unnorm_spearman_rho": -0.3009
+      }
+    },
+    "degree_2vs6": {
+      "grad_L_rms": {
+        "expected_corr_sign": 1,
+        "arm_hits": "5/12",
+        "arm_95ci": [
+          0.152,
+          0.723
+        ],
+        "arm_spearman_rho": -0.4704,
+        "unnorm_hits": "5/12",
+        "unnorm_spearman_rho": -0.2557
+      },
+      "score_sum": {
+        "expected_corr_sign": 1,
+        "arm_hits": "4/12",
+        "arm_95ci": [
+          0.099,
+          0.651
+        ],
+        "arm_spearman_rho": -0.4357,
+        "unnorm_hits": "0/12",
+        "unnorm_spearman_rho": -0.6304
+      },
+      "K_port": {
+        "expected_corr_sign": -1,
+        "arm_hits": "4/12",
+        "arm_95ci": [
+          0.099,
+          0.651
+        ],
+        "arm_spearman_rho": 0.2061,
+        "unnorm_hits": "0/12",
+        "unnorm_spearman_rho": 0.6522
+      },
+      "hess_min_eig_nz": {
+        "expected_corr_sign": -1,
+        "arm_hits": "8/12",
+        "arm_95ci": [
+          0.349,
+          0.901
+        ],
+        "arm_spearman_rho": -0.233,
+        "unnorm_hits": "12/12",
+        "unnorm_spearman_rho": -0.6565
+      },
+      "hess_eff_port_rel_stiff": {
+        "expected_corr_sign": -1,
+        "arm_hits": "7/12",
+        "arm_95ci": [
+          0.277,
+          0.848
+        ],
+        "arm_spearman_rho": -0.2974,
+        "unnorm_hits": "9/12",
+        "unnorm_spearman_rho": -0.5296
+      },
+      "hess_accommodation_ratio": {
+        "expected_corr_sign": -1,
+        "arm_hits": "6/12",
+        "arm_95ci": [
+          0.211,
+          0.789
+        ],
+        "arm_spearman_rho": -0.3078,
+        "unnorm_hits": "10/12",
+        "unnorm_spearman_rho": -0.6017
+      },
+      "probe_nonport_drift": {
+        "expected_corr_sign": 1,
+        "arm_hits": "6/12",
+        "arm_95ci": [
+          0.211,
+          0.789
+        ],
+        "arm_spearman_rho": -0.2704,
+        "unnorm_hits": "2/12",
+        "unnorm_spearman_rho": -0.2304
+      },
+      "probe_port_residual": {
+        "expected_corr_sign": 1,
+        "arm_hits": "5/12",
+        "arm_95ci": [
+          0.152,
+          0.723
+        ],
+        "arm_spearman_rho": -0.2843,
+        "unnorm_hits": "3/12",
+        "unnorm_spearman_rho": -0.113
+      },
+      "probe_total_shift": {
+        "expected_corr_sign": 1,
+        "arm_hits": "5/12",
+        "arm_95ci": [
+          0.152,
+          0.723
+        ],
+        "arm_spearman_rho": -0.2774,
+        "unnorm_hits": "3/12",
+        "unnorm_spearman_rho": -0.2009
+      },
+      "degree": {
+        "expected_corr_sign": -1,
+        "arm_hits": "8/12",
+        "arm_95ci": [
+          0.349,
+          0.901
+        ],
+        "arm_spearman_rho": -0.3852,
+        "unnorm_hits": "12/12",
+        "unnorm_spearman_rho": -0.7705
+      }
+    }
+  },
+  "elapsed_seconds": 35.67
+}

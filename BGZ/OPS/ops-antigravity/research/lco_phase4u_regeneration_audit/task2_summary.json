@@ -1,0 +1,43 @@
+{
+  "jacobian_asymmetry_regular_8reg_R4": {
+    "H_fro": 8.365572533941558,
+    "H_sym_fro": 8.364967443624865,
+    "H_asym_fro": 0.10061554419396042,
+    "asym_ratio": 0.012027335102975191
+  },
+  "jacobian_asymmetry_irregular_97edges_R4": {
+    "H_fro": 8.34393049781126,
+    "H_sym_fro": 8.343440777608846,
+    "H_asym_fro": 0.0903999050815441,
+    "asym_ratio": 0.010834211179642181
+  },
+  "analytical_4t_bounds_N24_E0_96_cap10": {
+    "birth_monotone_max_births": 24,
+    "birth_monotone_max_deletions": 0,
+    "literal_or_weight_no_rebirth_max_births": 180,
+    "literal_or_weight_no_rebirth_max_deletions": 276,
+    "literal_or_weight_no_rebirth_max_total_edits": 456,
+    "note": "Finite capacity + monotone additions OR permanent no-rebirth guarantees topology freezes in finite time. However, because H != H^T (asym_ratio > 0), fixed-graph 4R/4S flow is NOT a global potential gradient flow; thus a finite switch bound alone does NOT analytically rule out persistent continuous motion on M_inf."
+  },
+  "actual_4t_outcomes_max_adds": {
+    "birth": 22,
+    "exchange": 8,
+    "fixed": 0,
+    "literal": 0,
+    "weight": 24
+  },
+  "actual_4t_outcomes_max_dels": {
+    "birth": 0,
+    "exchange": 8,
+    "fixed": 0,
+    "literal": 96,
+    "weight": 0
+  },
+  "actual_4t_outcomes_sum_late_edits": {
+    "birth": 4.0,
+    "exchange": 0.0,
+    "fixed": 0.0,
+    "literal": 0.0,
+    "weight": 1.0
+  }
+}

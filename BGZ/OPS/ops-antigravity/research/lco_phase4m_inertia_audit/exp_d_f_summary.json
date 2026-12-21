@@ -1,0 +1,231 @@
+{
+  "n_seeds": 12,
+  "dominance": {
+    "0_vs_32": {
+      "prep32_less_self_drift8": "12/12",
+      "prep32_more_partner_pull8": "11/12",
+      "prep32_more_partner_pull32": "10/12",
+      "both_nearer_prep32_ref_t8_out_of_24": "1/24",
+      "both_nearer_short_ref_t8_out_of_24": "0/24",
+      "both_nearer_prep32_ref_t32_out_of_24": "1/24",
+      "both_nearer_short_ref_t32_out_of_24": "0/24",
+      "unnorm_prep32_less_drift8": "1/12",
+      "unnorm_prep32_more_pull8": "5/12",
+      "medians": {
+        "p32_drift8": 0.06008,
+        "sh_drift8": 0.16431,
+        "p32_pull8": 0.27359,
+        "sh_pull8": 0.05486,
+        "p32_pull32": 0.293,
+        "sh_pull32": 0.05737,
+        "p32_warp8": 0.05241,
+        "sh_warp8": 0.03516,
+        "p32_warp_pnp8": 0.06761,
+        "sh_warp_pnp8": 0.0441,
+        "p32_warp_np8": 0.03011,
+        "sh_warp_np8": 0.01984,
+        "p32_rec": 7.5,
+        "sh_rec": 8.0,
+        "p32_motion": 0.1348,
+        "sh_motion": 0.03682,
+        "p32_ret": 1.12222,
+        "sh_ret": 1.01481
+      }
+    },
+    "4_vs_32": {
+      "prep32_less_self_drift8": "12/12",
+      "prep32_more_partner_pull8": "11/12",
+      "prep32_more_partner_pull32": "10/12",
+      "both_nearer_prep32_ref_t8_out_of_24": "3/24",
+      "both_nearer_short_ref_t8_out_of_24": "0/24",
+      "both_nearer_prep32_ref_t32_out_of_24": "4/24",
+      "both_nearer_short_ref_t32_out_of_24": "0/24",
+      "unnorm_prep32_less_drift8": "5/12",
+      "unnorm_prep32_more_pull8": "7/12",
+      "medians": {
+        "p32_drift8": 0.06559,
+        "sh_drift8": 0.21124,
+        "p32_pull8": 0.31806,
+        "sh_pull8": 0.05249,
+        "p32_pull32": 0.31796,
+        "sh_pull32": 0.061,
+        "p32_warp8": 0.05631,
+        "sh_warp8": 0.0398,
+        "p32_warp_pnp8": 0.07316,
+        "sh_warp_pnp8": 0.0543,
+        "p32_warp_np8": 0.03843,
+        "sh_warp_np8": 0.02195,
+        "p32_rec": 8.0,
+        "sh_rec": 8.0,
+        "p32_motion": 0.11896,
+        "sh_motion": 0.1101,
+        "p32_ret": 1.07807,
+        "sh_ret": 0.99521
+      }
+    },
+    "equal_32_vs_32_less_drift_pulls_partner_more": "11/12"
+  },
+  "sweep_anatomy_4vs32": {
+    "sw1_prep32": {
+      "drift": 0.02925,
+      "port_drift": 0.07171,
+      "nonport_drift": 0.01515,
+      "warp": 0.04529,
+      "warp_pnp": 0.05885,
+      "warp_np": 0.02195,
+      "step_port": 0.075,
+      "step_nonport": 0.01563
+    },
+    "sw1_prep4": {
+      "drift": 0.02121,
+      "port_drift": 0.06051,
+      "nonport_drift": 0.00917,
+      "warp": 0.04191,
+      "warp_pnp": 0.05345,
+      "warp_np": 0.01419,
+      "step_port": 0.1,
+      "step_nonport": 0.06042
+    },
+    "sw2_prep32": {
+      "drift": 0.03687,
+      "port_drift": 0.08284,
+      "nonport_drift": 0.01359,
+      "warp": 0.05109,
+      "warp_pnp": 0.06822,
+      "warp_np": 0.02503,
+      "step_port": 0.05,
+      "step_nonport": 0.01251
+    },
+    "sw2_prep4": {
+      "drift": 0.04775,
+      "port_drift": 0.08847,
+      "nonport_drift": 0.03532,
+      "warp": 0.04512,
+      "warp_pnp": 0.06096,
+      "warp_np": 0.02241,
+      "step_port": 0.06,
+      "step_nonport": 0.04917
+    },
+    "sw3_prep32": {
+      "drift": 0.04348,
+      "port_drift": 0.10503,
+      "nonport_drift": 0.01925,
+      "warp": 0.05299,
+      "warp_pnp": 0.07161,
+      "warp_np": 0.02818,
+      "step_port": 0.028,
+      "step_nonport": 0.01269
+    },
+    "sw3_prep4": {
+      "drift": 0.07639,
+      "port_drift": 0.11728,
+      "nonport_drift": 0.06094,
+      "warp": 0.04738,
+      "warp_pnp": 0.06286,
+      "warp_np": 0.03,
+      "step_port": 0.048,
+      "step_nonport": 0.04
+    },
+    "sw4_prep32": {
+      "drift": 0.04642,
+      "port_drift": 0.10663,
+      "nonport_drift": 0.01971,
+      "warp": 0.05601,
+      "warp_pnp": 0.07611,
+      "warp_np": 0.03058,
+      "step_port": 0.0224,
+      "step_nonport": 0.00765
+    },
+    "sw4_prep4": {
+      "drift": 0.10667,
+      "port_drift": 0.14206,
+      "nonport_drift": 0.09106,
+      "warp": 0.04244,
+      "warp_pnp": 0.0547,
+      "warp_np": 0.02679,
+      "step_port": 0.0384,
+      "step_nonport": 0.03733
+    },
+    "sw5_prep32": {
+      "drift": 0.04975,
+      "port_drift": 0.12008,
+      "nonport_drift": 0.02202,
+      "warp": 0.05665,
+      "warp_pnp": 0.07994,
+      "warp_np": 0.03512,
+      "step_port": 0.01536,
+      "step_nonport": 0.00742
+    },
+    "sw5_prep4": {
+      "drift": 0.13338,
+      "port_drift": 0.17534,
+      "nonport_drift": 0.11883,
+      "warp": 0.0476,
+      "warp_pnp": 0.0639,
+      "warp_np": 0.02288,
+      "step_port": 0.04096,
+      "step_nonport": 0.03413
+    },
+    "sw6_prep32": {
+      "drift": 0.05193,
+      "port_drift": 0.11761,
+      "nonport_drift": 0.02412,
+      "warp": 0.05464,
+      "warp_pnp": 0.0731,
+      "warp_np": 0.02635,
+      "step_port": 0.01229,
+      "step_nonport": 0.00565
+    },
+    "sw6_prep4": {
+      "drift": 0.16201,
+      "port_drift": 0.19252,
+      "nonport_drift": 0.14512,
+      "warp": 0.04,
+      "warp_pnp": 0.05619,
+      "warp_np": 0.02381,
+      "step_port": 0.03686,
+      "step_nonport": 0.03174
+    },
+    "sw7_prep32": {
+      "drift": 0.05099,
+      "port_drift": 0.11507,
+      "nonport_drift": 0.02402,
+      "warp": 0.05378,
+      "warp_pnp": 0.0765,
+      "warp_np": 0.02626,
+      "step_port": 0.00983,
+      "step_nonport": 0.00471
+    },
+    "sw7_prep4": {
+      "drift": 0.18403,
+      "port_drift": 0.2148,
+      "nonport_drift": 0.16984,
+      "warp": 0.03906,
+      "warp_pnp": 0.05019,
+      "warp_np": 0.02364,
+      "step_port": 0.02621,
+      "step_nonport": 0.02895
+    },
+    "sw8_prep32": {
+      "drift": 0.05054,
+      "port_drift": 0.10668,
+      "nonport_drift": 0.02599,
+      "warp": 0.05219,
+      "warp_pnp": 0.07215,
+      "warp_np": 0.02664,
+      "step_port": 0.00786,
+      "step_nonport": 0.00576
+    },
+    "sw8_prep4": {
+      "drift": 0.20095,
+      "port_drift": 0.24329,
+      "nonport_drift": 0.19027,
+      "warp": 0.03562,
+      "warp_pnp": 0.04839,
+      "warp_np": 0.02239,
+      "step_port": 0.02097,
+      "step_nonport": 0.02709
+    }
+  },
+  "elapsed_seconds": 22.81
+}

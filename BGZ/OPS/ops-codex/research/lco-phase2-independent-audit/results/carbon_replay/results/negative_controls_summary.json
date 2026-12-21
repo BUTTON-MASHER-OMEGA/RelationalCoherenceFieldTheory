@@ -1,0 +1,15 @@
+{
+  "all_nine_controls_passed": true,
+  "controls": {
+    "NC1_float_ulp_noise_rejected": true,
+    "NC2_disjoint_shell_no_double_counting": true,
+    "NC3_concrete_write_replay_all_witnesses_pass": true,
+    "NC4_matched_scheduler_lockstep_verified": true,
+    "NC5_rejected_proposal_zero_ema_side_effect": true,
+    "NC6_pure_gauge_transformation_rejected_all_profiles": true,
+    "NC7_preexisting_outer_refinement_filtered_by_branch_S": true,
+    "NC8_disconnected_component_zero_causal_coupling": true,
+    "NC9_wide_coordinated_seed_footprint_zero_false_hop": true
+  },
+  "naive_vertex_star_double_count_ratio": 2.0
+}

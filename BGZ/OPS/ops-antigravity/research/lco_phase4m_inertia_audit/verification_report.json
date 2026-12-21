@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "single_thread_verified": true,
+  "csv_row_counts": {
+    "exp_b_relaxation.csv": 384,
+    "exp_c_history.csv": 144,
+    "exp_d_dominance.csv": 120,
+    "exp_f_sweep_anatomy.csv": 384,
+    "exp_e_predictors.csv": 72
+  },
+  "causal_proof_t128_plus_1e5_left_kick": {
+    "n_seeds": 12,
+    "kick_amplitude_rad_left_only": 1e-05,
+    "max_score_sum_change_from_kick": 2.4157864597640355e-10,
+    "t128_kicked_less_drift8_vs_t32": "9/12",
+    "median_drift8_t128_kicked": 0.06013,
+    "median_drift8_ref32": 0.06344,
+    "median_warp8_t128_kicked": 0.05006,
+    "median_warp8_ref32": 0.04997
+  },
+  "plots_generated": [
+    "plot_b_u_shape.png",
+    "plot_a_optimizer_ablation.png",
+    "plot_f_accommodation_anatomy.png"
+  ]
+}

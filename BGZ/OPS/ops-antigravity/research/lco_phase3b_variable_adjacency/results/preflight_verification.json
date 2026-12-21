@@ -1,0 +1,49 @@
+{
+  "all_preflight_checks_passed": true,
+  "phase3a_fixed_reference": {
+    "passed": true,
+    "bw3_enabled_delta": -0.140625,
+    "bw3_skipped_delta": 0.078125,
+    "bw3_p2_affected_sum": 0.78125,
+    "sw1_r1_sum_delta": -0.003350694444444153,
+    "sw1_per_participant": {
+      "u": -0.012031249999999716,
+      "v": 0.008680555555555563
+    },
+    "cw1a_d1_irreducible": true,
+    "near_dependent_equiv_max_err": 6.661338147750939e-16
+  },
+  "wedge_covariance_and_nonflat_multipath": {
+    "passed": true,
+    "path1_prospective_mismatch": 0.03407417,
+    "path2_prospective_mismatch": 0.74118095,
+    "holonomy_nonflat_frobenius_norm": 2.0,
+    "mediator_v1_accepted": true,
+    "mediator_v2_accepted": false,
+    "max_gauge_mismatch_drift": 6.661338147750939e-16,
+    "max_postbirth_witness_err": 1.1102230246251565e-15
+  },
+  "bijective_relabeling_invariance": {
+    "passed": true,
+    "counters_identical_all_cycles": true,
+    "inverse_relabeled_sha256_exact_match": true,
+    "permuted_storage_mapped_schedule_match": true,
+    "total_births_exercised": 8,
+    "total_eliminations_exercised": 1
+  },
+  "capacity_persistence_rollback_rebirth": {
+    "passed": true,
+    "capacity_saturation_blocked_birth": true,
+    "atomic_rollback_all_5_invalid_commits": true,
+    "persistence_step1_and_unexamined_zero": true,
+    "persistence_reset_when_accommodated": true,
+    "elimination_released_slot_and_enabled_birth": true,
+    "retained_elimination_blocks_rebirth": true
+  },
+  "deterministic_ledger_replay": {
+    "passed": true,
+    "n_events_replayed": 94,
+    "expected_sha256": "1ccd596ab9ffb7c2c1b7002c4444ae4a950a1c44513b0e7656024cfad775de51",
+    "replayed_sha256": "1ccd596ab9ffb7c2c1b7002c4444ae4a950a1c44513b0e7656024cfad775de51"
+  }
+}

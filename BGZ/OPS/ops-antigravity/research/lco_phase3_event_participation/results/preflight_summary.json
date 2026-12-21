@@ -1,0 +1,29 @@
+{
+  "multi_dim_known_equivalent_passed": "15/15",
+  "max_multi_dim_reconstruction_err": 1.9290125052862095e-15,
+  "near_dependent_known_equivalent_certified": "40/40",
+  "near_dependent_false_certified_inequivalences": 0,
+  "max_near_dependent_reconstruction_err": 6.661338147750939e-16,
+  "triple_word_5d_obstruction_status": "certified_inequivalent",
+  "unresolved_numerical_status_verified": "unresolved_numerical",
+  "constraint_id_mismatch_rejected_without_mutation": true,
+  "bw3_4stage_carrier_size": {
+    "vertices": 32,
+    "edges": 31
+  },
+  "bw3_stage1_P1_delta_skipped": 0.078125,
+  "bw3_stage1_P1_delta_committed": -0.140625,
+  "bw3_4stage_L_progression": [
+    17.0,
+    18.0,
+    19.0,
+    20.0,
+    21.0,
+    22.0
+  ],
+  "bw3_initial_gamma05_seed_delta": -0.42578125,
+  "bw3_initial_gamma05_stage_delta": -0.12890625,
+  "bw3_135deg_gamma075_P5_seed_dependent": true,
+  "bw3_135deg_gamma075_P1_seed_independent_accepted_in_skip": true,
+  "p3_midpoint_metadata_vs_R1_natural_verified": true
+}

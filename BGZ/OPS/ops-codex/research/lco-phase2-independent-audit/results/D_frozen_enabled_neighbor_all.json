@@ -1,0 +1,92 @@
+{
+  "alternatives": [
+    {
+      "op_id": "stage_1",
+      "target_vertex": 1,
+      "score": -0.140625,
+      "affected_edges": [
+        0,
+        1,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "op_id": "neighbor_1_0_0.1",
+      "target_vertex": 1,
+      "score": -0.05584254764859975,
+      "affected_edges": [
+        0,
+        1,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "op_id": "neighbor_1_0_0.25",
+      "target_vertex": 1,
+      "score": -0.16070397284144033,
+      "affected_edges": [
+        0,
+        1,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "op_id": "neighbor_1_0_0.5",
+      "target_vertex": 1,
+      "score": -0.3258646728019903,
+      "affected_edges": [
+        0,
+        1,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "op_id": "neighbor_1_0_1",
+      "target_vertex": 1,
+      "score": -0.140625,
+      "affected_edges": [
+        0,
+        1,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "op_id": "neighbor_1_14_1",
+      "target_vertex": 1,
+      "score": -0.140625,
+      "affected_edges": [
+        0,
+        1,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    }
+  ],
+  "distinct_target_vertices": [
+    1
+  ],
+  "interpretation": "Each option is enabled separately at the same post-seed snapshot. Overlapping alternatives are not asserted jointly realizable."
+}

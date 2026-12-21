@@ -1,0 +1,1736 @@
+{
+  "all_preflight_checks_passed": true,
+  "section1_2I_and_600cell_control": {
+    "passed": true,
+    "exact_A5_eq_minus1": true,
+    "exact_B5_eq_minus1": true,
+    "exact_AB3_eq_minus1": true,
+    "closure_distinct_elements": 120,
+    "nn_graph_vertices": 120,
+    "nn_graph_edges": 720,
+    "nn_graph_degrees": [
+      12
+    ],
+    "nearest_distinct_inner_product": 0.809016994375,
+    "expected_phi_over_2": 0.809016994375,
+    "nearest_inner_product_abs_err": 0.0,
+    "isomorphic_to_rcf_SixHundredCell": true,
+    "isomorphic_to_rcf_600cell_adjacency_txt": true,
+    "isomorphic_to_independent_standard_600cell": true,
+    "rcf_reference_paths_checked": [
+      "C:\\Users\\blaur\\OneDrive\\Desktop\\theory\\rcf\\src\\python\\rcf_core\\geometry\\polytopes\\regular_4d.py",
+      "C:\\Users\\blaur\\OneDrive\\Desktop\\theory\\rcf\\src\\existing_python\\600cell_adjacency.txt",
+      "C:\\Users\\blaur\\OneDrive\\Desktop\\theory\\rcf\\modules\\geometry\\discrete\\600-cell\\coordinates.md"
+    ],
+    "seeded_group_families": {
+      "G0_trivial": {
+        "is_finite": true,
+        "ordinary_order": 1,
+        "contains_minus_one": false,
+        "enlarged_order": 2,
+        "central_quotient_order": 1,
+        "ambient_table_size": 2,
+        "generator_half_angles_deg": [
+          0.0,
+          0.0
+        ],
+        "verified": true
+      },
+      "G1_cyclic_C5": {
+        "is_finite": true,
+        "ordinary_order": 5,
+        "contains_minus_one": false,
+        "enlarged_order": 10,
+        "central_quotient_order": 5,
+        "ambient_table_size": 10,
+        "generator_half_angles_deg": [
+          72.0,
+          72.0
+        ],
+        "verified": true
+      },
+      "G2_dicyclic_2D5": {
+        "is_finite": true,
+        "ordinary_order": 20,
+        "contains_minus_one": true,
+        "enlarged_order": 20,
+        "central_quotient_order": 10,
+        "ambient_table_size": 20,
+        "generator_half_angles_deg": [
+          36.0,
+          90.0
+        ],
+        "verified": true
+      },
+      "G3_binary_tetrahedral_2T": {
+        "is_finite": true,
+        "ordinary_order": 24,
+        "contains_minus_one": true,
+        "enlarged_order": 24,
+        "central_quotient_order": 12,
+        "ambient_table_size": 24,
+        "generator_half_angles_deg": [
+          60.0,
+          60.0
+        ],
+        "verified": true
+      },
+      "G4_binary_octahedral_2O": {
+        "is_finite": true,
+        "ordinary_order": 48,
+        "contains_minus_one": true,
+        "enlarged_order": 48,
+        "central_quotient_order": 24,
+        "ambient_table_size": 48,
+        "generator_half_angles_deg": [
+          45.0,
+          60.0
+        ],
+        "verified": true
+      },
+      "G5_binary_icosahedral_2I": {
+        "is_finite": true,
+        "ordinary_order": 120,
+        "contains_minus_one": true,
+        "enlarged_order": 120,
+        "central_quotient_order": 60,
+        "ambient_table_size": 120,
+        "generator_half_angles_deg": [
+          36.0,
+          36.0
+        ],
+        "verified": true
+      },
+      "G6_generic_quaternionic": {
+        "is_finite": false,
+        "status": "unresolved_exceeded_cap",
+        "is_closed": false,
+        "enumerated_ordinary_count_at_cap": 512,
+        "generator_half_angles_deg": [
+          36.8699,
+          36.8699
+        ],
+        "qualification": "float_bfs(depth=10, cap=512, tol=1.0e-08)",
+        "verified": true
+      }
+    }
+  },
+  "section1_holonomy_and_frame_invariance": {
+    "passed": true,
+    "butterfly_2I_traversal_exact": true,
+    "alt_root_tree_orientation_conjugate": true,
+    "alt_root_tree_hausdorff_err": 4.652682298944613e-16,
+    "k4_random_S3_gauge_and_relabel_conjugate": true,
+    "k4_random_S3_gauge_hausdorff_err": 9.231597913640693e-16,
+    "c5_odd_order_minus_one_absence_preserved": true,
+    "open_edge_product_scalar_trace_gauge_violation": 1.310811
+  },
+  "section2_operator_theorems_and_redundancy": {
+    "passed": true,
+    "butterfly_5v_2I_single_wedge_syncs": {
+      "n_candidates": 6,
+      "all_collapse_to_cyclic_order_10": true,
+      "details": [
+        {
+          "edge_cid": "e_CA",
+          "endpoints": [
+            "C",
+            "A"
+          ],
+          "mediator": "B",
+          "is_noop": false,
+          "order_before": 120,
+          "order_after": 10,
+          "enlarged_after": 10,
+          "quotient_after": 5,
+          "holonomies_before": [
+            [
+              0.8090169944,
+              0.0,
+              0.3090169944,
+              0.5
+            ],
+            [
+              0.8090169944,
+              0.0,
+              -0.3090169944,
+              0.5
+            ]
+          ],
+          "holonomies_after": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.8090169944,
+              0.0,
+              -0.3090169944,
+              0.5
+            ]
+          ],
+          "retains_full_group": false
+        },
+        {
+          "edge_cid": "e_AB",
+          "endpoints": [
+            "A",
+            "B"
+          ],
+          "mediator": "C",
+          "is_noop": false,
+          "order_before": 120,
+          "order_after": 10,
+          "enlarged_after": 10,
+          "quotient_after": 5,
+          "holonomies_before": [
+            [
+              0.8090169944,
+              0.0,
+              0.3090169944,
+              0.5
+            ],
+            [
+              0.8090169944,
+              0.0,
+              -0.3090169944,
+              0.5
+            ]
+          ],
+          "holonomies_after": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.8090169944,
+              0.0,
+              -0.3090169944,
+              0.5
+            ]
+          ],
+          "retains_full_group": false
+        },
+        {
+          "edge_cid": "e_BC",
+          "endpoints": [
+            "B",
+            "C"
+          ],
+          "mediator": "A",
+          "is_noop": false,
+          "order_before": 120,
+          "order_after": 10,
+          "enlarged_after": 10,
+          "quotient_after": 5,
+          "holonomies_before": [
+            [
+              0.8090169944,
+              0.0,
+              0.3090169944,
+              0.5
+            ],
+            [
+              0.8090169944,
+              0.0,
+              -0.3090169944,
+              0.5
+            ]
+          ],
+          "holonomies_after": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.8090169944,
+              0.0,
+              -0.3090169944,
+              0.5
+            ]
+          ],
+          "retains_full_group": false
+        },
+        {
+          "edge_cid": "e_CD",
+          "endpoints": [
+            "C",
+            "D"
+          ],
+          "mediator": "E",
+          "is_noop": false,
+          "order_before": 120,
+          "order_after": 10,
+          "enlarged_after": 10,
+          "quotient_after": 5,
+          "holonomies_before": [
+            [
+              0.8090169944,
+              0.0,
+              0.3090169944,
+              0.5
+            ],
+            [
+              0.8090169944,
+              0.0,
+              -0.3090169944,
+              0.5
+            ]
+          ],
+          "holonomies_after": [
+            [
+              0.8090169944,
+              0.0,
+              0.3090169944,
+              0.5
+            ],
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "retains_full_group": false
+        },
+        {
+          "edge_cid": "e_DE",
+          "endpoints": [
+            "D",
+            "E"
+          ],
+          "mediator": "C",
+          "is_noop": false,
+          "order_before": 120,
+          "order_after": 10,
+          "enlarged_after": 10,
+          "quotient_after": 5,
+          "holonomies_before": [
+            [
+              0.8090169944,
+              0.0,
+              0.3090169944,
+              0.5
+            ],
+            [
+              0.8090169944,
+              0.0,
+              -0.3090169944,
+              0.5
+            ]
+          ],
+          "holonomies_after": [
+            [
+              0.8090169944,
+              0.0,
+              0.3090169944,
+              0.5
+            ],
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "retains_full_group": false
+        },
+        {
+          "edge_cid": "e_EC",
+          "endpoints": [
+            "E",
+            "C"
+          ],
+          "mediator": "D",
+          "is_noop": false,
+          "order_before": 120,
+          "order_after": 10,
+          "enlarged_after": 10,
+          "quotient_after": 5,
+          "holonomies_before": [
+            [
+              0.8090169944,
+              0.0,
+              0.3090169944,
+              0.5
+            ],
+            [
+              0.8090169944,
+              0.0,
+              -0.3090169944,
+              0.5
+            ]
+          ],
+          "holonomies_after": [
+            [
+              0.8090169944,
+              0.0,
+              0.3090169944,
+              0.5
+            ],
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "retains_full_group": false
+        }
+      ]
+    },
+    "k4_noncomm_AB_2I_single_wedge_syncs": {
+      "n_candidates": 12,
+      "retaining_2I_count": 12,
+      "breaking_2I_count": 0,
+      "details": [
+        {
+          "edge_cid": "e_01",
+          "endpoints": [
+            "v0",
+            "v1"
+          ],
+          "mediator": "v2",
+          "is_noop": false,
+          "order_before": 120,
+          "order_after": 120,
+          "enlarged_after": 120,
+          "quotient_after": 60,
+          "holonomies_before": [
+            [
+              0.8090169944,
+              0.0,
+              0.3090169944,
+              0.5
+            ],
+            [
+              0.8090169944,
+              0.0,
+              -0.3090169944,
+              0.5
+            ],
+            [
+              0.5,
+              0.3090169944,
+              0.0,
+              0.8090169944
+            ]
+          ],
+          "holonomies_after": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.8090169944,
+              0.0,
+              -0.3090169944,
+              0.5
+            ],
+            [
+              0.8090169944,
+              0.5,
+              0.0,
+              0.3090169944
+            ]
+          ],
+          "retains_full_group": true
+        },
+        {
+          "edge_cid": "e_01",
+          "endpoints": [
+            "v0",
+            "v1"
+          ],
+          "mediator": "v3",
+          "is_noop": false,
+          "order_before": 120,
+          "order_after": 120,
+          "enlarged_after": 120,
+          "quotient_after": 60,
+          "holonomies_before": [
+            [
+              0.8090169944,
+              0.0,
+              0.3090169944,
+              0.5
+            ],
+            [
+              0.8090169944,
+              0.0,
+              -0.3090169944,
+              0.5
+            ],
+            [
+              0.5,
+              0.3090169944,
+              0.0,
+              0.8090169944
+            ]
+          ],
+          "holonomies_after": [
+            [
+              0.8090169944,
+              -0.5,
+              0.0,
+              -0.3090169944
+            ],
+            [
+              0.8090169944,
+              0.0,
+              -0.3090169944,
+              0.5
+            ],
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "retains_full_group": true
+        },
+        {
+          "edge_cid": "e_02",
+          "endpoints": [
+            "v0",
+            "v2"
+          ],
+          "mediator": "v1",
+          "is_noop": false,
+          "order_before": 120,
+          "order_after": 120,
+          "enlarged_after": 120,
+          "quotient_after": 60,
+          "holonomies_before": [
+            [
+              0.8090169944,
+              0.0,
+              0.3090169944,
+              0.5
+            ],
+            [
+              0.8090169944,
+              0.0,
+              -0.3090169944,
+              0.5
+            ],
+            [
+              0.5,
+              0.3090169944,
+              0.0,
+              0.8090169944
+            ]
+          ],
+          "holonomies_after": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.5,
+              -0.3090169944,
+              0.0,
+              0.8090169944
+            ],
+            [
+              0.5,
+              0.3090169944,
+              0.0,
+              0.8090169944
+            ]
+          ],
+          "retains_full_group": true
+        },
+        {
+          "edge_cid": "e_02",
+          "endpoints": [
+            "v0",
+            "v2"
+          ],
+          "mediator": "v3",
+          "is_noop": false,
+          "order_before": 120,
+          "order_after": 120,
+          "enlarged_after": 120,
+          "quotient_after": 60,
+          "holonomies_before": [
+            [
+              0.8090169944,
+              0.0,
+              0.3090169944,
+              0.5
+            ],
+            [
+              0.8090169944,
+              0.0,
+              -0.3090169944,
+              0.5
+            ],
+            [
+              0.5,
+              0.3090169944,
+              0.0,
+              0.8090169944
+            ]
+          ],
+          "holonomies_after": [
+            [
+              0.5,
+              -0.3090169944,
+              0.0,
+              0.8090169944
+            ],
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.5,
+              0.3090169944,
+              0.0,
+              0.8090169944
+            ]
+          ],
+          "retains_full_group": true
+        },
+        {
+          "edge_cid": "e_03",
+          "endpoints": [
+            "v0",
+            "v3"
+          ],
+          "mediator": "v1",
+          "is_noop": false,
+          "order_before": 120,
+          "order_after": 120,
+          "enlarged_after": 120,
+          "quotient_after": 60,
+          "holonomies_before": [
+            [
+              0.8090169944,
+              0.0,
+              0.3090169944,
+              0.5
+            ],
+            [
+              0.8090169944,
+              0.0,
+              -0.3090169944,
+              0.5
+            ],
+            [
+              0.5,
+              0.3090169944,
+              0.0,
+              0.8090169944
+            ]
+          ],
+          "holonomies_after": [
+            [
+              0.8090169944,
+              0.0,
+              0.3090169944,
+              0.5
+            ],
+            [
+              0.8090169944,
+              -0.5,
+              0.0,
+              -0.3090169944
+            ],
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "retains_full_group": true
+        },
+        {
+          "edge_cid": "e_03",
+          "endpoints": [
+            "v0",
+            "v3"
+          ],
+          "mediator": "v2",
+          "is_noop": false,
+          "order_before": 120,
+          "order_after": 120,
+          "enlarged_after": 120,
+          "quotient_after": 60,
+          "holonomies_before": [
+            [
+              0.8090169944,
+              0.0,
+              0.3090169944,
+              0.5
+            ],
+            [
+              0.8090169944,
+              0.0,
+              -0.3090169944,
+              0.5
+            ],
+            [
+              0.5,
+              0.3090169944,
+              0.0,
+              0.8090169944
+            ]
+          ],
+          "holonomies_after": [
+            [
+              0.8090169944,
+              0.0,
+              0.3090169944,
+              0.5
+            ],
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.8090169944,
+              0.5,
+              0.0,
+              0.3090169944
+            ]
+          ],
+          "retains_full_group": true
+        },
+        {
+          "edge_cid": "e_12",
+          "endpoints": [
+            "v1",
+            "v2"
+          ],
+          "mediator": "v0",
+          "is_noop": false,
+          "order_before": 120,
+          "order_after": 120,
+          "enlarged_after": 120,
+          "quotient_after": 60,
+          "holonomies_before": [
+            [
+              0.8090169944,
+              0.0,
+              0.3090169944,
+              0.5
+            ],
+            [
+              0.8090169944,
+              0.0,
+              -0.3090169944,
+              0.5
+            ],
+            [
+              0.5,
+              0.3090169944,
+              0.0,
+              0.8090169944
+            ]
+          ],
+          "holonomies_after": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.8090169944,
+              0.0,
+              -0.3090169944,
+              0.5
+            ],
+            [
+              0.5,
+              0.3090169944,
+              0.0,
+              0.8090169944
+            ]
+          ],
+          "retains_full_group": true
+        },
+        {
+          "edge_cid": "e_12",
+          "endpoints": [
+            "v1",
+            "v2"
+          ],
+          "mediator": "v3",
+          "is_noop": false,
+          "order_before": 120,
+          "order_after": 120,
+          "enlarged_after": 120,
+          "quotient_after": 60,
+          "holonomies_before": [
+            [
+              0.8090169944,
+              0.0,
+              0.3090169944,
+              0.5
+            ],
+            [
+              0.8090169944,
+              0.0,
+              -0.3090169944,
+              0.5
+            ],
+            [
+              0.5,
+              0.3090169944,
+              0.0,
+              0.8090169944
+            ]
+          ],
+          "holonomies_after": [
+            [
+              0.8090169944,
+              0.5,
+              0.0,
+              0.3090169944
+            ],
+            [
+              0.8090169944,
+              0.0,
+              -0.3090169944,
+              0.5
+            ],
+            [
+              0.5,
+              0.3090169944,
+              0.0,
+              0.8090169944
+            ]
+          ],
+          "retains_full_group": true
+        },
+        {
+          "edge_cid": "e_23",
+          "endpoints": [
+            "v2",
+            "v3"
+          ],
+          "mediator": "v0",
+          "is_noop": false,
+          "order_before": 120,
+          "order_after": 120,
+          "enlarged_after": 120,
+          "quotient_after": 60,
+          "holonomies_before": [
+            [
+              0.8090169944,
+              0.0,
+              0.3090169944,
+              0.5
+            ],
+            [
+              0.8090169944,
+              0.0,
+              -0.3090169944,
+              0.5
+            ],
+            [
+              0.5,
+              0.3090169944,
+              0.0,
+              0.8090169944
+            ]
+          ],
+          "holonomies_after": [
+            [
+              0.8090169944,
+              0.0,
+              0.3090169944,
+              0.5
+            ],
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.5,
+              0.3090169944,
+              0.0,
+              0.8090169944
+            ]
+          ],
+          "retains_full_group": true
+        },
+        {
+          "edge_cid": "e_23",
+          "endpoints": [
+            "v2",
+            "v3"
+          ],
+          "mediator": "v1",
+          "is_noop": false,
+          "order_before": 120,
+          "order_after": 120,
+          "enlarged_after": 120,
+          "quotient_after": 60,
+          "holonomies_before": [
+            [
+              0.8090169944,
+              0.0,
+              0.3090169944,
+              0.5
+            ],
+            [
+              0.8090169944,
+              0.0,
+              -0.3090169944,
+              0.5
+            ],
+            [
+              0.5,
+              0.3090169944,
+              0.0,
+              0.8090169944
+            ]
+          ],
+          "holonomies_after": [
+            [
+              0.8090169944,
+              0.0,
+              0.3090169944,
+              0.5
+            ],
+            [
+              0.8090169944,
+              0.5,
+              0.0,
+              0.3090169944
+            ],
+            [
+              0.5,
+              0.3090169944,
+              0.0,
+              0.8090169944
+            ]
+          ],
+          "retains_full_group": true
+        },
+        {
+          "edge_cid": "e_13",
+          "endpoints": [
+            "v1",
+            "v3"
+          ],
+          "mediator": "v0",
+          "is_noop": false,
+          "order_before": 120,
+          "order_after": 120,
+          "enlarged_after": 120,
+          "quotient_after": 60,
+          "holonomies_before": [
+            [
+              0.8090169944,
+              0.0,
+              0.3090169944,
+              0.5
+            ],
+            [
+              0.8090169944,
+              0.0,
+              -0.3090169944,
+              0.5
+            ],
+            [
+              0.5,
+              0.3090169944,
+              0.0,
+              0.8090169944
+            ]
+          ],
+          "holonomies_after": [
+            [
+              0.8090169944,
+              0.0,
+              0.3090169944,
+              0.5
+            ],
+            [
+              0.8090169944,
+              0.0,
+              -0.3090169944,
+              0.5
+            ],
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "retains_full_group": true
+        },
+        {
+          "edge_cid": "e_13",
+          "endpoints": [
+            "v1",
+            "v3"
+          ],
+          "mediator": "v2",
+          "is_noop": false,
+          "order_before": 120,
+          "order_after": 120,
+          "enlarged_after": 120,
+          "quotient_after": 60,
+          "holonomies_before": [
+            [
+              0.8090169944,
+              0.0,
+              0.3090169944,
+              0.5
+            ],
+            [
+              0.8090169944,
+              0.0,
+              -0.3090169944,
+              0.5
+            ],
+            [
+              0.5,
+              0.3090169944,
+              0.0,
+              0.8090169944
+            ]
+          ],
+          "holonomies_after": [
+            [
+              0.8090169944,
+              0.0,
+              0.3090169944,
+              0.5
+            ],
+            [
+              0.8090169944,
+              0.0,
+              -0.3090169944,
+              0.5
+            ],
+            [
+              0.5,
+              -0.3090169944,
+              0.0,
+              0.8090169944
+            ]
+          ],
+          "retains_full_group": true
+        }
+      ]
+    },
+    "k4_alt_BA_2I_single_wedge_syncs": {
+      "n_candidates": 12,
+      "retaining_2I_count": 6,
+      "breaking_2I_count": 6,
+      "details": [
+        {
+          "edge_cid": "e_01",
+          "endpoints": [
+            "v0",
+            "v1"
+          ],
+          "mediator": "v2",
+          "is_noop": false,
+          "order_before": 120,
+          "order_after": 10,
+          "enlarged_after": 10,
+          "quotient_after": 5,
+          "holonomies_before": [
+            [
+              0.8090169944,
+              0.0,
+              0.3090169944,
+              0.5
+            ],
+            [
+              0.8090169944,
+              0.0,
+              -0.3090169944,
+              0.5
+            ],
+            [
+              0.5,
+              -0.3090169944,
+              0.0,
+              0.8090169944
+            ]
+          ],
+          "holonomies_after": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.8090169944,
+              0.0,
+              -0.3090169944,
+              0.5
+            ],
+            [
+              0.8090169944,
+              0.0,
+              -0.3090169944,
+              0.5
+            ]
+          ],
+          "retains_full_group": false
+        },
+        {
+          "edge_cid": "e_01",
+          "endpoints": [
+            "v0",
+            "v1"
+          ],
+          "mediator": "v3",
+          "is_noop": false,
+          "order_before": 120,
+          "order_after": 10,
+          "enlarged_after": 10,
+          "quotient_after": 5,
+          "holonomies_before": [
+            [
+              0.8090169944,
+              0.0,
+              0.3090169944,
+              0.5
+            ],
+            [
+              0.8090169944,
+              0.0,
+              -0.3090169944,
+              0.5
+            ],
+            [
+              0.5,
+              -0.3090169944,
+              0.0,
+              0.8090169944
+            ]
+          ],
+          "holonomies_after": [
+            [
+              0.8090169944,
+              0.0,
+              0.3090169944,
+              -0.5
+            ],
+            [
+              0.8090169944,
+              0.0,
+              -0.3090169944,
+              0.5
+            ],
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "retains_full_group": false
+        },
+        {
+          "edge_cid": "e_02",
+          "endpoints": [
+            "v0",
+            "v2"
+          ],
+          "mediator": "v1",
+          "is_noop": false,
+          "order_before": 120,
+          "order_after": 6,
+          "enlarged_after": 6,
+          "quotient_after": 3,
+          "holonomies_before": [
+            [
+              0.8090169944,
+              0.0,
+              0.3090169944,
+              0.5
+            ],
+            [
+              0.8090169944,
+              0.0,
+              -0.3090169944,
+              0.5
+            ],
+            [
+              0.5,
+              -0.3090169944,
+              0.0,
+              0.8090169944
+            ]
+          ],
+          "holonomies_after": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.5,
+              -0.3090169944,
+              0.0,
+              0.8090169944
+            ],
+            [
+              0.5,
+              -0.3090169944,
+              0.0,
+              0.8090169944
+            ]
+          ],
+          "retains_full_group": false
+        },
+        {
+          "edge_cid": "e_02",
+          "endpoints": [
+            "v0",
+            "v2"
+          ],
+          "mediator": "v3",
+          "is_noop": false,
+          "order_before": 120,
+          "order_after": 6,
+          "enlarged_after": 6,
+          "quotient_after": 3,
+          "holonomies_before": [
+            [
+              0.8090169944,
+              0.0,
+              0.3090169944,
+              0.5
+            ],
+            [
+              0.8090169944,
+              0.0,
+              -0.3090169944,
+              0.5
+            ],
+            [
+              0.5,
+              -0.3090169944,
+              0.0,
+              0.8090169944
+            ]
+          ],
+          "holonomies_after": [
+            [
+              0.5,
+              -0.3090169944,
+              0.0,
+              0.8090169944
+            ],
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.5,
+              -0.3090169944,
+              0.0,
+              0.8090169944
+            ]
+          ],
+          "retains_full_group": false
+        },
+        {
+          "edge_cid": "e_03",
+          "endpoints": [
+            "v0",
+            "v3"
+          ],
+          "mediator": "v1",
+          "is_noop": false,
+          "order_before": 120,
+          "order_after": 10,
+          "enlarged_after": 10,
+          "quotient_after": 5,
+          "holonomies_before": [
+            [
+              0.8090169944,
+              0.0,
+              0.3090169944,
+              0.5
+            ],
+            [
+              0.8090169944,
+              0.0,
+              -0.3090169944,
+              0.5
+            ],
+            [
+              0.5,
+              -0.3090169944,
+              0.0,
+              0.8090169944
+            ]
+          ],
+          "holonomies_after": [
+            [
+              0.8090169944,
+              0.0,
+              0.3090169944,
+              0.5
+            ],
+            [
+              0.8090169944,
+              0.0,
+              -0.3090169944,
+              -0.5
+            ],
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "retains_full_group": false
+        },
+        {
+          "edge_cid": "e_03",
+          "endpoints": [
+            "v0",
+            "v3"
+          ],
+          "mediator": "v2",
+          "is_noop": false,
+          "order_before": 120,
+          "order_after": 10,
+          "enlarged_after": 10,
+          "quotient_after": 5,
+          "holonomies_before": [
+            [
+              0.8090169944,
+              0.0,
+              0.3090169944,
+              0.5
+            ],
+            [
+              0.8090169944,
+              0.0,
+              -0.3090169944,
+              0.5
+            ],
+            [
+              0.5,
+              -0.3090169944,
+              0.0,
+              0.8090169944
+            ]
+          ],
+          "holonomies_after": [
+            [
+              0.8090169944,
+              0.0,
+              0.3090169944,
+              0.5
+            ],
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.8090169944,
+              0.0,
+              0.3090169944,
+              0.5
+            ]
+          ],
+          "retains_full_group": false
+        },
+        {
+          "edge_cid": "e_12",
+          "endpoints": [
+            "v1",
+            "v2"
+          ],
+          "mediator": "v0",
+          "is_noop": false,
+          "order_before": 120,
+          "order_after": 120,
+          "enlarged_after": 120,
+          "quotient_after": 60,
+          "holonomies_before": [
+            [
+              0.8090169944,
+              0.0,
+              0.3090169944,
+              0.5
+            ],
+            [
+              0.8090169944,
+              0.0,
+              -0.3090169944,
+              0.5
+            ],
+            [
+              0.5,
+              -0.3090169944,
+              0.0,
+              0.8090169944
+            ]
+          ],
+          "holonomies_after": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.8090169944,
+              0.0,
+              -0.3090169944,
+              0.5
+            ],
+            [
+              0.5,
+              -0.3090169944,
+              0.0,
+              0.8090169944
+            ]
+          ],
+          "retains_full_group": true
+        },
+        {
+          "edge_cid": "e_12",
+          "endpoints": [
+            "v1",
+            "v2"
+          ],
+          "mediator": "v3",
+          "is_noop": true,
+          "order_before": 120,
+          "order_after": 120,
+          "enlarged_after": 120,
+          "quotient_after": 60,
+          "holonomies_before": [
+            [
+              0.8090169944,
+              0.0,
+              0.3090169944,
+              0.5
+            ],
+            [
+              0.8090169944,
+              0.0,
+              -0.3090169944,
+              0.5
+            ],
+            [
+              0.5,
+              -0.3090169944,
+              0.0,
+              0.8090169944
+            ]
+          ],
+          "holonomies_after": [
+            [
+              0.8090169944,
+              0.0,
+              0.3090169944,
+              0.5
+            ],
+            [
+              0.8090169944,
+              0.0,
+              -0.3090169944,
+              0.5
+            ],
+            [
+              0.5,
+              -0.3090169944,
+              0.0,
+              0.8090169944
+            ]
+          ],
+          "retains_full_group": true
+        },
+        {
+          "edge_cid": "e_23",
+          "endpoints": [
+            "v2",
+            "v3"
+          ],
+          "mediator": "v0",
+          "is_noop": false,
+          "order_before": 120,
+          "order_after": 120,
+          "enlarged_after": 120,
+          "quotient_after": 60,
+          "holonomies_before": [
+            [
+              0.8090169944,
+              0.0,
+              0.3090169944,
+              0.5
+            ],
+            [
+              0.8090169944,
+              0.0,
+              -0.3090169944,
+              0.5
+            ],
+            [
+              0.5,
+              -0.3090169944,
+              0.0,
+              0.8090169944
+            ]
+          ],
+          "holonomies_after": [
+            [
+              0.8090169944,
+              0.0,
+              0.3090169944,
+              0.5
+            ],
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.5,
+              -0.3090169944,
+              0.0,
+              0.8090169944
+            ]
+          ],
+          "retains_full_group": true
+        },
+        {
+          "edge_cid": "e_23",
+          "endpoints": [
+            "v2",
+            "v3"
+          ],
+          "mediator": "v1",
+          "is_noop": true,
+          "order_before": 120,
+          "order_after": 120,
+          "enlarged_after": 120,
+          "quotient_after": 60,
+          "holonomies_before": [
+            [
+              0.8090169944,
+              0.0,
+              0.3090169944,
+              0.5
+            ],
+            [
+              0.8090169944,
+              0.0,
+              -0.3090169944,
+              0.5
+            ],
+            [
+              0.5,
+              -0.3090169944,
+              0.0,
+              0.8090169944
+            ]
+          ],
+          "holonomies_after": [
+            [
+              0.8090169944,
+              0.0,
+              0.3090169944,
+              0.5
+            ],
+            [
+              0.8090169944,
+              0.0,
+              -0.3090169944,
+              0.5
+            ],
+            [
+              0.5,
+              -0.3090169944,
+              0.0,
+              0.8090169944
+            ]
+          ],
+          "retains_full_group": true
+        },
+        {
+          "edge_cid": "e_13",
+          "endpoints": [
+            "v1",
+            "v3"
+          ],
+          "mediator": "v0",
+          "is_noop": false,
+          "order_before": 120,
+          "order_after": 120,
+          "enlarged_after": 120,
+          "quotient_after": 60,
+          "holonomies_before": [
+            [
+              0.8090169944,
+              0.0,
+              0.3090169944,
+              0.5
+            ],
+            [
+              0.8090169944,
+              0.0,
+              -0.3090169944,
+              0.5
+            ],
+            [
+              0.5,
+              -0.3090169944,
+              0.0,
+              0.8090169944
+            ]
+          ],
+          "holonomies_after": [
+            [
+              0.8090169944,
+              0.0,
+              0.3090169944,
+              0.5
+            ],
+            [
+              0.8090169944,
+              0.0,
+              -0.3090169944,
+              0.5
+            ],
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "retains_full_group": true
+        },
+        {
+          "edge_cid": "e_13",
+          "endpoints": [
+            "v1",
+            "v3"
+          ],
+          "mediator": "v2",
+          "is_noop": true,
+          "order_before": 120,
+          "order_after": 120,
+          "enlarged_after": 120,
+          "quotient_after": 60,
+          "holonomies_before": [
+            [
+              0.8090169944,
+              0.0,
+              0.3090169944,
+              0.5
+            ],
+            [
+              0.8090169944,
+              0.0,
+              -0.3090169944,
+              0.5
+            ],
+            [
+              0.5,
+              -0.3090169944,
+              0.0,
+              0.8090169944
+            ]
+          ],
+          "holonomies_after": [
+            [
+              0.8090169944,
+              0.0,
+              0.3090169944,
+              0.5
+            ],
+            [
+              0.8090169944,
+              0.0,
+              -0.3090169944,
+              0.5
+            ],
+            [
+              0.5,
+              -0.3090169944,
+              0.0,
+              0.8090169944
+            ]
+          ],
+          "retains_full_group": true
+        }
+      ]
+    },
+    "k4_dup_A_2I_single_wedge_syncs": {
+      "n_candidates": 12,
+      "retaining_2I_count": 8,
+      "breaking_2I_count": 4
+    },
+    "multistep_enlarged_monotonicity_check": {
+      "n_random_chains": 300,
+      "steps_per_chain": 8,
+      "subset_monotonicity_violations": 0,
+      "strict_losses_observed": 345,
+      "enlarged_recoveries_after_strict_loss": 0
+    },
+    "odd_cyclic_C5_central_sign_toggle": {
+      "verified": true,
+      "ordinary_orders_sequence": [
+        5,
+        10,
+        5
+      ],
+      "enlarged_orders_sequence": [
+        10,
+        10,
+        10
+      ]
+    }
+  },
+  "section3_lco_rollback_covariance_and_replay": {
+    "passed": true,
+    "no_evaluation_mutation": true,
+    "invalid_commit_rollback_verified": true,
+    "local_S3_frame_decisions_identical": true,
+    "max_proposal_score_gauge_drift": 1.3322676295501878e-15,
+    "max_final_state_gauge_drift": 3.110141981595839e-16,
+    "n_mode_commits_exercised": 24,
+    "n_transport_commits_exercised": 3,
+    "witness_replay_verified": true,
+    "witness_events_replayed": 33
+  }
+}
