@@ -1,0 +1,82 @@
+[
+  {
+    "K": 1,
+    "slots": 3,
+    "raw_equilibrium_angle": 0.7853981633974483,
+    "B1_stationary_angle": 0.7853981633974483,
+    "K_times_B1_angle": 0.7853981633974483,
+    "B1_derivative_at_zero": -0.7777777777777778,
+    "B1_curvature_at_zero": 0.5555555555555556,
+    "curvature_small_root_estimate": 1.4
+  },
+  {
+    "K": 2,
+    "slots": 4,
+    "raw_equilibrium_angle": 0.4636476090008061,
+    "B1_stationary_angle": 0.6277154375746139,
+    "K_times_B1_angle": 1.2554308751492278,
+    "B1_derivative_at_zero": -0.625,
+    "B1_curvature_at_zero": 0.625,
+    "curvature_small_root_estimate": 1.0
+  },
+  {
+    "K": 4,
+    "slots": 6,
+    "raw_equilibrium_angle": 0.24497866312686414,
+    "B1_stationary_angle": 0.4647241938229303,
+    "K_times_B1_angle": 1.8588967752917211,
+    "B1_derivative_at_zero": -0.4444444444444444,
+    "B1_curvature_at_zero": 0.7222222222222222,
+    "curvature_small_root_estimate": 0.6153846153846153
+  },
+  {
+    "K": 7,
+    "slots": 9,
+    "raw_equilibrium_angle": 0.1418970546041639,
+    "B1_stationary_angle": 0.3323024272523888,
+    "K_times_B1_angle": 2.3261169907667214,
+    "B1_derivative_at_zero": -0.30864197530864196,
+    "B1_curvature_at_zero": 0.8024691358024691,
+    "curvature_small_root_estimate": 0.3846153846153846
+  },
+  {
+    "K": 15,
+    "slots": 17,
+    "raw_equilibrium_angle": 0.06656816377582381,
+    "B1_stationary_angle": 0.18243266000932312,
+    "K_times_B1_angle": 2.736489900139847,
+    "B1_derivative_at_zero": -0.16955017301038064,
+    "B1_curvature_at_zero": 0.889273356401384,
+    "curvature_small_root_estimate": 0.1906614785992218
+  },
+  {
+    "K": 31,
+    "slots": 33,
+    "raw_equilibrium_angle": 0.03224688243525392,
+    "B1_stationary_angle": 0.09354185448566005,
+    "K_times_B1_angle": 2.8997974890554614,
+    "B1_derivative_at_zero": -0.08907254361799817,
+    "B1_curvature_at_zero": 0.9412304866850322,
+    "curvature_small_root_estimate": 0.09463414634146342
+  },
+  {
+    "K": 63,
+    "slots": 65,
+    "raw_equilibrium_angle": 0.015871682991790047,
+    "B1_stationary_angle": 0.04696970794666973,
+    "K_times_B1_angle": 2.959091600640193,
+    "B1_derivative_at_zero": -0.04568047337278107,
+    "B1_curvature_at_zero": 0.9697041420118343,
+    "curvature_small_root_estimate": 0.04710763973639249
+  },
+  {
+    "K": 127,
+    "slots": 129,
+    "raw_equilibrium_angle": 0.007873853024100543,
+    "B1_stationary_angle": 0.02347986560036163,
+    "K_times_B1_angle": 2.981942931245927,
+    "B1_derivative_at_zero": -0.023135628868457422,
+    "B1_curvature_at_zero": 0.9846163091160387,
+    "curvature_small_root_estimate": 0.02349710100701861
+  }
+]

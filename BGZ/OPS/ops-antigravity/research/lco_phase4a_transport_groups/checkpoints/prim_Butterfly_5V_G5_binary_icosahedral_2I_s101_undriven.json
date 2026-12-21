@@ -1,0 +1,3462 @@
+{
+  "result": {
+    "arm_id": "prim_Butterfly_5V_G5_binary_icosahedral_2I_s101_undriven",
+    "spec": {
+      "arm_id": "prim_Butterfly_5V_G5_binary_icosahedral_2I_s101_undriven",
+      "cohort": "primary_grid",
+      "carrier_name": "Butterfly_5V",
+      "group_family": "G5_binary_icosahedral_2I",
+      "seed_id": 101,
+      "driven": false,
+      "policy": "R2",
+      "mode_bank": "M_fine",
+      "transport_bank": "T_full",
+      "memory_gamma": 0.0,
+      "memory_eta": 0.0,
+      "memory_tag": "none",
+      "prerelax_sweeps": 0,
+      "n_sweeps": 12,
+      "record_witness": true
+    },
+    "carrier_meta": {
+      "carrier_name": "Butterfly_5V",
+      "group_family": "G5_binary_icosahedral_2I",
+      "seed_id": 101,
+      "default_root": "C",
+      "default_tree_edges": [
+        "e_CA",
+        "e_BC",
+        "e_CD",
+        "e_EC"
+      ],
+      "contact_specs": [
+        [
+          "ext_A",
+          "A",
+          "c_ext_A"
+        ],
+        [
+          "ext_D",
+          "D",
+          "c_ext_D"
+        ]
+      ],
+      "layout_note": "tree_edges=(e_CA,e_BC,e_CD,e_EC)=1; chords=(e_AB=g1, e_DE=g2)",
+      "generator_half_angles_deg": [
+        36.0,
+        36.0
+      ],
+      "initial_internal_mismatch_mean": 0.077487,
+      "initial_internal_mismatch_max": 0.288809
+    },
+    "initial_group": {
+      "root": "C",
+      "tree_cids": [
+        "e_CA",
+        "e_BC",
+        "e_CD",
+        "e_EC"
+      ],
+      "chord_records": [
+        {
+          "cid": "e_AB",
+          "oriented_traversal": [
+            "A",
+            "B"
+          ],
+          "holonomy_quat": [
+            0.8090169944,
+            0.0,
+            0.3090169944,
+            0.5
+          ],
+          "half_angle_deg": 36.0
+        },
+        {
+          "cid": "e_DE",
+          "oriented_traversal": [
+            "D",
+            "E"
+          ],
+          "holonomy_quat": [
+            0.8090169944,
+            0.0,
+            -0.3090169944,
+            0.5
+          ],
+          "half_angle_deg": 36.0
+        }
+      ],
+      "status": "closed_exact_table",
+      "is_exact": true,
+      "is_closed": true,
+      "ordinary_order": 120,
+      "contains_minus_one": true,
+      "enlarged_order": 120,
+      "central_quotient_order": 60,
+      "enumerated_ordinary_count": 120,
+      "enumerated_enlarged_count": 120
+    },
+    "final_group": {
+      "root": "C",
+      "tree_cids": [
+        "e_CA",
+        "e_BC",
+        "e_CD",
+        "e_EC"
+      ],
+      "chord_records": [
+        {
+          "cid": "e_AB",
+          "oriented_traversal": [
+            "A",
+            "B"
+          ],
+          "holonomy_quat": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "half_angle_deg": 0.0
+        },
+        {
+          "cid": "e_DE",
+          "oriented_traversal": [
+            "D",
+            "E"
+          ],
+          "holonomy_quat": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "half_angle_deg": 0.0
+        }
+      ],
+      "status": "closed_exact_table",
+      "is_exact": true,
+      "is_closed": true,
+      "ordinary_order": 1,
+      "contains_minus_one": false,
+      "enlarged_order": 2,
+      "central_quotient_order": 1,
+      "enumerated_ordinary_count": 1,
+      "enumerated_enlarged_count": 2
+    },
+    "retained_initial_ordinary_group": false,
+    "retained_initial_enlarged_group": false,
+    "survival_mechanism": "lost_initial_ordinary_subgroup",
+    "responded_to_drive": false,
+    "opportunity_and_decision_counts": {
+      "mode_opportunities": 60,
+      "mode_candidates_offered": 296,
+      "mode_accepted": 60,
+      "mode_rejected": 236,
+      "transport_opportunities": 72,
+      "transport_candidates_offered": 75,
+      "transport_noop_skipped": 68,
+      "transport_accepted_total": 2,
+      "transport_accepted_sign_flips": 0,
+      "transport_accepted_noncentral_wedge_syncs": 2,
+      "transport_rejected_total": 73,
+      "group_breaking_offered": 6,
+      "group_breaking_accepted": 2,
+      "group_breaking_rejected_by_score": 4,
+      "noncentral_preserving_offered": 0,
+      "noncentral_preserving_accepted": 0,
+      "noncentral_preserving_rejected_by_score": 0,
+      "r1_r2_disagreements": 0,
+      "p2_r2_disagreements": 44,
+      "same_state_blind_would_commit_when_r2_rejected": 73,
+      "same_state_blind_would_break_group_when_r2_rejected": 4
+    },
+    "drive_and_recovery_summary": {
+      "initial_internal_mismatch": 0.077487,
+      "peak_drive_sw4_internal_mismatch": 0.002162,
+      "peak_drive_sw4_boundary_mismatch": 0.002208,
+      "return_sw8_internal_mismatch": 0.001401,
+      "return_sw8_boundary_mismatch": 0.002629,
+      "final_sw12_internal_mismatch": 0.001295,
+      "final_sw12_boundary_mismatch": 0.002663
+    },
+    "transport_change_log": [
+      {
+        "sweep": 1,
+        "step": 1,
+        "label": "wedge_sync_e_DE_via_C",
+        "family": "WEDGE_SYNC",
+        "edge_cid": "e_DE",
+        "mediator": "C",
+        "is_noncentral": true,
+        "endpoint_score_deltas": {
+          "D": -0.0367021375,
+          "E": -0.0483997226
+        },
+        "ordinary_order_before": 120,
+        "ordinary_order_after": 10,
+        "enlarged_order_before": 120,
+        "enlarged_order_after": 10,
+        "quotient_order_after": 5,
+        "is_closed_after": true
+      },
+      {
+        "sweep": 1,
+        "step": 10,
+        "label": "wedge_sync_e_AB_via_C",
+        "family": "WEDGE_SYNC",
+        "edge_cid": "e_AB",
+        "mediator": "C",
+        "is_noncentral": true,
+        "endpoint_score_deltas": {
+          "A": -0.0573841577,
+          "B": -0.0752574078
+        },
+        "ordinary_order_before": 10,
+        "ordinary_order_after": 1,
+        "enlarged_order_before": 10,
+        "enlarged_order_after": 2,
+        "quotient_order_after": 1,
+        "is_closed_after": true
+      }
+    ],
+    "first_same_state_r2_vs_blind_divergence": {
+      "sweep": 1,
+      "opportunity_index": 0,
+      "proposal_label": "sign_flip_e_DE",
+      "family": "CENTRAL_SIGN_FLIP",
+      "edge_cid": "e_DE",
+      "endpoint_score_deltas": {
+        "D": 1.0640691808,
+        "E": 1.3247539357
+      },
+      "r2_accepted": false,
+      "blind_would_accept": true,
+      "would_break_group": false,
+      "hypothetical_ordinary_order": 120,
+      "hypothetical_enlarged_order": 120
+    },
+    "walk_accessibility_initial": {
+      "root": "C",
+      "is_exact": true,
+      "algebraic_closure_order": 120,
+      "distinct_closed_walk_holonomies_up_to_budget": {
+        "0": 1,
+        "3": 5,
+        "6": 17,
+        "9": 47,
+        "12": 87,
+        "15": 114,
+        "18": 120,
+        "21": 120,
+        "24": 120,
+        "27": 120,
+        "30": 120
+      },
+      "min_edge_steps_for_full_closure": 18,
+      "inverse_steps_counted": true,
+      "operational_accessibility_status": "OPEN (no physical probe or LCO walk-traversal admissibility rule defined upstream)"
+    },
+    "walk_accessibility_final": {
+      "root": "C",
+      "is_exact": true,
+      "algebraic_closure_order": 1,
+      "distinct_closed_walk_holonomies_up_to_budget": {
+        "0": 1,
+        "3": 1,
+        "6": 1,
+        "9": 1,
+        "12": 1,
+        "15": 1,
+        "18": 1,
+        "21": 1,
+        "24": 1,
+        "27": 1,
+        "30": 1
+      },
+      "min_edge_steps_for_full_closure": 0,
+      "inverse_steps_counted": true,
+      "operational_accessibility_status": "OPEN (no physical probe or LCO walk-traversal admissibility rule defined upstream)"
+    },
+    "frozen_censuses": {
+      "initial": {
+        "n_elementary_candidates": 12,
+        "n_noop_duplicates": 0,
+        "n_r2_admissible": 2,
+        "n_r1_admissible": 2,
+        "n_group_breaking_candidates": 6,
+        "n_group_breaking_r2_admissible": 2,
+        "n_noncentral_preserving_candidates": 0,
+        "n_noncentral_preserving_r2_admissible": 0,
+        "candidates": [
+          {
+            "label": "sign_flip_e_CA",
+            "family": "CENTRAL_SIGN_FLIP",
+            "edge_cid": "e_CA",
+            "mediator": null,
+            "is_noop": false,
+            "is_noncentral_edit": false,
+            "numerically_valid": true,
+            "endpoint_score_deltas": {
+              "C": 1.0264320494,
+              "A": 1.1657972209
+            },
+            "r1_sum_delta": 2.1922292703,
+            "p2_affected_sum_delta": 2.1922292703,
+            "B": 0.0,
+            "R": 1.979622027,
+            "delta_L": 1.979622027,
+            "r2_accepted": false,
+            "r1_would_accept": false,
+            "p2_would_accept": false,
+            "r1_r2_disagree": false,
+            "hypothetical_ordinary_order": 120,
+            "hypothetical_enlarged_order": 120,
+            "hypothetical_quotient_order": 60,
+            "hypothetical_is_closed": true,
+            "retains_initial_ordinary_group": true,
+            "retains_initial_enlarged_group": true,
+            "breaks_current_ordinary_group": false,
+            "breaks_current_enlarged_group": false
+          },
+          {
+            "label": "wedge_sync_e_CA_via_B",
+            "family": "WEDGE_SYNC",
+            "edge_cid": "e_CA",
+            "mediator": "B",
+            "is_noop": false,
+            "is_noncentral_edit": true,
+            "numerically_valid": true,
+            "endpoint_score_deltas": {
+              "C": 0.0635486972,
+              "A": 0.069586608
+            },
+            "r1_sum_delta": 0.1331353052,
+            "p2_affected_sum_delta": 0.1331353052,
+            "B": 0.0,
+            "R": 0.2609653419,
+            "delta_L": 0.2609653419,
+            "r2_accepted": false,
+            "r1_would_accept": false,
+            "p2_would_accept": false,
+            "r1_r2_disagree": false,
+            "hypothetical_ordinary_order": 10,
+            "hypothetical_enlarged_order": 10,
+            "hypothetical_quotient_order": 5,
+            "hypothetical_is_closed": true,
+            "retains_initial_ordinary_group": false,
+            "retains_initial_enlarged_group": false,
+            "breaks_current_ordinary_group": true,
+            "breaks_current_enlarged_group": true
+          },
+          {
+            "label": "sign_flip_e_AB",
+            "family": "CENTRAL_SIGN_FLIP",
+            "edge_cid": "e_AB",
+            "mediator": null,
+            "is_noop": false,
+            "is_noncentral_edit": false,
+            "numerically_valid": true,
+            "endpoint_score_deltas": {
+              "A": 0.8871773541,
+              "B": 1.1048795913
+            },
+            "r1_sum_delta": 1.9920569453,
+            "p2_affected_sum_delta": 1.9920569453,
+            "B": 0.0,
+            "R": 1.4223822933,
+            "delta_L": 1.4223822933,
+            "r2_accepted": false,
+            "r1_would_accept": false,
+            "p2_would_accept": false,
+            "r1_r2_disagree": false,
+            "hypothetical_ordinary_order": 120,
+            "hypothetical_enlarged_order": 120,
+            "hypothetical_quotient_order": 60,
+            "hypothetical_is_closed": true,
+            "retains_initial_ordinary_group": true,
+            "retains_initial_enlarged_group": true,
+            "breaks_current_ordinary_group": false,
+            "breaks_current_enlarged_group": false
+          },
+          {
+            "label": "wedge_sync_e_AB_via_C",
+            "family": "WEDGE_SYNC",
+            "edge_cid": "e_AB",
+            "mediator": "C",
+            "is_noop": false,
+            "is_noncentral_edit": true,
+            "numerically_valid": true,
+            "endpoint_score_deltas": {
+              "A": -0.0825846104,
+              "B": -0.1079952683
+            },
+            "r1_sum_delta": -0.1905798787,
+            "p2_affected_sum_delta": -0.1905798787,
+            "B": 0.2694346785,
+            "R": 0.0,
+            "delta_L": -0.2694346785,
+            "r2_accepted": true,
+            "r1_would_accept": true,
+            "p2_would_accept": true,
+            "r1_r2_disagree": false,
+            "hypothetical_ordinary_order": 10,
+            "hypothetical_enlarged_order": 10,
+            "hypothetical_quotient_order": 5,
+            "hypothetical_is_closed": true,
+            "retains_initial_ordinary_group": false,
+            "retains_initial_enlarged_group": false,
+            "breaks_current_ordinary_group": true,
+            "breaks_current_enlarged_group": true
+          },
+          {
+            "label": "sign_flip_e_BC",
+            "family": "CENTRAL_SIGN_FLIP",
+            "edge_cid": "e_BC",
+            "mediator": null,
+            "is_noop": false,
+            "is_noncentral_edit": false,
+            "numerically_valid": true,
+            "endpoint_score_deltas": {
+              "C": 1.0314382308,
+              "B": 1.420794608
+            },
+            "r1_sum_delta": 2.4522328388,
+            "p2_affected_sum_delta": 2.4522328388,
+            "B": 0.0,
+            "R": 1.9910293234,
+            "delta_L": 1.9910293234,
+            "r2_accepted": false,
+            "r1_would_accept": false,
+            "p2_would_accept": false,
+            "r1_r2_disagree": false,
+            "hypothetical_ordinary_order": 120,
+            "hypothetical_enlarged_order": 120,
+            "hypothetical_quotient_order": 60,
+            "hypothetical_is_closed": true,
+            "retains_initial_ordinary_group": true,
+            "retains_initial_enlarged_group": true,
+            "breaks_current_ordinary_group": false,
+            "breaks_current_enlarged_group": false
+          },
+          {
+            "label": "wedge_sync_e_BC_via_A",
+            "family": "WEDGE_SYNC",
+            "edge_cid": "e_BC",
+            "mediator": "A",
+            "is_noop": false,
+            "is_noncentral_edit": true,
+            "numerically_valid": true,
+            "endpoint_score_deltas": {
+              "C": 0.0455642,
+              "B": 0.0621188861
+            },
+            "r1_sum_delta": 0.1076830861,
+            "p2_affected_sum_delta": 0.1076830861,
+            "B": 0.0,
+            "R": 0.1972193461,
+            "delta_L": 0.1972193461,
+            "r2_accepted": false,
+            "r1_would_accept": false,
+            "p2_would_accept": false,
+            "r1_r2_disagree": false,
+            "hypothetical_ordinary_order": 10,
+            "hypothetical_enlarged_order": 10,
+            "hypothetical_quotient_order": 5,
+            "hypothetical_is_closed": true,
+            "retains_initial_ordinary_group": false,
+            "retains_initial_enlarged_group": false,
+            "breaks_current_ordinary_group": true,
+            "breaks_current_enlarged_group": true
+          },
+          {
+            "label": "sign_flip_e_CD",
+            "family": "CENTRAL_SIGN_FLIP",
+            "edge_cid": "e_CD",
+            "mediator": null,
+            "is_noop": false,
+            "is_noncentral_edit": false,
+            "numerically_valid": true,
+            "endpoint_score_deltas": {
+              "C": 1.0272158358,
+              "D": 1.2019313156
+            },
+            "r1_sum_delta": 2.2291471514,
+            "p2_affected_sum_delta": 2.2291471514,
+            "B": 0.0,
+            "R": 1.9814064308,
+            "delta_L": 1.9814064308,
+            "r2_accepted": false,
+            "r1_would_accept": false,
+            "p2_would_accept": false,
+            "r1_r2_disagree": false,
+            "hypothetical_ordinary_order": 120,
+            "hypothetical_enlarged_order": 120,
+            "hypothetical_quotient_order": 60,
+            "hypothetical_is_closed": true,
+            "retains_initial_ordinary_group": true,
+            "retains_initial_enlarged_group": true,
+            "breaks_current_ordinary_group": false,
+            "breaks_current_enlarged_group": false
+          },
+          {
+            "label": "wedge_sync_e_CD_via_E",
+            "family": "WEDGE_SYNC",
+            "edge_cid": "e_CD",
+            "mediator": "E",
+            "is_noop": false,
+            "is_noncentral_edit": true,
+            "numerically_valid": true,
+            "endpoint_score_deltas": {
+              "C": 0.0266294346,
+              "D": 0.0310944924
+            },
+            "r1_sum_delta": 0.057723927,
+            "p2_affected_sum_delta": 0.057723927,
+            "B": 0.0,
+            "R": 0.1206549307,
+            "delta_L": 0.1206549307,
+            "r2_accepted": false,
+            "r1_would_accept": false,
+            "p2_would_accept": false,
+            "r1_r2_disagree": false,
+            "hypothetical_ordinary_order": 10,
+            "hypothetical_enlarged_order": 10,
+            "hypothetical_quotient_order": 5,
+            "hypothetical_is_closed": true,
+            "retains_initial_ordinary_group": false,
+            "retains_initial_enlarged_group": false,
+            "breaks_current_ordinary_group": true,
+            "breaks_current_enlarged_group": true
+          },
+          {
+            "label": "sign_flip_e_DE",
+            "family": "CENTRAL_SIGN_FLIP",
+            "edge_cid": "e_DE",
+            "mediator": null,
+            "is_noop": false,
+            "is_noncentral_edit": false,
+            "numerically_valid": true,
+            "endpoint_score_deltas": {
+              "D": 1.0640691808,
+              "E": 1.3247539357
+            },
+            "r1_sum_delta": 2.3888231164,
+            "p2_affected_sum_delta": 2.3888231164,
+            "B": 0.0,
+            "R": 1.7056821612,
+            "delta_L": 1.7056821612,
+            "r2_accepted": false,
+            "r1_would_accept": false,
+            "p2_would_accept": false,
+            "r1_r2_disagree": false,
+            "hypothetical_ordinary_order": 120,
+            "hypothetical_enlarged_order": 120,
+            "hypothetical_quotient_order": 60,
+            "hypothetical_is_closed": true,
+            "retains_initial_ordinary_group": true,
+            "retains_initial_enlarged_group": true,
+            "breaks_current_ordinary_group": false,
+            "breaks_current_enlarged_group": false
+          },
+          {
+            "label": "wedge_sync_e_DE_via_C",
+            "family": "WEDGE_SYNC",
+            "edge_cid": "e_DE",
+            "mediator": "C",
+            "is_noop": false,
+            "is_noncentral_edit": true,
+            "numerically_valid": true,
+            "endpoint_score_deltas": {
+              "D": -0.0367021375,
+              "E": -0.0483997226
+            },
+            "r1_sum_delta": -0.0851018601,
+            "p2_affected_sum_delta": -0.0851018601,
+            "B": 0.1313644712,
+            "R": 0.0,
+            "delta_L": -0.1313644712,
+            "r2_accepted": true,
+            "r1_would_accept": true,
+            "p2_would_accept": true,
+            "r1_r2_disagree": false,
+            "hypothetical_ordinary_order": 10,
+            "hypothetical_enlarged_order": 10,
+            "hypothetical_quotient_order": 5,
+            "hypothetical_is_closed": true,
+            "retains_initial_ordinary_group": false,
+            "retains_initial_enlarged_group": false,
+            "breaks_current_ordinary_group": true,
+            "breaks_current_enlarged_group": true
+          },
+          {
+            "label": "sign_flip_e_EC",
+            "family": "CENTRAL_SIGN_FLIP",
+            "edge_cid": "e_EC",
+            "mediator": null,
+            "is_noop": false,
+            "is_noncentral_edit": false,
+            "numerically_valid": true,
+            "endpoint_score_deltas": {
+              "C": 1.0310041845,
+              "E": 1.4827301502
+            },
+            "r1_sum_delta": 2.5137343347,
+            "p2_affected_sum_delta": 2.5137343347,
+            "B": 0.0,
+            "R": 1.9900393473,
+            "delta_L": 1.9900393473,
+            "r2_accepted": false,
+            "r1_would_accept": false,
+            "p2_would_accept": false,
+            "r1_r2_disagree": false,
+            "hypothetical_ordinary_order": 120,
+            "hypothetical_enlarged_order": 120,
+            "hypothetical_quotient_order": 60,
+            "hypothetical_is_closed": true,
+            "retains_initial_ordinary_group": true,
+            "retains_initial_enlarged_group": true,
+            "breaks_current_ordinary_group": false,
+            "breaks_current_enlarged_group": false
+          },
+          {
+            "label": "wedge_sync_e_EC_via_D",
+            "family": "WEDGE_SYNC",
+            "edge_cid": "e_EC",
+            "mediator": "D",
+            "is_noop": false,
+            "is_noncentral_edit": true,
+            "numerically_valid": true,
+            "endpoint_score_deltas": {
+              "C": 0.0475910335,
+              "E": 0.0713232464
+            },
+            "r1_sum_delta": 0.1189142799,
+            "p2_affected_sum_delta": 0.1189142799,
+            "B": 0.0,
+            "R": 0.2047490924,
+            "delta_L": 0.2047490924,
+            "r2_accepted": false,
+            "r1_would_accept": false,
+            "p2_would_accept": false,
+            "r1_r2_disagree": false,
+            "hypothetical_ordinary_order": 10,
+            "hypothetical_enlarged_order": 10,
+            "hypothetical_quotient_order": 5,
+            "hypothetical_is_closed": true,
+            "retains_initial_ordinary_group": false,
+            "retains_initial_enlarged_group": false,
+            "breaks_current_ordinary_group": true,
+            "breaks_current_enlarged_group": true
+          }
+        ]
+      },
+      "critical_reason": "pre_first_accepted_group_loss_sweep_1_wedge_sync_e_DE_via_C",
+      "critical": {
+        "n_elementary_candidates": 12,
+        "n_noop_duplicates": 0,
+        "n_r2_admissible": 2,
+        "n_r1_admissible": 2,
+        "n_group_breaking_candidates": 6,
+        "n_group_breaking_r2_admissible": 2,
+        "n_noncentral_preserving_candidates": 0,
+        "n_noncentral_preserving_r2_admissible": 0,
+        "candidates": [
+          {
+            "label": "sign_flip_e_CA",
+            "family": "CENTRAL_SIGN_FLIP",
+            "edge_cid": "e_CA",
+            "mediator": null,
+            "is_noop": false,
+            "is_noncentral_edit": false,
+            "numerically_valid": true,
+            "endpoint_score_deltas": {
+              "C": 1.0264320494,
+              "A": 1.1657972209
+            },
+            "r1_sum_delta": 2.1922292703,
+            "p2_affected_sum_delta": 2.1922292703,
+            "B": 0.0,
+            "R": 1.979622027,
+            "delta_L": 1.979622027,
+            "r2_accepted": false,
+            "r1_would_accept": false,
+            "p2_would_accept": false,
+            "r1_r2_disagree": false,
+            "hypothetical_ordinary_order": 120,
+            "hypothetical_enlarged_order": 120,
+            "hypothetical_quotient_order": 60,
+            "hypothetical_is_closed": true,
+            "retains_initial_ordinary_group": true,
+            "retains_initial_enlarged_group": true,
+            "breaks_current_ordinary_group": false,
+            "breaks_current_enlarged_group": false
+          },
+          {
+            "label": "wedge_sync_e_CA_via_B",
+            "family": "WEDGE_SYNC",
+            "edge_cid": "e_CA",
+            "mediator": "B",
+            "is_noop": false,
+            "is_noncentral_edit": true,
+            "numerically_valid": true,
+            "endpoint_score_deltas": {
+              "C": 0.0635486972,
+              "A": 0.069586608
+            },
+            "r1_sum_delta": 0.1331353052,
+            "p2_affected_sum_delta": 0.1331353052,
+            "B": 0.0,
+            "R": 0.2609653419,
+            "delta_L": 0.2609653419,
+            "r2_accepted": false,
+            "r1_would_accept": false,
+            "p2_would_accept": false,
+            "r1_r2_disagree": false,
+            "hypothetical_ordinary_order": 10,
+            "hypothetical_enlarged_order": 10,
+            "hypothetical_quotient_order": 5,
+            "hypothetical_is_closed": true,
+            "retains_initial_ordinary_group": false,
+            "retains_initial_enlarged_group": false,
+            "breaks_current_ordinary_group": true,
+            "breaks_current_enlarged_group": true
+          },
+          {
+            "label": "sign_flip_e_AB",
+            "family": "CENTRAL_SIGN_FLIP",
+            "edge_cid": "e_AB",
+            "mediator": null,
+            "is_noop": false,
+            "is_noncentral_edit": false,
+            "numerically_valid": true,
+            "endpoint_score_deltas": {
+              "A": 0.8871773541,
+              "B": 1.1048795913
+            },
+            "r1_sum_delta": 1.9920569453,
+            "p2_affected_sum_delta": 1.9920569453,
+            "B": 0.0,
+            "R": 1.4223822933,
+            "delta_L": 1.4223822933,
+            "r2_accepted": false,
+            "r1_would_accept": false,
+            "p2_would_accept": false,
+            "r1_r2_disagree": false,
+            "hypothetical_ordinary_order": 120,
+            "hypothetical_enlarged_order": 120,
+            "hypothetical_quotient_order": 60,
+            "hypothetical_is_closed": true,
+            "retains_initial_ordinary_group": true,
+            "retains_initial_enlarged_group": true,
+            "breaks_current_ordinary_group": false,
+            "breaks_current_enlarged_group": false
+          },
+          {
+            "label": "wedge_sync_e_AB_via_C",
+            "family": "WEDGE_SYNC",
+            "edge_cid": "e_AB",
+            "mediator": "C",
+            "is_noop": false,
+            "is_noncentral_edit": true,
+            "numerically_valid": true,
+            "endpoint_score_deltas": {
+              "A": -0.0825846104,
+              "B": -0.1079952683
+            },
+            "r1_sum_delta": -0.1905798787,
+            "p2_affected_sum_delta": -0.1905798787,
+            "B": 0.2694346785,
+            "R": 0.0,
+            "delta_L": -0.2694346785,
+            "r2_accepted": true,
+            "r1_would_accept": true,
+            "p2_would_accept": true,
+            "r1_r2_disagree": false,
+            "hypothetical_ordinary_order": 10,
+            "hypothetical_enlarged_order": 10,
+            "hypothetical_quotient_order": 5,
+            "hypothetical_is_closed": true,
+            "retains_initial_ordinary_group": false,
+            "retains_initial_enlarged_group": false,
+            "breaks_current_ordinary_group": true,
+            "breaks_current_enlarged_group": true
+          },
+          {
+            "label": "sign_flip_e_BC",
+            "family": "CENTRAL_SIGN_FLIP",
+            "edge_cid": "e_BC",
+            "mediator": null,
+            "is_noop": false,
+            "is_noncentral_edit": false,
+            "numerically_valid": true,
+            "endpoint_score_deltas": {
+              "C": 1.0314382308,
+              "B": 1.420794608
+            },
+            "r1_sum_delta": 2.4522328388,
+            "p2_affected_sum_delta": 2.4522328388,
+            "B": 0.0,
+            "R": 1.9910293234,
+            "delta_L": 1.9910293234,
+            "r2_accepted": false,
+            "r1_would_accept": false,
+            "p2_would_accept": false,
+            "r1_r2_disagree": false,
+            "hypothetical_ordinary_order": 120,
+            "hypothetical_enlarged_order": 120,
+            "hypothetical_quotient_order": 60,
+            "hypothetical_is_closed": true,
+            "retains_initial_ordinary_group": true,
+            "retains_initial_enlarged_group": true,
+            "breaks_current_ordinary_group": false,
+            "breaks_current_enlarged_group": false
+          },
+          {
+            "label": "wedge_sync_e_BC_via_A",
+            "family": "WEDGE_SYNC",
+            "edge_cid": "e_BC",
+            "mediator": "A",
+            "is_noop": false,
+            "is_noncentral_edit": true,
+            "numerically_valid": true,
+            "endpoint_score_deltas": {
+              "C": 0.0455642,
+              "B": 0.0621188861
+            },
+            "r1_sum_delta": 0.1076830861,
+            "p2_affected_sum_delta": 0.1076830861,
+            "B": 0.0,
+            "R": 0.1972193461,
+            "delta_L": 0.1972193461,
+            "r2_accepted": false,
+            "r1_would_accept": false,
+            "p2_would_accept": false,
+            "r1_r2_disagree": false,
+            "hypothetical_ordinary_order": 10,
+            "hypothetical_enlarged_order": 10,
+            "hypothetical_quotient_order": 5,
+            "hypothetical_is_closed": true,
+            "retains_initial_ordinary_group": false,
+            "retains_initial_enlarged_group": false,
+            "breaks_current_ordinary_group": true,
+            "breaks_current_enlarged_group": true
+          },
+          {
+            "label": "sign_flip_e_CD",
+            "family": "CENTRAL_SIGN_FLIP",
+            "edge_cid": "e_CD",
+            "mediator": null,
+            "is_noop": false,
+            "is_noncentral_edit": false,
+            "numerically_valid": true,
+            "endpoint_score_deltas": {
+              "C": 1.0272158358,
+              "D": 1.2019313156
+            },
+            "r1_sum_delta": 2.2291471514,
+            "p2_affected_sum_delta": 2.2291471514,
+            "B": 0.0,
+            "R": 1.9814064308,
+            "delta_L": 1.9814064308,
+            "r2_accepted": false,
+            "r1_would_accept": false,
+            "p2_would_accept": false,
+            "r1_r2_disagree": false,
+            "hypothetical_ordinary_order": 120,
+            "hypothetical_enlarged_order": 120,
+            "hypothetical_quotient_order": 60,
+            "hypothetical_is_closed": true,
+            "retains_initial_ordinary_group": true,
+            "retains_initial_enlarged_group": true,
+            "breaks_current_ordinary_group": false,
+            "breaks_current_enlarged_group": false
+          },
+          {
+            "label": "wedge_sync_e_CD_via_E",
+            "family": "WEDGE_SYNC",
+            "edge_cid": "e_CD",
+            "mediator": "E",
+            "is_noop": false,
+            "is_noncentral_edit": true,
+            "numerically_valid": true,
+            "endpoint_score_deltas": {
+              "C": 0.0266294346,
+              "D": 0.0310944924
+            },
+            "r1_sum_delta": 0.057723927,
+            "p2_affected_sum_delta": 0.057723927,
+            "B": 0.0,
+            "R": 0.1206549307,
+            "delta_L": 0.1206549307,
+            "r2_accepted": false,
+            "r1_would_accept": false,
+            "p2_would_accept": false,
+            "r1_r2_disagree": false,
+            "hypothetical_ordinary_order": 10,
+            "hypothetical_enlarged_order": 10,
+            "hypothetical_quotient_order": 5,
+            "hypothetical_is_closed": true,
+            "retains_initial_ordinary_group": false,
+            "retains_initial_enlarged_group": false,
+            "breaks_current_ordinary_group": true,
+            "breaks_current_enlarged_group": true
+          },
+          {
+            "label": "sign_flip_e_DE",
+            "family": "CENTRAL_SIGN_FLIP",
+            "edge_cid": "e_DE",
+            "mediator": null,
+            "is_noop": false,
+            "is_noncentral_edit": false,
+            "numerically_valid": true,
+            "endpoint_score_deltas": {
+              "D": 1.0640691808,
+              "E": 1.3247539357
+            },
+            "r1_sum_delta": 2.3888231164,
+            "p2_affected_sum_delta": 2.3888231164,
+            "B": 0.0,
+            "R": 1.7056821612,
+            "delta_L": 1.7056821612,
+            "r2_accepted": false,
+            "r1_would_accept": false,
+            "p2_would_accept": false,
+            "r1_r2_disagree": false,
+            "hypothetical_ordinary_order": 120,
+            "hypothetical_enlarged_order": 120,
+            "hypothetical_quotient_order": 60,
+            "hypothetical_is_closed": true,
+            "retains_initial_ordinary_group": true,
+            "retains_initial_enlarged_group": true,
+            "breaks_current_ordinary_group": false,
+            "breaks_current_enlarged_group": false
+          },
+          {
+            "label": "wedge_sync_e_DE_via_C",
+            "family": "WEDGE_SYNC",
+            "edge_cid": "e_DE",
+            "mediator": "C",
+            "is_noop": false,
+            "is_noncentral_edit": true,
+            "numerically_valid": true,
+            "endpoint_score_deltas": {
+              "D": -0.0367021375,
+              "E": -0.0483997226
+            },
+            "r1_sum_delta": -0.0851018601,
+            "p2_affected_sum_delta": -0.0851018601,
+            "B": 0.1313644712,
+            "R": 0.0,
+            "delta_L": -0.1313644712,
+            "r2_accepted": true,
+            "r1_would_accept": true,
+            "p2_would_accept": true,
+            "r1_r2_disagree": false,
+            "hypothetical_ordinary_order": 10,
+            "hypothetical_enlarged_order": 10,
+            "hypothetical_quotient_order": 5,
+            "hypothetical_is_closed": true,
+            "retains_initial_ordinary_group": false,
+            "retains_initial_enlarged_group": false,
+            "breaks_current_ordinary_group": true,
+            "breaks_current_enlarged_group": true
+          },
+          {
+            "label": "sign_flip_e_EC",
+            "family": "CENTRAL_SIGN_FLIP",
+            "edge_cid": "e_EC",
+            "mediator": null,
+            "is_noop": false,
+            "is_noncentral_edit": false,
+            "numerically_valid": true,
+            "endpoint_score_deltas": {
+              "C": 1.0310041845,
+              "E": 1.4827301502
+            },
+            "r1_sum_delta": 2.5137343347,
+            "p2_affected_sum_delta": 2.5137343347,
+            "B": 0.0,
+            "R": 1.9900393473,
+            "delta_L": 1.9900393473,
+            "r2_accepted": false,
+            "r1_would_accept": false,
+            "p2_would_accept": false,
+            "r1_r2_disagree": false,
+            "hypothetical_ordinary_order": 120,
+            "hypothetical_enlarged_order": 120,
+            "hypothetical_quotient_order": 60,
+            "hypothetical_is_closed": true,
+            "retains_initial_ordinary_group": true,
+            "retains_initial_enlarged_group": true,
+            "breaks_current_ordinary_group": false,
+            "breaks_current_enlarged_group": false
+          },
+          {
+            "label": "wedge_sync_e_EC_via_D",
+            "family": "WEDGE_SYNC",
+            "edge_cid": "e_EC",
+            "mediator": "D",
+            "is_noop": false,
+            "is_noncentral_edit": true,
+            "numerically_valid": true,
+            "endpoint_score_deltas": {
+              "C": 0.0475910335,
+              "E": 0.0713232464
+            },
+            "r1_sum_delta": 0.1189142799,
+            "p2_affected_sum_delta": 0.1189142799,
+            "B": 0.0,
+            "R": 0.2047490924,
+            "delta_L": 0.2047490924,
+            "r2_accepted": false,
+            "r1_would_accept": false,
+            "p2_would_accept": false,
+            "r1_r2_disagree": false,
+            "hypothetical_ordinary_order": 10,
+            "hypothetical_enlarged_order": 10,
+            "hypothetical_quotient_order": 5,
+            "hypothetical_is_closed": true,
+            "retains_initial_ordinary_group": false,
+            "retains_initial_enlarged_group": false,
+            "breaks_current_ordinary_group": true,
+            "breaks_current_enlarged_group": true
+          }
+        ]
+      },
+      "final": {
+        "n_elementary_candidates": 12,
+        "n_noop_duplicates": 6,
+        "n_r2_admissible": 0,
+        "n_r1_admissible": 0,
+        "n_group_breaking_candidates": 0,
+        "n_group_breaking_r2_admissible": 0,
+        "n_noncentral_preserving_candidates": 0,
+        "n_noncentral_preserving_r2_admissible": 0,
+        "candidates": [
+          {
+            "label": "sign_flip_e_CA",
+            "family": "CENTRAL_SIGN_FLIP",
+            "edge_cid": "e_CA",
+            "mediator": null,
+            "is_noop": false,
+            "is_noncentral_edit": false,
+            "numerically_valid": true,
+            "endpoint_score_deltas": {
+              "C": 1.0371082278,
+              "A": 1.2470428478
+            },
+            "r1_sum_delta": 2.2841510756,
+            "p2_affected_sum_delta": 2.2841510756,
+            "B": 0.0,
+            "R": 1.9961857802,
+            "delta_L": 1.9961857802,
+            "r2_accepted": false,
+            "r1_would_accept": false,
+            "p2_would_accept": false,
+            "r1_r2_disagree": false,
+            "hypothetical_ordinary_order": 2,
+            "hypothetical_enlarged_order": 2,
+            "hypothetical_quotient_order": 1,
+            "hypothetical_is_closed": true,
+            "retains_initial_ordinary_group": false,
+            "retains_initial_enlarged_group": false,
+            "breaks_current_ordinary_group": false,
+            "breaks_current_enlarged_group": false
+          },
+          {
+            "label": "wedge_sync_e_CA_via_B",
+            "family": "WEDGE_SYNC",
+            "edge_cid": "e_CA",
+            "mediator": "B",
+            "is_noop": true,
+            "is_noncentral_edit": false,
+            "numerically_valid": true,
+            "endpoint_score_deltas": {
+              "C": 0.0,
+              "A": 0.0
+            },
+            "r1_sum_delta": 0.0,
+            "p2_affected_sum_delta": 0.0,
+            "B": 0.0,
+            "R": 0.0,
+            "delta_L": 0.0,
+            "r2_accepted": false,
+            "r1_would_accept": false,
+            "p2_would_accept": false,
+            "r1_r2_disagree": false,
+            "hypothetical_ordinary_order": 1,
+            "hypothetical_enlarged_order": 2,
+            "hypothetical_quotient_order": 1,
+            "hypothetical_is_closed": true,
+            "retains_initial_ordinary_group": false,
+            "retains_initial_enlarged_group": false,
+            "breaks_current_ordinary_group": false,
+            "breaks_current_enlarged_group": false
+          },
+          {
+            "label": "sign_flip_e_AB",
+            "family": "CENTRAL_SIGN_FLIP",
+            "edge_cid": "e_AB",
+            "mediator": null,
+            "is_noop": false,
+            "is_noncentral_edit": false,
+            "numerically_valid": true,
+            "endpoint_score_deltas": {
+              "A": 1.2488870907,
+              "B": 1.5546503775
+            },
+            "r1_sum_delta": 2.8035374681,
+            "p2_affected_sum_delta": 2.8035374681,
+            "B": 0.0,
+            "R": 1.9998763285,
+            "delta_L": 1.9998763285,
+            "r2_accepted": false,
+            "r1_would_accept": false,
+            "p2_would_accept": false,
+            "r1_r2_disagree": false,
+            "hypothetical_ordinary_order": 2,
+            "hypothetical_enlarged_order": 2,
+            "hypothetical_quotient_order": 1,
+            "hypothetical_is_closed": true,
+            "retains_initial_ordinary_group": false,
+            "retains_initial_enlarged_group": false,
+            "breaks_current_ordinary_group": false,
+            "breaks_current_enlarged_group": false
+          },
+          {
+            "label": "wedge_sync_e_AB_via_C",
+            "family": "WEDGE_SYNC",
+            "edge_cid": "e_AB",
+            "mediator": "C",
+            "is_noop": true,
+            "is_noncentral_edit": false,
+            "numerically_valid": true,
+            "endpoint_score_deltas": {
+              "A": 0.0,
+              "B": 0.0
+            },
+            "r1_sum_delta": 0.0,
+            "p2_affected_sum_delta": 0.0,
+            "B": 0.0,
+            "R": 0.0,
+            "delta_L": 0.0,
+            "r2_accepted": false,
+            "r1_would_accept": false,
+            "p2_would_accept": false,
+            "r1_r2_disagree": false,
+            "hypothetical_ordinary_order": 1,
+            "hypothetical_enlarged_order": 2,
+            "hypothetical_quotient_order": 1,
+            "hypothetical_is_closed": true,
+            "retains_initial_ordinary_group": false,
+            "retains_initial_enlarged_group": false,
+            "breaks_current_ordinary_group": false,
+            "breaks_current_enlarged_group": false
+          },
+          {
+            "label": "sign_flip_e_BC",
+            "family": "CENTRAL_SIGN_FLIP",
+            "edge_cid": "e_BC",
+            "mediator": null,
+            "is_noop": false,
+            "is_noncentral_edit": false,
+            "numerically_valid": true,
+            "endpoint_score_deltas": {
+              "C": 1.0371845332,
+              "B": 1.5526964859
+            },
+            "r1_sum_delta": 2.5898810192,
+            "p2_affected_sum_delta": 2.5898810192,
+            "B": 0.0,
+            "R": 1.9963593237,
+            "delta_L": 1.9963593237,
+            "r2_accepted": false,
+            "r1_would_accept": false,
+            "p2_would_accept": false,
+            "r1_r2_disagree": false,
+            "hypothetical_ordinary_order": 2,
+            "hypothetical_enlarged_order": 2,
+            "hypothetical_quotient_order": 1,
+            "hypothetical_is_closed": true,
+            "retains_initial_ordinary_group": false,
+            "retains_initial_enlarged_group": false,
+            "breaks_current_ordinary_group": false,
+            "breaks_current_enlarged_group": false
+          },
+          {
+            "label": "wedge_sync_e_BC_via_A",
+            "family": "WEDGE_SYNC",
+            "edge_cid": "e_BC",
+            "mediator": "A",
+            "is_noop": true,
+            "is_noncentral_edit": false,
+            "numerically_valid": true,
+            "endpoint_score_deltas": {
+              "C": 0.0,
+              "B": 0.0
+            },
+            "r1_sum_delta": 0.0,
+            "p2_affected_sum_delta": 0.0,
+            "B": 0.0,
+            "R": 0.0,
+            "delta_L": 0.0,
+            "r2_accepted": false,
+            "r1_would_accept": false,
+            "p2_would_accept": false,
+            "r1_r2_disagree": false,
+            "hypothetical_ordinary_order": 1,
+            "hypothetical_enlarged_order": 2,
+            "hypothetical_quotient_order": 1,
+            "hypothetical_is_closed": true,
+            "retains_initial_ordinary_group": false,
+            "retains_initial_enlarged_group": false,
+            "breaks_current_ordinary_group": false,
+            "breaks_current_enlarged_group": false
+          },
+          {
+            "label": "sign_flip_e_CD",
+            "family": "CENTRAL_SIGN_FLIP",
+            "edge_cid": "e_CD",
+            "mediator": null,
+            "is_noop": false,
+            "is_noncentral_edit": false,
+            "numerically_valid": true,
+            "endpoint_score_deltas": {
+              "C": 1.0369341969,
+              "D": 1.2465689752
+            },
+            "r1_sum_delta": 2.2835031721,
+            "p2_affected_sum_delta": 2.2835031721,
+            "B": 0.0,
+            "R": 1.9957899976,
+            "delta_L": 1.9957899976,
+            "r2_accepted": false,
+            "r1_would_accept": false,
+            "p2_would_accept": false,
+            "r1_r2_disagree": false,
+            "hypothetical_ordinary_order": 2,
+            "hypothetical_enlarged_order": 2,
+            "hypothetical_quotient_order": 1,
+            "hypothetical_is_closed": true,
+            "retains_initial_ordinary_group": false,
+            "retains_initial_enlarged_group": false,
+            "breaks_current_ordinary_group": false,
+            "breaks_current_enlarged_group": false
+          },
+          {
+            "label": "wedge_sync_e_CD_via_E",
+            "family": "WEDGE_SYNC",
+            "edge_cid": "e_CD",
+            "mediator": "E",
+            "is_noop": true,
+            "is_noncentral_edit": false,
+            "numerically_valid": true,
+            "endpoint_score_deltas": {
+              "C": 0.0,
+              "D": 0.0
+            },
+            "r1_sum_delta": 0.0,
+            "p2_affected_sum_delta": 0.0,
+            "B": 0.0,
+            "R": 0.0,
+            "delta_L": 0.0,
+            "r2_accepted": false,
+            "r1_would_accept": false,
+            "p2_would_accept": false,
+            "r1_r2_disagree": false,
+            "hypothetical_ordinary_order": 1,
+            "hypothetical_enlarged_order": 2,
+            "hypothetical_quotient_order": 1,
+            "hypothetical_is_closed": true,
+            "retains_initial_ordinary_group": false,
+            "retains_initial_enlarged_group": false,
+            "breaks_current_ordinary_group": false,
+            "breaks_current_enlarged_group": false
+          },
+          {
+            "label": "sign_flip_e_DE",
+            "family": "CENTRAL_SIGN_FLIP",
+            "edge_cid": "e_DE",
+            "mediator": null,
+            "is_noop": false,
+            "is_noncentral_edit": false,
+            "numerically_valid": true,
+            "endpoint_score_deltas": {
+              "D": 1.2485569953,
+              "E": 1.5545925684
+            },
+            "r1_sum_delta": 2.8031495638,
+            "p2_affected_sum_delta": 2.8031495638,
+            "B": 0.0,
+            "R": 1.9997691121,
+            "delta_L": 1.9997691121,
+            "r2_accepted": false,
+            "r1_would_accept": false,
+            "p2_would_accept": false,
+            "r1_r2_disagree": false,
+            "hypothetical_ordinary_order": 2,
+            "hypothetical_enlarged_order": 2,
+            "hypothetical_quotient_order": 1,
+            "hypothetical_is_closed": true,
+            "retains_initial_ordinary_group": false,
+            "retains_initial_enlarged_group": false,
+            "breaks_current_ordinary_group": false,
+            "breaks_current_enlarged_group": false
+          },
+          {
+            "label": "wedge_sync_e_DE_via_C",
+            "family": "WEDGE_SYNC",
+            "edge_cid": "e_DE",
+            "mediator": "C",
+            "is_noop": true,
+            "is_noncentral_edit": false,
+            "numerically_valid": true,
+            "endpoint_score_deltas": {
+              "D": 0.0,
+              "E": 0.0
+            },
+            "r1_sum_delta": 0.0,
+            "p2_affected_sum_delta": 0.0,
+            "B": 0.0,
+            "R": 0.0,
+            "delta_L": 0.0,
+            "r2_accepted": false,
+            "r1_would_accept": false,
+            "p2_would_accept": false,
+            "r1_r2_disagree": false,
+            "hypothetical_ordinary_order": 1,
+            "hypothetical_enlarged_order": 2,
+            "hypothetical_quotient_order": 1,
+            "hypothetical_is_closed": true,
+            "retains_initial_ordinary_group": false,
+            "retains_initial_enlarged_group": false,
+            "breaks_current_ordinary_group": false,
+            "breaks_current_enlarged_group": false
+          },
+          {
+            "label": "sign_flip_e_EC",
+            "family": "CENTRAL_SIGN_FLIP",
+            "edge_cid": "e_EC",
+            "mediator": null,
+            "is_noop": false,
+            "is_noncentral_edit": false,
+            "numerically_valid": true,
+            "endpoint_score_deltas": {
+              "C": 1.0372350677,
+              "E": 1.5527620942
+            },
+            "r1_sum_delta": 2.5899971619,
+            "p2_affected_sum_delta": 2.5899971619,
+            "B": 0.0,
+            "R": 1.9964742585,
+            "delta_L": 1.9964742585,
+            "r2_accepted": false,
+            "r1_would_accept": false,
+            "p2_would_accept": false,
+            "r1_r2_disagree": false,
+            "hypothetical_ordinary_order": 2,
+            "hypothetical_enlarged_order": 2,
+            "hypothetical_quotient_order": 1,
+            "hypothetical_is_closed": true,
+            "retains_initial_ordinary_group": false,
+            "retains_initial_enlarged_group": false,
+            "breaks_current_ordinary_group": false,
+            "breaks_current_enlarged_group": false
+          },
+          {
+            "label": "wedge_sync_e_EC_via_D",
+            "family": "WEDGE_SYNC",
+            "edge_cid": "e_EC",
+            "mediator": "D",
+            "is_noop": true,
+            "is_noncentral_edit": false,
+            "numerically_valid": true,
+            "endpoint_score_deltas": {
+              "C": 0.0,
+              "E": 0.0
+            },
+            "r1_sum_delta": 0.0,
+            "p2_affected_sum_delta": 0.0,
+            "B": 0.0,
+            "R": 0.0,
+            "delta_L": 0.0,
+            "r2_accepted": false,
+            "r1_would_accept": false,
+            "p2_would_accept": false,
+            "r1_r2_disagree": false,
+            "hypothetical_ordinary_order": 1,
+            "hypothetical_enlarged_order": 2,
+            "hypothetical_quotient_order": 1,
+            "hypothetical_is_closed": true,
+            "retains_initial_ordinary_group": false,
+            "retains_initial_enlarged_group": false,
+            "breaks_current_ordinary_group": false,
+            "breaks_current_enlarged_group": false
+          }
+        ]
+      }
+    },
+    "sweep_trace": [
+      {
+        "sweep": 1,
+        "drive_angle_deg": 0.0,
+        "internal_mismatch_mean": 0.006726,
+        "boundary_mismatch_mean": 0.000219,
+        "ordinary_order": 1,
+        "enlarged_order": 2,
+        "quotient_order": 1,
+        "is_closed": true
+      },
+      {
+        "sweep": 2,
+        "drive_angle_deg": 0.0,
+        "internal_mismatch_mean": 0.004437,
+        "boundary_mismatch_mean": 0.000738,
+        "ordinary_order": 1,
+        "enlarged_order": 2,
+        "quotient_order": 1,
+        "is_closed": true
+      },
+      {
+        "sweep": 3,
+        "drive_angle_deg": 0.0,
+        "internal_mismatch_mean": 0.003093,
+        "boundary_mismatch_mean": 0.001397,
+        "ordinary_order": 1,
+        "enlarged_order": 2,
+        "quotient_order": 1,
+        "is_closed": true
+      },
+      {
+        "sweep": 4,
+        "drive_angle_deg": 0.0,
+        "internal_mismatch_mean": 0.002162,
+        "boundary_mismatch_mean": 0.002208,
+        "ordinary_order": 1,
+        "enlarged_order": 2,
+        "quotient_order": 1,
+        "is_closed": true
+      },
+      {
+        "sweep": 5,
+        "drive_angle_deg": 0.0,
+        "internal_mismatch_mean": 0.001672,
+        "boundary_mismatch_mean": 0.002918,
+        "ordinary_order": 1,
+        "enlarged_order": 2,
+        "quotient_order": 1,
+        "is_closed": true
+      },
+      {
+        "sweep": 6,
+        "drive_angle_deg": 0.0,
+        "internal_mismatch_mean": 0.001426,
+        "boundary_mismatch_mean": 0.003027,
+        "ordinary_order": 1,
+        "enlarged_order": 2,
+        "quotient_order": 1,
+        "is_closed": true
+      },
+      {
+        "sweep": 7,
+        "drive_angle_deg": 0.0,
+        "internal_mismatch_mean": 0.001281,
+        "boundary_mismatch_mean": 0.003125,
+        "ordinary_order": 1,
+        "enlarged_order": 2,
+        "quotient_order": 1,
+        "is_closed": true
+      },
+      {
+        "sweep": 8,
+        "drive_angle_deg": 0.0,
+        "internal_mismatch_mean": 0.001401,
+        "boundary_mismatch_mean": 0.002629,
+        "ordinary_order": 1,
+        "enlarged_order": 2,
+        "quotient_order": 1,
+        "is_closed": true
+      },
+      {
+        "sweep": 9,
+        "drive_angle_deg": 0.0,
+        "internal_mismatch_mean": 0.001243,
+        "boundary_mismatch_mean": 0.002978,
+        "ordinary_order": 1,
+        "enlarged_order": 2,
+        "quotient_order": 1,
+        "is_closed": true
+      },
+      {
+        "sweep": 10,
+        "drive_angle_deg": 0.0,
+        "internal_mismatch_mean": 0.001268,
+        "boundary_mismatch_mean": 0.002817,
+        "ordinary_order": 1,
+        "enlarged_order": 2,
+        "quotient_order": 1,
+        "is_closed": true
+      },
+      {
+        "sweep": 11,
+        "drive_angle_deg": 0.0,
+        "internal_mismatch_mean": 0.001282,
+        "boundary_mismatch_mean": 0.002735,
+        "ordinary_order": 1,
+        "enlarged_order": 2,
+        "quotient_order": 1,
+        "is_closed": true
+      },
+      {
+        "sweep": 12,
+        "drive_angle_deg": 0.0,
+        "internal_mismatch_mean": 0.001295,
+        "boundary_mismatch_mean": 0.002663,
+        "ordinary_order": 1,
+        "enlarged_order": 2,
+        "quotient_order": 1,
+        "is_closed": true
+      }
+    ],
+    "final_state_sha256": "90a94799454025755225a4314228c2ac56c726d3d423b6385a283da9e99c4796"
+  },
+  "witness": {
+    "arm_id": "prim_Butterfly_5V_G5_binary_icosahedral_2I_s101_undriven",
+    "metadata": {
+      "carrier_name": "Butterfly_5V",
+      "group_family": "G5_binary_icosahedral_2I",
+      "seed_id": 101,
+      "default_root": "C",
+      "default_tree_edges": [
+        "e_CA",
+        "e_BC",
+        "e_CD",
+        "e_EC"
+      ],
+      "contact_specs": [
+        [
+          "ext_A",
+          "A",
+          "c_ext_A"
+        ],
+        [
+          "ext_D",
+          "D",
+          "c_ext_D"
+        ]
+      ],
+      "layout_note": "tree_edges=(e_CA,e_BC,e_CD,e_EC)=1; chords=(e_AB=g1, e_DE=g2)",
+      "generator_half_angles_deg": [
+        36.0,
+        36.0
+      ],
+      "initial_internal_mismatch_mean": 0.077487,
+      "initial_internal_mismatch_max": 0.288809,
+      "arm_id": "prim_Butterfly_5V_G5_binary_icosahedral_2I_s101_undriven",
+      "cohort": "primary_grid",
+      "driven": false,
+      "policy": "R2",
+      "mode_bank": "M_fine",
+      "transport_bank": "T_full",
+      "memory_gamma": 0.0,
+      "memory_eta": 0.0,
+      "memory_tag": "none",
+      "prerelax_sweeps": 0,
+      "n_sweeps": 12,
+      "record_witness": true
+    },
+    "initial_snapshot": {
+      "internal_vertices": [
+        "C",
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "external_vertices": [
+        "ext_A",
+        "ext_D"
+      ],
+      "modes": {
+        "C": [
+          0.9992859306870141,
+          -0.009708787547068703,
+          -0.03119224347122774,
+          0.01898452323829943
+        ],
+        "A": [
+          0.9875486776987259,
+          -0.073350153474617,
+          0.012075908839618657,
+          0.13864175628736586
+        ],
+        "B": [
+          0.998322476801024,
+          0.0033495789818833084,
+          0.04186077667199337,
+          -0.039858349325210124
+        ],
+        "D": [
+          0.9925239361148412,
+          -0.027161387687665677,
+          -0.026498207891665862,
+          -0.11600146652742302
+        ],
+        "E": [
+          0.9967426643499205,
+          0.07454761080070917,
+          0.022189508652785093,
+          0.02131526434918309
+        ],
+        "ext_A": [
+          0.9875486776987259,
+          -0.073350153474617,
+          0.012075908839618657,
+          0.13864175628736586
+        ],
+        "ext_D": [
+          0.9925239361148412,
+          -0.027161387687665677,
+          -0.026498207891665862,
+          -0.11600146652742302
+        ]
+      },
+      "external_frames": {
+        "ext_A": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "ext_D": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "edges": [
+        {
+          "cid": "e_CA",
+          "u": "C",
+          "v": "A",
+          "u_to_v": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "is_external_contact": false
+        },
+        {
+          "cid": "e_AB",
+          "u": "A",
+          "v": "B",
+          "u_to_v": [
+            0.8090169943749475,
+            0.0,
+            0.30901699437494745,
+            0.5
+          ],
+          "is_external_contact": false
+        },
+        {
+          "cid": "e_BC",
+          "u": "B",
+          "v": "C",
+          "u_to_v": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "is_external_contact": false
+        },
+        {
+          "cid": "e_CD",
+          "u": "C",
+          "v": "D",
+          "u_to_v": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "is_external_contact": false
+        },
+        {
+          "cid": "e_DE",
+          "u": "D",
+          "v": "E",
+          "u_to_v": [
+            0.8090169943749475,
+            0.0,
+            -0.30901699437494745,
+            0.5
+          ],
+          "is_external_contact": false
+        },
+        {
+          "cid": "e_EC",
+          "u": "E",
+          "v": "C",
+          "u_to_v": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "is_external_contact": false
+        },
+        {
+          "cid": "c_ext_A",
+          "u": "ext_A",
+          "v": "A",
+          "u_to_v": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "is_external_contact": true
+        },
+        {
+          "cid": "c_ext_D",
+          "u": "ext_D",
+          "v": "D",
+          "u_to_v": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "is_external_contact": true
+        }
+      ],
+      "memory": {},
+      "canonical_sha256": "93ac5d8f886cbbf04c72092a64c1b4614be8413388f9d39a14db36e7773e00e8"
+    },
+    "n_events": 74,
+    "events": [
+      {
+        "op": "BOUNDARY_DRIVE",
+        "sweep": 1,
+        "angle_deg": 0.0,
+        "ext_modes": {
+          "ext_A": [
+            0.9875486776987259,
+            -0.073350153474617,
+            0.012075908839618657,
+            0.13864175628736586
+          ],
+          "ext_D": [
+            0.9925239361148412,
+            -0.027161387687665677,
+            -0.026498207891665862,
+            -0.11600146652742302
+          ]
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 1,
+        "kind": "TRANSPORT",
+        "family": "WEDGE_SYNC",
+        "label": "wedge_sync_e_DE_via_C",
+        "mode_updates": [],
+        "transport_updates": [
+          [
+            "e_DE",
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ]
+        ],
+        "memory_updates": [],
+        "diag": {
+          "ord_after": 10,
+          "enl_after": 10
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 1,
+        "kind": "MODE",
+        "family": "NEIGHBOR_INTERP",
+        "label": "nbr_e_CA_a0.15",
+        "mode_updates": [
+          [
+            "A",
+            [
+              0.9905969829834744,
+              -0.06388699789431468,
+              0.0055929565047914106,
+              0.12085026951407861
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -0.00553262,
+          "p2_sum": -0.01251003
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 1,
+        "kind": "MODE",
+        "family": "NEIGHBOR_INTERP",
+        "label": "nbr_e_CD_a0.15",
+        "mode_updates": [
+          [
+            "D",
+            [
+              0.9947180140236992,
+              -0.024572641886000206,
+              -0.02723461466323456,
+              -0.09586727080518777
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -0.00130504,
+          "p2_sum": -0.00276838
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 1,
+        "kind": "MODE",
+        "family": "NEIGHBOR_INTERP",
+        "label": "nbr_e_DE_a0.15",
+        "mode_updates": [
+          [
+            "E",
+            [
+              0.998094900013532,
+              0.059778751462737256,
+              0.014800445484979259,
+              0.0037440958828639666
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -0.00167543,
+          "p2_sum": -0.002864
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 1,
+        "kind": "MODE",
+        "family": "NEIGHBOR_INTERP",
+        "label": "nbr_e_AB_a0.15",
+        "mode_updates": [
+          [
+            "B",
+            [
+              0.9949559786905603,
+              0.00028676839456408,
+              0.08024827580024235,
+              0.06018913907745695
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -0.02977869,
+          "p2_sum": -0.05283991
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 1,
+        "kind": "MODE",
+        "family": "NEIGHBOR_INTERP",
+        "label": "nbr_e_CA_a0.15",
+        "mode_updates": [
+          [
+            "C",
+            [
+              0.9989217272740498,
+              -0.0178523029861415,
+              -0.025698624100091185,
+              0.034296629240817514
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -0.00010962,
+          "p2_sum": -0.0001774
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 1,
+        "kind": "TRANSPORT",
+        "family": "WEDGE_SYNC",
+        "label": "wedge_sync_e_AB_via_C",
+        "mode_updates": [],
+        "transport_updates": [
+          [
+            "e_AB",
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ]
+        ],
+        "memory_updates": [],
+        "diag": {
+          "ord_after": 1,
+          "enl_after": 2
+        }
+      },
+      {
+        "op": "BOUNDARY_DRIVE",
+        "sweep": 2,
+        "angle_deg": 0.0,
+        "ext_modes": {
+          "ext_A": [
+            0.9875486776987259,
+            -0.073350153474617,
+            0.012075908839618657,
+            0.13864175628736586
+          ],
+          "ext_D": [
+            0.9925239361148412,
+            -0.027161387687665677,
+            -0.026498207891665862,
+            -0.11600146652742302
+          ]
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 2,
+        "kind": "MODE",
+        "family": "NEIGHBOR_INTERP",
+        "label": "nbr_e_CD_a0.15",
+        "mode_updates": [
+          [
+            "D",
+            [
+              0.9964295355095191,
+              -0.023590182574518,
+              -0.027033543090158693,
+              -0.07642559517843153
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -0.00091093,
+          "p2_sum": -0.00200367
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 2,
+        "kind": "MODE",
+        "family": "NEIGHBOR_INTERP",
+        "label": "nbr_e_CA_a0.15",
+        "mode_updates": [
+          [
+            "A",
+            [
+              0.9925203647180101,
+              -0.057020553630650984,
+              0.0008998310781990714,
+              0.10794059656919228
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -0.00045012,
+          "p2_sum": -0.00100076
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 2,
+        "kind": "MODE",
+        "family": "NEIGHBOR_INTERP",
+        "label": "nbr_e_BC_a0.15",
+        "mode_updates": [
+          [
+            "C",
+            [
+              0.9991067673442915,
+              -0.015143263104382243,
+              -0.009814250114900712,
+              0.03821033268729174
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -0.00043019,
+          "p2_sum": -0.0011597
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 2,
+        "kind": "MODE",
+        "family": "NEIGHBOR_INTERP",
+        "label": "nbr_e_DE_a0.15",
+        "mode_updates": [
+          [
+            "E",
+            [
+              0.9988089755337456,
+              0.047319075664373295,
+              0.008533582358019045,
+              -0.008289357251191098
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -0.00087062,
+          "p2_sum": -0.00149813
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 2,
+        "kind": "MODE",
+        "family": "NEIGHBOR_INTERP",
+        "label": "nbr_e_AB_a0.15",
+        "mode_updates": [
+          [
+            "B",
+            [
+              0.9953438847997169,
+              -0.008315622938338811,
+              0.0683977705973994,
+              0.06740286629113641
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -0.00085395,
+          "p2_sum": -0.00144928
+        }
+      },
+      {
+        "op": "BOUNDARY_DRIVE",
+        "sweep": 3,
+        "angle_deg": 0.0,
+        "ext_modes": {
+          "ext_A": [
+            0.9875486776987259,
+            -0.073350153474617,
+            0.012075908839618657,
+            0.13864175628736586
+          ],
+          "ext_D": [
+            0.9925239361148412,
+            -0.027161387687665677,
+            -0.026498207891665862,
+            -0.11600146652742302
+          ]
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 3,
+        "kind": "MODE",
+        "family": "NEIGHBOR_INTERP",
+        "label": "nbr_e_CD_a0.15",
+        "mode_updates": [
+          [
+            "D",
+            [
+              0.9976911731847294,
+              -0.022342404772292483,
+              -0.024471744845313313,
+              -0.05928130904842746
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -0.00056257,
+          "p2_sum": -0.00134025
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 3,
+        "kind": "MODE",
+        "family": "NEIGHBOR_INTERP",
+        "label": "nbr_e_BC_a0.15",
+        "mode_updates": [
+          [
+            "C",
+            [
+              0.9989901516362703,
+              -0.014125449085465092,
+              0.0019184129576887336,
+              0.042608312728849886
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -0.0001183,
+          "p2_sum": -0.00034742
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 3,
+        "kind": "MODE",
+        "family": "NEIGHBOR_INTERP",
+        "label": "nbr_e_CA_a0.15",
+        "mode_updates": [
+          [
+            "A",
+            [
+              0.9938806481188203,
+              -0.05060613645834401,
+              0.0010530313753157143,
+              0.09817926141805979
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -0.00025804,
+          "p2_sum": -0.00064702
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 3,
+        "kind": "MODE",
+        "family": "NEIGHBOR_INTERP",
+        "label": "nbr_e_DE_a0.15",
+        "mode_updates": [
+          [
+            "E",
+            [
+              0.9991856581919474,
+              0.03688995112107795,
+              0.003584736229848683,
+              -0.015946837804770124
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -0.00045847,
+          "p2_sum": -0.00079261
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 3,
+        "kind": "MODE",
+        "family": "NEIGHBOR_INTERP",
+        "label": "nbr_e_AB_a0.15",
+        "mode_updates": [
+          [
+            "B",
+            [
+              0.9955861217898304,
+              -0.014666001610784843,
+              0.05832310819365224,
+              0.07205274142507696
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -0.00050723,
+          "p2_sum": -0.00086203
+        }
+      },
+      {
+        "op": "BOUNDARY_DRIVE",
+        "sweep": 4,
+        "angle_deg": 0.0,
+        "ext_modes": {
+          "ext_A": [
+            0.9875486776987259,
+            -0.073350153474617,
+            0.012075908839618657,
+            0.13864175628736586
+          ],
+          "ext_D": [
+            0.9925239361148412,
+            -0.027161387687665677,
+            -0.026498207891665862,
+            -0.11600146652742302
+          ]
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 4,
+        "kind": "MODE",
+        "family": "NEIGHBOR_INTERP",
+        "label": "nbr_e_AB_a0.15",
+        "mode_updates": [
+          [
+            "B",
+            [
+              0.9956640410213692,
+              -0.020063747078899633,
+              0.04974927231197756,
+              0.07599719320198554
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -0.00034538,
+          "p2_sum": -0.00058896
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 4,
+        "kind": "MODE",
+        "family": "NEIGHBOR_INTERP",
+        "label": "nbr_e_CD_a0.15",
+        "mode_updates": [
+          [
+            "D",
+            [
+              0.9985959047313604,
+              -0.021124878734880167,
+              -0.020527814047382586,
+              -0.04402916536375012
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -0.00031584,
+          "p2_sum": -0.0008665
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 4,
+        "kind": "MODE",
+        "family": "NEIGHBOR_INTERP",
+        "label": "nbr_e_DE_a0.15",
+        "mode_updates": [
+          [
+            "E",
+            [
+              0.9993989856834241,
+              0.028196241118008815,
+              -3.2156021954271e-05,
+              -0.020165276287429403
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -0.00026893,
+          "p2_sum": -0.00046294
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 4,
+        "kind": "MODE",
+        "family": "NEIGHBOR_INTERP",
+        "label": "nbr_e_CD_a0.15",
+        "mode_updates": [
+          [
+            "C",
+            [
+              0.9994446246040576,
+              -0.015183166092216963,
+              -0.0014492658641450846,
+              0.029627916665294338
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -7.058e-05,
+          "p2_sum": -0.00015915
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 4,
+        "kind": "MODE",
+        "family": "NEIGHBOR_INTERP",
+        "label": "nbr_e_CA_a0.15",
+        "mode_updates": [
+          [
+            "A",
+            [
+              0.995095388841395,
+              -0.04531000013448181,
+              0.0006779457768179172,
+              0.0879301505965381
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -0.00013097,
+          "p2_sum": -0.00039922
+        }
+      },
+      {
+        "op": "BOUNDARY_DRIVE",
+        "sweep": 5,
+        "angle_deg": 0.0,
+        "ext_modes": {
+          "ext_A": [
+            0.9875486776987259,
+            -0.073350153474617,
+            0.012075908839618657,
+            0.13864175628736586
+          ],
+          "ext_D": [
+            0.9925239361148412,
+            -0.027161387687665677,
+            -0.026498207891665862,
+            -0.11600146652742302
+          ]
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 5,
+        "kind": "MODE",
+        "family": "NEIGHBOR_INTERP",
+        "label": "nbr_e_AB_a0.15",
+        "mode_updates": [
+          [
+            "B",
+            [
+              0.9957811468829075,
+              -0.02385553394211627,
+              0.042397191036383126,
+              0.07780295113376093
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -0.00022718,
+          "p2_sum": -0.00038552
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 5,
+        "kind": "MODE",
+        "family": "NEIGHBOR_INTERP",
+        "label": "nbr_e_CA_a0.15",
+        "mode_updates": [
+          [
+            "A",
+            [
+              0.9960227656110353,
+              -0.040802240097303884,
+              0.0003589631366184076,
+              0.07920668363877614
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -2.391e-05,
+          "p2_sum": -0.00018524
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 5,
+        "kind": "MODE",
+        "family": "NEIGHBOR_INTERP",
+        "label": "nbr_e_DE_a0.15",
+        "mode_updates": [
+          [
+            "E",
+            [
+              0.9994966394120176,
+              0.020802612805183432,
+              -0.003107182792963316,
+              -0.023750042518949917
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -0.00019441,
+          "p2_sum": -0.00033465
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 5,
+        "kind": "MODE",
+        "family": "NEIGHBOR_INTERP",
+        "label": "nbr_e_EC_a0.15",
+        "mode_updates": [
+          [
+            "C",
+            [
+              0.9997167539441167,
+              -0.009787887194651804,
+              -0.0016984024644926964,
+              0.02162694099432008
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -3.34e-06,
+          "p2_sum": -1.447e-05
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 5,
+        "kind": "MODE",
+        "family": "NEIGHBOR_INTERP",
+        "label": "nbr_e_CD_a0.15",
+        "mode_updates": [
+          [
+            "D",
+            [
+              0.9990694790981924,
+              -0.019430270449079193,
+              -0.017708816452513824,
+              -0.03419120273686542
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -3.43e-05,
+          "p2_sum": -0.00025613
+        }
+      },
+      {
+        "op": "BOUNDARY_DRIVE",
+        "sweep": 6,
+        "angle_deg": 0.0,
+        "ext_modes": {
+          "ext_A": [
+            0.9875486776987259,
+            -0.073350153474617,
+            0.012075908839618657,
+            0.13864175628736586
+          ],
+          "ext_D": [
+            0.9925239361148412,
+            -0.027161387687665677,
+            -0.026498207891665862,
+            -0.11600146652742302
+          ]
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 6,
+        "kind": "MODE",
+        "family": "NEIGHBOR_INTERP",
+        "label": "nbr_e_AB_a0.15",
+        "mode_updates": [
+          [
+            "B",
+            [
+              0.9959479645988256,
+              -0.02640100119910949,
+              0.03609618928395051,
+              0.07802374040199697
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -0.00016428,
+          "p2_sum": -0.00027703
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 6,
+        "kind": "MODE",
+        "family": "NEIGHBOR_INTERP",
+        "label": "nbr_e_DE_a0.15",
+        "mode_updates": [
+          [
+            "E",
+            [
+              0.9995562627806845,
+              0.01476950807807065,
+              -0.005298083492068624,
+              -0.02531934988016014
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -0.00011928,
+          "p2_sum": -0.00020419
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 6,
+        "kind": "MODE",
+        "family": "NEIGHBOR_INTERP",
+        "label": "nbr_e_CA_a0.15",
+        "mode_updates": [
+          [
+            "C",
+            [
+              0.9994363575267204,
+              -0.014443995707675936,
+              -0.0013901783332671686,
+              0.030272192618308137
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -1.301e-05,
+          "p2_sum": -2.597e-05
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 6,
+        "kind": "MODE",
+        "family": "NEIGHBOR_INTERP",
+        "label": "nbr_e_AB_a0.15",
+        "mode_updates": [
+          [
+            "A",
+            [
+              0.9961059103547808,
+              -0.038645715317942995,
+              0.005720088944465838,
+              0.07903672960279469
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -5.258e-05,
+          "p2_sum": -0.00012913
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 6,
+        "kind": "MODE",
+        "family": "NEIGHBOR_INTERP",
+        "label": "nbr_e_DE_a0.15",
+        "mode_updates": [
+          [
+            "D",
+            [
+              0.9992318475751635,
+              -0.014301582511972923,
+              -0.015848623686235557,
+              -0.032863363437583316
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -3.449e-05,
+          "p2_sum": -0.00012451
+        }
+      },
+      {
+        "op": "BOUNDARY_DRIVE",
+        "sweep": 7,
+        "angle_deg": 0.0,
+        "ext_modes": {
+          "ext_A": [
+            0.9875486776987259,
+            -0.073350153474617,
+            0.012075908839618657,
+            0.13864175628736586
+          ],
+          "ext_D": [
+            0.9925239361148412,
+            -0.027161387687665677,
+            -0.026498207891665862,
+            -0.11600146652742302
+          ]
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 7,
+        "kind": "MODE",
+        "family": "LOCAL_RESULTANT",
+        "label": "res_a0.50",
+        "mode_updates": [
+          [
+            "C",
+            [
+              0.9995022515971174,
+              -0.015309368466361679,
+              0.0018933864489808125,
+              0.027518854939999705
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -2.294e-05,
+          "p2_sum": -5.977e-05
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 7,
+        "kind": "MODE",
+        "family": "NEIGHBOR_INTERP",
+        "label": "nbr_e_DE_a0.15",
+        "mode_updates": [
+          [
+            "E",
+            [
+              0.999572182994783,
+              0.010409517049878915,
+              -0.006881109110590792,
+              -0.02645266102380632
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -6.303e-05,
+          "p2_sum": -0.0001078
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 7,
+        "kind": "MODE",
+        "family": "NEIGHBOR_INTERP",
+        "label": "nbr_e_DE_a0.15",
+        "mode_updates": [
+          [
+            "D",
+            [
+              0.9993295497444512,
+              -0.010595412204966227,
+              -0.014504173600474313,
+              -0.03190324741976355
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -4.98e-06,
+          "p2_sum": -5.281e-05
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 7,
+        "kind": "MODE",
+        "family": "NEIGHBOR_INTERP",
+        "label": "nbr_e_AB_a0.15",
+        "mode_updates": [
+          [
+            "B",
+            [
+              0.9960398355697997,
+              -0.0282396413255103,
+              0.0315419332840877,
+              0.07818104028851855
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -8.826e-05,
+          "p2_sum": -0.00014861
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 7,
+        "kind": "MODE",
+        "family": "NEIGHBOR_INTERP",
+        "label": "nbr_e_AB_a0.15",
+        "mode_updates": [
+          [
+            "A",
+            [
+              0.9961452663633305,
+              -0.03708663844534063,
+              0.009593840086335842,
+              0.07891227903914583
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -2.019e-05,
+          "p2_sum": -5.992e-05
+        }
+      },
+      {
+        "op": "BOUNDARY_DRIVE",
+        "sweep": 8,
+        "angle_deg": 0.0,
+        "ext_modes": {
+          "ext_A": [
+            0.9875486776987259,
+            -0.073350153474617,
+            0.012075908839618657,
+            0.13864175628736586
+          ],
+          "ext_D": [
+            0.9925239361148412,
+            -0.027161387687665677,
+            -0.026498207891665862,
+            -0.11600146652742302
+          ]
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 8,
+        "kind": "MODE",
+        "family": "NEIGHBOR_INTERP",
+        "label": "nbr_e_AB_a0.15",
+        "mode_updates": [
+          [
+            "A",
+            [
+              0.9961650493832024,
+              -0.03576086678048389,
+              0.012886514561468065,
+              0.07880540931260689
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -6.87e-06,
+          "p2_sum": -3.333e-05
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 8,
+        "kind": "MODE",
+        "family": "NEIGHBOR_INTERP",
+        "label": "nbr_e_AB_a0.15",
+        "mode_updates": [
+          [
+            "B",
+            [
+              0.9960843355624519,
+              -0.029368583411777005,
+              0.028744362626946962,
+              0.0782767166701869
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -3.846e-05,
+          "p2_sum": -6.431e-05
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 8,
+        "kind": "MODE",
+        "family": "LOCAL_RESULTANT",
+        "label": "res_a0.50",
+        "mode_updates": [
+          [
+            "C",
+            [
+              0.9995272958102117,
+              -0.015833539709624138,
+              0.003481864235031628,
+              0.026122032310638033
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -5.7e-06,
+          "p2_sum": -1.468e-05
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 8,
+        "kind": "MODE",
+        "family": "NEIGHBOR_INTERP",
+        "label": "nbr_e_DE_a0.15",
+        "mode_updates": [
+          [
+            "E",
+            [
+              0.9995695032834371,
+              0.007259022507006058,
+              -0.008024839460277431,
+              -0.027271168834182378
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -3.174e-05,
+          "p2_sum": -5.442e-05
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 8,
+        "kind": "MODE",
+        "family": "NEIGHBOR_INTERP",
+        "label": "nbr_c_ext_D_a0.15",
+        "mode_updates": [
+          [
+            "D",
+            [
+              0.9987887321443543,
+              -0.013086598032595608,
+              -0.01631111797490381,
+              -0.04453938620833433
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -2.59e-06,
+          "p2_sum": 0.00023164
+        }
+      },
+      {
+        "op": "BOUNDARY_DRIVE",
+        "sweep": 9,
+        "angle_deg": 0.0,
+        "ext_modes": {
+          "ext_A": [
+            0.9875486776987259,
+            -0.073350153474617,
+            0.012075908839618657,
+            0.13864175628736586
+          ],
+          "ext_D": [
+            0.9925239361148412,
+            -0.027161387687665677,
+            -0.026498207891665862,
+            -0.11600146652742302
+          ]
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 9,
+        "kind": "MODE",
+        "family": "NEIGHBOR_INTERP",
+        "label": "nbr_e_AB_a0.15",
+        "mode_updates": [
+          [
+            "B",
+            [
+              0.9961150247765881,
+              -0.0303279916740531,
+              0.026366177267977752,
+              0.07835748229511542
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -2.678e-05,
+          "p2_sum": -4.485e-05
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 9,
+        "kind": "MODE",
+        "family": "NEIGHBOR_INTERP",
+        "label": "nbr_e_CD_a0.15",
+        "mode_updates": [
+          [
+            "D",
+            [
+              0.9992431122501564,
+              -0.013503282466363448,
+              -0.01334676000446817,
+              -0.03395184797088326
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -1e-05,
+          "p2_sum": -0.00020596
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 9,
+        "kind": "MODE",
+        "family": "LOCAL_RESULTANT",
+        "label": "res_a0.50",
+        "mode_updates": [
+          [
+            "A",
+            [
+              0.9959877320513407,
+              -0.037827353228717144,
+              0.013440512310317922,
+              0.07998050749884554
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -6.8e-06,
+          "p2_sum": 1.801e-05
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 9,
+        "kind": "MODE",
+        "family": "LOCAL_RESULTANT",
+        "label": "res_a0.50",
+        "mode_updates": [
+          [
+            "C",
+            [
+              0.999525112289476,
+              -0.017233441187066385,
+              0.004049461181646295,
+              0.025222217818830293
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -3.71e-06,
+          "p2_sum": -7.7e-06
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 9,
+        "kind": "MODE",
+        "family": "NEIGHBOR_INTERP",
+        "label": "nbr_e_DE_a0.15",
+        "mode_updates": [
+          [
+            "E",
+            [
+              0.9995526693202346,
+              0.004144809971332556,
+              -0.008823411118121087,
+              -0.028274179410478655
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -2.607e-05,
+          "p2_sum": -4.518e-05
+        }
+      },
+      {
+        "op": "BOUNDARY_DRIVE",
+        "sweep": 10,
+        "angle_deg": 0.0,
+        "ext_modes": {
+          "ext_A": [
+            0.9875486776987259,
+            -0.073350153474617,
+            0.012075908839618657,
+            0.13864175628736586
+          ],
+          "ext_D": [
+            0.9925239361148412,
+            -0.027161387687665677,
+            -0.026498207891665862,
+            -0.11600146652742302
+          ]
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 10,
+        "kind": "MODE",
+        "family": "LOCAL_RESULTANT",
+        "label": "res_a0.50",
+        "mode_updates": [
+          [
+            "C",
+            [
+              0.9995193236943065,
+              -0.018323319514246393,
+              0.004233247996077021,
+              0.024646645513308033
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -1.86e-06,
+          "p2_sum": -3.47e-06
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 10,
+        "kind": "MODE",
+        "family": "NEIGHBOR_INTERP",
+        "label": "nbr_e_AB_a0.15",
+        "mode_updates": [
+          [
+            "B",
+            [
+              0.9961102801218792,
+              -0.031453349001759855,
+              0.024427679412051873,
+              0.07860206836099765
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -1.502e-05,
+          "p2_sum": -2.558e-05
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 10,
+        "kind": "MODE",
+        "family": "NEIGHBOR_INTERP",
+        "label": "nbr_e_DE_a0.15",
+        "mode_updates": [
+          [
+            "E",
+            [
+              0.9995294458869223,
+              0.0014976308822456875,
+              -0.009502134100641855,
+              -0.029126506042707886
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -1.73e-05,
+          "p2_sum": -3.019e-05
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 10,
+        "kind": "MODE",
+        "family": "LOCAL_RESULTANT",
+        "label": "res_a0.50",
+        "mode_updates": [
+          [
+            "A",
+            [
+              0.9958924354015688,
+              -0.039463793231424044,
+              0.01351931750362645,
+              0.08036226843460562
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -3.23e-06,
+          "p2_sum": 1.172e-05
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 10,
+        "kind": "MODE",
+        "family": "LOCAL_RESULTANT",
+        "label": "res_a0.50",
+        "mode_updates": [
+          [
+            "D",
+            [
+              0.9991405864484005,
+              -0.014096397020353679,
+              -0.011977711309025328,
+              -0.037093321964856804
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -1.381e-05,
+          "p2_sum": 2.715e-05
+        }
+      },
+      {
+        "op": "BOUNDARY_DRIVE",
+        "sweep": 11,
+        "angle_deg": 0.0,
+        "ext_modes": {
+          "ext_A": [
+            0.9875486776987259,
+            -0.073350153474617,
+            0.012075908839618657,
+            0.13864175628736586
+          ],
+          "ext_D": [
+            0.9925239361148412,
+            -0.027161387687665677,
+            -0.026498207891665862,
+            -0.11600146652742302
+          ]
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 11,
+        "kind": "MODE",
+        "family": "LOCAL_RESULTANT",
+        "label": "res_a0.50",
+        "mode_updates": [
+          [
+            "D",
+            [
+              0.9990847878219784,
+              -0.014392890754805144,
+              -0.011293131552080905,
+              -0.03866389295169401
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -3.49e-06,
+          "p2_sum": 1.942e-05
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 11,
+        "kind": "MODE",
+        "family": "NEIGHBOR_INTERP",
+        "label": "nbr_e_DE_a0.15",
+        "mode_updates": [
+          [
+            "E",
+            [
+              0.9994848493633626,
+              -0.0008859669552113117,
+              -0.009770999790123764,
+              -0.030557789821124694
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -3.56e-06,
+          "p2_sum": -8.1e-06
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 11,
+        "kind": "MODE",
+        "family": "NEIGHBOR_INTERP",
+        "label": "nbr_e_AB_a0.15",
+        "mode_updates": [
+          [
+            "B",
+            [
+              0.99608943400366,
+              -0.032655303484416705,
+              0.022791695823574376,
+              0.07886703507863473
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -8.87e-06,
+          "p2_sum": -1.548e-05
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 11,
+        "kind": "MODE",
+        "family": "LOCAL_RESULTANT",
+        "label": "res_a0.50",
+        "mode_updates": [
+          [
+            "A",
+            [
+              0.9958357321018297,
+              -0.040482391262059145,
+              0.013285598252013933,
+              0.08059692020173359
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -1.31e-06,
+          "p2_sum": 8.68e-06
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 11,
+        "kind": "MODE",
+        "family": "LOCAL_RESULTANT",
+        "label": "res_a0.50",
+        "mode_updates": [
+          [
+            "C",
+            [
+              0.9995081094823535,
+              -0.020234476259275238,
+              0.003996793596505508,
+              0.0236247897444898
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -5.7e-06,
+          "p2_sum": -1.193e-05
+        }
+      },
+      {
+        "op": "BOUNDARY_DRIVE",
+        "sweep": 12,
+        "angle_deg": 0.0,
+        "ext_modes": {
+          "ext_A": [
+            0.9875486776987259,
+            -0.073350153474617,
+            0.012075908839618657,
+            0.13864175628736586
+          ],
+          "ext_D": [
+            0.9925239361148412,
+            -0.027161387687665677,
+            -0.026498207891665862,
+            -0.11600146652742302
+          ]
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 12,
+        "kind": "MODE",
+        "family": "LOCAL_RESULTANT",
+        "label": "res_a0.50",
+        "mode_updates": [
+          [
+            "A",
+            [
+              0.9958080742239805,
+              -0.04131077153707759,
+              0.013129307688256016,
+              0.08054390569723906
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -8.2e-07,
+          "p2_sum": 4.48e-06
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 12,
+        "kind": "MODE",
+        "family": "NEIGHBOR_INTERP",
+        "label": "nbr_e_DE_a0.15",
+        "mode_updates": [
+          [
+            "E",
+            [
+              0.9994408085309969,
+              -0.002912052051976405,
+              -0.009999479319430552,
+              -0.03177421295789866
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -6.6e-07,
+          "p2_sum": -2.8e-06
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 12,
+        "kind": "MODE",
+        "family": "NEIGHBOR_INTERP",
+        "label": "nbr_e_AB_a0.15",
+        "mode_updates": [
+          [
+            "B",
+            [
+              0.9960580991647044,
+              -0.033953994203141755,
+              0.02134257049644891,
+              0.07911942903391586
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -6.28e-06,
+          "p2_sum": -1.123e-05
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 12,
+        "kind": "MODE",
+        "family": "LOCAL_RESULTANT",
+        "label": "res_a0.50",
+        "mode_updates": [
+          [
+            "D",
+            [
+              0.9990141535349192,
+              -0.015596112809647737,
+              -0.011073083229816679,
+              -0.04006081788884368
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -3.97e-06,
+          "p2_sum": 2.002e-05
+        }
+      },
+      {
+        "op": "LCO_COMMIT",
+        "sweep": 12,
+        "kind": "MODE",
+        "family": "LOCAL_RESULTANT",
+        "label": "res_a0.50",
+        "mode_updates": [
+          [
+            "C",
+            [
+              0.9994939682281867,
+              -0.02186117140385543,
+              0.0036765010880620537,
+              0.02281183903312529
+            ]
+          ]
+        ],
+        "transport_updates": [],
+        "memory_updates": [],
+        "diag": {
+          "r1_sum": -4.09e-06,
+          "p2_sum": -8.34e-06
+        }
+      }
+    ],
+    "final_sha256": "90a94799454025755225a4314228c2ac56c726d3d423b6385a283da9e99c4796"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "python": "C:\\Users\\blaur\\anaconda3\\envs\\glyphnet\\python.exe",
+  "threadpool_info": [
+    {
+      "user_api": "blas",
+      "internal_api": "mkl",
+      "num_threads": 1,
+      "prefix": "mkl_rt",
+      "filepath": "C:\\Users\\blaur\\anaconda3\\envs\\glyphnet\\Library\\bin\\mkl_rt.2.dll",
+      "version": "2025.0-Product",
+      "threading_layer": "intel"
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 1,
+      "prefix": "libiomp",
+      "filepath": "C:\\Users\\blaur\\anaconda3\\envs\\glyphnet\\Library\\bin\\libiomp5md.dll",
+      "version": null
+    }
+  ],
+  "n_environments": 12,
+  "seeds": [
+    700,
+    701,
+    702,
+    703,
+    704,
+    705,
+    706,
+    707,
+    708,
+    709,
+    710,
+    711
+  ],
+  "arms": [
+    "disconnected",
+    "ramp_both",
+    "late_from_peak"
+  ],
+  "n_trials_total": 72,
+  "elapsed_seconds": 126.885
+}

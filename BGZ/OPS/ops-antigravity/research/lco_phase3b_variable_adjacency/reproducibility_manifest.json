@@ -1,0 +1,119 @@
+{
+  "package": "lco_phase3b_variable_adjacency",
+  "file_count": 28,
+  "replayed_ledger_episodes": 16,
+  "files": {
+    "figures/fig1_preflight_and_encounter_funnel.png": {
+      "sha256": "7df22e054aca23b84bb03e23768c2f33483f19b406df38b4db0af6814e4fd23a",
+      "bytes": 108248
+    },
+    "figures/fig2_formation_vs_fixed_twins.png": {
+      "sha256": "e40b85c4161379cd812a83ee5513948c52a5349843218659b8968b7031d63959",
+      "bytes": 143481
+    },
+    "figures/fig3_rotational_retention_four_branches.png": {
+      "sha256": "be6652889e15e2a60b0c461e526d34067bf7ab927dadd5d4b3f10ce5a033b4e7",
+      "bytes": 186063
+    },
+    "figures/fig4_sensitivity_brackets_and_policy_arms.png": {
+      "sha256": "84096075992461e1bce7519c4eefccc046d0d14f608d4af773a0ca41abaa0035",
+      "bytes": 169668
+    },
+    "figures/fig5_postrun_survivor_taxonomy_and_dissolution.png": {
+      "sha256": "fd095ef6b5951cc068760b5c6171e0ff31d91981a7ccc2566b251b9b1778b2c4",
+      "bytes": 54965
+    },
+    "FINAL_REPORT.md": {
+      "sha256": "e62da796df8d372206d4de43d016b994d3ccf01cc2956927ead783eb489ca16d",
+      "bytes": 11489
+    },
+    "fixtures/phase3b_fixtures_and_banks.json": {
+      "sha256": "b9bdd81d38841a8696416d96e333b5b7de88a28d8658e8173f70d8250d1287fd",
+      "bytes": 91141
+    },
+    "lco_p3b_core/__init__.py": {
+      "sha256": "8fcbdc5954c027acf536776b65019e7718382666588e4ac810cedd51b427ac26",
+      "bytes": 249
+    },
+    "lco_p3b_core/experiments_controls.py": {
+      "sha256": "a83a4ae26d3f33b8868b50c3e7ad48194dc8bcb90f77acbe714c0d6390d89f33",
+      "bytes": 17985
+    },
+    "lco_p3b_core/experiments_main.py": {
+      "sha256": "943b15fab943d0cde26e774868dc85510b19a0e817e36797d5f63c45fe5967ce",
+      "bytes": 32484
+    },
+    "lco_p3b_core/operators.py": {
+      "sha256": "524c17e53d83bfc1d941cae0dd3d7ab63269c474f00e2eeece2f9059aa6a5564",
+      "bytes": 58232
+    },
+    "lco_p3b_core/plotting.py": {
+      "sha256": "ea53e96c43fa02cdafab9e9048ef7b2229e0a1383bd88cd0ce9013922023eb60",
+      "bytes": 15676
+    },
+    "lco_p3b_core/postrun_taxonomy.py": {
+      "sha256": "459f71fe1fb9fb1d23c2b6efeba524ad1dd14d3824be9acde4765f6e8149adab",
+      "bytes": 18829
+    },
+    "lco_p3b_core/preflight.py": {
+      "sha256": "e6e54ff378bd3b9e3392300db996f1a0c995293aa6135ce8592d0d33d02268a0",
+      "bytes": 27279
+    },
+    "lco_p3b_core/state.py": {
+      "sha256": "d83a0307b933334be59de8eda8a5754672443b68a2577f71c0f5753a961a1512",
+      "bytes": 60558
+    },
+    "PROTOCOL_PREREGISTRATION.md": {
+      "sha256": "997ab78db4bb879cc20b5e5802d6a6fe421be0fe839af0865f240360d4b3e268",
+      "bytes": 11413
+    },
+    "README.md": {
+      "sha256": "95e7caa0f9f72539be868994c40d25340f04ccc710ad4399440f7d46abd29212",
+      "bytes": 4341
+    },
+    "RESULT_TABLES.md": {
+      "sha256": "a3a02fcdcdd17b14f22c5e26173f0c1376bb429a997a7d5b5bed3e9430668ad4",
+      "bytes": 11942
+    },
+    "results/controls_and_sensitivity.json": {
+      "sha256": "980cc5db329fda46ab806451a4a1b89088e07755ae0252f59f74dc263d71591e",
+      "bytes": 127855
+    },
+    "results/main_ensemble_all_runs.json": {
+      "sha256": "8e4d681276aa5e4cf034a9b78075c6a6bfcd007e3ab40cf914b365a1c4a3d3c8",
+      "bytes": 9435877
+    },
+    "results/main_ensemble_summary.json": {
+      "sha256": "52caeebef573e34b0f45c2989aa85734d954e5cd08e71f82b8cbd3befe653399",
+      "bytes": 77421
+    },
+    "results/phase3b_replayable_ledger.jsonl.gz": {
+      "sha256": "12115d44a42301706732e88dcde025343e171f66fec6c59a428440b8e0877c28",
+      "bytes": 395506
+    },
+    "results/preflight_verification.json": {
+      "sha256": "56bbde65001de1dc095ecfa3ac8385cf80ca63940a24860d6abbf60946004f7e",
+      "bytes": 1802
+    },
+    "run_phase3b_experiments.py": {
+      "sha256": "57d8f90cb5fcea0e42409881a23249ce6c31116b650ad7027cb2a2de4fc98bcc",
+      "bytes": 5498
+    },
+    "SENSITIVITY_AND_CONTROLS.md": {
+      "sha256": "f99568c86d8b5542edf965462f2317c1ecbc6e3c99c4ab867c5445a2b4520420",
+      "bytes": 7792
+    },
+    "tests/test_phase3b_experiments.py": {
+      "sha256": "aefdc571c48e854c457b5d2b1bf6eea35a741eef2df43d4a2a59fba350ab8370",
+      "bytes": 7517
+    },
+    "tests/test_preflight_phase3b.py": {
+      "sha256": "9047fe460584a99c94f7b4be246a0903415adb21c211d96174531416177748bb",
+      "bytes": 1063
+    },
+    "verify_phase3b_package.py": {
+      "sha256": "39a6fafe1cf9b1ab28fc34b685fa7df07fb7f81d1e8d2697124233e4dda93159",
+      "bytes": 3745
+    }
+  }
+}

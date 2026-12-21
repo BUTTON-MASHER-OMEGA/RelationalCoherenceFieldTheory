@@ -1,0 +1,11 @@
+{
+  "elapsed_seconds": 29.884556200006045,
+  "figures": [
+    "fig1_exp_ab_counterfactual_and_witnesses.png",
+    "fig2_exp_c_causal_chains_and_skip_forks.png",
+    "fig3_exp_d_receiving_structure_and_reorientation.png",
+    "fig4_exp_ef_profiles_memory_and_regional_shells.png",
+    "fig5_exp_g_scheduling_trees_and_recurrence.png"
+  ],
+  "all_negative_controls_passed": true
+}

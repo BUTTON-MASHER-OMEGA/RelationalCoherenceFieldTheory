@@ -1,0 +1,80 @@
+{
+  "integer_score_denominator": 144,
+  "states": [
+    {
+      "topology": "path3",
+      "vertices": 3,
+      "edges": 2,
+      "reduced_states": 64,
+      "full_states": 256,
+      "accepted_generating_seeds": 0,
+      "mode_seeds": 0,
+      "transport_seeds": 0,
+      "second_proposals_evaluated": 0,
+      "secondary_pairs": 0
+    },
+    {
+      "topology": "triangle_K3",
+      "vertices": 3,
+      "edges": 3,
+      "reduced_states": 128,
+      "full_states": 512,
+      "accepted_generating_seeds": 0,
+      "mode_seeds": 0,
+      "transport_seeds": 0,
+      "second_proposals_evaluated": 0,
+      "secondary_pairs": 0
+    },
+    {
+      "topology": "path4",
+      "vertices": 4,
+      "edges": 3,
+      "reduced_states": 512,
+      "full_states": 2048,
+      "accepted_generating_seeds": 0,
+      "mode_seeds": 0,
+      "transport_seeds": 0,
+      "second_proposals_evaluated": 0,
+      "secondary_pairs": 0
+    },
+    {
+      "topology": "star4",
+      "vertices": 4,
+      "edges": 3,
+      "reduced_states": 512,
+      "full_states": 2048,
+      "accepted_generating_seeds": 0,
+      "mode_seeds": 0,
+      "transport_seeds": 0,
+      "second_proposals_evaluated": 0,
+      "secondary_pairs": 0
+    },
+    {
+      "topology": "paw4",
+      "vertices": 4,
+      "edges": 4,
+      "reduced_states": 1024,
+      "full_states": 4096,
+      "accepted_generating_seeds": 96,
+      "mode_seeds": 96,
+      "transport_seeds": 0,
+      "second_proposals_evaluated": 1920,
+      "secondary_pairs": 0
+    },
+    {
+      "topology": "star4_plus_tail",
+      "vertices": 5,
+      "edges": 4,
+      "reduced_states": 4096,
+      "full_states": 16384,
+      "accepted_generating_seeds": 384,
+      "mode_seeds": 384,
+      "transport_seeds": 0,
+      "second_proposals_evaluated": 9216,
+      "secondary_pairs": 0
+    }
+  ],
+  "total_full_states": 25344,
+  "symmetry": "Global C4 rotation only, first mode fixed east; each orbit has exactly four states. No topology enumeration or local sign-gauge reduction.",
+  "proposal_coverage": "Every one-vertex replacement by a cardinal direction, including antipodes and no-ops; every central sign flip. Seeds require positive delta_L, strict P1 acceptance and a nonempty outside edge set; second concrete replacements must be accepted in C, rejected in S, and increase an outside edge."
+}

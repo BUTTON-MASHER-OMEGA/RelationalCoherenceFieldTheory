@@ -1,0 +1,5 @@
+# Phase 4G paired pilot plan
+
+Seeds 900?915. Cycle through the two regular and fourteen 3+2 endpoints from 4B batch2081, matching chirality within each seed and alternating its sign. Share the frame draw, core permutation, 32-sweep preconditioned exterior, order and connections. Test 1 and 4 exterior links per core module for 32 sweeps, no dimension restriction. Reset steps to 0.1 at each phase. Release for 80 isolated sweeps. Controls include an isolated core twin and a fixed core with responsive exterior.
+
+Compare mean boundary overlap initially and over the last eight sweeps, fixed-core RMS differential gradient relative to isolated after removing common rotation, live accumulated accepted rotation per core module above isolation and gross positive overlap changes attributable to core moves per contact slot. Check signed balance and sensitivity to aggregating within each link before taking positive parts. Track strict identity and RMS change in ten sorted angles under load and after release. Report paired means, wins and descriptive paired bootstrap intervals over seeds. Exploratory proxies only, no physical work or universal ordering inferred.

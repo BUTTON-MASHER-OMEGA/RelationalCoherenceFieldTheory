@@ -1,0 +1,137 @@
+{
+  "codex_3edge_holonomy_counterexample_rejected": {
+    "equivalent": false,
+    "certified": true,
+    "status": "inequivalent",
+    "reason": "complement_inequivalent_word_trace",
+    "max_edge_inner_diff": 0.0,
+    "max_gram_diff": 0.0,
+    "max_word_trace_diff": 3.4641016151377553,
+    "max_witness_reconstruction_err": null
+  },
+  "codex_3edge_true_gauge_positive_control": {
+    "equivalent": true,
+    "certified": true,
+    "status": "certified_equivalent",
+    "reason": "constructive_local_frame_witness_verified",
+    "max_edge_inner_diff": 2.220446049250313e-16,
+    "max_gram_diff": 4.440892098500626e-16,
+    "max_word_trace_diff": 8.881784197001252e-16,
+    "max_witness_reconstruction_err": 4.440892098500626e-16
+  },
+  "codex_3edge_simultaneous_reflection_positive_control": {
+    "equivalent": true,
+    "certified": true,
+    "status": "certified_equivalent",
+    "reason": "constructive_local_frame_witness_verified",
+    "max_edge_inner_diff": 0.0,
+    "max_gram_diff": 0.0,
+    "max_word_trace_diff": 0.0,
+    "max_witness_reconstruction_err": 3.3306690738754696e-16
+  },
+  "adversarial_validation_all_caught_cleanly": true,
+  "w1_memory_inclusive_labels": {
+    "before": 6.25,
+    "after": 0.0,
+    "delta": -6.25
+  },
+  "witnesses_W1_to_W5": {
+    "W1": {
+      "B": 6.0,
+      "R": 0.0,
+      "delta_L": -6.0,
+      "initiating_B1_delta": -0.9617346938775511,
+      "complete_B1_delta": -5.461734693877551,
+      "affected_total_with_memory_before": 6.25,
+      "affected_total_with_memory_after": 0.0,
+      "accepted_P1_P6": {
+        "P1_initiating_B1": true,
+        "P2_complete_B1": true,
+        "P3_total_relational": true,
+        "P4_P1_and_B_positive": true,
+        "P5_initiating_mean": true,
+        "P6_initiating_pure": true
+      }
+    },
+    "W2": {
+      "B": 5.0,
+      "R": 7.0,
+      "delta_L": 2.0,
+      "initiating_B1_delta": -0.7218934911242606,
+      "complete_B1_delta": -5.331268491124261,
+      "affected_total_with_memory_before": 10.0,
+      "affected_total_with_memory_after": 12.0,
+      "accepted_P1_P6": {
+        "P1_initiating_B1": true,
+        "P2_complete_B1": true,
+        "P3_total_relational": false,
+        "P4_P1_and_B_positive": true,
+        "P5_initiating_mean": false,
+        "P6_initiating_pure": true
+      }
+    },
+    "W3": {
+      "B": 0.0,
+      "R": 0.20000000000000007,
+      "delta_L": 0.20000000000000007,
+      "initiating_B1_delta": -0.008757396449703858,
+      "complete_B1_delta": -0.008757396449703858,
+      "affected_total_with_memory_before": 0.9,
+      "affected_total_with_memory_after": 1.1,
+      "accepted_P1_P6": {
+        "P1_initiating_B1": true,
+        "P2_complete_B1": true,
+        "P3_total_relational": false,
+        "P4_P1_and_B_positive": false,
+        "P5_initiating_mean": false,
+        "P6_initiating_pure": true
+      }
+    },
+    "W4": {
+      "B": 6.0,
+      "R": 4.0,
+      "delta_L": -2.0,
+      "initiating_B1_delta": -0.19834710743801642,
+      "complete_B1_delta": 1.7603305785123968,
+      "affected_total_with_memory_before": 6.0,
+      "affected_total_with_memory_after": 4.0,
+      "accepted_P1_P6": {
+        "P1_initiating_B1": true,
+        "P2_complete_B1": false,
+        "P3_total_relational": true,
+        "P4_P1_and_B_positive": true,
+        "P5_initiating_mean": true,
+        "P6_initiating_pure": true
+      }
+    },
+    "W5": {
+      "B": 0.0,
+      "R": 1.5,
+      "delta_L": 1.5,
+      "initiating_B1_delta": -0.4593750000000001,
+      "complete_B1_delta": 0.8531249999999999,
+      "affected_total_with_memory_before": 1.8,
+      "affected_total_with_memory_after": 1.95,
+      "accepted_P1_P6": {
+        "P1_initiating_B1": true,
+        "P2_complete_B1": false,
+        "P3_total_relational": false,
+        "P4_P1_and_B_positive": false,
+        "P5_initiating_mean": false,
+        "P6_initiating_pure": false
+      }
+    }
+  },
+  "w3_matched_continuation": {
+    "endpoint_totals_by_profile": {
+      "P1_initiating_B1": 21.264999999999997,
+      "P2_complete_B1": 21.264999999999997,
+      "P3_total_relational": 21.435,
+      "P4_P1_and_B_positive": 21.435,
+      "P5_initiating_mean": 21.435,
+      "P6_initiating_pure": 21.264999999999997
+    },
+    "neighbor_bank_newly_accepted_count": 2,
+    "tangent_bank_newly_accepted_count": 6
+  }
+}

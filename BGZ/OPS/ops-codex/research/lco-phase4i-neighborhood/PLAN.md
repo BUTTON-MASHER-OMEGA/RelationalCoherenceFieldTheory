@@ -1,0 +1,7 @@
+# Phase 4I exploratory plan
+
+Use 25 rigid 24-cells, five saved five-module starts. Pair eight seeds (1200 to 1207) across all regular, all 3+2 and two complementary mixed assignments. Randomize starting frames, permutations and handedness independently per group, matched within seed. Generate degree-eight contact graphs of two kinds. One preserves the original four internal links per module and adds a random perfect matching to each other group. The other ignores starting membership entirely. Both are fixed and neither score uses shape labels.
+
+Run 128 full six-direction sweeps, logging accepted movement, per-edge mean overlap and gross increases and decreases across individual contacts. Then test recovery separately by restoring only the original five internal cliques for 96 sweeps. This intervention supplies the original group membership. It cannot demonstrate spontaneous reassembly.
+
+Scan independent of contact graph for both known five-module geometries across starting boundaries, and shared nontrivial left/right rotations as a broader composite screen. Track durations and end censoring. Compare early (1?16) and late (113?128) behavior. Flag unusual cross-edge mean loads and positive changes against the matching graph and window using median plus three scaled median absolute deviations. Look at trajectories, avoid inferring physical work or particles. This is descriptive exploration with repeated templates.

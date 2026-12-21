@@ -1,0 +1,43 @@
+{
+  "analytical_verifications": {
+    "M1_threshold_cell_scope_formula_max_err": 4.440892098500626e-16,
+    "M2_two_mode_barrier_formula_max_err": 4.440892098500626e-16,
+    "M3_fixed_neighbor_K_times_theta_star_convergence_to_3": {
+      "K_4": 1.8588968120474099,
+      "K_16": 2.758148776662007,
+      "K_64": 2.9598650788867427,
+      "K_256": 2.9916136985787407
+    },
+    "M4_memory_quadratic_margin_max_err": 0.0,
+    "M5_resolution_window_K64_4deg_accepted_8deg_rejected": {
+      "accepted_4deg": true,
+      "accepted_8deg": false
+    }
+  },
+  "negative_controls": {
+    "total_controls": 20,
+    "all_twenty_controls_passed": true,
+    "controls": {
+      "NC01_ulp_noise_rejected": true,
+      "NC02_single_counted_vs_double_counted_stars": true,
+      "NC03_concrete_write_replay_bw3": true,
+      "NC04_rejected_proposal_zero_ema_drift": true,
+      "NC05_pure_gauge_rejected_all_14_policies": true,
+      "NC06_preexisting_outer_event_accepted_in_both": true,
+      "NC07_disconnected_component_identical_score": true,
+      "NC08_near_dependent_certified_equivalent": true,
+      "NC09_constraint_id_mismatch_blocked": true,
+      "NC10_metadata_omission_caught_by_natural_scope": true,
+      "NC11_artificial_footprint_subsidy_caught_by_veto": true,
+      "NC12_atomic_vs_sequential_distinguished": true,
+      "NC13_intervention_mismatch_separated_from_lco": true,
+      "NC14_coordinate_procrustes_artifact_vs_relational_invariance": true,
+      "NC15_no_forced_collective_rotation_operator": true,
+      "NC16_coarse_proposal_bank_locking_exposed": true,
+      "NC17_fixed_adjacency_alone_does_not_score_persistent": true,
+      "NC18_state_carryover_distinguished_from_hidden_reset": true,
+      "NC19_density_and_concentration_orthogonal": true,
+      "NC20_memory_enabled_events_caught_by_skip_branch": true
+    }
+  }
+}

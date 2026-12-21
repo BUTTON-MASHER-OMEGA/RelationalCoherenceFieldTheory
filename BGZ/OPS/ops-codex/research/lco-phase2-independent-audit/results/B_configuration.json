@@ -1,0 +1,68 @@
+{
+  "seed": 2026120101,
+  "categories": {
+    "aligned": [
+      "s1_pos_0",
+      "s1_pos_1",
+      "s1_pos_2",
+      "s2_pos_0",
+      "s2_pos_1",
+      "s2_pos_2",
+      "s3_pos_0",
+      "s3_pos_1",
+      "s3_pos_2",
+      "s4_pos_0",
+      "s4_pos_1",
+      "s4_pos_2",
+      "s4_pos_3"
+    ],
+    "frustrated": [
+      "s1_neg",
+      "s2_neg",
+      "s3_neg",
+      "s4_neg"
+    ],
+    "guides": [
+      "s1_guide",
+      "s2_guide",
+      "s3_guide",
+      "s4_guide"
+    ],
+    "spine": [
+      "s_1",
+      "s_2",
+      "s_3",
+      "s_4"
+    ],
+    "combined": [
+      "s_1",
+      "s_2",
+      "s_3",
+      "s_4",
+      "s1_pos_0",
+      "s1_pos_1",
+      "s1_pos_2",
+      "s1_neg",
+      "s1_guide",
+      "s2_pos_0",
+      "s2_pos_1",
+      "s2_pos_2",
+      "s2_neg",
+      "s2_guide",
+      "s3_pos_0",
+      "s3_pos_1",
+      "s3_pos_2",
+      "s3_neg",
+      "s3_guide",
+      "s4_pos_0",
+      "s4_pos_1",
+      "s4_pos_2",
+      "s4_pos_3",
+      "s4_neg",
+      "s4_guide"
+    ]
+  },
+  "random_trials_per_cell": 32,
+  "families": "Original concrete writes fixed, versus same neighbor-copy instructions regenerated from perturbed local guides. Only initial receiver modes change; all adjacency/transports/seed/instructions/order fixed.",
+  "causal_depth": "Consecutive stages accepted with outward generation, rejected when immediately preceding spine mode is restored to its pre-event value; natural seed-skip stream also recorded."
+}

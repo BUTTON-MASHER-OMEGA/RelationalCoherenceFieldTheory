@@ -1,0 +1,22 @@
+{
+  "alternatives": [
+    {
+      "op_id": "stage_1",
+      "target_vertex": 1,
+      "score": -0.140625,
+      "affected_edges": [
+        0,
+        1,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    }
+  ],
+  "distinct_target_vertices": [
+    1
+  ],
+  "interpretation": "Each option is enabled separately at the same post-seed snapshot. Overlapping alternatives are not asserted jointly realizable."
+}

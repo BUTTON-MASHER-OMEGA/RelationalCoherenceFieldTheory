@@ -1,0 +1,31 @@
+{
+  "elapsed_sec": 55.23,
+  "gram_vs_fac_max_err_8trials": 1.3811174426336947e-13,
+  "upstream_one1_within_diff": 0.0,
+  "upstream_one1_cross_diff": 3.5127456499139953e-13,
+  "within_near_0.99_values": [
+    31,
+    31,
+    31,
+    31,
+    31,
+    31,
+    31,
+    31
+  ],
+  "sep_excl_uv_values": [
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40
+  ],
+  "median_pr_fixed": 2.0001127267375542,
+  "median_pr_cross": 2.0001086650957527,
+  "median_pr_within": 2.238588009795525,
+  "median_frob_within_vs_fixed": 3.07517302241594,
+  "median_frob_cross_vs_fixed": 0.1147969045211936
+}

@@ -1,0 +1,58 @@
+{
+  "candidates_tested": 226,
+  "witnesses": [
+    {
+      "p": 0,
+      "q": 1,
+      "g": 1,
+      "guide_deg": 150,
+      "frustrated_deg": 60,
+      "upstream_rad": 0.523598775598299,
+      "skip_delta_C": 0.14899841226347266,
+      "commit_delta_C": -0.12500000000000022,
+      "B": 1.8660254037844388,
+      "R": 1.8660254037844388,
+      "delta_L": 0.0
+    },
+    {
+      "p": 0,
+      "q": 2,
+      "g": 1,
+      "guide_deg": 150,
+      "frustrated_deg": 60,
+      "upstream_rad": 0.8441480432519128,
+      "skip_delta_C": 0.23071796769724484,
+      "commit_delta_C": -0.13014392337621494,
+      "B": 1.8660254037844388,
+      "R": 1.8660254037844393,
+      "delta_L": 4.440892098500626e-16
+    },
+    {
+      "p": 0,
+      "q": 3,
+      "g": 1,
+      "guide_deg": 150,
+      "frustrated_deg": 60,
+      "upstream_rad": 1.1183759310212449,
+      "skip_delta_C": 0.2819978830179637,
+      "commit_delta_C": -0.11433946660945926,
+      "B": 1.8660254037844388,
+      "R": 1.8660254037844393,
+      "delta_L": 4.440892098500626e-16
+    },
+    {
+      "p": 0,
+      "q": 3,
+      "g": 1,
+      "guide_deg": 150,
+      "frustrated_deg": 60,
+      "upstream_rad": -1.6419747066195436,
+      "skip_delta_C": 0.2819978830179637,
+      "commit_delta_C": -0.05232720005720726,
+      "B": 1.8660254037844388,
+      "R": 1.8660254037844393,
+      "delta_L": 4.440892098500626e-16
+    }
+  ],
+  "domain": "p=0..8,q=0..4,g=1..4, guide angles 15,30,45,60,90,120,150 degrees; frustrated angles 60,90,120,135,150,180; both analytic upstream-angle roots. Stop at four witnesses."
+}

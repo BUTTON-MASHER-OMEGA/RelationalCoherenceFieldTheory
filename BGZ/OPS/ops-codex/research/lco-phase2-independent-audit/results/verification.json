@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "input_changed_files": {
+    "phase2": [],
+    "phase1": [],
+    "phase1_codex": [],
+    "rcf": [],
+    "rcmt": []
+  },
+  "preserved_file_counts": {
+    "phase2": 34,
+    "phase1": 33,
+    "phase1_codex": 68,
+    "rcf": 232,
+    "rcmt": 164
+  },
+  "source_tests_passed": 12,
+  "independent_tests_passed": 12,
+  "source_evaluations_independently_checked": 37500,
+  "matched_trace_records_verified": 67942,
+  "maximum_shell_sum_error": 1.4210854715202004e-14,
+  "maximum_run_turnover_balance_error": 6.039613253960852e-14,
+  "required_reports_present": 12,
+  "broken_local_links": [],
+  "interpretation": "Consistency/preservation checks pass; documented subject defects and conditional research limits remain."
+}

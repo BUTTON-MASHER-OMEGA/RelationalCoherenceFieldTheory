@@ -1,0 +1,65 @@
+source,trial,center,end,roles,same_X,center_in_two
+source,0,1,X,"(1, [(0, 4), (2, 3)])",True,
+source,1,1,T,"(1, 2)",,True
+source,2,1,X,"(1, [(0, 4), (2, 3)])",True,
+source,3,1,X,"(1, [(0, 4), (2, 3)])",True,
+source,4,1,X,"(1, [(0, 4), (2, 3)])",True,
+source,5,1,X,"(1, [(0, 4), (2, 3)])",True,
+source,6,1,X,"(1, [(0, 4), (2, 3)])",True,
+source,7,1,X,"(1, [(0, 4), (2, 3)])",True,
+source,8,1,T,"(1, 2)",,True
+source,9,1,T,"(0, 1)",,True
+source,10,1,X,"(1, [(0, 4), (2, 3)])",True,
+source,11,1,T,"(1, 4)",,True
+source,12,1,T,"(0, 1)",,True
+source,13,1,X,"(1, [(0, 4), (2, 3)])",True,
+source,14,1,X,"(1, [(0, 4), (2, 3)])",True,
+source,15,1,X,"(1, [(0, 4), (2, 3)])",True,
+source,16,1,T,"(1, 3)",,True
+source,17,1,X,"(1, [(0, 4), (2, 3)])",True,
+source,18,1,X,"(1, [(0, 4), (2, 3)])",True,
+source,19,1,X,"(1, [(0, 4), (2, 3)])",True,
+source,20,1,X,"(1, [(0, 4), (2, 3)])",True,
+source,21,1,T,"(1, 2)",,True
+source,22,1,X,"(1, [(0, 4), (2, 3)])",True,
+source,23,1,X,"(1, [(0, 4), (2, 3)])",True,
+source,24,1,T,"(1, 3)",,True
+source,25,1,T,"(1, 2)",,True
+source,26,1,X,"(1, [(0, 4), (2, 3)])",True,
+source,27,1,X,"(1, [(0, 4), (2, 3)])",True,
+source,28,1,T,"(1, 2)",,True
+source,29,1,T,"(1, 2)",,True
+source,30,1,T,"(1, 2)",,True
+source,31,1,T,"(1, 3)",,True
+target,0,4,X,"(4, [(0, 1), (2, 3)])",True,
+target,1,4,X,"(4, [(0, 1), (2, 3)])",True,
+target,2,4,T,"(2, 4)",,True
+target,3,4,X,"(4, [(0, 1), (2, 3)])",True,
+target,4,4,X,"(4, [(0, 1), (2, 3)])",True,
+target,5,4,T,"(2, 4)",,True
+target,6,4,T,"(2, 4)",,True
+target,7,4,X,"(4, [(0, 1), (2, 3)])",True,
+target,8,4,T,"(1, 4)",,True
+target,9,4,X,"(4, [(0, 1), (2, 3)])",True,
+target,10,4,T,"(0, 4)",,True
+target,11,4,T,"(2, 4)",,True
+target,12,4,T,"(1, 4)",,True
+target,13,4,T,"(3, 4)",,True
+target,14,4,T,"(0, 4)",,True
+target,15,4,T,"(2, 4)",,True
+target,16,4,X,"(4, [(0, 1), (2, 3)])",True,
+target,17,4,X,"(4, [(0, 1), (2, 3)])",True,
+target,18,4,X,"(4, [(0, 1), (2, 3)])",True,
+target,19,4,T,"(0, 4)",,True
+target,20,4,T,"(0, 4)",,True
+target,21,4,X,"(4, [(0, 1), (2, 3)])",True,
+target,22,4,X,"(4, [(0, 1), (2, 3)])",True,
+target,23,4,X,"(4, [(0, 1), (2, 3)])",True,
+target,24,4,X,"(4, [(0, 1), (2, 3)])",True,
+target,25,4,T,"(1, 4)",,True
+target,26,4,T,"(2, 4)",,True
+target,27,4,X,"(4, [(0, 1), (2, 3)])",True,
+target,28,4,X,"(4, [(0, 1), (2, 3)])",True,
+target,29,4,X,"(4, [(0, 1), (2, 3)])",True,
+target,30,4,T,"(1, 4)",,True
+target,31,4,X,"(4, [(0, 1), (2, 3)])",True,

@@ -1,0 +1,1325 @@
+{
+  "schema_version": "lco_phase2_witness_fixtures_v1",
+  "positive_witnesses": {
+    "BW0_K3_minimal_graph": {
+      "classification": "Sharp 3-vertex, 3-edge minimal simple graph secondary generation witness (net-resolving step 2)",
+      "initial_state": {
+        "mode_dim": 2,
+        "modes": {
+          "v0": [
+            1.0,
+            0.0
+          ],
+          "v1": [
+            1.0,
+            0.0
+          ],
+          "v2": [
+            -0.96,
+            -0.28
+          ]
+        },
+        "constraints": [
+          {
+            "cid": "e_01",
+            "u": "v0",
+            "v": "v1",
+            "central_sign_bit": 0,
+            "u_to_v": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "cid": "e_02",
+            "u": "v0",
+            "v": "v2",
+            "central_sign_bit": 0,
+            "u_to_v": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "cid": "e_12",
+            "u": "v1",
+            "v": "v2",
+            "central_sign_bit": 1,
+            "u_to_v": [
+              [
+                -1.0,
+                -0.0
+              ],
+              [
+                -0.0,
+                -1.0
+              ]
+            ]
+          }
+        ],
+        "memory": {}
+      },
+      "seed_mode_updates": {
+        "v0": [
+          0.0,
+          1.0
+        ]
+      },
+      "next_mode_updates": {
+        "v1": [
+          0.5877852522924731,
+          0.8090169943749475
+        ]
+      }
+    },
+    "BW0_P4_minimal_tree": {
+      "classification": "Sharp 4-vertex, 3-edge minimal tree secondary generation witness (trivial +I_2 transports)",
+      "initial_state": {
+        "mode_dim": 2,
+        "modes": {
+          "v0": [
+            1.0,
+            0.0
+          ],
+          "v1": [
+            1.0,
+            0.0
+          ],
+          "v2": [
+            -0.8,
+            -0.6
+          ],
+          "v3": [
+            1.0,
+            0.0
+          ]
+        },
+        "constraints": [
+          {
+            "cid": "e_01",
+            "u": "v0",
+            "v": "v1",
+            "central_sign_bit": 0,
+            "u_to_v": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "cid": "e_02",
+            "u": "v0",
+            "v": "v2",
+            "central_sign_bit": 0,
+            "u_to_v": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "cid": "e_13",
+            "u": "v1",
+            "v": "v3",
+            "central_sign_bit": 0,
+            "u_to_v": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          }
+        ],
+        "memory": {}
+      },
+      "seed_mode_updates": {
+        "v0": [
+          0.0,
+          1.0
+        ]
+      },
+      "next_mode_updates": {
+        "v1": [
+          0.7071067811865475,
+          0.7071067811865475
+        ]
+      }
+    },
+    "BW1_star_tail_cardinal_seed": {
+      "classification": "Minimal 5-vertex, 4-edge cardinal-initial-state secondary generation witness",
+      "initial_state": {
+        "mode_dim": 2,
+        "modes": {
+          "hub": [
+            1.0,
+            0.0
+          ],
+          "u1": [
+            1.0,
+            0.0
+          ],
+          "u2": [
+            1.0,
+            0.0
+          ],
+          "u3": [
+            -1.0,
+            0.0
+          ],
+          "out1": [
+            1.0,
+            0.0
+          ]
+        },
+        "constraints": [
+          {
+            "cid": "e_h_u1",
+            "u": "hub",
+            "v": "u1",
+            "central_sign_bit": 0,
+            "u_to_v": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "cid": "e_h_u2",
+            "u": "hub",
+            "v": "u2",
+            "central_sign_bit": 0,
+            "u_to_v": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "cid": "e_h_u3",
+            "u": "hub",
+            "v": "u3",
+            "central_sign_bit": 0,
+            "u_to_v": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "cid": "e_u1_out1",
+            "u": "u1",
+            "v": "out1",
+            "central_sign_bit": 0,
+            "u_to_v": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          }
+        ],
+        "memory": {}
+      },
+      "seed_mode_updates": {
+        "hub": [
+          0.0,
+          1.0
+        ]
+      },
+      "next_mode_updates": {
+        "u1": [
+          0.7071067811865475,
+          0.7071067811865475
+        ]
+      }
+    },
+    "BW3_covariant_net_amplifying_1stage": {
+      "classification": "Purely covariant (NEIGHBOR_MIX alpha=1.0) & 90-deg cardinal net-amplifying witness (Delta L_1 = +1, Delta L_2 = +1)",
+      "initial_state": {
+        "mode_dim": 2,
+        "modes": {
+          "s_0": [
+            1.0,
+            0.0
+          ],
+          "s_1": [
+            1.0,
+            0.0
+          ],
+          "s0_pos_0": [
+            1.0,
+            0.0
+          ],
+          "s0_pos_1": [
+            1.0,
+            0.0
+          ],
+          "s0_pos_2": [
+            1.0,
+            0.0
+          ],
+          "s0_neg_0": [
+            -1.0,
+            -0.0
+          ],
+          "s0_neg_1": [
+            -1.0,
+            -0.0
+          ],
+          "s0_guide": [
+            0.0,
+            1.0
+          ],
+          "s1_pos_0": [
+            1.0,
+            0.0
+          ],
+          "s1_pos_1": [
+            1.0,
+            0.0
+          ],
+          "s1_pos_2": [
+            1.0,
+            0.0
+          ],
+          "s1_pos_3": [
+            1.0,
+            0.0
+          ],
+          "s1_neg": [
+            -1.0,
+            -0.0
+          ],
+          "s1_guide": [
+            0.0,
+            1.0
+          ]
+        },
+        "constraints": [
+          {
+            "cid": "e_spine_0_1",
+            "u": "s_0",
+            "v": "s_1",
+            "central_sign_bit": 0,
+            "u_to_v": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "cid": "e_s0_pos_0",
+            "u": "s_0",
+            "v": "s0_pos_0",
+            "central_sign_bit": 0,
+            "u_to_v": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "cid": "e_s0_pos_1",
+            "u": "s_0",
+            "v": "s0_pos_1",
+            "central_sign_bit": 0,
+            "u_to_v": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "cid": "e_s0_pos_2",
+            "u": "s_0",
+            "v": "s0_pos_2",
+            "central_sign_bit": 0,
+            "u_to_v": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "cid": "e_s0_neg_0",
+            "u": "s_0",
+            "v": "s0_neg_0",
+            "central_sign_bit": 0,
+            "u_to_v": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "cid": "e_s0_neg_1",
+            "u": "s_0",
+            "v": "s0_neg_1",
+            "central_sign_bit": 0,
+            "u_to_v": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "cid": "e_s0_guide",
+            "u": "s_0",
+            "v": "s0_guide",
+            "central_sign_bit": 0,
+            "u_to_v": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "cid": "e_s1_pos_0",
+            "u": "s_1",
+            "v": "s1_pos_0",
+            "central_sign_bit": 0,
+            "u_to_v": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "cid": "e_s1_pos_1",
+            "u": "s_1",
+            "v": "s1_pos_1",
+            "central_sign_bit": 0,
+            "u_to_v": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "cid": "e_s1_pos_2",
+            "u": "s_1",
+            "v": "s1_pos_2",
+            "central_sign_bit": 0,
+            "u_to_v": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "cid": "e_s1_pos_3",
+            "u": "s_1",
+            "v": "s1_pos_3",
+            "central_sign_bit": 0,
+            "u_to_v": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "cid": "e_s1_neg",
+            "u": "s_1",
+            "v": "s1_neg",
+            "central_sign_bit": 0,
+            "u_to_v": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "cid": "e_s1_guide",
+            "u": "s_1",
+            "v": "s1_guide",
+            "central_sign_bit": 0,
+            "u_to_v": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          }
+        ],
+        "memory": {}
+      },
+      "seed_mode_updates": {
+        "s_0": [
+          0.0,
+          1.0
+        ]
+      },
+      "next_covariant_instruction": {
+        "op_id": "domino_stage_1_s1_to_guide",
+        "kind": "NEIGHBOR_MIX",
+        "target_vertex": "s_1",
+        "target_constraint": "e_s1_guide",
+        "alpha": 1.0
+      }
+    },
+    "MW_memory_initiated_dispersion_free": {
+      "classification": "Memory-compensated dispersion-free primary & secondary generation witness accepted under P5_initiating_mean",
+      "initial_state": {
+        "mode_dim": 2,
+        "modes": {
+          "v0": [
+            1.0,
+            0.0
+          ],
+          "v1": [
+            1.0,
+            0.0
+          ],
+          "v2": [
+            1.0,
+            0.0
+          ]
+        },
+        "constraints": [
+          {
+            "cid": "e_01",
+            "u": "v0",
+            "v": "v1",
+            "central_sign_bit": 0,
+            "u_to_v": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "cid": "e_12",
+            "u": "v1",
+            "v": "v2",
+            "central_sign_bit": 0,
+            "u_to_v": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          }
+        ],
+        "memory": {
+          "v0": {
+            "anchor": [
+              0.0,
+              1.0
+            ],
+            "gamma": 0.8,
+            "provenance": "prior_anchor"
+          }
+        }
+      },
+      "seed_mode_updates": {
+        "v0": [
+          0.5000000000000001,
+          0.8660254037844386
+        ]
+      }
+    }
+  },
+  "negative_witnesses": {
+    "NEG1_P3_two_edge_impossibility_bound": {
+      "classification": "Exact theorem: on any <=2-edge simple graph (K2 or P3) without memory, zero admissible Delta L > 0 seeds leave an unaffected edge",
+      "vertices": [
+        0,
+        1,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "min_initiating_B1_delta_over_delta_L": 0.3888888888888889
+    },
+    "NEG2_BW1_restricted_90deg_cardinal_stationarity": {
+      "classification": "BW1 post-seed state restricted to 90-deg full-copy proposals: u1 -> north is a zero-delta [1,0]->[0,1] swap (rejected)",
+      "initial_state": {
+        "mode_dim": 2,
+        "modes": {
+          "hub": [
+            1.0,
+            0.0
+          ],
+          "u1": [
+            1.0,
+            0.0
+          ],
+          "u2": [
+            1.0,
+            0.0
+          ],
+          "u3": [
+            -1.0,
+            0.0
+          ],
+          "out1": [
+            1.0,
+            0.0
+          ]
+        },
+        "constraints": [
+          {
+            "cid": "e_h_u1",
+            "u": "hub",
+            "v": "u1",
+            "central_sign_bit": 0,
+            "u_to_v": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "cid": "e_h_u2",
+            "u": "hub",
+            "v": "u2",
+            "central_sign_bit": 0,
+            "u_to_v": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "cid": "e_h_u3",
+            "u": "hub",
+            "v": "u3",
+            "central_sign_bit": 0,
+            "u_to_v": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "cid": "e_u1_out1",
+            "u": "u1",
+            "v": "out1",
+            "central_sign_bit": 0,
+            "u_to_v": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          }
+        ],
+        "memory": {}
+      },
+      "seed_mode_updates": {
+        "hub": [
+          0.0,
+          1.0
+        ]
+      },
+      "rejected_90deg_next_mode_updates": {
+        "u1": [
+          0.0,
+          1.0
+        ]
+      }
+    },
+    "NEG3_C0a_dense_K8_discrete_resistance": {
+      "classification": "Seed hub coupled to aligned K_8 clique: discrete alpha in {0.5, 1.0} proposals produce 0 secondary events (immediate_absorption)",
+      "initial_state": {
+        "mode_dim": 2,
+        "modes": {
+          "hub": [
+            1.0,
+            0.0
+          ],
+          "u1": [
+            1.0,
+            0.0
+          ],
+          "u2": [
+            1.0,
+            0.0
+          ],
+          "u3": [
+            -1.0,
+            0.0
+          ],
+          "c1": [
+            1.0,
+            0.0
+          ],
+          "c2": [
+            1.0,
+            0.0
+          ],
+          "c3": [
+            1.0,
+            0.0
+          ],
+          "c4": [
+            1.0,
+            0.0
+          ],
+          "c5": [
+            1.0,
+            0.0
+          ],
+          "c6": [
+            1.0,
+            0.0
+          ],
+          "c7": [
+            1.0,
+            0.0
+          ]
+        },
+        "constraints": [
+          {
+            "cid": "e_h_u1",
+            "u": "hub",
+            "v": "u1",
+            "central_sign_bit": 0,
+            "u_to_v": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "cid": "e_h_u2",
+            "u": "hub",
+            "v": "u2",
+            "central_sign_bit": 0,
+            "u_to_v": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "cid": "e_h_u3",
+            "u": "hub",
+            "v": "u3",
+            "central_sign_bit": 0,
+            "u_to_v": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "cid": "e_clq_u1_c1",
+            "u": "u1",
+            "v": "c1",
+            "central_sign_bit": 0,
+            "u_to_v": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "cid": "e_clq_u1_c2",
+            "u": "u1",
+            "v": "c2",
+            "central_sign_bit": 0,
+            "u_to_v": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "cid": "e_clq_u1_c3",
+            "u": "u1",
+            "v": "c3",
+            "central_sign_bit": 0,
+            "u_to_v": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "cid": "e_clq_u1_c4",
+            "u": "u1",
+            "v": "c4",
+            "central_sign_bit": 0,
+            "u_to_v": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "cid": "e_clq_u1_c5",
+            "u": "u1",
+            "v": "c5",
+            "central_sign_bit": 0,
+            "u_to_v": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "cid": "e_clq_u1_c6",
+            "u": "u1",
+            "v": "c6",
+            "central_sign_bit": 0,
+            "u_to_v": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "cid": "e_clq_u1_c7",
+            "u": "u1",
+            "v": "c7",
+            "central_sign_bit": 0,
+            "u_to_v": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "cid": "e_clq_c1_c2",
+            "u": "c1",
+            "v": "c2",
+            "central_sign_bit": 0,
+            "u_to_v": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "cid": "e_clq_c1_c3",
+            "u": "c1",
+            "v": "c3",
+            "central_sign_bit": 0,
+            "u_to_v": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "cid": "e_clq_c1_c4",
+            "u": "c1",
+            "v": "c4",
+            "central_sign_bit": 0,
+            "u_to_v": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "cid": "e_clq_c1_c5",
+            "u": "c1",
+            "v": "c5",
+            "central_sign_bit": 0,
+            "u_to_v": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "cid": "e_clq_c1_c6",
+            "u": "c1",
+            "v": "c6",
+            "central_sign_bit": 0,
+            "u_to_v": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "cid": "e_clq_c1_c7",
+            "u": "c1",
+            "v": "c7",
+            "central_sign_bit": 0,
+            "u_to_v": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "cid": "e_clq_c2_c3",
+            "u": "c2",
+            "v": "c3",
+            "central_sign_bit": 0,
+            "u_to_v": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "cid": "e_clq_c2_c4",
+            "u": "c2",
+            "v": "c4",
+            "central_sign_bit": 0,
+            "u_to_v": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "cid": "e_clq_c2_c5",
+            "u": "c2",
+            "v": "c5",
+            "central_sign_bit": 0,
+            "u_to_v": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "cid": "e_clq_c2_c6",
+            "u": "c2",
+            "v": "c6",
+            "central_sign_bit": 0,
+            "u_to_v": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "cid": "e_clq_c2_c7",
+            "u": "c2",
+            "v": "c7",
+            "central_sign_bit": 0,
+            "u_to_v": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "cid": "e_clq_c3_c4",
+            "u": "c3",
+            "v": "c4",
+            "central_sign_bit": 0,
+            "u_to_v": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "cid": "e_clq_c3_c5",
+            "u": "c3",
+            "v": "c5",
+            "central_sign_bit": 0,
+            "u_to_v": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "cid": "e_clq_c3_c6",
+            "u": "c3",
+            "v": "c6",
+            "central_sign_bit": 0,
+            "u_to_v": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "cid": "e_clq_c3_c7",
+            "u": "c3",
+            "v": "c7",
+            "central_sign_bit": 0,
+            "u_to_v": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "cid": "e_clq_c4_c5",
+            "u": "c4",
+            "v": "c5",
+            "central_sign_bit": 0,
+            "u_to_v": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "cid": "e_clq_c4_c6",
+            "u": "c4",
+            "v": "c6",
+            "central_sign_bit": 0,
+            "u_to_v": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "cid": "e_clq_c4_c7",
+            "u": "c4",
+            "v": "c7",
+            "central_sign_bit": 0,
+            "u_to_v": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "cid": "e_clq_c5_c6",
+            "u": "c5",
+            "v": "c6",
+            "central_sign_bit": 0,
+            "u_to_v": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "cid": "e_clq_c5_c7",
+            "u": "c5",
+            "v": "c7",
+            "central_sign_bit": 0,
+            "u_to_v": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "cid": "e_clq_c6_c7",
+            "u": "c6",
+            "v": "c7",
+            "central_sign_bit": 0,
+            "u_to_v": [
+              [
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ]
+            ]
+          }
+        ],
+        "memory": {}
+      },
+      "seed_mode_updates": {
+        "hub": [
+          0.0,
+          1.0
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,3995 @@
+{
+  "experiment_E": {
+    "profile_memory_grid": {
+      "BW1_4hop_chain": {
+        "P1_initiating_B1": {
+          "none": {
+            "seed_accepted": true,
+            "seed_score_delta": -0.3125,
+            "accepted_post_seed_C": 4,
+            "secondary_outside_seed_events": 4,
+            "max_edge_distance_secondary_gen": 4,
+            "final_rel_L_C": 2.397858952554542,
+            "final_mem_L_C": 0.0
+          },
+          "fixed_gamma05": {
+            "seed_accepted": true,
+            "seed_score_delta": -0.328125,
+            "accepted_post_seed_C": 4,
+            "secondary_outside_seed_events": 4,
+            "max_edge_distance_secondary_gen": 4,
+            "final_rel_L_C": 2.397858952554542,
+            "final_mem_L_C": 0.6965218396133692
+          },
+          "EMA025_gamma05": {
+            "seed_accepted": true,
+            "seed_score_delta": -0.328125,
+            "accepted_post_seed_C": 4,
+            "secondary_outside_seed_events": 4,
+            "max_edge_distance_secondary_gen": 4,
+            "final_rel_L_C": 2.397858952554542,
+            "final_mem_L_C": 0.45679482565635154
+          }
+        },
+        "P2_complete_B1": {
+          "none": {
+            "seed_accepted": true,
+            "seed_score_delta": -0.25694444444444464,
+            "accepted_post_seed_C": 4,
+            "secondary_outside_seed_events": 4,
+            "max_edge_distance_secondary_gen": 4,
+            "final_rel_L_C": 2.397858952554542,
+            "final_mem_L_C": 0.0
+          },
+          "fixed_gamma05": {
+            "seed_accepted": true,
+            "seed_score_delta": -0.27256944444444464,
+            "accepted_post_seed_C": 4,
+            "secondary_outside_seed_events": 4,
+            "max_edge_distance_secondary_gen": 4,
+            "final_rel_L_C": 2.397858952554542,
+            "final_mem_L_C": 0.6965218396133692
+          },
+          "EMA025_gamma05": {
+            "seed_accepted": true,
+            "seed_score_delta": -0.27256944444444464,
+            "accepted_post_seed_C": 4,
+            "secondary_outside_seed_events": 4,
+            "max_edge_distance_secondary_gen": 4,
+            "final_rel_L_C": 2.397858952554542,
+            "final_mem_L_C": 0.45679482565635154
+          }
+        },
+        "P3_total_relational": {
+          "none": {
+            "seed_accepted": false,
+            "seed_score_delta": 1.0,
+            "accepted_post_seed_C": 0,
+            "secondary_outside_seed_events": 0,
+            "max_edge_distance_secondary_gen": 0,
+            "final_rel_L_C": 2.0,
+            "final_mem_L_C": 0.0
+          },
+          "fixed_gamma05": {
+            "seed_accepted": false,
+            "seed_score_delta": 1.0,
+            "accepted_post_seed_C": 0,
+            "secondary_outside_seed_events": 0,
+            "max_edge_distance_secondary_gen": 0,
+            "final_rel_L_C": 2.0,
+            "final_mem_L_C": 0.0
+          },
+          "EMA025_gamma05": {
+            "seed_accepted": false,
+            "seed_score_delta": 1.0,
+            "accepted_post_seed_C": 0,
+            "secondary_outside_seed_events": 0,
+            "max_edge_distance_secondary_gen": 0,
+            "final_rel_L_C": 2.0,
+            "final_mem_L_C": 0.0
+          }
+        },
+        "P4_P1_and_B_positive": {
+          "none": {
+            "seed_accepted": true,
+            "seed_score_delta": -0.3125,
+            "accepted_post_seed_C": 4,
+            "secondary_outside_seed_events": 4,
+            "max_edge_distance_secondary_gen": 4,
+            "final_rel_L_C": 2.397858952554542,
+            "final_mem_L_C": 0.0
+          },
+          "fixed_gamma05": {
+            "seed_accepted": true,
+            "seed_score_delta": -0.328125,
+            "accepted_post_seed_C": 4,
+            "secondary_outside_seed_events": 4,
+            "max_edge_distance_secondary_gen": 4,
+            "final_rel_L_C": 2.397858952554542,
+            "final_mem_L_C": 0.6965218396133692
+          },
+          "EMA025_gamma05": {
+            "seed_accepted": true,
+            "seed_score_delta": -0.328125,
+            "accepted_post_seed_C": 4,
+            "secondary_outside_seed_events": 4,
+            "max_edge_distance_secondary_gen": 4,
+            "final_rel_L_C": 2.397858952554542,
+            "final_mem_L_C": 0.45679482565635154
+          }
+        },
+        "P5_initiating_mean": {
+          "none": {
+            "seed_accepted": false,
+            "seed_score_delta": 0.25,
+            "accepted_post_seed_C": 0,
+            "secondary_outside_seed_events": 0,
+            "max_edge_distance_secondary_gen": 0,
+            "final_rel_L_C": 2.0,
+            "final_mem_L_C": 0.0
+          },
+          "fixed_gamma05": {
+            "seed_accepted": false,
+            "seed_score_delta": 0.375,
+            "accepted_post_seed_C": 0,
+            "secondary_outside_seed_events": 0,
+            "max_edge_distance_secondary_gen": 0,
+            "final_rel_L_C": 2.0,
+            "final_mem_L_C": 0.0
+          },
+          "EMA025_gamma05": {
+            "seed_accepted": false,
+            "seed_score_delta": 0.375,
+            "accepted_post_seed_C": 0,
+            "secondary_outside_seed_events": 0,
+            "max_edge_distance_secondary_gen": 0,
+            "final_rel_L_C": 2.0,
+            "final_mem_L_C": 0.0
+          }
+        },
+        "P6_initiating_pure": {
+          "none": {
+            "seed_accepted": true,
+            "seed_score_delta": -0.5555555555555556,
+            "accepted_post_seed_C": 4,
+            "secondary_outside_seed_events": 4,
+            "max_edge_distance_secondary_gen": 4,
+            "final_rel_L_C": 2.397858952554542,
+            "final_mem_L_C": 0.0
+          },
+          "fixed_gamma05": {
+            "seed_accepted": true,
+            "seed_score_delta": -0.5555555555555556,
+            "accepted_post_seed_C": 4,
+            "secondary_outside_seed_events": 4,
+            "max_edge_distance_secondary_gen": 4,
+            "final_rel_L_C": 2.397858952554542,
+            "final_mem_L_C": 0.6965218396133692
+          },
+          "EMA025_gamma05": {
+            "seed_accepted": true,
+            "seed_score_delta": -0.5555555555555556,
+            "accepted_post_seed_C": 4,
+            "secondary_outside_seed_events": 4,
+            "max_edge_distance_secondary_gen": 4,
+            "final_rel_L_C": 2.397858952554542,
+            "final_mem_L_C": 0.45679482565635154
+          }
+        },
+        "P3_total_with_memory": {
+          "none": {
+            "seed_accepted": false,
+            "seed_score_delta": 1.0,
+            "accepted_post_seed_C": 0,
+            "secondary_outside_seed_events": 0,
+            "max_edge_distance_secondary_gen": 0,
+            "final_rel_L_C": 2.0,
+            "final_mem_L_C": 0.0
+          },
+          "fixed_gamma05": {
+            "seed_accepted": false,
+            "seed_score_delta": 1.5,
+            "accepted_post_seed_C": 0,
+            "secondary_outside_seed_events": 0,
+            "max_edge_distance_secondary_gen": 0,
+            "final_rel_L_C": 2.0,
+            "final_mem_L_C": 0.0
+          },
+          "EMA025_gamma05": {
+            "seed_accepted": false,
+            "seed_score_delta": 1.5,
+            "accepted_post_seed_C": 0,
+            "secondary_outside_seed_events": 0,
+            "max_edge_distance_secondary_gen": 0,
+            "final_rel_L_C": 2.0,
+            "final_mem_L_C": 0.0
+          }
+        }
+      },
+      "BW3_domino_4stage": {
+        "P1_initiating_B1": {
+          "none": {
+            "seed_accepted": true,
+            "seed_score_delta": -0.421875,
+            "accepted_post_seed_C": 4,
+            "secondary_outside_seed_events": 4,
+            "max_edge_distance_secondary_gen": 4,
+            "final_rel_L_C": 22.0,
+            "final_mem_L_C": 0.0
+          },
+          "fixed_gamma05": {
+            "seed_accepted": true,
+            "seed_score_delta": -0.42578125,
+            "accepted_post_seed_C": 4,
+            "secondary_outside_seed_events": 4,
+            "max_edge_distance_secondary_gen": 4,
+            "final_rel_L_C": 22.0,
+            "final_mem_L_C": 2.5
+          },
+          "EMA025_gamma05": {
+            "seed_accepted": true,
+            "seed_score_delta": -0.42578125,
+            "accepted_post_seed_C": 4,
+            "secondary_outside_seed_events": 4,
+            "max_edge_distance_secondary_gen": 4,
+            "final_rel_L_C": 22.0,
+            "final_mem_L_C": 1.709430584957905
+          }
+        },
+        "P2_complete_B1": {
+          "none": {
+            "seed_accepted": true,
+            "seed_score_delta": -1.28125,
+            "accepted_post_seed_C": 0,
+            "secondary_outside_seed_events": 0,
+            "max_edge_distance_secondary_gen": 0,
+            "final_rel_L_C": 18.0,
+            "final_mem_L_C": 0.0
+          },
+          "fixed_gamma05": {
+            "seed_accepted": true,
+            "seed_score_delta": -1.28515625,
+            "accepted_post_seed_C": 0,
+            "secondary_outside_seed_events": 0,
+            "max_edge_distance_secondary_gen": 0,
+            "final_rel_L_C": 18.0,
+            "final_mem_L_C": 0.5
+          },
+          "EMA025_gamma05": {
+            "seed_accepted": true,
+            "seed_score_delta": -1.28515625,
+            "accepted_post_seed_C": 0,
+            "secondary_outside_seed_events": 0,
+            "max_edge_distance_secondary_gen": 0,
+            "final_rel_L_C": 18.0,
+            "final_mem_L_C": 0.341886116991581
+          }
+        },
+        "P3_total_relational": {
+          "none": {
+            "seed_accepted": false,
+            "seed_score_delta": 1.0,
+            "accepted_post_seed_C": 0,
+            "secondary_outside_seed_events": 0,
+            "max_edge_distance_secondary_gen": 0,
+            "final_rel_L_C": 17.0,
+            "final_mem_L_C": 0.0
+          },
+          "fixed_gamma05": {
+            "seed_accepted": false,
+            "seed_score_delta": 1.0,
+            "accepted_post_seed_C": 0,
+            "secondary_outside_seed_events": 0,
+            "max_edge_distance_secondary_gen": 0,
+            "final_rel_L_C": 17.0,
+            "final_mem_L_C": 0.0
+          },
+          "EMA025_gamma05": {
+            "seed_accepted": false,
+            "seed_score_delta": 1.0,
+            "accepted_post_seed_C": 0,
+            "secondary_outside_seed_events": 0,
+            "max_edge_distance_secondary_gen": 0,
+            "final_rel_L_C": 17.0,
+            "final_mem_L_C": 0.0
+          }
+        },
+        "P4_P1_and_B_positive": {
+          "none": {
+            "seed_accepted": true,
+            "seed_score_delta": -0.421875,
+            "accepted_post_seed_C": 4,
+            "secondary_outside_seed_events": 4,
+            "max_edge_distance_secondary_gen": 4,
+            "final_rel_L_C": 22.0,
+            "final_mem_L_C": 0.0
+          },
+          "fixed_gamma05": {
+            "seed_accepted": true,
+            "seed_score_delta": -0.42578125,
+            "accepted_post_seed_C": 4,
+            "secondary_outside_seed_events": 4,
+            "max_edge_distance_secondary_gen": 4,
+            "final_rel_L_C": 22.0,
+            "final_mem_L_C": 2.5
+          },
+          "EMA025_gamma05": {
+            "seed_accepted": true,
+            "seed_score_delta": -0.42578125,
+            "accepted_post_seed_C": 4,
+            "secondary_outside_seed_events": 4,
+            "max_edge_distance_secondary_gen": 4,
+            "final_rel_L_C": 22.0,
+            "final_mem_L_C": 1.709430584957905
+          }
+        },
+        "P5_initiating_mean": {
+          "none": {
+            "seed_accepted": false,
+            "seed_score_delta": 0.125,
+            "accepted_post_seed_C": 0,
+            "secondary_outside_seed_events": 0,
+            "max_edge_distance_secondary_gen": 0,
+            "final_rel_L_C": 17.0,
+            "final_mem_L_C": 0.0
+          },
+          "fixed_gamma05": {
+            "seed_accepted": false,
+            "seed_score_delta": 0.1875,
+            "accepted_post_seed_C": 0,
+            "secondary_outside_seed_events": 0,
+            "max_edge_distance_secondary_gen": 0,
+            "final_rel_L_C": 17.0,
+            "final_mem_L_C": 0.0
+          },
+          "EMA025_gamma05": {
+            "seed_accepted": false,
+            "seed_score_delta": 0.1875,
+            "accepted_post_seed_C": 0,
+            "secondary_outside_seed_events": 0,
+            "max_edge_distance_secondary_gen": 0,
+            "final_rel_L_C": 17.0,
+            "final_mem_L_C": 0.0
+          }
+        },
+        "P6_initiating_pure": {
+          "none": {
+            "seed_accepted": true,
+            "seed_score_delta": -0.510204081632653,
+            "accepted_post_seed_C": 4,
+            "secondary_outside_seed_events": 4,
+            "max_edge_distance_secondary_gen": 4,
+            "final_rel_L_C": 22.0,
+            "final_mem_L_C": 0.0
+          },
+          "fixed_gamma05": {
+            "seed_accepted": true,
+            "seed_score_delta": -0.510204081632653,
+            "accepted_post_seed_C": 4,
+            "secondary_outside_seed_events": 4,
+            "max_edge_distance_secondary_gen": 4,
+            "final_rel_L_C": 22.0,
+            "final_mem_L_C": 2.5
+          },
+          "EMA025_gamma05": {
+            "seed_accepted": true,
+            "seed_score_delta": -0.510204081632653,
+            "accepted_post_seed_C": 4,
+            "secondary_outside_seed_events": 4,
+            "max_edge_distance_secondary_gen": 4,
+            "final_rel_L_C": 22.0,
+            "final_mem_L_C": 1.709430584957905
+          }
+        },
+        "P3_total_with_memory": {
+          "none": {
+            "seed_accepted": false,
+            "seed_score_delta": 1.0,
+            "accepted_post_seed_C": 0,
+            "secondary_outside_seed_events": 0,
+            "max_edge_distance_secondary_gen": 0,
+            "final_rel_L_C": 17.0,
+            "final_mem_L_C": 0.0
+          },
+          "fixed_gamma05": {
+            "seed_accepted": false,
+            "seed_score_delta": 1.5,
+            "accepted_post_seed_C": 0,
+            "secondary_outside_seed_events": 0,
+            "max_edge_distance_secondary_gen": 0,
+            "final_rel_L_C": 17.0,
+            "final_mem_L_C": 0.0
+          },
+          "EMA025_gamma05": {
+            "seed_accepted": false,
+            "seed_score_delta": 1.5,
+            "accepted_post_seed_C": 0,
+            "secondary_outside_seed_events": 0,
+            "max_edge_distance_secondary_gen": 0,
+            "final_rel_L_C": 17.0,
+            "final_mem_L_C": 0.0
+          }
+        }
+      },
+      "W3_central_flip": {
+        "P1_initiating_B1": {
+          "none": {
+            "seed_accepted": true,
+            "seed_score_delta": -0.008757396449703858,
+            "accepted_post_seed_C": 5,
+            "secondary_outside_seed_events": 0,
+            "max_edge_distance_secondary_gen": 0,
+            "final_rel_L_C": 6.2259644682709565,
+            "final_mem_L_C": 0.0
+          },
+          "fixed_gamma05": {
+            "seed_accepted": true,
+            "seed_score_delta": -0.008757396449703858,
+            "accepted_post_seed_C": 5,
+            "secondary_outside_seed_events": 0,
+            "max_edge_distance_secondary_gen": 0,
+            "final_rel_L_C": 6.2259644682709565,
+            "final_mem_L_C": 1.3954901265361088
+          },
+          "EMA025_gamma05": {
+            "seed_accepted": true,
+            "seed_score_delta": -0.008757396449703858,
+            "accepted_post_seed_C": 5,
+            "secondary_outside_seed_events": 0,
+            "max_edge_distance_secondary_gen": 0,
+            "final_rel_L_C": 6.2259644682709565,
+            "final_mem_L_C": 0.7727630217596718
+          }
+        },
+        "P2_complete_B1": {
+          "none": {
+            "seed_accepted": true,
+            "seed_score_delta": -0.008757396449703858,
+            "accepted_post_seed_C": 5,
+            "secondary_outside_seed_events": 0,
+            "max_edge_distance_secondary_gen": 0,
+            "final_rel_L_C": 6.2259644682709565,
+            "final_mem_L_C": 0.0
+          },
+          "fixed_gamma05": {
+            "seed_accepted": true,
+            "seed_score_delta": -0.008757396449703858,
+            "accepted_post_seed_C": 5,
+            "secondary_outside_seed_events": 0,
+            "max_edge_distance_secondary_gen": 0,
+            "final_rel_L_C": 6.2259644682709565,
+            "final_mem_L_C": 1.3954901265361088
+          },
+          "EMA025_gamma05": {
+            "seed_accepted": true,
+            "seed_score_delta": -0.008757396449703858,
+            "accepted_post_seed_C": 5,
+            "secondary_outside_seed_events": 0,
+            "max_edge_distance_secondary_gen": 0,
+            "final_rel_L_C": 6.2259644682709565,
+            "final_mem_L_C": 0.7727630217596718
+          }
+        },
+        "P3_total_relational": {
+          "none": {
+            "seed_accepted": false,
+            "seed_score_delta": 0.20000000000000007,
+            "accepted_post_seed_C": 0,
+            "secondary_outside_seed_events": 0,
+            "max_edge_distance_secondary_gen": 0,
+            "final_rel_L_C": 41.6,
+            "final_mem_L_C": 0.0
+          },
+          "fixed_gamma05": {
+            "seed_accepted": false,
+            "seed_score_delta": 0.20000000000000007,
+            "accepted_post_seed_C": 0,
+            "secondary_outside_seed_events": 0,
+            "max_edge_distance_secondary_gen": 0,
+            "final_rel_L_C": 41.6,
+            "final_mem_L_C": 0.0
+          },
+          "EMA025_gamma05": {
+            "seed_accepted": false,
+            "seed_score_delta": 0.20000000000000007,
+            "accepted_post_seed_C": 0,
+            "secondary_outside_seed_events": 0,
+            "max_edge_distance_secondary_gen": 0,
+            "final_rel_L_C": 41.6,
+            "final_mem_L_C": 0.0
+          }
+        },
+        "P4_P1_and_B_positive": {
+          "none": {
+            "seed_accepted": false,
+            "seed_score_delta": -0.008757396449703858,
+            "accepted_post_seed_C": 0,
+            "secondary_outside_seed_events": 0,
+            "max_edge_distance_secondary_gen": 0,
+            "final_rel_L_C": 41.6,
+            "final_mem_L_C": 0.0
+          },
+          "fixed_gamma05": {
+            "seed_accepted": false,
+            "seed_score_delta": -0.008757396449703858,
+            "accepted_post_seed_C": 0,
+            "secondary_outside_seed_events": 0,
+            "max_edge_distance_secondary_gen": 0,
+            "final_rel_L_C": 41.6,
+            "final_mem_L_C": 0.0
+          },
+          "EMA025_gamma05": {
+            "seed_accepted": false,
+            "seed_score_delta": -0.008757396449703858,
+            "accepted_post_seed_C": 0,
+            "secondary_outside_seed_events": 0,
+            "max_edge_distance_secondary_gen": 0,
+            "final_rel_L_C": 41.6,
+            "final_mem_L_C": 0.0
+          }
+        },
+        "P5_initiating_mean": {
+          "none": {
+            "seed_accepted": false,
+            "seed_score_delta": 0.030769230769231104,
+            "accepted_post_seed_C": 0,
+            "secondary_outside_seed_events": 0,
+            "max_edge_distance_secondary_gen": 0,
+            "final_rel_L_C": 41.6,
+            "final_mem_L_C": 0.0
+          },
+          "fixed_gamma05": {
+            "seed_accepted": false,
+            "seed_score_delta": 0.030769230769231104,
+            "accepted_post_seed_C": 0,
+            "secondary_outside_seed_events": 0,
+            "max_edge_distance_secondary_gen": 0,
+            "final_rel_L_C": 41.6,
+            "final_mem_L_C": 0.0
+          },
+          "EMA025_gamma05": {
+            "seed_accepted": false,
+            "seed_score_delta": 0.030769230769231104,
+            "accepted_post_seed_C": 0,
+            "secondary_outside_seed_events": 0,
+            "max_edge_distance_secondary_gen": 0,
+            "final_rel_L_C": 41.6,
+            "final_mem_L_C": 0.0
+          }
+        },
+        "P6_initiating_pure": {
+          "none": {
+            "seed_accepted": true,
+            "seed_score_delta": -0.018611111111110912,
+            "accepted_post_seed_C": 5,
+            "secondary_outside_seed_events": 0,
+            "max_edge_distance_secondary_gen": 0,
+            "final_rel_L_C": 6.2259644682709565,
+            "final_mem_L_C": 0.0
+          },
+          "fixed_gamma05": {
+            "seed_accepted": true,
+            "seed_score_delta": -0.018611111111110912,
+            "accepted_post_seed_C": 5,
+            "secondary_outside_seed_events": 0,
+            "max_edge_distance_secondary_gen": 0,
+            "final_rel_L_C": 6.2259644682709565,
+            "final_mem_L_C": 1.3954901265361088
+          },
+          "EMA025_gamma05": {
+            "seed_accepted": true,
+            "seed_score_delta": -0.018611111111110912,
+            "accepted_post_seed_C": 5,
+            "secondary_outside_seed_events": 0,
+            "max_edge_distance_secondary_gen": 0,
+            "final_rel_L_C": 6.2259644682709565,
+            "final_mem_L_C": 0.7727630217596718
+          }
+        },
+        "P3_total_with_memory": {
+          "none": {
+            "seed_accepted": false,
+            "seed_score_delta": 0.20000000000000007,
+            "accepted_post_seed_C": 0,
+            "secondary_outside_seed_events": 0,
+            "max_edge_distance_secondary_gen": 0,
+            "final_rel_L_C": 41.6,
+            "final_mem_L_C": 0.0
+          },
+          "fixed_gamma05": {
+            "seed_accepted": false,
+            "seed_score_delta": 0.20000000000000007,
+            "accepted_post_seed_C": 0,
+            "secondary_outside_seed_events": 0,
+            "max_edge_distance_secondary_gen": 0,
+            "final_rel_L_C": 41.6,
+            "final_mem_L_C": 0.0
+          },
+          "EMA025_gamma05": {
+            "seed_accepted": false,
+            "seed_score_delta": 0.20000000000000007,
+            "accepted_post_seed_C": 0,
+            "secondary_outside_seed_events": 0,
+            "max_edge_distance_secondary_gen": 0,
+            "final_rel_L_C": 41.6,
+            "final_mem_L_C": 0.0
+          }
+        }
+      }
+    },
+    "memory_initiated_dispersion_free_witness": {
+      "with_intrinsic_memory": {
+        "P1_initiating_B1": {
+          "seed_accepted": true,
+          "seed_score_delta": -0.21783320996790823,
+          "accepted_post_seed_C": 1,
+          "secondary_outside_seed_events": 1,
+          "max_edge_distance_secondary_gen": 1,
+          "final_rel_L_C": 0.2679491924311225,
+          "final_mem_L_C": 0.10717967697244912
+        },
+        "P2_complete_B1": {
+          "seed_accepted": false,
+          "seed_score_delta": 0.004389012254313984,
+          "accepted_post_seed_C": 0,
+          "secondary_outside_seed_events": 0,
+          "max_edge_distance_secondary_gen": 0,
+          "final_rel_L_C": 0.0,
+          "final_mem_L_C": 0.8
+        },
+        "P3_total_relational": {
+          "seed_accepted": false,
+          "seed_score_delta": 0.4999999999999999,
+          "accepted_post_seed_C": 0,
+          "secondary_outside_seed_events": 0,
+          "max_edge_distance_secondary_gen": 0,
+          "final_rel_L_C": 0.0,
+          "final_mem_L_C": 0.8
+        },
+        "P4_P1_and_B_positive": {
+          "seed_accepted": false,
+          "seed_score_delta": -0.21783320996790823,
+          "accepted_post_seed_C": 0,
+          "secondary_outside_seed_events": 0,
+          "max_edge_distance_secondary_gen": 0,
+          "final_rel_L_C": 0.0,
+          "final_mem_L_C": 0.8
+        },
+        "P5_initiating_mean": {
+          "seed_accepted": true,
+          "seed_score_delta": -0.09641016151377552,
+          "accepted_post_seed_C": 1,
+          "secondary_outside_seed_events": 1,
+          "max_edge_distance_secondary_gen": 1,
+          "final_rel_L_C": 0.2679491924311225,
+          "final_mem_L_C": 0.10717967697244912
+        },
+        "P6_initiating_pure": {
+          "seed_accepted": false,
+          "seed_score_delta": 0.4999999999999999,
+          "accepted_post_seed_C": 0,
+          "secondary_outside_seed_events": 0,
+          "max_edge_distance_secondary_gen": 0,
+          "final_rel_L_C": 0.0,
+          "final_mem_L_C": 0.8
+        },
+        "P3_total_with_memory": {
+          "seed_accepted": true,
+          "seed_score_delta": -0.19282032302755103,
+          "accepted_post_seed_C": 1,
+          "secondary_outside_seed_events": 1,
+          "max_edge_distance_secondary_gen": 1,
+          "final_rel_L_C": 0.2679491924311225,
+          "final_mem_L_C": 0.10717967697244912
+        }
+      },
+      "without_memory_control": {
+        "P1_initiating_B1": {
+          "seed_accepted": false,
+          "seed_score_delta": 0.3124999999999999,
+          "accepted_post_seed_C": 0,
+          "secondary_outside_seed_events": 0,
+          "max_edge_distance_secondary_gen": 0,
+          "final_rel_L_C": 0.0,
+          "final_mem_L_C": 0.0
+        },
+        "P2_complete_B1": {
+          "seed_accepted": false,
+          "seed_score_delta": 0.5347222222222221,
+          "accepted_post_seed_C": 0,
+          "secondary_outside_seed_events": 0,
+          "max_edge_distance_secondary_gen": 0,
+          "final_rel_L_C": 0.0,
+          "final_mem_L_C": 0.0
+        },
+        "P3_total_relational": {
+          "seed_accepted": false,
+          "seed_score_delta": 0.4999999999999999,
+          "accepted_post_seed_C": 0,
+          "secondary_outside_seed_events": 0,
+          "max_edge_distance_secondary_gen": 0,
+          "final_rel_L_C": 0.0,
+          "final_mem_L_C": 0.0
+        },
+        "P4_P1_and_B_positive": {
+          "seed_accepted": false,
+          "seed_score_delta": 0.3124999999999999,
+          "accepted_post_seed_C": 0,
+          "secondary_outside_seed_events": 0,
+          "max_edge_distance_secondary_gen": 0,
+          "final_rel_L_C": 0.0,
+          "final_mem_L_C": 0.0
+        },
+        "P5_initiating_mean": {
+          "seed_accepted": false,
+          "seed_score_delta": 0.24999999999999994,
+          "accepted_post_seed_C": 0,
+          "secondary_outside_seed_events": 0,
+          "max_edge_distance_secondary_gen": 0,
+          "final_rel_L_C": 0.0,
+          "final_mem_L_C": 0.0
+        },
+        "P6_initiating_pure": {
+          "seed_accepted": false,
+          "seed_score_delta": 0.4999999999999999,
+          "accepted_post_seed_C": 0,
+          "secondary_outside_seed_events": 0,
+          "max_edge_distance_secondary_gen": 0,
+          "final_rel_L_C": 0.0,
+          "final_mem_L_C": 0.0
+        },
+        "P3_total_with_memory": {
+          "seed_accepted": false,
+          "seed_score_delta": 0.4999999999999999,
+          "accepted_post_seed_C": 0,
+          "secondary_outside_seed_events": 0,
+          "max_edge_distance_secondary_gen": 0,
+          "final_rel_L_C": 0.0,
+          "final_mem_L_C": 0.0
+        }
+      }
+    }
+  },
+  "experiment_F": {
+    "F1_compact_global_descent_with_outer_generation": {
+      "n_snapshots": 6,
+      "global_L_before": 2.0,
+      "global_L_post_seed": 3.0,
+      "global_L_final": 1.4074431254957052,
+      "global_L_net_change": -0.5925568745042948,
+      "outer_shells_L_before": 0.0,
+      "outer_shells_L_final": 0.11454990668225262,
+      "outer_shells_L_net_change": 0.11454990668225262,
+      "coexists_global_decrease_and_outer_increase": true,
+      "max_partition_identity_error": 0.0,
+      "shell_cumulative_B": {
+        "S_0": 2.7071067811865475,
+        "S_1": 0.21677275132473917,
+        "S_2": 0.05690574789194358
+      },
+      "shell_cumulative_R": {
+        "S_0": 2.0,
+        "S_1": 0.29289321881345254,
+        "S_2": 0.07612046748871326,
+        "S_3": 0.01921471959676957
+      },
+      "snapshots": [
+        {
+          "stage": "pre_seed",
+          "event_index": 0,
+          "global_relational_L": 2.0,
+          "global_memory_L": 0.0,
+          "shell_partition_sum_L": 2.0,
+          "shell_partition_exact_error": 0.0,
+          "nested_regions": {
+            "R_0": {
+              "vertex_count": 4,
+              "internal_constraint_count": 3,
+              "boundary_cut_constraint_count": 1,
+              "external_constraint_count": 2,
+              "internal_L": 2.0,
+              "internal_mean_ell": 0.6666666666666666,
+              "boundary_cut_L": 0.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 2.0,
+              "mean_vertex_dispersion": 0.22222222222222224,
+              "raw_directional_concentration": 0.5,
+              "regional_memory_L": 0.0
+            },
+            "R_1": {
+              "vertex_count": 5,
+              "internal_constraint_count": 4,
+              "boundary_cut_constraint_count": 1,
+              "external_constraint_count": 1,
+              "internal_L": 2.0,
+              "internal_mean_ell": 0.5,
+              "boundary_cut_L": 0.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 2.0,
+              "mean_vertex_dispersion": 0.17777777777777778,
+              "raw_directional_concentration": 0.6,
+              "regional_memory_L": 0.0
+            },
+            "R_2": {
+              "vertex_count": 6,
+              "internal_constraint_count": 5,
+              "boundary_cut_constraint_count": 1,
+              "external_constraint_count": 0,
+              "internal_L": 2.0,
+              "internal_mean_ell": 0.4,
+              "boundary_cut_L": 0.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 2.0,
+              "mean_vertex_dispersion": 0.14814814814814817,
+              "raw_directional_concentration": 0.6666666666666666,
+              "regional_memory_L": 0.0
+            },
+            "R_3": {
+              "vertex_count": 7,
+              "internal_constraint_count": 6,
+              "boundary_cut_constraint_count": 0,
+              "external_constraint_count": 0,
+              "internal_L": 2.0,
+              "internal_mean_ell": 0.3333333333333333,
+              "boundary_cut_L": 0.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 2.0,
+              "mean_vertex_dispersion": 0.126984126984127,
+              "raw_directional_concentration": 0.7142857142857143,
+              "regional_memory_L": 0.0
+            }
+          },
+          "disjoint_edge_shells": {
+            "S_0": {
+              "constraint_count": 3,
+              "total_L": 2.0,
+              "mean_ell": 0.6666666666666666
+            },
+            "S_1": {
+              "constraint_count": 1,
+              "total_L": 0.0,
+              "mean_ell": 0.0
+            },
+            "S_2": {
+              "constraint_count": 1,
+              "total_L": 0.0,
+              "mean_ell": 0.0
+            },
+            "S_3": {
+              "constraint_count": 1,
+              "total_L": 0.0,
+              "mean_ell": 0.0
+            },
+            "S_gt_3": {
+              "constraint_count": 0,
+              "total_L": 0.0,
+              "mean_ell": 0.0
+            }
+          }
+        },
+        {
+          "stage": "post_seed",
+          "event_index": 1,
+          "global_relational_L": 3.0,
+          "global_memory_L": 0.0,
+          "shell_partition_sum_L": 3.0,
+          "shell_partition_exact_error": 0.0,
+          "nested_regions": {
+            "R_0": {
+              "vertex_count": 4,
+              "internal_constraint_count": 3,
+              "boundary_cut_constraint_count": 1,
+              "external_constraint_count": 2,
+              "internal_L": 3.0,
+              "internal_mean_ell": 1.0,
+              "boundary_cut_L": 0.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 3.0,
+              "mean_vertex_dispersion": 0.0625,
+              "raw_directional_concentration": 0.3535533905932738,
+              "regional_memory_L": 0.0
+            },
+            "R_1": {
+              "vertex_count": 5,
+              "internal_constraint_count": 4,
+              "boundary_cut_constraint_count": 1,
+              "external_constraint_count": 1,
+              "internal_L": 3.0,
+              "internal_mean_ell": 0.75,
+              "boundary_cut_L": 0.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 3.0,
+              "mean_vertex_dispersion": 0.05,
+              "raw_directional_concentration": 0.447213595499958,
+              "regional_memory_L": 0.0
+            },
+            "R_2": {
+              "vertex_count": 6,
+              "internal_constraint_count": 5,
+              "boundary_cut_constraint_count": 1,
+              "external_constraint_count": 0,
+              "internal_L": 3.0,
+              "internal_mean_ell": 0.6,
+              "boundary_cut_L": 0.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 3.0,
+              "mean_vertex_dispersion": 0.041666666666666664,
+              "raw_directional_concentration": 0.5270462766947299,
+              "regional_memory_L": 0.0
+            },
+            "R_3": {
+              "vertex_count": 7,
+              "internal_constraint_count": 6,
+              "boundary_cut_constraint_count": 0,
+              "external_constraint_count": 0,
+              "internal_L": 3.0,
+              "internal_mean_ell": 0.5,
+              "boundary_cut_L": 0.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 3.0,
+              "mean_vertex_dispersion": 0.03571428571428571,
+              "raw_directional_concentration": 0.5890150893739515,
+              "regional_memory_L": 0.0
+            }
+          },
+          "disjoint_edge_shells": {
+            "S_0": {
+              "constraint_count": 3,
+              "total_L": 3.0,
+              "mean_ell": 1.0
+            },
+            "S_1": {
+              "constraint_count": 1,
+              "total_L": 0.0,
+              "mean_ell": 0.0
+            },
+            "S_2": {
+              "constraint_count": 1,
+              "total_L": 0.0,
+              "mean_ell": 0.0
+            },
+            "S_3": {
+              "constraint_count": 1,
+              "total_L": 0.0,
+              "mean_ell": 0.0
+            },
+            "S_gt_3": {
+              "constraint_count": 0,
+              "total_L": 0.0,
+              "mean_ell": 0.0
+            }
+          }
+        },
+        {
+          "stage": "hop1_u1",
+          "event_index": 2,
+          "global_relational_L": 2.585786437626905,
+          "global_memory_L": 0.0,
+          "shell_partition_sum_L": 2.585786437626905,
+          "shell_partition_exact_error": 0.0,
+          "nested_regions": {
+            "R_0": {
+              "vertex_count": 4,
+              "internal_constraint_count": 3,
+              "boundary_cut_constraint_count": 1,
+              "external_constraint_count": 2,
+              "internal_L": 2.2928932188134525,
+              "internal_mean_ell": 0.7642977396044842,
+              "boundary_cut_L": 0.29289321881345254,
+              "external_L": 0.0,
+              "partition_sum_check_L": 2.585786437626905,
+              "mean_vertex_dispersion": 0.027777777777777773,
+              "raw_directional_concentration": 0.46193976625564337,
+              "regional_memory_L": 0.0
+            },
+            "R_1": {
+              "vertex_count": 5,
+              "internal_constraint_count": 4,
+              "boundary_cut_constraint_count": 1,
+              "external_constraint_count": 1,
+              "internal_L": 2.585786437626905,
+              "internal_mean_ell": 0.6464466094067263,
+              "boundary_cut_L": 0.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 2.585786437626905,
+              "mean_vertex_dispersion": 0.02651154410356747,
+              "raw_directional_concentration": 0.482842712474619,
+              "regional_memory_L": 0.0
+            },
+            "R_2": {
+              "vertex_count": 6,
+              "internal_constraint_count": 5,
+              "boundary_cut_constraint_count": 1,
+              "external_constraint_count": 0,
+              "internal_L": 2.585786437626905,
+              "internal_mean_ell": 0.517157287525381,
+              "boundary_cut_L": 0.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 2.585786437626905,
+              "mean_vertex_dispersion": 0.022092953419639558,
+              "raw_directional_concentration": 0.533402096794177,
+              "regional_memory_L": 0.0
+            },
+            "R_3": {
+              "vertex_count": 7,
+              "internal_constraint_count": 6,
+              "boundary_cut_constraint_count": 0,
+              "external_constraint_count": 0,
+              "internal_L": 2.585786437626905,
+              "internal_mean_ell": 0.43096440627115085,
+              "boundary_cut_L": 0.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 2.585786437626905,
+              "mean_vertex_dispersion": 0.018936817216833907,
+              "raw_directional_concentration": 0.583040136705912,
+              "regional_memory_L": 0.0
+            }
+          },
+          "disjoint_edge_shells": {
+            "S_0": {
+              "constraint_count": 3,
+              "total_L": 2.2928932188134525,
+              "mean_ell": 0.7642977396044842
+            },
+            "S_1": {
+              "constraint_count": 1,
+              "total_L": 0.29289321881345254,
+              "mean_ell": 0.29289321881345254
+            },
+            "S_2": {
+              "constraint_count": 1,
+              "total_L": 0.0,
+              "mean_ell": 0.0
+            },
+            "S_3": {
+              "constraint_count": 1,
+              "total_L": 0.0,
+              "mean_ell": 0.0
+            },
+            "S_gt_3": {
+              "constraint_count": 0,
+              "total_L": 0.0,
+              "mean_ell": 0.0
+            }
+          }
+        },
+        {
+          "stage": "hop2_out1",
+          "event_index": 3,
+          "global_relational_L": 2.445134153790879,
+          "global_memory_L": 0.0,
+          "shell_partition_sum_L": 2.445134153790879,
+          "shell_partition_exact_error": 0.0,
+          "nested_regions": {
+            "R_0": {
+              "vertex_count": 4,
+              "internal_constraint_count": 3,
+              "boundary_cut_constraint_count": 1,
+              "external_constraint_count": 2,
+              "internal_L": 2.2928932188134525,
+              "internal_mean_ell": 0.7642977396044842,
+              "boundary_cut_L": 0.07612046748871337,
+              "external_L": 0.07612046748871326,
+              "partition_sum_check_L": 2.445134153790879,
+              "mean_vertex_dispersion": 0.03071467938508385,
+              "raw_directional_concentration": 0.46193976625564337,
+              "regional_memory_L": 0.0
+            },
+            "R_1": {
+              "vertex_count": 5,
+              "internal_constraint_count": 4,
+              "boundary_cut_constraint_count": 1,
+              "external_constraint_count": 1,
+              "internal_L": 2.369013686302166,
+              "internal_mean_ell": 0.5922534215755415,
+              "boundary_cut_L": 0.07612046748871326,
+              "external_L": 0.0,
+              "partition_sum_check_L": 2.445134153790879,
+              "mean_vertex_dispersion": 0.024571743508067078,
+              "raw_directional_concentration": 0.5301825908920755,
+              "regional_memory_L": 0.0
+            },
+            "R_2": {
+              "vertex_count": 6,
+              "internal_constraint_count": 5,
+              "boundary_cut_constraint_count": 1,
+              "external_constraint_count": 0,
+              "internal_L": 2.445134153790879,
+              "internal_mean_ell": 0.4890268307581758,
+              "boundary_cut_L": 0.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 2.445134153790879,
+              "mean_vertex_dispersion": 0.020717883155501743,
+              "raw_directional_concentration": 0.5599928600616637,
+              "regional_memory_L": 0.0
+            },
+            "R_3": {
+              "vertex_count": 7,
+              "internal_constraint_count": 6,
+              "boundary_cut_constraint_count": 0,
+              "external_constraint_count": 0,
+              "internal_L": 2.445134153790879,
+              "internal_mean_ell": 0.4075223589651465,
+              "boundary_cut_L": 0.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 2.445134153790879,
+              "mean_vertex_dispersion": 0.017758185561858635,
+              "raw_directional_concentration": 0.5984893354362825,
+              "regional_memory_L": 0.0
+            }
+          },
+          "disjoint_edge_shells": {
+            "S_0": {
+              "constraint_count": 3,
+              "total_L": 2.2928932188134525,
+              "mean_ell": 0.7642977396044842
+            },
+            "S_1": {
+              "constraint_count": 1,
+              "total_L": 0.07612046748871337,
+              "mean_ell": 0.07612046748871337
+            },
+            "S_2": {
+              "constraint_count": 1,
+              "total_L": 0.07612046748871326,
+              "mean_ell": 0.07612046748871326
+            },
+            "S_3": {
+              "constraint_count": 1,
+              "total_L": 0.0,
+              "mean_ell": 0.0
+            },
+            "S_gt_3": {
+              "constraint_count": 0,
+              "total_L": 0.0,
+              "mean_ell": 0.0
+            }
+          }
+        },
+        {
+          "stage": "hop3_out2",
+          "event_index": 4,
+          "global_relational_L": 2.407443125495705,
+          "global_memory_L": 0.0,
+          "shell_partition_sum_L": 2.407443125495705,
+          "shell_partition_exact_error": 0.0,
+          "nested_regions": {
+            "R_0": {
+              "vertex_count": 4,
+              "internal_constraint_count": 3,
+              "boundary_cut_constraint_count": 1,
+              "external_constraint_count": 2,
+              "internal_L": 2.2928932188134525,
+              "internal_mean_ell": 0.7642977396044842,
+              "boundary_cut_L": 0.07612046748871337,
+              "external_L": 0.03842943919353925,
+              "partition_sum_check_L": 2.407443125495705,
+              "mean_vertex_dispersion": 0.03071467938508385,
+              "raw_directional_concentration": 0.46193976625564337,
+              "regional_memory_L": 0.0
+            },
+            "R_1": {
+              "vertex_count": 5,
+              "internal_constraint_count": 4,
+              "boundary_cut_constraint_count": 1,
+              "external_constraint_count": 1,
+              "internal_L": 2.369013686302166,
+              "internal_mean_ell": 0.5922534215755415,
+              "boundary_cut_L": 0.01921471959676968,
+              "external_L": 0.01921471959676957,
+              "partition_sum_check_L": 2.407443125495705,
+              "mean_vertex_dispersion": 0.02473365671522415,
+              "raw_directional_concentration": 0.5301825908920755,
+              "regional_memory_L": 0.0
+            },
+            "R_2": {
+              "vertex_count": 6,
+              "internal_constraint_count": 5,
+              "boundary_cut_constraint_count": 1,
+              "external_constraint_count": 0,
+              "internal_L": 2.3882284058989356,
+              "internal_mean_ell": 0.4776456811797871,
+              "boundary_cut_L": 0.01921471959676957,
+              "external_L": 0.0,
+              "partition_sum_check_L": 2.407443125495705,
+              "mean_vertex_dispersion": 0.020611380596020124,
+              "raw_directional_concentration": 0.5783604681811445,
+              "regional_memory_L": 0.0
+            },
+            "R_3": {
+              "vertex_count": 7,
+              "internal_constraint_count": 6,
+              "boundary_cut_constraint_count": 0,
+              "external_constraint_count": 0,
+              "internal_L": 2.407443125495705,
+              "internal_mean_ell": 0.40124052091595086,
+              "boundary_cut_L": 0.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 2.407443125495705,
+              "mean_vertex_dispersion": 0.017666897653731535,
+              "raw_directional_concentration": 0.610546311231677,
+              "regional_memory_L": 0.0
+            }
+          },
+          "disjoint_edge_shells": {
+            "S_0": {
+              "constraint_count": 3,
+              "total_L": 2.2928932188134525,
+              "mean_ell": 0.7642977396044842
+            },
+            "S_1": {
+              "constraint_count": 1,
+              "total_L": 0.07612046748871337,
+              "mean_ell": 0.07612046748871337
+            },
+            "S_2": {
+              "constraint_count": 1,
+              "total_L": 0.01921471959676968,
+              "mean_ell": 0.01921471959676968
+            },
+            "S_3": {
+              "constraint_count": 1,
+              "total_L": 0.01921471959676957,
+              "mean_ell": 0.01921471959676957
+            },
+            "S_gt_3": {
+              "constraint_count": 0,
+              "total_L": 0.0,
+              "mean_ell": 0.0
+            }
+          }
+        },
+        {
+          "stage": "s0_u3_align_hub",
+          "event_index": 5,
+          "global_relational_L": 1.4074431254957052,
+          "global_memory_L": 0.0,
+          "shell_partition_sum_L": 1.4074431254957052,
+          "shell_partition_exact_error": 0.0,
+          "nested_regions": {
+            "R_0": {
+              "vertex_count": 4,
+              "internal_constraint_count": 3,
+              "boundary_cut_constraint_count": 1,
+              "external_constraint_count": 2,
+              "internal_L": 1.2928932188134525,
+              "internal_mean_ell": 0.43096440627115085,
+              "boundary_cut_L": 0.07612046748871337,
+              "external_L": 0.03842943919353925,
+              "partition_sum_check_L": 1.4074431254957052,
+              "mean_vertex_dispersion": 0.0469865248747201,
+              "raw_directional_concentration": 0.8001031451912655,
+              "regional_memory_L": 0.0
+            },
+            "R_1": {
+              "vertex_count": 5,
+              "internal_constraint_count": 4,
+              "boundary_cut_constraint_count": 1,
+              "external_constraint_count": 1,
+              "internal_L": 1.369013686302166,
+              "internal_mean_ell": 0.3422534215755415,
+              "boundary_cut_L": 0.01921471959676968,
+              "external_L": 0.01921471959676957,
+              "partition_sum_check_L": 1.4074431254957052,
+              "mean_vertex_dispersion": 0.03775113310693315,
+              "raw_directional_concentration": 0.8116376666129976,
+              "regional_memory_L": 0.0
+            },
+            "R_2": {
+              "vertex_count": 6,
+              "internal_constraint_count": 5,
+              "boundary_cut_constraint_count": 1,
+              "external_constraint_count": 0,
+              "internal_L": 1.3882284058989356,
+              "internal_mean_ell": 0.2776456811797871,
+              "boundary_cut_L": 0.01921471959676957,
+              "external_L": 0.0,
+              "partition_sum_check_L": 1.4074431254957052,
+              "mean_vertex_dispersion": 0.031459277589110955,
+              "raw_directional_concentration": 0.8136907374035385,
+              "regional_memory_L": 0.0
+            },
+            "R_3": {
+              "vertex_count": 7,
+              "internal_constraint_count": 6,
+              "boundary_cut_constraint_count": 0,
+              "external_constraint_count": 0,
+              "internal_L": 1.4074431254957052,
+              "internal_mean_ell": 0.2345738542492842,
+              "boundary_cut_L": 0.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 1.4074431254957052,
+              "mean_vertex_dispersion": 0.02696509507638082,
+              "raw_directional_concentration": 0.8088651330420994,
+              "regional_memory_L": 0.0
+            }
+          },
+          "disjoint_edge_shells": {
+            "S_0": {
+              "constraint_count": 3,
+              "total_L": 1.2928932188134525,
+              "mean_ell": 0.43096440627115085
+            },
+            "S_1": {
+              "constraint_count": 1,
+              "total_L": 0.07612046748871337,
+              "mean_ell": 0.07612046748871337
+            },
+            "S_2": {
+              "constraint_count": 1,
+              "total_L": 0.01921471959676968,
+              "mean_ell": 0.01921471959676968
+            },
+            "S_3": {
+              "constraint_count": 1,
+              "total_L": 0.01921471959676957,
+              "mean_ell": 0.01921471959676957
+            },
+            "S_gt_3": {
+              "constraint_count": 0,
+              "total_L": 0.0,
+              "mean_ell": 0.0
+            }
+          }
+        }
+      ]
+    },
+    "F2_domino_4stage_outward_shell_amplification": {
+      "n_snapshots": 6,
+      "global_L_before": 17.0,
+      "global_L_post_seed": 18.0,
+      "global_L_final": 22.0,
+      "global_L_net_change": 5.0,
+      "outer_shells_L_before": 12.0,
+      "outer_shells_L_final": 17.0,
+      "outer_shells_L_net_change": 5.0,
+      "coexists_global_decrease_and_outer_increase": false,
+      "max_partition_identity_error": 0.0,
+      "shell_cumulative_B": {
+        "S_0": 4.0,
+        "S_1": 3.0,
+        "S_2": 3.0,
+        "S_3": 3.0,
+        "S_4": 2.0
+      },
+      "shell_cumulative_R": {
+        "S_0": 4.0,
+        "S_1": 4.0,
+        "S_2": 4.0,
+        "S_3": 4.0,
+        "S_4": 4.0
+      },
+      "snapshots": [
+        {
+          "stage": "pre_seed",
+          "event_index": 0,
+          "global_relational_L": 17.0,
+          "global_memory_L": 0.0,
+          "shell_partition_sum_L": 17.0,
+          "shell_partition_exact_error": 0.0,
+          "nested_regions": {
+            "R_0": {
+              "vertex_count": 8,
+              "internal_constraint_count": 7,
+              "boundary_cut_constraint_count": 6,
+              "external_constraint_count": 18,
+              "internal_L": 5.0,
+              "internal_mean_ell": 0.7142857142857143,
+              "boundary_cut_L": 3.0,
+              "external_L": 9.0,
+              "partition_sum_check_L": 17.0,
+              "mean_vertex_dispersion": 0.16326530612244894,
+              "raw_directional_concentration": 0.39528470752104744,
+              "regional_memory_L": 0.0
+            },
+            "R_1": {
+              "vertex_count": 14,
+              "internal_constraint_count": 13,
+              "boundary_cut_constraint_count": 6,
+              "external_constraint_count": 12,
+              "internal_L": 8.0,
+              "internal_mean_ell": 0.6153846153846154,
+              "boundary_cut_L": 3.0,
+              "external_L": 6.0,
+              "partition_sum_check_L": 17.0,
+              "mean_vertex_dispersion": 0.1311953352769679,
+              "raw_directional_concentration": 0.4517539514526256,
+              "regional_memory_L": 0.0
+            },
+            "R_2": {
+              "vertex_count": 20,
+              "internal_constraint_count": 19,
+              "boundary_cut_constraint_count": 6,
+              "external_constraint_count": 6,
+              "internal_L": 11.0,
+              "internal_mean_ell": 0.5789473684210527,
+              "boundary_cut_L": 3.0,
+              "external_L": 3.0,
+              "partition_sum_check_L": 17.0,
+              "mean_vertex_dispersion": 0.11836734693877549,
+              "raw_directional_concentration": 0.4743416490252569,
+              "regional_memory_L": 0.0
+            },
+            "R_3": {
+              "vertex_count": 26,
+              "internal_constraint_count": 25,
+              "boundary_cut_constraint_count": 6,
+              "external_constraint_count": 0,
+              "internal_L": 14.0,
+              "internal_mean_ell": 0.56,
+              "boundary_cut_L": 3.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 17.0,
+              "mean_vertex_dispersion": 0.11145996860282573,
+              "raw_directional_concentration": 0.48650425541051995,
+              "regional_memory_L": 0.0
+            },
+            "R_4": {
+              "vertex_count": 32,
+              "internal_constraint_count": 31,
+              "boundary_cut_constraint_count": 0,
+              "external_constraint_count": 0,
+              "internal_L": 17.0,
+              "internal_mean_ell": 0.5483870967741935,
+              "boundary_cut_L": 0.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 17.0,
+              "mean_vertex_dispersion": 0.0905612244897959,
+              "raw_directional_concentration": 0.49410588440130926,
+              "regional_memory_L": 0.0
+            }
+          },
+          "disjoint_edge_shells": {
+            "S_0": {
+              "constraint_count": 7,
+              "total_L": 5.0,
+              "mean_ell": 0.7142857142857143
+            },
+            "S_1": {
+              "constraint_count": 6,
+              "total_L": 3.0,
+              "mean_ell": 0.5
+            },
+            "S_2": {
+              "constraint_count": 6,
+              "total_L": 3.0,
+              "mean_ell": 0.5
+            },
+            "S_3": {
+              "constraint_count": 6,
+              "total_L": 3.0,
+              "mean_ell": 0.5
+            },
+            "S_4": {
+              "constraint_count": 6,
+              "total_L": 3.0,
+              "mean_ell": 0.5
+            },
+            "S_gt_4": {
+              "constraint_count": 0,
+              "total_L": 0.0,
+              "mean_ell": 0.0
+            }
+          }
+        },
+        {
+          "stage": "post_seed",
+          "event_index": 1,
+          "global_relational_L": 18.0,
+          "global_memory_L": 0.0,
+          "shell_partition_sum_L": 18.0,
+          "shell_partition_exact_error": 0.0,
+          "nested_regions": {
+            "R_0": {
+              "vertex_count": 8,
+              "internal_constraint_count": 7,
+              "boundary_cut_constraint_count": 6,
+              "external_constraint_count": 18,
+              "internal_L": 6.0,
+              "internal_mean_ell": 0.8571428571428571,
+              "boundary_cut_L": 3.0,
+              "external_L": 9.0,
+              "partition_sum_check_L": 18.0,
+              "mean_vertex_dispersion": 0.0816326530612245,
+              "raw_directional_concentration": 0.3535533905932738,
+              "regional_memory_L": 0.0
+            },
+            "R_1": {
+              "vertex_count": 14,
+              "internal_constraint_count": 13,
+              "boundary_cut_constraint_count": 6,
+              "external_constraint_count": 12,
+              "internal_L": 9.0,
+              "internal_mean_ell": 0.6923076923076923,
+              "boundary_cut_L": 3.0,
+              "external_L": 6.0,
+              "partition_sum_check_L": 18.0,
+              "mean_vertex_dispersion": 0.08454810495626822,
+              "raw_directional_concentration": 0.41649656391752143,
+              "regional_memory_L": 0.0
+            },
+            "R_2": {
+              "vertex_count": 20,
+              "internal_constraint_count": 19,
+              "boundary_cut_constraint_count": 6,
+              "external_constraint_count": 6,
+              "internal_L": 12.0,
+              "internal_mean_ell": 0.631578947368421,
+              "boundary_cut_L": 3.0,
+              "external_L": 3.0,
+              "partition_sum_check_L": 18.0,
+              "mean_vertex_dispersion": 0.0857142857142857,
+              "raw_directional_concentration": 0.447213595499958,
+              "regional_memory_L": 0.0
+            },
+            "R_3": {
+              "vertex_count": 26,
+              "internal_constraint_count": 25,
+              "boundary_cut_constraint_count": 6,
+              "external_constraint_count": 0,
+              "internal_L": 15.0,
+              "internal_mean_ell": 0.6,
+              "boundary_cut_L": 3.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 18.0,
+              "mean_vertex_dispersion": 0.08634222919937204,
+              "raw_directional_concentration": 0.46473253744594506,
+              "regional_memory_L": 0.0
+            },
+            "R_4": {
+              "vertex_count": 32,
+              "internal_constraint_count": 31,
+              "boundary_cut_constraint_count": 0,
+              "external_constraint_count": 0,
+              "internal_L": 18.0,
+              "internal_mean_ell": 0.5806451612903226,
+              "boundary_cut_L": 0.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 18.0,
+              "mean_vertex_dispersion": 0.07015306122448979,
+              "raw_directional_concentration": 0.4759858191164943,
+              "regional_memory_L": 0.0
+            }
+          },
+          "disjoint_edge_shells": {
+            "S_0": {
+              "constraint_count": 7,
+              "total_L": 6.0,
+              "mean_ell": 0.8571428571428571
+            },
+            "S_1": {
+              "constraint_count": 6,
+              "total_L": 3.0,
+              "mean_ell": 0.5
+            },
+            "S_2": {
+              "constraint_count": 6,
+              "total_L": 3.0,
+              "mean_ell": 0.5
+            },
+            "S_3": {
+              "constraint_count": 6,
+              "total_L": 3.0,
+              "mean_ell": 0.5
+            },
+            "S_4": {
+              "constraint_count": 6,
+              "total_L": 3.0,
+              "mean_ell": 0.5
+            },
+            "S_gt_4": {
+              "constraint_count": 0,
+              "total_L": 0.0,
+              "mean_ell": 0.0
+            }
+          }
+        },
+        {
+          "stage": "domino_stage_1_s1_to_guide",
+          "event_index": 2,
+          "global_relational_L": 19.0,
+          "global_memory_L": 0.0,
+          "shell_partition_sum_L": 19.0,
+          "shell_partition_exact_error": 0.0,
+          "nested_regions": {
+            "R_0": {
+              "vertex_count": 8,
+              "internal_constraint_count": 7,
+              "boundary_cut_constraint_count": 6,
+              "external_constraint_count": 18,
+              "internal_L": 5.0,
+              "internal_mean_ell": 0.7142857142857143,
+              "boundary_cut_L": 5.0,
+              "external_L": 9.0,
+              "partition_sum_check_L": 19.0,
+              "mean_vertex_dispersion": 0.0510204081632653,
+              "raw_directional_concentration": 0.39528470752104744,
+              "regional_memory_L": 0.0
+            },
+            "R_1": {
+              "vertex_count": 14,
+              "internal_constraint_count": 13,
+              "boundary_cut_constraint_count": 6,
+              "external_constraint_count": 12,
+              "internal_L": 10.0,
+              "internal_mean_ell": 0.7692307692307693,
+              "boundary_cut_L": 3.0,
+              "external_L": 6.0,
+              "partition_sum_check_L": 19.0,
+              "mean_vertex_dispersion": 0.06705539358600583,
+              "raw_directional_concentration": 0.40406101782088427,
+              "regional_memory_L": 0.0
+            },
+            "R_2": {
+              "vertex_count": 20,
+              "internal_constraint_count": 19,
+              "boundary_cut_constraint_count": 6,
+              "external_constraint_count": 6,
+              "internal_L": 13.0,
+              "internal_mean_ell": 0.6842105263157895,
+              "boundary_cut_L": 3.0,
+              "external_L": 3.0,
+              "partition_sum_check_L": 19.0,
+              "mean_vertex_dispersion": 0.07346938775510203,
+              "raw_directional_concentration": 0.4301162633521313,
+              "regional_memory_L": 0.0
+            },
+            "R_3": {
+              "vertex_count": 26,
+              "internal_constraint_count": 25,
+              "boundary_cut_constraint_count": 6,
+              "external_constraint_count": 0,
+              "internal_L": 16.0,
+              "internal_mean_ell": 0.64,
+              "boundary_cut_L": 3.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 19.0,
+              "mean_vertex_dispersion": 0.07692307692307691,
+              "raw_directional_concentration": 0.44853476114194624,
+              "regional_memory_L": 0.0
+            },
+            "R_4": {
+              "vertex_count": 32,
+              "internal_constraint_count": 31,
+              "boundary_cut_constraint_count": 0,
+              "external_constraint_count": 0,
+              "internal_L": 19.0,
+              "internal_mean_ell": 0.6129032258064516,
+              "boundary_cut_L": 0.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 19.0,
+              "mean_vertex_dispersion": 0.06249999999999999,
+              "raw_directional_concentration": 0.46140072063229376,
+              "regional_memory_L": 0.0
+            }
+          },
+          "disjoint_edge_shells": {
+            "S_0": {
+              "constraint_count": 7,
+              "total_L": 5.0,
+              "mean_ell": 0.7142857142857143
+            },
+            "S_1": {
+              "constraint_count": 6,
+              "total_L": 5.0,
+              "mean_ell": 0.8333333333333334
+            },
+            "S_2": {
+              "constraint_count": 6,
+              "total_L": 3.0,
+              "mean_ell": 0.5
+            },
+            "S_3": {
+              "constraint_count": 6,
+              "total_L": 3.0,
+              "mean_ell": 0.5
+            },
+            "S_4": {
+              "constraint_count": 6,
+              "total_L": 3.0,
+              "mean_ell": 0.5
+            },
+            "S_gt_4": {
+              "constraint_count": 0,
+              "total_L": 0.0,
+              "mean_ell": 0.0
+            }
+          }
+        },
+        {
+          "stage": "domino_stage_2_s2_to_guide",
+          "event_index": 3,
+          "global_relational_L": 20.0,
+          "global_memory_L": 0.0,
+          "shell_partition_sum_L": 20.0,
+          "shell_partition_exact_error": 0.0,
+          "nested_regions": {
+            "R_0": {
+              "vertex_count": 8,
+              "internal_constraint_count": 7,
+              "boundary_cut_constraint_count": 6,
+              "external_constraint_count": 18,
+              "internal_L": 5.0,
+              "internal_mean_ell": 0.7142857142857143,
+              "boundary_cut_L": 4.0,
+              "external_L": 11.0,
+              "partition_sum_check_L": 20.0,
+              "mean_vertex_dispersion": 0.05612244897959183,
+              "raw_directional_concentration": 0.39528470752104744,
+              "regional_memory_L": 0.0
+            },
+            "R_1": {
+              "vertex_count": 14,
+              "internal_constraint_count": 13,
+              "boundary_cut_constraint_count": 6,
+              "external_constraint_count": 12,
+              "internal_L": 9.0,
+              "internal_mean_ell": 0.6923076923076923,
+              "boundary_cut_L": 5.0,
+              "external_L": 6.0,
+              "partition_sum_check_L": 20.0,
+              "mean_vertex_dispersion": 0.04664723032069971,
+              "raw_directional_concentration": 0.41649656391752143,
+              "regional_memory_L": 0.0
+            },
+            "R_2": {
+              "vertex_count": 20,
+              "internal_constraint_count": 19,
+              "boundary_cut_constraint_count": 6,
+              "external_constraint_count": 6,
+              "internal_L": 14.0,
+              "internal_mean_ell": 0.7368421052631579,
+              "boundary_cut_L": 3.0,
+              "external_L": 3.0,
+              "partition_sum_check_L": 20.0,
+              "mean_vertex_dispersion": 0.05918367346938776,
+              "raw_directional_concentration": 0.4242640687119285,
+              "regional_memory_L": 0.0
+            },
+            "R_3": {
+              "vertex_count": 26,
+              "internal_constraint_count": 25,
+              "boundary_cut_constraint_count": 6,
+              "external_constraint_count": 0,
+              "internal_L": 17.0,
+              "internal_mean_ell": 0.68,
+              "boundary_cut_L": 3.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 20.0,
+              "mean_vertex_dispersion": 0.06593406593406594,
+              "raw_directional_concentration": 0.4385290096535146,
+              "regional_memory_L": 0.0
+            },
+            "R_4": {
+              "vertex_count": 32,
+              "internal_constraint_count": 31,
+              "boundary_cut_constraint_count": 0,
+              "external_constraint_count": 0,
+              "internal_L": 20.0,
+              "internal_mean_ell": 0.6451612903225806,
+              "boundary_cut_L": 0.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 20.0,
+              "mean_vertex_dispersion": 0.05357142857142857,
+              "raw_directional_concentration": 0.45069390943299864,
+              "regional_memory_L": 0.0
+            }
+          },
+          "disjoint_edge_shells": {
+            "S_0": {
+              "constraint_count": 7,
+              "total_L": 5.0,
+              "mean_ell": 0.7142857142857143
+            },
+            "S_1": {
+              "constraint_count": 6,
+              "total_L": 4.0,
+              "mean_ell": 0.6666666666666666
+            },
+            "S_2": {
+              "constraint_count": 6,
+              "total_L": 5.0,
+              "mean_ell": 0.8333333333333334
+            },
+            "S_3": {
+              "constraint_count": 6,
+              "total_L": 3.0,
+              "mean_ell": 0.5
+            },
+            "S_4": {
+              "constraint_count": 6,
+              "total_L": 3.0,
+              "mean_ell": 0.5
+            },
+            "S_gt_4": {
+              "constraint_count": 0,
+              "total_L": 0.0,
+              "mean_ell": 0.0
+            }
+          }
+        },
+        {
+          "stage": "domino_stage_3_s3_to_guide",
+          "event_index": 4,
+          "global_relational_L": 21.0,
+          "global_memory_L": 0.0,
+          "shell_partition_sum_L": 21.0,
+          "shell_partition_exact_error": 0.0,
+          "nested_regions": {
+            "R_0": {
+              "vertex_count": 8,
+              "internal_constraint_count": 7,
+              "boundary_cut_constraint_count": 6,
+              "external_constraint_count": 18,
+              "internal_L": 5.0,
+              "internal_mean_ell": 0.7142857142857143,
+              "boundary_cut_L": 4.0,
+              "external_L": 12.0,
+              "partition_sum_check_L": 21.0,
+              "mean_vertex_dispersion": 0.05612244897959183,
+              "raw_directional_concentration": 0.39528470752104744,
+              "regional_memory_L": 0.0
+            },
+            "R_1": {
+              "vertex_count": 14,
+              "internal_constraint_count": 13,
+              "boundary_cut_constraint_count": 6,
+              "external_constraint_count": 12,
+              "internal_L": 9.0,
+              "internal_mean_ell": 0.6923076923076923,
+              "boundary_cut_L": 4.0,
+              "external_L": 8.0,
+              "partition_sum_check_L": 21.0,
+              "mean_vertex_dispersion": 0.049562682215743434,
+              "raw_directional_concentration": 0.41649656391752143,
+              "regional_memory_L": 0.0
+            },
+            "R_2": {
+              "vertex_count": 20,
+              "internal_constraint_count": 19,
+              "boundary_cut_constraint_count": 6,
+              "external_constraint_count": 6,
+              "internal_L": 13.0,
+              "internal_mean_ell": 0.6842105263157895,
+              "boundary_cut_L": 5.0,
+              "external_L": 3.0,
+              "partition_sum_check_L": 21.0,
+              "mean_vertex_dispersion": 0.044897959183673466,
+              "raw_directional_concentration": 0.4301162633521313,
+              "regional_memory_L": 0.0
+            },
+            "R_3": {
+              "vertex_count": 26,
+              "internal_constraint_count": 25,
+              "boundary_cut_constraint_count": 6,
+              "external_constraint_count": 0,
+              "internal_L": 18.0,
+              "internal_mean_ell": 0.72,
+              "boundary_cut_L": 3.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 21.0,
+              "mean_vertex_dispersion": 0.05494505494505494,
+              "raw_directional_concentration": 0.43514263457633695,
+              "regional_memory_L": 0.0
+            },
+            "R_4": {
+              "vertex_count": 32,
+              "internal_constraint_count": 31,
+              "boundary_cut_constraint_count": 0,
+              "external_constraint_count": 0,
+              "internal_L": 21.0,
+              "internal_mean_ell": 0.6774193548387096,
+              "boundary_cut_L": 0.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 21.0,
+              "mean_vertex_dispersion": 0.04464285714285714,
+              "raw_directional_concentration": 0.4441459501109967,
+              "regional_memory_L": 0.0
+            }
+          },
+          "disjoint_edge_shells": {
+            "S_0": {
+              "constraint_count": 7,
+              "total_L": 5.0,
+              "mean_ell": 0.7142857142857143
+            },
+            "S_1": {
+              "constraint_count": 6,
+              "total_L": 4.0,
+              "mean_ell": 0.6666666666666666
+            },
+            "S_2": {
+              "constraint_count": 6,
+              "total_L": 4.0,
+              "mean_ell": 0.6666666666666666
+            },
+            "S_3": {
+              "constraint_count": 6,
+              "total_L": 5.0,
+              "mean_ell": 0.8333333333333334
+            },
+            "S_4": {
+              "constraint_count": 6,
+              "total_L": 3.0,
+              "mean_ell": 0.5
+            },
+            "S_gt_4": {
+              "constraint_count": 0,
+              "total_L": 0.0,
+              "mean_ell": 0.0
+            }
+          }
+        },
+        {
+          "stage": "domino_stage_4_s4_to_guide",
+          "event_index": 5,
+          "global_relational_L": 22.0,
+          "global_memory_L": 0.0,
+          "shell_partition_sum_L": 22.0,
+          "shell_partition_exact_error": 0.0,
+          "nested_regions": {
+            "R_0": {
+              "vertex_count": 8,
+              "internal_constraint_count": 7,
+              "boundary_cut_constraint_count": 6,
+              "external_constraint_count": 18,
+              "internal_L": 5.0,
+              "internal_mean_ell": 0.7142857142857143,
+              "boundary_cut_L": 4.0,
+              "external_L": 13.0,
+              "partition_sum_check_L": 22.0,
+              "mean_vertex_dispersion": 0.05612244897959183,
+              "raw_directional_concentration": 0.39528470752104744,
+              "regional_memory_L": 0.0
+            },
+            "R_1": {
+              "vertex_count": 14,
+              "internal_constraint_count": 13,
+              "boundary_cut_constraint_count": 6,
+              "external_constraint_count": 12,
+              "internal_L": 9.0,
+              "internal_mean_ell": 0.6923076923076923,
+              "boundary_cut_L": 4.0,
+              "external_L": 9.0,
+              "partition_sum_check_L": 22.0,
+              "mean_vertex_dispersion": 0.049562682215743434,
+              "raw_directional_concentration": 0.41649656391752143,
+              "regional_memory_L": 0.0
+            },
+            "R_2": {
+              "vertex_count": 20,
+              "internal_constraint_count": 19,
+              "boundary_cut_constraint_count": 6,
+              "external_constraint_count": 6,
+              "internal_L": 13.0,
+              "internal_mean_ell": 0.6842105263157895,
+              "boundary_cut_L": 4.0,
+              "external_L": 5.0,
+              "partition_sum_check_L": 22.0,
+              "mean_vertex_dispersion": 0.046938775510204075,
+              "raw_directional_concentration": 0.4301162633521313,
+              "regional_memory_L": 0.0
+            },
+            "R_3": {
+              "vertex_count": 26,
+              "internal_constraint_count": 25,
+              "boundary_cut_constraint_count": 6,
+              "external_constraint_count": 0,
+              "internal_L": 17.0,
+              "internal_mean_ell": 0.68,
+              "boundary_cut_L": 5.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 22.0,
+              "mean_vertex_dispersion": 0.04395604395604395,
+              "raw_directional_concentration": 0.4385290096535146,
+              "regional_memory_L": 0.0
+            },
+            "R_4": {
+              "vertex_count": 32,
+              "internal_constraint_count": 31,
+              "boundary_cut_constraint_count": 0,
+              "external_constraint_count": 0,
+              "internal_L": 22.0,
+              "internal_mean_ell": 0.7096774193548387,
+              "boundary_cut_L": 0.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 22.0,
+              "mean_vertex_dispersion": 0.03571428571428571,
+              "raw_directional_concentration": 0.4419417382415922,
+              "regional_memory_L": 0.0
+            }
+          },
+          "disjoint_edge_shells": {
+            "S_0": {
+              "constraint_count": 7,
+              "total_L": 5.0,
+              "mean_ell": 0.7142857142857143
+            },
+            "S_1": {
+              "constraint_count": 6,
+              "total_L": 4.0,
+              "mean_ell": 0.6666666666666666
+            },
+            "S_2": {
+              "constraint_count": 6,
+              "total_L": 4.0,
+              "mean_ell": 0.6666666666666666
+            },
+            "S_3": {
+              "constraint_count": 6,
+              "total_L": 4.0,
+              "mean_ell": 0.6666666666666666
+            },
+            "S_4": {
+              "constraint_count": 6,
+              "total_L": 5.0,
+              "mean_ell": 0.8333333333333334
+            },
+            "S_gt_4": {
+              "constraint_count": 0,
+              "total_L": 0.0,
+              "mean_ell": 0.0
+            }
+          }
+        }
+      ]
+    },
+    "F3_W3_extended_global_descent_with_outer_wave": {
+      "n_snapshots": 19,
+      "global_L_before": 41.6,
+      "global_L_post_seed": 41.8,
+      "global_L_final": 2.94458120030414,
+      "global_L_net_change": -38.65541879969586,
+      "outer_shells_L_before": 40.7,
+      "outer_shells_L_final": 1.5074058253044293,
+      "outer_shells_L_net_change": -39.19259417469557,
+      "coexists_global_decrease_and_outer_increase": false,
+      "max_partition_identity_error": 7.105427357601002e-15,
+      "shell_cumulative_B": {
+        "S_0": 1.3832092770438378,
+        "S_1": 41.878368426431216,
+        "S_2": 0.9266167194997132,
+        "S_3": 0.4795647951788806
+      },
+      "shell_cumulative_R": {
+        "S_0": 1.9203846520435481,
+        "S_1": 2.46663592497445,
+        "S_2": 1.1198233508469009,
+        "S_3": 0.5054964905929489
+      },
+      "snapshots": [
+        {
+          "stage": "pre_seed",
+          "event_index": 0,
+          "global_relational_L": 41.6,
+          "global_memory_L": 0.0,
+          "shell_partition_sum_L": 41.6,
+          "shell_partition_exact_error": 0.0,
+          "nested_regions": {
+            "R_0": {
+              "vertex_count": 2,
+              "internal_constraint_count": 1,
+              "boundary_cut_constraint_count": 23,
+              "external_constraint_count": 2,
+              "internal_L": 0.9,
+              "internal_mean_ell": 0.9,
+              "boundary_cut_L": 40.70000000000002,
+              "external_L": 0.0,
+              "partition_sum_check_L": 41.600000000000016,
+              "mean_vertex_dispersion": 0.17762137368507563,
+              "raw_directional_concentration": 0.7416198487095663,
+              "regional_memory_L": 0.0
+            },
+            "R_1": {
+              "vertex_count": 25,
+              "internal_constraint_count": 24,
+              "boundary_cut_constraint_count": 1,
+              "external_constraint_count": 1,
+              "internal_L": 41.600000000000016,
+              "internal_mean_ell": 1.733333333333334,
+              "boundary_cut_L": 0.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 41.600000000000016,
+              "mean_vertex_dispersion": 0.014209709894806051,
+              "raw_directional_concentration": 0.6576680013502253,
+              "regional_memory_L": 0.0
+            },
+            "R_2": {
+              "vertex_count": 26,
+              "internal_constraint_count": 25,
+              "boundary_cut_constraint_count": 1,
+              "external_constraint_count": 0,
+              "internal_L": 41.600000000000016,
+              "internal_mean_ell": 1.6640000000000006,
+              "boundary_cut_L": 0.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 41.600000000000016,
+              "mean_vertex_dispersion": 0.013663182591159664,
+              "raw_directional_concentration": 0.614132741081795,
+              "regional_memory_L": 0.0
+            },
+            "R_3": {
+              "vertex_count": 27,
+              "internal_constraint_count": 26,
+              "boundary_cut_constraint_count": 0,
+              "external_constraint_count": 0,
+              "internal_L": 41.600000000000016,
+              "internal_mean_ell": 1.6000000000000005,
+              "boundary_cut_L": 0.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 41.600000000000016,
+              "mean_vertex_dispersion": 0.013157138791487085,
+              "raw_directional_concentration": 0.5756722080174413,
+              "regional_memory_L": 0.0
+            }
+          },
+          "disjoint_edge_shells": {
+            "S_0": {
+              "constraint_count": 1,
+              "total_L": 0.9,
+              "mean_ell": 0.9
+            },
+            "S_1": {
+              "constraint_count": 23,
+              "total_L": 40.7,
+              "mean_ell": 1.7695652173913046
+            },
+            "S_2": {
+              "constraint_count": 1,
+              "total_L": 0.0,
+              "mean_ell": 0.0
+            },
+            "S_3": {
+              "constraint_count": 1,
+              "total_L": 0.0,
+              "mean_ell": 0.0
+            },
+            "S_gt_3": {
+              "constraint_count": 0,
+              "total_L": 0.0,
+              "mean_ell": 0.0
+            }
+          }
+        },
+        {
+          "stage": "post_seed",
+          "event_index": 1,
+          "global_relational_L": 41.8,
+          "global_memory_L": 0.0,
+          "shell_partition_sum_L": 41.800000000000004,
+          "shell_partition_exact_error": 7.105427357601002e-15,
+          "nested_regions": {
+            "R_0": {
+              "vertex_count": 2,
+              "internal_constraint_count": 1,
+              "boundary_cut_constraint_count": 23,
+              "external_constraint_count": 2,
+              "internal_L": 1.1,
+              "internal_mean_ell": 1.1,
+              "boundary_cut_L": 40.70000000000002,
+              "external_L": 0.0,
+              "partition_sum_check_L": 41.80000000000002,
+              "mean_vertex_dispersion": 0.1547536057692308,
+              "raw_directional_concentration": 0.7416198487095663,
+              "regional_memory_L": 0.0
+            },
+            "R_1": {
+              "vertex_count": 25,
+              "internal_constraint_count": 24,
+              "boundary_cut_constraint_count": 1,
+              "external_constraint_count": 1,
+              "internal_L": 41.80000000000002,
+              "internal_mean_ell": 1.7416666666666674,
+              "boundary_cut_L": 0.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 41.80000000000002,
+              "mean_vertex_dispersion": 0.012380288461538465,
+              "raw_directional_concentration": 0.6576680013502253,
+              "regional_memory_L": 0.0
+            },
+            "R_2": {
+              "vertex_count": 26,
+              "internal_constraint_count": 25,
+              "boundary_cut_constraint_count": 1,
+              "external_constraint_count": 0,
+              "internal_L": 41.80000000000002,
+              "internal_mean_ell": 1.6720000000000008,
+              "boundary_cut_L": 0.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 41.80000000000002,
+              "mean_vertex_dispersion": 0.011904123520710063,
+              "raw_directional_concentration": 0.614132741081795,
+              "regional_memory_L": 0.0
+            },
+            "R_3": {
+              "vertex_count": 27,
+              "internal_constraint_count": 26,
+              "boundary_cut_constraint_count": 0,
+              "external_constraint_count": 0,
+              "internal_L": 41.80000000000002,
+              "internal_mean_ell": 1.6076923076923084,
+              "boundary_cut_L": 0.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 41.80000000000002,
+              "mean_vertex_dispersion": 0.01146323005698006,
+              "raw_directional_concentration": 0.5756722080174413,
+              "regional_memory_L": 0.0
+            }
+          },
+          "disjoint_edge_shells": {
+            "S_0": {
+              "constraint_count": 1,
+              "total_L": 1.1,
+              "mean_ell": 1.1
+            },
+            "S_1": {
+              "constraint_count": 23,
+              "total_L": 40.7,
+              "mean_ell": 1.7695652173913046
+            },
+            "S_2": {
+              "constraint_count": 1,
+              "total_L": 0.0,
+              "mean_ell": 0.0
+            },
+            "S_3": {
+              "constraint_count": 1,
+              "total_L": 0.0,
+              "mean_ell": 0.0
+            },
+            "S_gt_3": {
+              "constraint_count": 0,
+              "total_L": 0.0,
+              "mean_ell": 0.0
+            }
+          }
+        },
+        {
+          "stage": "nmix_u_e_uv_0.25",
+          "event_index": 2,
+          "global_relational_L": 41.019747318925845,
+          "global_memory_L": 0.0,
+          "shell_partition_sum_L": 41.019747318925845,
+          "shell_partition_exact_error": 0.0,
+          "nested_regions": {
+            "R_0": {
+              "vertex_count": 2,
+              "internal_constraint_count": 1,
+              "boundary_cut_constraint_count": 23,
+              "external_constraint_count": 2,
+              "internal_L": 0.7716851744312953,
+              "internal_mean_ell": 0.7716851744312953,
+              "boundary_cut_L": 40.24806214449455,
+              "external_L": 0.0,
+              "partition_sum_check_L": 41.019747318925845,
+              "mean_vertex_dispersion": 0.1802681097754244,
+              "raw_directional_concentration": 0.6211622873417604,
+              "regional_memory_L": 0.0
+            },
+            "R_1": {
+              "vertex_count": 25,
+              "internal_constraint_count": 24,
+              "boundary_cut_constraint_count": 1,
+              "external_constraint_count": 1,
+              "internal_L": 41.019747318925845,
+              "internal_mean_ell": 1.709156138288577,
+              "boundary_cut_L": 0.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 41.019747318925845,
+              "mean_vertex_dispersion": 0.014450743174122427,
+              "raw_directional_concentration": 0.6653915939330863,
+              "regional_memory_L": 0.0
+            },
+            "R_2": {
+              "vertex_count": 26,
+              "internal_constraint_count": 25,
+              "boundary_cut_constraint_count": 1,
+              "external_constraint_count": 0,
+              "internal_L": 41.019747318925845,
+              "internal_mean_ell": 1.6407898927570337,
+              "boundary_cut_L": 0.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 41.019747318925845,
+              "mean_vertex_dispersion": 0.013894945359733103,
+              "raw_directional_concentration": 0.6216483917324847,
+              "regional_memory_L": 0.0
+            },
+            "R_3": {
+              "vertex_count": 27,
+              "internal_constraint_count": 26,
+              "boundary_cut_constraint_count": 0,
+              "external_constraint_count": 0,
+              "internal_L": 41.019747318925845,
+              "internal_mean_ell": 1.5776825891894555,
+              "boundary_cut_L": 0.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 41.019747318925845,
+              "mean_vertex_dispersion": 0.013380317753817062,
+              "raw_directional_concentration": 0.582977241250291,
+              "regional_memory_L": 0.0
+            }
+          },
+          "disjoint_edge_shells": {
+            "S_0": {
+              "constraint_count": 1,
+              "total_L": 0.7716851744312953,
+              "mean_ell": 0.7716851744312953
+            },
+            "S_1": {
+              "constraint_count": 23,
+              "total_L": 40.24806214449455,
+              "mean_ell": 1.7499157454128065
+            },
+            "S_2": {
+              "constraint_count": 1,
+              "total_L": 0.0,
+              "mean_ell": 0.0
+            },
+            "S_3": {
+              "constraint_count": 1,
+              "total_L": 0.0,
+              "mean_ell": 0.0
+            },
+            "S_gt_3": {
+              "constraint_count": 0,
+              "total_L": 0.0,
+              "mean_ell": 0.0
+            }
+          }
+        },
+        {
+          "stage": "nmix_u_e_uv_0.5",
+          "event_index": 3,
+          "global_relational_L": 37.07265001911002,
+          "global_memory_L": 0.0,
+          "shell_partition_sum_L": 37.07265001911002,
+          "shell_partition_exact_error": 0.0,
+          "nested_regions": {
+            "R_0": {
+              "vertex_count": 2,
+              "internal_constraint_count": 1,
+              "boundary_cut_constraint_count": 23,
+              "external_constraint_count": 2,
+              "internal_L": 0.21631804104958974,
+              "internal_mean_ell": 0.21631804104958974,
+              "boundary_cut_L": 36.856331978060446,
+              "external_L": 0.0,
+              "partition_sum_check_L": 37.072650019110036,
+              "mean_vertex_dispersion": 0.18478979995212858,
+              "raw_directional_concentration": 0.3288753875327172,
+              "regional_memory_L": 0.0
+            },
+            "R_1": {
+              "vertex_count": 25,
+              "internal_constraint_count": 24,
+              "boundary_cut_constraint_count": 1,
+              "external_constraint_count": 1,
+              "internal_L": 37.072650019110036,
+              "internal_mean_ell": 1.5446937507962515,
+              "boundary_cut_L": 0.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 37.072650019110036,
+              "mean_vertex_dispersion": 0.01690212463411081,
+              "raw_directional_concentration": 0.6844259781841726,
+              "regional_memory_L": 0.0
+            },
+            "R_2": {
+              "vertex_count": 26,
+              "internal_constraint_count": 25,
+              "boundary_cut_constraint_count": 1,
+              "external_constraint_count": 0,
+              "internal_L": 37.072650019110036,
+              "internal_mean_ell": 1.4829060007644015,
+              "boundary_cut_L": 0.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 37.072650019110036,
+              "mean_vertex_dispersion": 0.016252042917414243,
+              "raw_directional_concentration": 0.6395307147242498,
+              "regional_memory_L": 0.0
+            },
+            "R_3": {
+              "vertex_count": 27,
+              "internal_constraint_count": 26,
+              "boundary_cut_constraint_count": 0,
+              "external_constraint_count": 0,
+              "internal_L": 37.072650019110036,
+              "internal_mean_ell": 1.4258711545811553,
+              "boundary_cut_L": 0.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 37.072650019110036,
+              "mean_vertex_dispersion": 0.015650115401954455,
+              "raw_directional_concentration": 0.5997176366501177,
+              "regional_memory_L": 0.0
+            }
+          },
+          "disjoint_edge_shells": {
+            "S_0": {
+              "constraint_count": 1,
+              "total_L": 0.21631804104958974,
+              "mean_ell": 0.21631804104958974
+            },
+            "S_1": {
+              "constraint_count": 23,
+              "total_L": 36.85633197806043,
+              "mean_ell": 1.60244921643741
+            },
+            "S_2": {
+              "constraint_count": 1,
+              "total_L": 0.0,
+              "mean_ell": 0.0
+            },
+            "S_3": {
+              "constraint_count": 1,
+              "total_L": 0.0,
+              "mean_ell": 0.0
+            },
+            "S_gt_3": {
+              "constraint_count": 0,
+              "total_L": 0.0,
+              "mean_ell": 0.0
+            }
+          }
+        },
+        {
+          "stage": "nmix_u_e_uv_1",
+          "event_index": 4,
+          "global_relational_L": 31.515,
+          "global_memory_L": 0.0,
+          "shell_partition_sum_L": 31.515,
+          "shell_partition_exact_error": 0.0,
+          "nested_regions": {
+            "R_0": {
+              "vertex_count": 2,
+              "internal_constraint_count": 1,
+              "boundary_cut_constraint_count": 23,
+              "external_constraint_count": 2,
+              "internal_L": 0.0,
+              "internal_mean_ell": 0.0,
+              "boundary_cut_L": 31.515000000000008,
+              "external_L": 0.0,
+              "partition_sum_check_L": 31.515000000000008,
+              "mean_vertex_dispersion": 0.1626611665844839,
+              "raw_directional_concentration": 0.0,
+              "regional_memory_L": 0.0
+            },
+            "R_1": {
+              "vertex_count": 25,
+              "internal_constraint_count": 24,
+              "boundary_cut_constraint_count": 1,
+              "external_constraint_count": 1,
+              "internal_L": 31.515000000000008,
+              "internal_mean_ell": 1.3131250000000003,
+              "boundary_cut_L": 0.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 31.515000000000008,
+              "mean_vertex_dispersion": 0.025112893326758715,
+              "raw_directional_concentration": 0.7009359457182945,
+              "regional_memory_L": 0.0
+            },
+            "R_2": {
+              "vertex_count": 26,
+              "internal_constraint_count": 25,
+              "boundary_cut_constraint_count": 1,
+              "external_constraint_count": 0,
+              "internal_L": 31.515000000000008,
+              "internal_mean_ell": 1.2606000000000004,
+              "boundary_cut_L": 0.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 31.515000000000008,
+              "mean_vertex_dispersion": 0.02414701281419107,
+              "raw_directional_concentration": 0.6544109551534509,
+              "regional_memory_L": 0.0
+            },
+            "R_3": {
+              "vertex_count": 27,
+              "internal_constraint_count": 26,
+              "boundary_cut_constraint_count": 0,
+              "external_constraint_count": 0,
+              "internal_L": 31.515000000000008,
+              "internal_mean_ell": 1.212115384615385,
+              "boundary_cut_L": 0.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 31.515000000000008,
+              "mean_vertex_dispersion": 0.02325267900625807,
+              "raw_directional_concentration": 0.6129931736988363,
+              "regional_memory_L": 0.0
+            }
+          },
+          "disjoint_edge_shells": {
+            "S_0": {
+              "constraint_count": 1,
+              "total_L": 0.0,
+              "mean_ell": 0.0
+            },
+            "S_1": {
+              "constraint_count": 23,
+              "total_L": 31.515,
+              "mean_ell": 1.3702173913043478
+            },
+            "S_2": {
+              "constraint_count": 1,
+              "total_L": 0.0,
+              "mean_ell": 0.0
+            },
+            "S_3": {
+              "constraint_count": 1,
+              "total_L": 0.0,
+              "mean_ell": 0.0
+            },
+            "S_gt_3": {
+              "constraint_count": 0,
+              "total_L": 0.0,
+              "mean_ell": 0.0
+            }
+          }
+        },
+        {
+          "stage": "nmix_u_eu0_0.5",
+          "event_index": 5,
+          "global_relational_L": 25.15635010404328,
+          "global_memory_L": 0.0,
+          "shell_partition_sum_L": 25.15635010404328,
+          "shell_partition_exact_error": 0.0,
+          "nested_regions": {
+            "R_0": {
+              "vertex_count": 2,
+              "internal_constraint_count": 1,
+              "boundary_cut_constraint_count": 23,
+              "external_constraint_count": 2,
+              "internal_L": 0.26345400686718823,
+              "internal_mean_ell": 0.26345400686718823,
+              "boundary_cut_L": 24.892896097176102,
+              "external_L": 0.0,
+              "partition_sum_check_L": 25.15635010404329,
+              "mean_vertex_dispersion": 0.16389410981996905,
+              "raw_directional_concentration": 0.3629421488799477,
+              "regional_memory_L": 0.0
+            },
+            "R_1": {
+              "vertex_count": 25,
+              "internal_constraint_count": 24,
+              "boundary_cut_constraint_count": 1,
+              "external_constraint_count": 1,
+              "internal_L": 25.156350104043288,
+              "internal_mean_ell": 1.048181254335137,
+              "boundary_cut_L": 0.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 25.156350104043288,
+              "mean_vertex_dispersion": 0.040168555393453216,
+              "raw_directional_concentration": 0.7156070093958278,
+              "regional_memory_L": 0.0
+            },
+            "R_2": {
+              "vertex_count": 26,
+              "internal_constraint_count": 25,
+              "boundary_cut_constraint_count": 1,
+              "external_constraint_count": 0,
+              "internal_L": 25.156350104043288,
+              "internal_mean_ell": 1.0062540041617316,
+              "boundary_cut_L": 0.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 25.156350104043288,
+              "mean_vertex_dispersion": 0.03862361095524348,
+              "raw_directional_concentration": 0.6677243942706779,
+              "regional_memory_L": 0.0
+            },
+            "R_3": {
+              "vertex_count": 27,
+              "internal_constraint_count": 26,
+              "boundary_cut_constraint_count": 0,
+              "external_constraint_count": 0,
+              "internal_L": 25.156350104043288,
+              "internal_mean_ell": 0.967551927078588,
+              "boundary_cut_L": 0.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 25.156350104043288,
+              "mean_vertex_dispersion": 0.03719310684579002,
+              "raw_directional_concentration": 0.6249705198520367,
+              "regional_memory_L": 0.0
+            }
+          },
+          "disjoint_edge_shells": {
+            "S_0": {
+              "constraint_count": 1,
+              "total_L": 0.26345400686718823,
+              "mean_ell": 0.26345400686718823
+            },
+            "S_1": {
+              "constraint_count": 23,
+              "total_L": 24.89289609717609,
+              "mean_ell": 1.082299830312004
+            },
+            "S_2": {
+              "constraint_count": 1,
+              "total_L": 0.0,
+              "mean_ell": 0.0
+            },
+            "S_3": {
+              "constraint_count": 1,
+              "total_L": 0.0,
+              "mean_ell": 0.0
+            },
+            "S_gt_3": {
+              "constraint_count": 0,
+              "total_L": 0.0,
+              "mean_ell": 0.0
+            }
+          }
+        },
+        {
+          "stage": "nmix_v_ev0_0.5",
+          "event_index": 6,
+          "global_relational_L": 13.672642530499223,
+          "global_memory_L": 0.0,
+          "shell_partition_sum_L": 13.672642530499223,
+          "shell_partition_exact_error": 0.0,
+          "nested_regions": {
+            "R_0": {
+              "vertex_count": 2,
+              "internal_constraint_count": 1,
+              "boundary_cut_constraint_count": 23,
+              "external_constraint_count": 2,
+              "internal_L": 1.1422204996015428,
+              "internal_mean_ell": 1.1422204996015428,
+              "boundary_cut_L": 12.53042203089768,
+              "external_L": 0.0,
+              "partition_sum_check_L": 13.672642530499223,
+              "mean_vertex_dispersion": 0.09459938724539074,
+              "raw_directional_concentration": 0.7557183667218704,
+              "regional_memory_L": 0.0
+            },
+            "R_1": {
+              "vertex_count": 25,
+              "internal_constraint_count": 24,
+              "boundary_cut_constraint_count": 1,
+              "external_constraint_count": 1,
+              "internal_L": 13.672642530499223,
+              "internal_mean_ell": 0.5696934387708009,
+              "boundary_cut_L": 0.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 13.672642530499223,
+              "mean_vertex_dispersion": 0.034624977587486956,
+              "raw_directional_concentration": 0.7577858871876822,
+              "regional_memory_L": 0.0
+            },
+            "R_2": {
+              "vertex_count": 26,
+              "internal_constraint_count": 25,
+              "boundary_cut_constraint_count": 1,
+              "external_constraint_count": 0,
+              "internal_L": 13.672642530499223,
+              "internal_mean_ell": 0.546905701219969,
+              "boundary_cut_L": 0.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 13.672642530499223,
+              "mean_vertex_dispersion": 0.03329324768027592,
+              "raw_directional_concentration": 0.709294408307334,
+              "regional_memory_L": 0.0
+            },
+            "R_3": {
+              "vertex_count": 27,
+              "internal_constraint_count": 26,
+              "boundary_cut_constraint_count": 0,
+              "external_constraint_count": 0,
+              "internal_L": 13.672642530499223,
+              "internal_mean_ell": 0.5258708665576625,
+              "boundary_cut_L": 0.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 13.672642530499223,
+              "mean_vertex_dispersion": 0.03206016443285829,
+              "raw_directional_concentration": 0.6659353943915162,
+              "regional_memory_L": 0.0
+            }
+          },
+          "disjoint_edge_shells": {
+            "S_0": {
+              "constraint_count": 1,
+              "total_L": 1.1422204996015428,
+              "mean_ell": 1.1422204996015428
+            },
+            "S_1": {
+              "constraint_count": 23,
+              "total_L": 12.53042203089768,
+              "mean_ell": 0.5448009578651165
+            },
+            "S_2": {
+              "constraint_count": 1,
+              "total_L": 0.0,
+              "mean_ell": 0.0
+            },
+            "S_3": {
+              "constraint_count": 1,
+              "total_L": 0.0,
+              "mean_ell": 0.0
+            },
+            "S_gt_3": {
+              "constraint_count": 0,
+              "total_L": 0.0,
+              "mean_ell": 0.0
+            }
+          }
+        },
+        {
+          "stage": "nmix_w1_from_prev_0.5",
+          "event_index": 7,
+          "global_relational_L": 13.185009260642488,
+          "global_memory_L": 0.0,
+          "shell_partition_sum_L": 13.185009260642488,
+          "shell_partition_exact_error": 0.0,
+          "nested_regions": {
+            "R_0": {
+              "vertex_count": 2,
+              "internal_constraint_count": 1,
+              "boundary_cut_constraint_count": 23,
+              "external_constraint_count": 2,
+              "internal_L": 1.1422204996015428,
+              "internal_mean_ell": 1.1422204996015428,
+              "boundary_cut_L": 11.4641543851508,
+              "external_L": 0.5786343758901447,
+              "partition_sum_check_L": 13.185009260642488,
+              "mean_vertex_dispersion": 0.03591678703476743,
+              "raw_directional_concentration": 0.7557183667218704,
+              "regional_memory_L": 0.0
+            },
+            "R_1": {
+              "vertex_count": 25,
+              "internal_constraint_count": 24,
+              "boundary_cut_constraint_count": 1,
+              "external_constraint_count": 1,
+              "internal_L": 12.606374884752343,
+              "internal_mean_ell": 0.5252656201980143,
+              "boundary_cut_L": 0.5786343758901447,
+              "external_L": 0.0,
+              "partition_sum_check_L": 13.185009260642488,
+              "mean_vertex_dispersion": 0.0028733429627813946,
+              "raw_directional_concentration": 0.7980282748401866,
+              "regional_memory_L": 0.0
+            },
+            "R_2": {
+              "vertex_count": 26,
+              "internal_constraint_count": 25,
+              "boundary_cut_constraint_count": 1,
+              "external_constraint_count": 0,
+              "internal_L": 13.185009260642488,
+              "internal_mean_ell": 0.5274003704256995,
+              "boundary_cut_L": 0.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 13.185009260642488,
+              "mean_vertex_dispersion": 0.005982231127306892,
+              "raw_directional_concentration": 0.7478454299854164,
+              "regional_memory_L": 0.0
+            },
+            "R_3": {
+              "vertex_count": 27,
+              "internal_constraint_count": 26,
+              "boundary_cut_constraint_count": 0,
+              "external_constraint_count": 0,
+              "internal_L": 13.185009260642488,
+              "internal_mean_ell": 0.5071157407939418,
+              "boundary_cut_L": 0.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 13.185009260642488,
+              "mean_vertex_dispersion": 0.00576066701148071,
+              "raw_directional_concentration": 0.7028319196186005,
+              "regional_memory_L": 0.0
+            }
+          },
+          "disjoint_edge_shells": {
+            "S_0": {
+              "constraint_count": 1,
+              "total_L": 1.1422204996015428,
+              "mean_ell": 1.1422204996015428
+            },
+            "S_1": {
+              "constraint_count": 23,
+              "total_L": 11.4641543851508,
+              "mean_ell": 0.49844149500655655
+            },
+            "S_2": {
+              "constraint_count": 1,
+              "total_L": 0.5786343758901447,
+              "mean_ell": 0.5786343758901447
+            },
+            "S_3": {
+              "constraint_count": 1,
+              "total_L": 0.0,
+              "mean_ell": 0.0
+            },
+            "S_gt_3": {
+              "constraint_count": 0,
+              "total_L": 0.0,
+              "mean_ell": 0.0
+            }
+          }
+        },
+        {
+          "stage": "nmix_w2_from_prev_0.5",
+          "event_index": 8,
+          "global_relational_L": 12.92033477603022,
+          "global_memory_L": 0.0,
+          "shell_partition_sum_L": 12.92033477603022,
+          "shell_partition_exact_error": 0.0,
+          "nested_regions": {
+            "R_0": {
+              "vertex_count": 2,
+              "internal_constraint_count": 1,
+              "boundary_cut_constraint_count": 23,
+              "external_constraint_count": 2,
+              "internal_L": 1.1422204996015428,
+              "internal_mean_ell": 1.1422204996015428,
+              "boundary_cut_L": 11.4641543851508,
+              "external_L": 0.3139598912778764,
+              "partition_sum_check_L": 12.92033477603022,
+              "mean_vertex_dispersion": 0.03591678703476743,
+              "raw_directional_concentration": 0.7557183667218704,
+              "regional_memory_L": 0.0
+            },
+            "R_1": {
+              "vertex_count": 25,
+              "internal_constraint_count": 24,
+              "boundary_cut_constraint_count": 1,
+              "external_constraint_count": 1,
+              "internal_L": 12.606374884752343,
+              "internal_mean_ell": 0.5252656201980143,
+              "boundary_cut_L": 0.15697994563893825,
+              "external_L": 0.15697994563893813,
+              "partition_sum_check_L": 12.920334776030218,
+              "mean_vertex_dispersion": 0.004651267548286088,
+              "raw_directional_concentration": 0.7980282748401866,
+              "regional_memory_L": 0.0
+            },
+            "R_2": {
+              "vertex_count": 26,
+              "internal_constraint_count": 25,
+              "boundary_cut_constraint_count": 1,
+              "external_constraint_count": 0,
+              "internal_L": 12.76335483039128,
+              "internal_mean_ell": 0.5105341932156512,
+              "boundary_cut_L": 0.15697994563893813,
+              "external_L": 0.0,
+              "partition_sum_check_L": 12.920334776030218,
+              "mean_vertex_dispersion": 0.004472372642582777,
+              "raw_directional_concentration": 0.7673633245932628,
+              "regional_memory_L": 0.0
+            },
+            "R_3": {
+              "vertex_count": 27,
+              "internal_constraint_count": 26,
+              "boundary_cut_constraint_count": 0,
+              "external_constraint_count": 0,
+              "internal_L": 12.920334776030218,
+              "internal_mean_ell": 0.49693595292423914,
+              "boundary_cut_L": 0.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 12.920334776030218,
+              "mean_vertex_dispersion": 0.0043067292113760074,
+              "raw_directional_concentration": 0.7217794982976211,
+              "regional_memory_L": 0.0
+            }
+          },
+          "disjoint_edge_shells": {
+            "S_0": {
+              "constraint_count": 1,
+              "total_L": 1.1422204996015428,
+              "mean_ell": 1.1422204996015428
+            },
+            "S_1": {
+              "constraint_count": 23,
+              "total_L": 11.4641543851508,
+              "mean_ell": 0.49844149500655655
+            },
+            "S_2": {
+              "constraint_count": 1,
+              "total_L": 0.15697994563893825,
+              "mean_ell": 0.15697994563893825
+            },
+            "S_3": {
+              "constraint_count": 1,
+              "total_L": 0.15697994563893813,
+              "mean_ell": 0.15697994563893813
+            },
+            "S_gt_3": {
+              "constraint_count": 0,
+              "total_L": 0.0,
+              "mean_ell": 0.0
+            }
+          }
+        },
+        {
+          "stage": "nmix_w3_from_prev_0.5",
+          "event_index": 9,
+          "global_relational_L": 12.803401692378529,
+          "global_memory_L": 0.0,
+          "shell_partition_sum_L": 12.803401692378529,
+          "shell_partition_exact_error": 0.0,
+          "nested_regions": {
+            "R_0": {
+              "vertex_count": 2,
+              "internal_constraint_count": 1,
+              "boundary_cut_constraint_count": 23,
+              "external_constraint_count": 2,
+              "internal_L": 1.1422204996015428,
+              "internal_mean_ell": 1.1422204996015428,
+              "boundary_cut_L": 11.4641543851508,
+              "external_L": 0.19702680762618574,
+              "partition_sum_check_L": 12.803401692378529,
+              "mean_vertex_dispersion": 0.03591678703476743,
+              "raw_directional_concentration": 0.7557183667218704,
+              "regional_memory_L": 0.0
+            },
+            "R_1": {
+              "vertex_count": 25,
+              "internal_constraint_count": 24,
+              "boundary_cut_constraint_count": 1,
+              "external_constraint_count": 1,
+              "internal_L": 12.606374884752343,
+              "internal_mean_ell": 0.5252656201980143,
+              "boundary_cut_L": 0.15697994563893825,
+              "external_L": 0.040046861987247495,
+              "partition_sum_check_L": 12.803401692378529,
+              "mean_vertex_dispersion": 0.004651267548286088,
+              "raw_directional_concentration": 0.7980282748401866,
+              "regional_memory_L": 0.0
+            },
+            "R_2": {
+              "vertex_count": 26,
+              "internal_constraint_count": 25,
+              "boundary_cut_constraint_count": 1,
+              "external_constraint_count": 0,
+              "internal_L": 12.76335483039128,
+              "internal_mean_ell": 0.5105341932156512,
+              "boundary_cut_L": 0.040046861987247495,
+              "external_L": 0.0,
+              "partition_sum_check_L": 12.803401692378529,
+              "mean_vertex_dispersion": 0.004603847123854829,
+              "raw_directional_concentration": 0.7673633245932628,
+              "regional_memory_L": 0.0
+            },
+            "R_3": {
+              "vertex_count": 27,
+              "internal_constraint_count": 26,
+              "boundary_cut_constraint_count": 0,
+              "external_constraint_count": 0,
+              "internal_L": 12.803401692378529,
+              "internal_mean_ell": 0.4924385266299434,
+              "boundary_cut_L": 0.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 12.803401692378529,
+              "mean_vertex_dispersion": 0.00443333426741576,
+              "raw_directional_concentration": 0.7310066301543593,
+              "regional_memory_L": 0.0
+            }
+          },
+          "disjoint_edge_shells": {
+            "S_0": {
+              "constraint_count": 1,
+              "total_L": 1.1422204996015428,
+              "mean_ell": 1.1422204996015428
+            },
+            "S_1": {
+              "constraint_count": 23,
+              "total_L": 11.4641543851508,
+              "mean_ell": 0.49844149500655655
+            },
+            "S_2": {
+              "constraint_count": 1,
+              "total_L": 0.15697994563893825,
+              "mean_ell": 0.15697994563893825
+            },
+            "S_3": {
+              "constraint_count": 1,
+              "total_L": 0.040046861987247495,
+              "mean_ell": 0.040046861987247495
+            },
+            "S_gt_3": {
+              "constraint_count": 0,
+              "total_L": 0.0,
+              "mean_ell": 0.0
+            }
+          }
+        },
+        {
+          "stage": "nmix_u_eu0_0.5",
+          "event_index": 10,
+          "global_relational_L": 11.116445714072398,
+          "global_memory_L": 0.0,
+          "shell_partition_sum_L": 11.116445714072396,
+          "shell_partition_exact_error": 1.7763568394002505e-15,
+          "nested_regions": {
+            "R_0": {
+              "vertex_count": 2,
+              "internal_constraint_count": 1,
+              "boundary_cut_constraint_count": 23,
+              "external_constraint_count": 2,
+              "internal_L": 1.335682452678052,
+              "internal_mean_ell": 1.335682452678052,
+              "boundary_cut_L": 9.58373645376816,
+              "external_L": 0.19702680762618574,
+              "partition_sum_check_L": 11.116445714072398,
+              "mean_vertex_dispersion": 0.0868799133568689,
+              "raw_directional_concentration": 0.8172155323652543,
+              "regional_memory_L": 0.0
+            },
+            "R_1": {
+              "vertex_count": 25,
+              "internal_constraint_count": 24,
+              "boundary_cut_constraint_count": 1,
+              "external_constraint_count": 1,
+              "internal_L": 10.91941890644621,
+              "internal_mean_ell": 0.4549757877685921,
+              "boundary_cut_L": 0.15697994563893825,
+              "external_L": 0.040046861987247495,
+              "partition_sum_check_L": 11.116445714072396,
+              "mean_vertex_dispersion": 0.01169979424371258,
+              "raw_directional_concentration": 0.7980014707031581,
+              "regional_memory_L": 0.0
+            },
+            "R_2": {
+              "vertex_count": 26,
+              "internal_constraint_count": 25,
+              "boundary_cut_constraint_count": 1,
+              "external_constraint_count": 0,
+              "internal_L": 11.076398852085148,
+              "internal_mean_ell": 0.4430559540834059,
+              "boundary_cut_L": 0.040046861987247495,
+              "external_L": 0.0,
+              "partition_sum_check_L": 11.116445714072396,
+              "mean_vertex_dispersion": 0.011381276638687994,
+              "raw_directional_concentration": 0.7668517377588823,
+              "regional_memory_L": 0.0
+            },
+            "R_3": {
+              "vertex_count": 27,
+              "internal_constraint_count": 26,
+              "boundary_cut_constraint_count": 0,
+              "external_constraint_count": 0,
+              "internal_L": 11.116445714072396,
+              "internal_mean_ell": 0.42755560438739987,
+              "boundary_cut_L": 0.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 11.116445714072396,
+              "mean_vertex_dispersion": 0.010959747874292143,
+              "raw_directional_concentration": 0.7301083370708837,
+              "regional_memory_L": 0.0
+            }
+          },
+          "disjoint_edge_shells": {
+            "S_0": {
+              "constraint_count": 1,
+              "total_L": 1.335682452678052,
+              "mean_ell": 1.335682452678052
+            },
+            "S_1": {
+              "constraint_count": 23,
+              "total_L": 9.583736453768159,
+              "mean_ell": 0.41668419364209386
+            },
+            "S_2": {
+              "constraint_count": 1,
+              "total_L": 0.15697994563893825,
+              "mean_ell": 0.15697994563893825
+            },
+            "S_3": {
+              "constraint_count": 1,
+              "total_L": 0.040046861987247495,
+              "mean_ell": 0.040046861987247495
+            },
+            "S_gt_3": {
+              "constraint_count": 0,
+              "total_L": 0.0,
+              "mean_ell": 0.0
+            }
+          }
+        },
+        {
+          "stage": "nmix_v_ev0_0.5",
+          "event_index": 11,
+          "global_relational_L": 5.616044029924845,
+          "global_memory_L": 0.0,
+          "shell_partition_sum_L": 5.616044029924845,
+          "shell_partition_exact_error": 0.0,
+          "nested_regions": {
+            "R_0": {
+              "vertex_count": 2,
+              "internal_constraint_count": 1,
+              "boundary_cut_constraint_count": 23,
+              "external_constraint_count": 2,
+              "internal_L": 1.6016794866436708,
+              "internal_mean_ell": 1.6016794866436708,
+              "boundary_cut_L": 3.8173377356549887,
+              "external_L": 0.19702680762618574,
+              "partition_sum_check_L": 5.616044029924845,
+              "mean_vertex_dispersion": 0.17275149554687239,
+              "raw_directional_concentration": 0.8948964986644183,
+              "regional_memory_L": 0.0
+            },
+            "R_1": {
+              "vertex_count": 25,
+              "internal_constraint_count": 24,
+              "boundary_cut_constraint_count": 1,
+              "external_constraint_count": 1,
+              "internal_L": 5.419017222298659,
+              "internal_mean_ell": 0.2257923842624441,
+              "boundary_cut_L": 0.15697994563893825,
+              "external_L": 0.040046861987247495,
+              "partition_sum_check_L": 5.616044029924844,
+              "mean_vertex_dispersion": 0.01856952081891286,
+              "raw_directional_concentration": 0.8117653411367589,
+              "regional_memory_L": 0.0
+            },
+            "R_2": {
+              "vertex_count": 26,
+              "internal_constraint_count": 25,
+              "boundary_cut_constraint_count": 1,
+              "external_constraint_count": 0,
+              "internal_L": 5.575997167937597,
+              "internal_mean_ell": 0.22303988671750388,
+              "boundary_cut_L": 0.040046861987247495,
+              "external_L": 0.0,
+              "partition_sum_check_L": 5.616044029924844,
+              "mean_vertex_dispersion": 0.017986782960995953,
+              "raw_directional_concentration": 0.7805478237897923,
+              "regional_memory_L": 0.0
+            },
+            "R_3": {
+              "vertex_count": 27,
+              "internal_constraint_count": 26,
+              "boundary_cut_constraint_count": 0,
+              "external_constraint_count": 0,
+              "internal_L": 5.616044029924844,
+              "internal_mean_ell": 0.21600169345864786,
+              "boundary_cut_L": 0.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 5.616044029924844,
+              "mean_vertex_dispersion": 0.0173206058142924,
+              "raw_directional_concentration": 0.7436141979684665,
+              "regional_memory_L": 0.0
+            }
+          },
+          "disjoint_edge_shells": {
+            "S_0": {
+              "constraint_count": 1,
+              "total_L": 1.6016794866436708,
+              "mean_ell": 1.6016794866436708
+            },
+            "S_1": {
+              "constraint_count": 23,
+              "total_L": 3.817337735654989,
+              "mean_ell": 0.165971205898043
+            },
+            "S_2": {
+              "constraint_count": 1,
+              "total_L": 0.15697994563893825,
+              "mean_ell": 0.15697994563893825
+            },
+            "S_3": {
+              "constraint_count": 1,
+              "total_L": 0.040046861987247495,
+              "mean_ell": 0.040046861987247495
+            },
+            "S_gt_3": {
+              "constraint_count": 0,
+              "total_L": 0.0,
+              "mean_ell": 0.0
+            }
+          }
+        },
+        {
+          "stage": "nmix_w1_from_prev_0.5",
+          "event_index": 12,
+          "global_relational_L": 5.551534634338605,
+          "global_memory_L": 0.0,
+          "shell_partition_sum_L": 5.551534634338605,
+          "shell_partition_exact_error": 0.0,
+          "nested_regions": {
+            "R_0": {
+              "vertex_count": 2,
+              "internal_constraint_count": 1,
+              "boundary_cut_constraint_count": 23,
+              "external_constraint_count": 2,
+              "internal_L": 1.6016794866436708,
+              "internal_mean_ell": 1.6016794866436708,
+              "boundary_cut_L": 3.211639365111992,
+              "external_L": 0.738215782582942,
+              "partition_sum_check_L": 5.551534634338605,
+              "mean_vertex_dispersion": 0.1578143072056795,
+              "raw_directional_concentration": 0.8948964986644183,
+              "regional_memory_L": 0.0
+            },
+            "R_1": {
+              "vertex_count": 25,
+              "internal_constraint_count": 24,
+              "boundary_cut_constraint_count": 1,
+              "external_constraint_count": 1,
+              "internal_L": 4.813318851755662,
+              "internal_mean_ell": 0.20055495215648592,
+              "boundary_cut_L": 0.6981689205956945,
+              "external_L": 0.040046861987247495,
+              "partition_sum_check_L": 5.551534634338604,
+              "mean_vertex_dispersion": 0.014720297024049296,
+              "raw_directional_concentration": 0.8298865945638146,
+              "regional_memory_L": 0.0
+            },
+            "R_2": {
+              "vertex_count": 26,
+              "internal_constraint_count": 25,
+              "boundary_cut_constraint_count": 1,
+              "external_constraint_count": 0,
+              "internal_L": 5.511487772351357,
+              "internal_mean_ell": 0.22045951089405427,
+              "boundary_cut_L": 0.040046861987247495,
+              "external_L": 0.0,
+              "partition_sum_check_L": 5.551534634338604,
+              "mean_vertex_dispersion": 0.0183187917926149,
+              "raw_directional_concentration": 0.796968119652115,
+              "regional_memory_L": 0.0
+            },
+            "R_3": {
+              "vertex_count": 27,
+              "internal_constraint_count": 26,
+              "boundary_cut_constraint_count": 0,
+              "external_constraint_count": 0,
+              "internal_L": 5.551534634338604,
+              "internal_mean_ell": 0.2135205628591771,
+              "boundary_cut_L": 0.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 5.551534634338604,
+              "mean_vertex_dispersion": 0.017640318022518055,
+              "raw_directional_concentration": 0.758451369847067,
+              "regional_memory_L": 0.0
+            }
+          },
+          "disjoint_edge_shells": {
+            "S_0": {
+              "constraint_count": 1,
+              "total_L": 1.6016794866436708,
+              "mean_ell": 1.6016794866436708
+            },
+            "S_1": {
+              "constraint_count": 23,
+              "total_L": 3.2116393651119926,
+              "mean_ell": 0.13963649413530402
+            },
+            "S_2": {
+              "constraint_count": 1,
+              "total_L": 0.6981689205956945,
+              "mean_ell": 0.6981689205956945
+            },
+            "S_3": {
+              "constraint_count": 1,
+              "total_L": 0.040046861987247495,
+              "mean_ell": 0.040046861987247495
+            },
+            "S_gt_3": {
+              "constraint_count": 0,
+              "total_L": 0.0,
+              "mean_ell": 0.0
+            }
+          }
+        },
+        {
+          "stage": "nmix_w2_from_prev_0.5",
+          "event_index": 13,
+          "global_relational_L": 5.395088890044109,
+          "global_memory_L": 0.0,
+          "shell_partition_sum_L": 5.395088890044109,
+          "shell_partition_exact_error": 0.0,
+          "nested_regions": {
+            "R_0": {
+              "vertex_count": 2,
+              "internal_constraint_count": 1,
+              "boundary_cut_constraint_count": 23,
+              "external_constraint_count": 2,
+              "internal_L": 1.6016794866436708,
+              "internal_mean_ell": 1.6016794866436708,
+              "boundary_cut_L": 3.211639365111992,
+              "external_L": 0.5817700382884459,
+              "partition_sum_check_L": 5.395088890044109,
+              "mean_vertex_dispersion": 0.1578143072056795,
+              "raw_directional_concentration": 0.8948964986644183,
+              "regional_memory_L": 0.0
+            },
+            "R_1": {
+              "vertex_count": 25,
+              "internal_constraint_count": 24,
+              "boundary_cut_constraint_count": 1,
+              "external_constraint_count": 1,
+              "internal_L": 4.813318851755662,
+              "internal_mean_ell": 0.20055495215648592,
+              "boundary_cut_L": 0.19320663134718763,
+              "external_L": 0.38856340694125824,
+              "partition_sum_check_L": 5.395088890044108,
+              "mean_vertex_dispersion": 0.012647455024182385,
+              "raw_directional_concentration": 0.8298865945638146,
+              "regional_memory_L": 0.0
+            },
+            "R_2": {
+              "vertex_count": 26,
+              "internal_constraint_count": 25,
+              "boundary_cut_constraint_count": 1,
+              "external_constraint_count": 0,
+              "internal_L": 5.00652548310285,
+              "internal_mean_ell": 0.200261019324114,
+              "boundary_cut_L": 0.38856340694125824,
+              "external_L": 0.0,
+              "partition_sum_check_L": 5.395088890044108,
+              "mean_vertex_dispersion": 0.012527978578737988,
+              "raw_directional_concentration": 0.8194242510093164,
+              "regional_memory_L": 0.0
+            },
+            "R_3": {
+              "vertex_count": 27,
+              "internal_constraint_count": 26,
+              "boundary_cut_constraint_count": 0,
+              "external_constraint_count": 0,
+              "internal_L": 5.395088890044108,
+              "internal_mean_ell": 0.2075034188478503,
+              "boundary_cut_L": 0.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 5.395088890044108,
+              "mean_vertex_dispersion": 0.012063979372118063,
+              "raw_directional_concentration": 0.7797123231001696,
+              "regional_memory_L": 0.0
+            }
+          },
+          "disjoint_edge_shells": {
+            "S_0": {
+              "constraint_count": 1,
+              "total_L": 1.6016794866436708,
+              "mean_ell": 1.6016794866436708
+            },
+            "S_1": {
+              "constraint_count": 23,
+              "total_L": 3.2116393651119926,
+              "mean_ell": 0.13963649413530402
+            },
+            "S_2": {
+              "constraint_count": 1,
+              "total_L": 0.19320663134718763,
+              "mean_ell": 0.19320663134718763
+            },
+            "S_3": {
+              "constraint_count": 1,
+              "total_L": 0.38856340694125824,
+              "mean_ell": 0.38856340694125824
+            },
+            "S_gt_3": {
+              "constraint_count": 0,
+              "total_L": 0.0,
+              "mean_ell": 0.0
+            }
+          }
+        },
+        {
+          "stage": "nmix_w3_from_prev_0.5",
+          "event_index": 14,
+          "global_relational_L": 5.108907359105029,
+          "global_memory_L": 0.0,
+          "shell_partition_sum_L": 5.108907359105028,
+          "shell_partition_exact_error": 8.881784197001252e-16,
+          "nested_regions": {
+            "R_0": {
+              "vertex_count": 2,
+              "internal_constraint_count": 1,
+              "boundary_cut_constraint_count": 23,
+              "external_constraint_count": 2,
+              "internal_L": 1.6016794866436708,
+              "internal_mean_ell": 1.6016794866436708,
+              "boundary_cut_L": 3.211639365111992,
+              "external_L": 0.2955885073493648,
+              "partition_sum_check_L": 5.108907359105028,
+              "mean_vertex_dispersion": 0.1578143072056795,
+              "raw_directional_concentration": 0.8948964986644183,
+              "regional_memory_L": 0.0
+            },
+            "R_1": {
+              "vertex_count": 25,
+              "internal_constraint_count": 24,
+              "boundary_cut_constraint_count": 1,
+              "external_constraint_count": 1,
+              "internal_L": 4.813318851755662,
+              "internal_mean_ell": 0.20055495215648592,
+              "boundary_cut_L": 0.19320663134718763,
+              "external_L": 0.10238187600217719,
+              "partition_sum_check_L": 5.108907359105027,
+              "mean_vertex_dispersion": 0.012647455024182385,
+              "raw_directional_concentration": 0.8298865945638146,
+              "regional_memory_L": 0.0
+            },
+            "R_2": {
+              "vertex_count": 26,
+              "internal_constraint_count": 25,
+              "boundary_cut_constraint_count": 1,
+              "external_constraint_count": 0,
+              "internal_L": 5.00652548310285,
+              "internal_mean_ell": 0.200261019324114,
+              "boundary_cut_L": 0.10238187600217719,
+              "external_L": 0.0,
+              "partition_sum_check_L": 5.108907359105027,
+              "mean_vertex_dispersion": 0.012240333063478074,
+              "raw_directional_concentration": 0.8194242510093164,
+              "regional_memory_L": 0.0
+            },
+            "R_3": {
+              "vertex_count": 27,
+              "internal_constraint_count": 26,
+              "boundary_cut_constraint_count": 0,
+              "external_constraint_count": 0,
+              "internal_L": 5.108907359105027,
+              "internal_mean_ell": 0.19649643688865487,
+              "boundary_cut_L": 0.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 5.108907359105027,
+              "mean_vertex_dispersion": 0.011786987394460368,
+              "raw_directional_concentration": 0.7960872901260156,
+              "regional_memory_L": 0.0
+            }
+          },
+          "disjoint_edge_shells": {
+            "S_0": {
+              "constraint_count": 1,
+              "total_L": 1.6016794866436708,
+              "mean_ell": 1.6016794866436708
+            },
+            "S_1": {
+              "constraint_count": 23,
+              "total_L": 3.2116393651119926,
+              "mean_ell": 0.13963649413530402
+            },
+            "S_2": {
+              "constraint_count": 1,
+              "total_L": 0.19320663134718763,
+              "mean_ell": 0.19320663134718763
+            },
+            "S_3": {
+              "constraint_count": 1,
+              "total_L": 0.10238187600217719,
+              "mean_ell": 0.10238187600217719
+            },
+            "S_gt_3": {
+              "constraint_count": 0,
+              "total_L": 0.0,
+              "mean_ell": 0.0
+            }
+          }
+        },
+        {
+          "stage": "nmix_u_e_uv_0.25",
+          "event_index": 15,
+          "global_relational_L": 5.371281976428059,
+          "global_memory_L": 0.0,
+          "shell_partition_sum_L": 5.371281976428059,
+          "shell_partition_exact_error": 0.0,
+          "nested_regions": {
+            "R_0": {
+              "vertex_count": 2,
+              "internal_constraint_count": 1,
+              "boundary_cut_constraint_count": 23,
+              "external_constraint_count": 2,
+              "internal_L": 1.318470209599833,
+              "internal_mean_ell": 1.318470209599833,
+              "boundary_cut_L": 3.7572232594788604,
+              "external_L": 0.2955885073493648,
+              "partition_sum_check_L": 5.371281976428058,
+              "mean_vertex_dispersion": 0.10173997685010318,
+              "raw_directional_concentration": 0.8119329435365439,
+              "regional_memory_L": 0.0
+            },
+            "R_1": {
+              "vertex_count": 25,
+              "internal_constraint_count": 24,
+              "boundary_cut_constraint_count": 1,
+              "external_constraint_count": 1,
+              "internal_L": 5.075693469078694,
+              "internal_mean_ell": 0.21148722787827892,
+              "boundary_cut_L": 0.19320663134718763,
+              "external_L": 0.10238187600217719,
+              "partition_sum_check_L": 5.371281976428059,
+              "mean_vertex_dispersion": 0.008696597815837613,
+              "raw_directional_concentration": 0.8240471553476764,
+              "regional_memory_L": 0.0
+            },
+            "R_2": {
+              "vertex_count": 26,
+              "internal_constraint_count": 25,
+              "boundary_cut_constraint_count": 1,
+              "external_constraint_count": 0,
+              "internal_L": 5.268900100425882,
+              "internal_mean_ell": 0.2107560040170353,
+              "boundary_cut_L": 0.10238187600217719,
+              "external_L": 0.0,
+              "partition_sum_check_L": 5.371281976428059,
+              "mean_vertex_dispersion": 0.008441431901608098,
+              "raw_directional_concentration": 0.813496601375105,
+              "regional_memory_L": 0.0
+            },
+            "R_3": {
+              "vertex_count": 27,
+              "internal_constraint_count": 26,
+              "boundary_cut_constraint_count": 0,
+              "external_constraint_count": 0,
+              "internal_L": 5.371281976428059,
+              "internal_mean_ell": 0.20658776832415612,
+              "boundary_cut_L": 0.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 5.371281976428059,
+              "mean_vertex_dispersion": 0.008128786275622614,
+              "raw_directional_concentration": 0.7900055492419609,
+              "regional_memory_L": 0.0
+            }
+          },
+          "disjoint_edge_shells": {
+            "S_0": {
+              "constraint_count": 1,
+              "total_L": 1.318470209599833,
+              "mean_ell": 1.318470209599833
+            },
+            "S_1": {
+              "constraint_count": 23,
+              "total_L": 3.7572232594788613,
+              "mean_ell": 0.16335753302082007
+            },
+            "S_2": {
+              "constraint_count": 1,
+              "total_L": 0.19320663134718763,
+              "mean_ell": 0.19320663134718763
+            },
+            "S_3": {
+              "constraint_count": 1,
+              "total_L": 0.10238187600217719,
+              "mean_ell": 0.10238187600217719
+            },
+            "S_gt_3": {
+              "constraint_count": 0,
+              "total_L": 0.0,
+              "mean_ell": 0.0
+            }
+          }
+        },
+        {
+          "stage": "nmix_u_eu0_0.5",
+          "event_index": 16,
+          "global_relational_L": 4.666127130636257,
+          "global_memory_L": 0.0,
+          "shell_partition_sum_L": 4.666127130636257,
+          "shell_partition_exact_error": 0.0,
+          "nested_regions": {
+            "R_0": {
+              "vertex_count": 2,
+              "internal_constraint_count": 1,
+              "boundary_cut_constraint_count": 23,
+              "external_constraint_count": 2,
+              "internal_L": 1.431196626710827,
+              "internal_mean_ell": 1.431196626710827,
+              "boundary_cut_L": 2.939341996576066,
+              "external_L": 0.2955885073493648,
+              "partition_sum_check_L": 4.666127130636258,
+              "mean_vertex_dispersion": 0.13048092536697403,
+              "raw_directional_concentration": 0.8459304423860234,
+              "regional_memory_L": 0.0
+            },
+            "R_1": {
+              "vertex_count": 25,
+              "internal_constraint_count": 24,
+              "boundary_cut_constraint_count": 1,
+              "external_constraint_count": 1,
+              "internal_L": 4.370538623286894,
+              "internal_mean_ell": 0.18210577597028724,
+              "boundary_cut_L": 0.19320663134718763,
+              "external_L": 0.10238187600217719,
+              "partition_sum_check_L": 4.666127130636259,
+              "mean_vertex_dispersion": 0.011037443744454025,
+              "raw_directional_concentration": 0.8252590001818644,
+              "regional_memory_L": 0.0
+            },
+            "R_2": {
+              "vertex_count": 26,
+              "internal_constraint_count": 25,
+              "boundary_cut_constraint_count": 1,
+              "external_constraint_count": 0,
+              "internal_L": 4.563745254634082,
+              "internal_mean_ell": 0.18254981018536326,
+              "boundary_cut_L": 0.10238187600217719,
+              "external_L": 0.0,
+              "partition_sum_check_L": 4.666127130636259,
+              "mean_vertex_dispersion": 0.010692245294508494,
+              "raw_directional_concentration": 0.8146160177977987,
+              "regional_memory_L": 0.0
+            },
+            "R_3": {
+              "vertex_count": 27,
+              "internal_constraint_count": 26,
+              "boundary_cut_constraint_count": 0,
+              "external_constraint_count": 0,
+              "internal_L": 4.666127130636259,
+              "internal_mean_ell": 0.17946642810139457,
+              "boundary_cut_L": 0.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 4.666127130636259,
+              "mean_vertex_dispersion": 0.010296236209526698,
+              "raw_directional_concentration": 0.7910738650107074,
+              "regional_memory_L": 0.0
+            }
+          },
+          "disjoint_edge_shells": {
+            "S_0": {
+              "constraint_count": 1,
+              "total_L": 1.431196626710827,
+              "mean_ell": 1.431196626710827
+            },
+            "S_1": {
+              "constraint_count": 23,
+              "total_L": 2.939341996576065,
+              "mean_ell": 0.12779747811200282
+            },
+            "S_2": {
+              "constraint_count": 1,
+              "total_L": 0.19320663134718763,
+              "mean_ell": 0.19320663134718763
+            },
+            "S_3": {
+              "constraint_count": 1,
+              "total_L": 0.10238187600217719,
+              "mean_ell": 0.10238187600217719
+            },
+            "S_gt_3": {
+              "constraint_count": 0,
+              "total_L": 0.0,
+              "mean_ell": 0.0
+            }
+          }
+        },
+        {
+          "stage": "nmix_v_ev0_0.5",
+          "event_index": 17,
+          "global_relational_L": 3.0210313808922487,
+          "global_memory_L": 0.0,
+          "shell_partition_sum_L": 3.0210313808922487,
+          "shell_partition_exact_error": 0.0,
+          "nested_regions": {
+            "R_0": {
+              "vertex_count": 2,
+              "internal_constraint_count": 1,
+              "boundary_cut_constraint_count": 23,
+              "external_constraint_count": 2,
+              "internal_L": 1.4371753749997103,
+              "internal_mean_ell": 1.4371753749997103,
+              "boundary_cut_L": 1.2882674985431735,
+              "external_L": 0.2955885073493648,
+              "partition_sum_check_L": 3.021031380892248,
+              "mean_vertex_dispersion": 0.14665082690351633,
+              "raw_directional_concentration": 0.8476955157955333,
+              "regional_memory_L": 0.0
+            },
+            "R_1": {
+              "vertex_count": 25,
+              "internal_constraint_count": 24,
+              "boundary_cut_constraint_count": 1,
+              "external_constraint_count": 1,
+              "internal_L": 2.7254428735428853,
+              "internal_mean_ell": 0.11356011973095355,
+              "boundary_cut_L": 0.19320663134718763,
+              "external_L": 0.10238187600217719,
+              "partition_sum_check_L": 3.0210313808922504,
+              "mean_vertex_dispersion": 0.012331035867377408,
+              "raw_directional_concentration": 0.8273775558273757,
+              "regional_memory_L": 0.0
+            },
+            "R_2": {
+              "vertex_count": 26,
+              "internal_constraint_count": 25,
+              "boundary_cut_constraint_count": 1,
+              "external_constraint_count": 0,
+              "internal_L": 2.918649504890073,
+              "internal_mean_ell": 0.11674598019560292,
+              "boundary_cut_L": 0.10238187600217719,
+              "external_L": 0.0,
+              "partition_sum_check_L": 3.0210313808922504,
+              "mean_vertex_dispersion": 0.011936083874242519,
+              "raw_directional_concentration": 0.8168126329602415,
+              "regional_memory_L": 0.0
+            },
+            "R_3": {
+              "vertex_count": 27,
+              "internal_constraint_count": 26,
+              "boundary_cut_constraint_count": 0,
+              "external_constraint_count": 0,
+              "internal_L": 3.0210313808922504,
+              "internal_mean_ell": 0.11619351464970194,
+              "boundary_cut_L": 0.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 3.0210313808922504,
+              "mean_vertex_dispersion": 0.011494006693715019,
+              "raw_directional_concentration": 0.7933039067805228,
+              "regional_memory_L": 0.0
+            }
+          },
+          "disjoint_edge_shells": {
+            "S_0": {
+              "constraint_count": 1,
+              "total_L": 1.4371753749997103,
+              "mean_ell": 1.4371753749997103
+            },
+            "S_1": {
+              "constraint_count": 23,
+              "total_L": 1.2882674985431735,
+              "mean_ell": 0.05601163037144232
+            },
+            "S_2": {
+              "constraint_count": 1,
+              "total_L": 0.19320663134718763,
+              "mean_ell": 0.19320663134718763
+            },
+            "S_3": {
+              "constraint_count": 1,
+              "total_L": 0.10238187600217719,
+              "mean_ell": 0.10238187600217719
+            },
+            "S_gt_3": {
+              "constraint_count": 0,
+              "total_L": 0.0,
+              "mean_ell": 0.0
+            }
+          }
+        },
+        {
+          "stage": "nmix_w3_from_prev_0.5",
+          "event_index": 18,
+          "global_relational_L": 2.94458120030414,
+          "global_memory_L": 0.0,
+          "shell_partition_sum_L": 2.94458120030414,
+          "shell_partition_exact_error": 0.0,
+          "nested_regions": {
+            "R_0": {
+              "vertex_count": 2,
+              "internal_constraint_count": 1,
+              "boundary_cut_constraint_count": 23,
+              "external_constraint_count": 2,
+              "internal_L": 1.4371753749997103,
+              "internal_mean_ell": 1.4371753749997103,
+              "boundary_cut_L": 1.2882674985431735,
+              "external_L": 0.21913832676125589,
+              "partition_sum_check_L": 2.9445812003041394,
+              "mean_vertex_dispersion": 0.14665082690351633,
+              "raw_directional_concentration": 0.8476955157955333,
+              "regional_memory_L": 0.0
+            },
+            "R_1": {
+              "vertex_count": 25,
+              "internal_constraint_count": 24,
+              "boundary_cut_constraint_count": 1,
+              "external_constraint_count": 1,
+              "internal_L": 2.7254428735428853,
+              "internal_mean_ell": 0.11356011973095355,
+              "boundary_cut_L": 0.19320663134718763,
+              "external_L": 0.025931695414068257,
+              "partition_sum_check_L": 2.9445812003041416,
+              "mean_vertex_dispersion": 0.012331035867377408,
+              "raw_directional_concentration": 0.8273775558273757,
+              "regional_memory_L": 0.0
+            },
+            "R_2": {
+              "vertex_count": 26,
+              "internal_constraint_count": 25,
+              "boundary_cut_constraint_count": 1,
+              "external_constraint_count": 0,
+              "internal_L": 2.918649504890073,
+              "internal_mean_ell": 0.11674598019560292,
+              "boundary_cut_L": 0.025931695414068257,
+              "external_L": 0.0,
+              "partition_sum_check_L": 2.9445812003041416,
+              "mean_vertex_dispersion": 0.012125812412780481,
+              "raw_directional_concentration": 0.8168126329602415,
+              "regional_memory_L": 0.0
+            },
+            "R_3": {
+              "vertex_count": 27,
+              "internal_constraint_count": 26,
+              "boundary_cut_constraint_count": 0,
+              "external_constraint_count": 0,
+              "internal_L": 2.9445812003041416,
+              "internal_mean_ell": 0.11325312308862083,
+              "boundary_cut_L": 0.0,
+              "external_L": 0.0,
+              "partition_sum_check_L": 2.9445812003041416,
+              "mean_vertex_dispersion": 0.011676708249344168,
+              "raw_directional_concentration": 0.801144239305636,
+              "regional_memory_L": 0.0
+            }
+          },
+          "disjoint_edge_shells": {
+            "S_0": {
+              "constraint_count": 1,
+              "total_L": 1.4371753749997103,
+              "mean_ell": 1.4371753749997103
+            },
+            "S_1": {
+              "constraint_count": 23,
+              "total_L": 1.2882674985431735,
+              "mean_ell": 0.05601163037144232
+            },
+            "S_2": {
+              "constraint_count": 1,
+              "total_L": 0.19320663134718763,
+              "mean_ell": 0.19320663134718763
+            },
+            "S_3": {
+              "constraint_count": 1,
+              "total_L": 0.025931695414068257,
+              "mean_ell": 0.025931695414068257
+            },
+            "S_gt_3": {
+              "constraint_count": 0,
+              "total_L": 0.0,
+              "mean_ell": 0.0
+            }
+          }
+        }
+      ]
+    }
+  },
+  "experiment_G": {
+    "domino_schedule_order_1pass_max_hop": {
+      "forward_1pass": 4,
+      "reverse_1pass": 1,
+      "interleaved_1pass": 1
+    },
+    "domino_schedule_order_5pass_max_hop": {
+      "forward_5pass": 4,
+      "reverse_5pass": 4,
+      "interleaved_5pass": 4
+    },
+    "ten_random_seed_permutations": [
+      {
+        "seed": 20262001,
+        "C1_max_edge_dist": 4,
+        "C1_final_L": 2.397858952554542,
+        "C1_exact_recurrence": false,
+        "C2_max_edge_dist": 4,
+        "C2_final_L": 22.0,
+        "C2_exact_recurrence": false
+      },
+      {
+        "seed": 20262002,
+        "C1_max_edge_dist": 4,
+        "C1_final_L": 2.397858952554542,
+        "C1_exact_recurrence": false,
+        "C2_max_edge_dist": 4,
+        "C2_final_L": 22.0,
+        "C2_exact_recurrence": false
+      },
+      {
+        "seed": 20262003,
+        "C1_max_edge_dist": 4,
+        "C1_final_L": 2.397858952554542,
+        "C1_exact_recurrence": false,
+        "C2_max_edge_dist": 4,
+        "C2_final_L": 22.0,
+        "C2_exact_recurrence": false
+      },
+      {
+        "seed": 20262004,
+        "C1_max_edge_dist": 4,
+        "C1_final_L": 2.397858952554542,
+        "C1_exact_recurrence": false,
+        "C2_max_edge_dist": 4,
+        "C2_final_L": 22.0,
+        "C2_exact_recurrence": false
+      },
+      {
+        "seed": 20262005,
+        "C1_max_edge_dist": 4,
+        "C1_final_L": 2.397858952554542,
+        "C1_exact_recurrence": false,
+        "C2_max_edge_dist": 4,
+        "C2_final_L": 22.0,
+        "C2_exact_recurrence": false
+      },
+      {
+        "seed": 20262006,
+        "C1_max_edge_dist": 4,
+        "C1_final_L": 2.397858952554542,
+        "C1_exact_recurrence": false,
+        "C2_max_edge_dist": 4,
+        "C2_final_L": 22.0,
+        "C2_exact_recurrence": false
+      },
+      {
+        "seed": 20262007,
+        "C1_max_edge_dist": 4,
+        "C1_final_L": 2.397858952554542,
+        "C1_exact_recurrence": false,
+        "C2_max_edge_dist": 4,
+        "C2_final_L": 22.0,
+        "C2_exact_recurrence": false
+      },
+      {
+        "seed": 20262008,
+        "C1_max_edge_dist": 4,
+        "C1_final_L": 2.397858952554542,
+        "C1_exact_recurrence": false,
+        "C2_max_edge_dist": 4,
+        "C2_final_L": 22.0,
+        "C2_exact_recurrence": false
+      },
+      {
+        "seed": 20262009,
+        "C1_max_edge_dist": 4,
+        "C1_final_L": 2.397858952554542,
+        "C1_exact_recurrence": false,
+        "C2_max_edge_dist": 4,
+        "C2_final_L": 22.0,
+        "C2_exact_recurrence": false
+      },
+      {
+        "seed": 20262010,
+        "C1_max_edge_dist": 4,
+        "C1_final_L": 2.397858952554542,
+        "C1_exact_recurrence": false,
+        "C2_max_edge_dist": 4,
+        "C2_final_L": 22.0,
+        "C2_exact_recurrence": false
+      }
+    ],
+    "restricted_vs_rich_proposal_bank": {
+      "restricted_90deg_accepted_events_C": 2,
+      "restricted_90deg_max_edge_dist": 0,
+      "rich_interpolated_accepted_events_C": 32,
+      "rich_interpolated_max_edge_dist": 1
+    },
+    "continuation_trees_depth4": {
+      "BW3_domino_Branch_C": {
+        "total_tree_nodes": 5,
+        "maximal_continuation_paths": 1,
+        "paths_with_outside_seed_generation": 1,
+        "fraction_paths_with_outside_seed_generation": 1.0,
+        "max_depth_reached": 4,
+        "distinct_terminal_states": 1,
+        "min_terminal_delta_L": 4.0,
+        "max_terminal_delta_L": 4.0,
+        "mean_terminal_delta_L": 4.0
+      },
+      "BW3_domino_Branch_S": {
+        "total_tree_nodes": 1,
+        "maximal_continuation_paths": 1,
+        "paths_with_outside_seed_generation": 0,
+        "fraction_paths_with_outside_seed_generation": 0.0,
+        "max_depth_reached": 0,
+        "distinct_terminal_states": 1,
+        "min_terminal_delta_L": 0.0,
+        "max_terminal_delta_L": 0.0,
+        "mean_terminal_delta_L": 0.0
+      },
+      "BW1_chain_Branch_C": {
+        "total_tree_nodes": 31,
+        "maximal_continuation_paths": 22,
+        "paths_with_outside_seed_generation": 22,
+        "fraction_paths_with_outside_seed_generation": 1.0,
+        "max_depth_reached": 3,
+        "distinct_terminal_states": 22,
+        "min_terminal_delta_L": -0.5925568745042948,
+        "max_terminal_delta_L": -0.28513203590280556,
+        "mean_terminal_delta_L": -0.4530443437932728
+      },
+      "BW1_chain_Branch_S": {
+        "total_tree_nodes": 1,
+        "maximal_continuation_paths": 1,
+        "paths_with_outside_seed_generation": 0,
+        "fraction_paths_with_outside_seed_generation": 0.0,
+        "max_depth_reached": 0,
+        "distinct_terminal_states": 1,
+        "min_terminal_delta_L": 0.0,
+        "max_terminal_delta_L": 0.0,
+        "mean_terminal_delta_L": 0.0
+      }
+    },
+    "recurrence_vs_scalar_coincidence_audit": {
+      "any_exact_recurrence_in_all_runs": false,
+      "scalar_coincidence_trap_L_initial": 2.0,
+      "scalar_coincidence_trap_L_asymptotic": 2.0,
+      "scalar_L_identical": true,
+      "full_state_key_equal": false,
+      "gauge_equivalent": false
+    }
+  }
+}

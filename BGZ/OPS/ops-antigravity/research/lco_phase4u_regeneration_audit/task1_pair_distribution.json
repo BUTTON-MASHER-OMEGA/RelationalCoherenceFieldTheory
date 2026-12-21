@@ -1,0 +1,14 @@
+{
+  "trial0_within_edge": [
+    10,
+    15
+  ],
+  "sep_excl_uv_count": 40,
+  "sep_excl_uv_min": 0.9514095508253475,
+  "sep_excl_uv_median": 0.9867263885458316,
+  "sep_excl_uv_max": 0.9878640315038623,
+  "sep_touch_uv_count": 13,
+  "sep_touch_uv_min": -0.22783779785433395,
+  "sep_touch_uv_median": 0.6213351296732753,
+  "sep_touch_uv_max": 0.6584512994858414
+}
